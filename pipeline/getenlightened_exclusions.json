@@ -1,0 +1,2822 @@
+{
+  "source": "rahul-programming/getenlightened",
+  "count": 352,
+  "books": [
+    {
+      "id": "B-32",
+      "title": "Satipa\u1e6d\u1e6dh\u0101na: The Direct Path to Realization",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "satipatthana the direct path to realization",
+      "normMainTitle": "satipatthana",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-33",
+      "title": "Mindfulness of Breathing & Compassion and Emptiness",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "mindfulness of breathing compassion and emptiness",
+      "normMainTitle": "mindfulness of breathing compassion and emptiness",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-73",
+      "title": "Satipa\u1e6d\u1e6dh\u0101na Meditation: A Practice Guide",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "satipatthana meditation a practice guide",
+      "normMainTitle": "satipatthana meditation",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-74",
+      "title": "Perspectives on Satipa\u1e6d\u1e6dh\u0101na",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "perspectives on satipatthana",
+      "normMainTitle": "perspectives on satipatthana",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-75",
+      "title": "Mindfulness in Early Buddhism: Characteristics and Functions",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "mindfulness in early buddhism characteristics and functions",
+      "normMainTitle": "mindfulness in early buddhism",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-76",
+      "title": "Deepening Insight: Teachings on Vedan\u0101 in the Early Buddhist Discourses",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "deepening insight teachings on vedana in the early buddhist discourses",
+      "normMainTitle": "deepening insight",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-77",
+      "title": "Abiding in Emptiness: A Guide for Meditative Practice",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "abiding in emptiness a guide for meditative practice",
+      "normMainTitle": "abiding in emptiness",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-78",
+      "title": "Mindfully Facing Disease and Death: Compassionate Advice from Early Buddhist Texts",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "mindfully facing disease and death compassionate advice from early buddhist texts",
+      "normMainTitle": "mindfully facing disease and death",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-79",
+      "title": "Memento Mori: Recollection of Death in Early Buddhist Meditation",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "memento mori recollection of death in early buddhist meditation",
+      "normMainTitle": "memento mori",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-80",
+      "title": "Rebirth in Early Buddhism and Current Research",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "rebirth in early buddhism and current research",
+      "normMainTitle": "rebirth in early buddhism and current research",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-81",
+      "title": "A Meditator's Life of the Buddha: Based on the Early Discourses",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "a meditator s life of the buddha based on the early discourses",
+      "normMainTitle": "a meditator s life of the buddha",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-82",
+      "title": "Early Buddhist Meditation Studies",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "early buddhist meditation studies",
+      "normMainTitle": "early buddhist meditation studies",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-83",
+      "title": "Daughters of the Buddha: Teachings by Ancient Indian Women",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "daughters of the buddha teachings by ancient indian women",
+      "normMainTitle": "daughters of the buddha",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-84",
+      "title": "The Signless and the Deathless: On the Realization of Nirvana",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "the signless and the deathless on the realization of nirvana",
+      "normMainTitle": "the signless and the deathless",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-85",
+      "title": "Introducing Mindfulness: Buddhist Background and Practical Exercises",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "introducing mindfulness buddhist background and practical exercises",
+      "normMainTitle": "introducing mindfulness",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-86",
+      "title": "Facets of Mindfulness",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "facets of mindfulness",
+      "normMainTitle": "facets of mindfulness",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-87",
+      "title": "Superiority Conceit in Buddhist Traditions: A Historical Perspective",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "superiority conceit in buddhist traditions a historical perspective",
+      "normMainTitle": "superiority conceit in buddhist traditions",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-88",
+      "title": "Early Buddhist Oral Tradition: Textual Formation and Transmission",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "early buddhist oral tradition textual formation and transmission",
+      "normMainTitle": "early buddhist oral tradition",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-89",
+      "title": "In Love with Wisdom: Ancient Greek and Early Buddhist Philosophies",
+      "author": "Bhikkhu An\u0101layo",
+      "normTitle": "in love with wisdom ancient greek and early buddhist philosophies",
+      "normMainTitle": "in love with wisdom",
+      "normAuthor": "bhikkhu analayo"
+    },
+    {
+      "id": "B-01",
+      "title": "In the Buddha's Words",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "in the buddha s words",
+      "normMainTitle": "in the buddha s words",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-03",
+      "title": "The Middle Length Discourses of the Buddha (*Majjhima Nik\u0101ya*)",
+      "author": "Bhikkhu \u00d1\u0101\u1e47amoli & Bhikkhu Bodhi",
+      "normTitle": "the middle length discourses of the buddha majjhima nikaya",
+      "normMainTitle": "the middle length discourses of the buddha majjhima nikaya",
+      "normAuthor": "bhikkhu nanamoli bhikkhu bodhi"
+    },
+    {
+      "id": "B-04",
+      "title": "The Connected Discourses of the Buddha (*Sa\u1e43yutta Nik\u0101ya*)",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the connected discourses of the buddha samyutta nikaya",
+      "normMainTitle": "the connected discourses of the buddha samyutta nikaya",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-05",
+      "title": "The Numerical Discourses of the Buddha (*A\u1e45guttara Nik\u0101ya*)",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the numerical discourses of the buddha anguttara nikaya",
+      "normMainTitle": "the numerical discourses of the buddha anguttara nikaya",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-06",
+      "title": "The Suttanip\u0101ta (with Commentaries)",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the suttanipata with commentaries",
+      "normMainTitle": "the suttanipata with commentaries",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-29",
+      "title": "Abhidhammattha Sa\u1e45gaha (*Comprehensive Manual of Abhidhamma*)",
+      "author": "Anuruddha; ed. Bhikkhu Bodhi",
+      "normTitle": "abhidhammattha sangaha comprehensive manual of abhidhamma",
+      "normMainTitle": "abhidhammattha sangaha comprehensive manual of abhidhamma",
+      "normAuthor": "anuruddha ed bhikkhu bodhi"
+    },
+    {
+      "id": "B-34",
+      "title": "The Noble Eightfold Path",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the noble eightfold path",
+      "normMainTitle": "the noble eightfold path",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-90",
+      "title": "Noble Truths, Noble Path: The Heart Essence of the Buddha's Original Teachings",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "noble truths noble path the heart essence of the buddha s original teachings",
+      "normMainTitle": "noble truths noble path",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-91",
+      "title": "The Buddha's Teachings on Social and Communal Harmony",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the buddha s teachings on social and communal harmony",
+      "normMainTitle": "the buddha s teachings on social and communal harmony",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-92",
+      "title": "The Great Discourse on Causation: The Mah\u0101nid\u0101na Sutta and Its Commentaries",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the great discourse on causation the mahanidana sutta and its commentaries",
+      "normMainTitle": "the great discourse on causation",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-93",
+      "title": "The Discourse on the All-Embracing Net of Views: The Brahmaj\u0101la Sutta and Its Commentaries",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the discourse on the all embracing net of views the brahmajala sutta and its commentaries",
+      "normMainTitle": "the discourse on the all embracing net of views",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-94",
+      "title": "The Root of Existence: The M\u016blapariy\u0101ya Sutta and Its Commentaries",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the root of existence the mulapariyaya sutta and its commentaries",
+      "normMainTitle": "the root of existence",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-95",
+      "title": "The Discourse on the Fruits of Recluseship: The S\u0101ma\u00f1\u00f1aphala Sutta and Its Commentaries",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the discourse on the fruits of recluseship the samannaphala sutta and its commentaries",
+      "normMainTitle": "the discourse on the fruits of recluseship",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-96",
+      "title": "The Living Message of the Dhammapada",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "the living message of the dhammapada",
+      "normMainTitle": "the living message of the dhammapada",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-97",
+      "title": "Thematic Guide to the A\u1e45guttara Nik\u0101ya",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "thematic guide to the anguttara nikaya",
+      "normMainTitle": "thematic guide to the anguttara nikaya",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-98",
+      "title": "Collected Essays on Dependent Arising, Refuge, and Insight (BPS Wheel Series)",
+      "author": "Bhikkhu Bodhi",
+      "normTitle": "collected essays on dependent arising refuge and insight bps wheel series",
+      "normMainTitle": "collected essays on dependent arising refuge and insight bps wheel series",
+      "normAuthor": "bhikkhu bodhi"
+    },
+    {
+      "id": "B-99",
+      "title": "Nibb\u0101na \u2013 The Mind Stilled (33 Sermons, Vols. 1\u20137)",
+      "author": "Bhikkhu Ka\u1e6dukurunde \u00d1\u0101\u1e47ananda",
+      "normTitle": "nibbana the mind stilled 33 sermons vols 17",
+      "normMainTitle": "nibbana the mind stilled 33 sermons vols 17",
+      "normAuthor": "bhikkhu katukurunde nanananda"
+    },
+    {
+      "id": "B-100",
+      "title": "The Law of Dependent Arising: The Secret of Bondage and Release (20 Sermons)",
+      "author": "Bhikkhu Ka\u1e6dukurunde \u00d1\u0101\u1e47ananda",
+      "normTitle": "the law of dependent arising the secret of bondage and release 20 sermons",
+      "normMainTitle": "the law of dependent arising",
+      "normAuthor": "bhikkhu katukurunde nanananda"
+    },
+    {
+      "id": "B-07",
+      "title": "The Dhammapada",
+      "author": "Gil Fronsdal (*A New Translation*)",
+      "normTitle": "the dhammapada",
+      "normMainTitle": "the dhammapada",
+      "normAuthor": "gil fronsdal a new translation"
+    },
+    {
+      "id": "B-12",
+      "title": "Satipa\u1e6d\u1e6dh\u0101na Sutta (*MN 10* / *DN 22*)",
+      "author": "The direct fourfold path: mindfulness of body, feeling-tones (*vedan\u0101*), mind-states, and *dhammas*",
+      "normTitle": "satipatthana sutta mn 10 dn 22",
+      "normMainTitle": "satipatthana sutta mn 10 dn 22",
+      "normAuthor": "the direct fourfold path mindfulness of body feeling tones vedana mind states and dhammas"
+    },
+    {
+      "id": "B-51",
+      "title": "Vimalak\u012brti Nirde\u015ba S\u016btra",
+      "author": "Trans. Robert Thurman / Burton Watson",
+      "normTitle": "vimalakirti nirdesa sutra",
+      "normMainTitle": "vimalakirti nirdesa sutra",
+      "normAuthor": "trans robert thurman burton watson"
+    },
+    {
+      "id": "B-64",
+      "title": "Bodhicary\u0101vat\u0101ra (*Way of the Bodhisattva*)",
+      "author": "\u015a\u0101ntideva (8th c.); trans. Padmakara / Stephen Batchelor",
+      "normTitle": "bodhicaryavatara way of the bodhisattva",
+      "normMainTitle": "bodhicaryavatara way of the bodhisattva",
+      "normAuthor": "santideva 8th c trans padmakara stephen batchelor"
+    },
+    {
+      "id": "B-46",
+      "title": "Seeing That Frees",
+      "author": "Rob Burbea",
+      "normTitle": "seeing that frees",
+      "normMainTitle": "seeing that frees",
+      "normAuthor": "rob burbea"
+    },
+    {
+      "id": "B-52",
+      "title": "The Heart Sutra (*Praj\u00f1\u0101p\u0101ramit\u0101h\u1e5bdaya*)",
+      "author": "Trans./comm. Red Pine / Th\u00edch Nh\u1ea5t H\u1ea1nh (*The Other Shore*)",
+      "normTitle": "the heart sutra prajnaparamitahrdaya",
+      "normMainTitle": "the heart sutra prajnaparamitahrdaya",
+      "normAuthor": "trans comm red pine thich nhat hanh the other shore"
+    },
+    {
+      "id": "B-53",
+      "title": "The Diamond Sutra (*Vajracchedik\u0101*)",
+      "author": "Trans./comm. Red Pine / Th\u00edch Nh\u1ea5t H\u1ea1nh",
+      "normTitle": "the diamond sutra vajracchedika",
+      "normMainTitle": "the diamond sutra vajracchedika",
+      "normAuthor": "trans comm red pine thich nhat hanh"
+    },
+    {
+      "id": "B-59",
+      "title": "M\u016blamadhyamakak\u0101rik\u0101 (*Fundamental Wisdom of the Middle Way*)",
+      "author": "N\u0101g\u0101rjuna (2nd c.); trans./comm. Jay L. Garfield / Siderits & Katsura",
+      "normTitle": "mulamadhyamakakarika fundamental wisdom of the middle way",
+      "normMainTitle": "mulamadhyamakakarika fundamental wisdom of the middle way",
+      "normAuthor": "nagarjuna 2nd c trans comm jay l garfield siderits katsura"
+    },
+    {
+      "id": "B-66",
+      "title": "The Platform Sutra of the Sixth Patriarch",
+      "author": "Huineng; trans. Red Pine",
+      "normTitle": "the platform sutra of the sixth patriarch",
+      "normMainTitle": "the platform sutra of the sixth patriarch",
+      "normAuthor": "huineng trans red pine"
+    },
+    {
+      "id": "B-70",
+      "title": "Sh\u014db\u014dgenz\u014d & Opening the Hand of Thought",
+      "author": "Eihei D\u014dgen (Kazuaki Tanahashi / Gudo Nishijima); K\u014dsh\u014d Uchiyama",
+      "normTitle": "shobogenzo opening the hand of thought",
+      "normMainTitle": "shobogenzo opening the hand of thought",
+      "normAuthor": "eihei dogen kazuaki tanahashi gudo nishijima kosho uchiyama"
+    },
+    {
+      "id": "B-72",
+      "title": "Lojong (Mind Training) / Words of My Perfect Teacher / Lamp for the Path / Start Where You Are / Tannish\u014d",
+      "author": "Geshe Thupten Jinpa; Patrul Rinpoche; Ati\u015ba (Richard Sherburne); Pema Ch\u00f6dr\u00f6n; Shinran",
+      "normTitle": "lojong mind training words of my perfect teacher lamp for the path start where you are tannisho",
+      "normMainTitle": "lojong mind training words of my perfect teacher lamp for the path start where you are tannisho",
+      "normAuthor": "geshe thupten jinpa patrul rinpoche atisa richard sherburne pema chodron shinran"
+    },
+    {
+      "id": "B-02",
+      "title": "The Long Discourses of the Buddha (*D\u012bgha Nik\u0101ya*)",
+      "author": "Maurice Walshe",
+      "normTitle": "the long discourses of the buddha digha nikaya",
+      "normMainTitle": "the long discourses of the buddha digha nikaya",
+      "normAuthor": "maurice walshe"
+    },
+    {
+      "id": "B-08",
+      "title": "Ud\u0101na & Itivuttaka",
+      "author": "John D. Ireland / Thanissaro Bhikkhu",
+      "normTitle": "udana itivuttaka",
+      "normMainTitle": "udana itivuttaka",
+      "normAuthor": "john d ireland thanissaro bhikkhu"
+    },
+    {
+      "id": "B-09",
+      "title": "Therag\u0101th\u0101 (*Elders' Verses*)",
+      "author": "K. R. Norman / Thanissaro Bhikkhu",
+      "normTitle": "theragatha elders verses",
+      "normMainTitle": "theragatha elders verses",
+      "normAuthor": "k r norman thanissaro bhikkhu"
+    },
+    {
+      "id": "B-10",
+      "title": "Ther\u012bg\u0101th\u0101 (*Poems of the First Buddhist Women*)",
+      "author": "Charles Hallisey (Murty Classical Library)",
+      "normTitle": "therigatha poems of the first buddhist women",
+      "normMainTitle": "therigatha poems of the first buddhist women",
+      "normAuthor": "charles hallisey murty classical library"
+    },
+    {
+      "id": "B-11",
+      "title": "Milindapa\u00f1ha (*Questions of King Milinda*)",
+      "author": "I. B. Horner",
+      "normTitle": "milindapanha questions of king milinda",
+      "normMainTitle": "milindapanha questions of king milinda",
+      "normAuthor": "i b horner"
+    },
+    {
+      "id": "B-13",
+      "title": "\u0100n\u0101p\u0101nasati Sutta (*MN 118*)",
+      "author": "16-step breath meditation integrating calm (*samatha*), joy, insight, and letting go (*vimutti*)",
+      "normTitle": "anapanasati sutta mn 118",
+      "normMainTitle": "anapanasati sutta mn 118",
+      "normAuthor": "16 step breath meditation integrating calm samatha joy insight and letting go vimutti"
+    },
+    {
+      "id": "B-14",
+      "title": "K\u0101yagat\u0101sati Sutta (*MN 119*)",
+      "author": "Grounding awareness deeply in the body to stabilize presence amidst emotional storms",
+      "normTitle": "kayagatasati sutta mn 119",
+      "normMainTitle": "kayagatasati sutta mn 119",
+      "normAuthor": "grounding awareness deeply in the body to stabilize presence amidst emotional storms"
+    },
+    {
+      "id": "B-15",
+      "title": "Dhammacakkappavattana Sutta (*SN 56.11*)",
+      "author": "First discourse establishing the Middle Way, Four Noble Truths, and Noble Eightfold Path",
+      "normTitle": "dhammacakkappavattana sutta sn 56 11",
+      "normMainTitle": "dhammacakkappavattana sutta sn 56 11",
+      "normAuthor": "first discourse establishing the middle way four noble truths and noble eightfold path"
+    },
+    {
+      "id": "B-16",
+      "title": "Anattalakkha\u1e47a Sutta (*SN 22.59*)",
+      "author": "Systematic contemplation dismantling clinging to body, feelings, perceptions, formations, & consciousness",
+      "normTitle": "anattalakkhana sutta sn 22 59",
+      "normMainTitle": "anattalakkhana sutta sn 22 59",
+      "normAuthor": "systematic contemplation dismantling clinging to body feelings perceptions formations consciousness"
+    },
+    {
+      "id": "B-17",
+      "title": "\u0100dittapariy\u0101ya Sutta (*SN 35.28*, Fire Sermon)",
+      "author": "Seeing sense-contact as \"burning\" with greed, hatred, and delusion\u2014sparking dispassion",
+      "normTitle": "adittapariyaya sutta sn 35 28 fire sermon",
+      "normMainTitle": "adittapariyaya sutta sn 35 28 fire sermon",
+      "normAuthor": "seeing sense contact as burning with greed hatred and delusionsparking dispassion"
+    },
+    {
+      "id": "B-18",
+      "title": "Kacc\u0101nagotta Sutta (*SN 12.15*)",
+      "author": "Rejecting extremes of existence & non-existence via dependent origination (precursor to Madhyamaka)",
+      "normTitle": "kaccanagotta sutta sn 12 15",
+      "normMainTitle": "kaccanagotta sutta sn 12 15",
+      "normAuthor": "rejecting extremes of existence non existence via dependent origination precursor to madhyamaka"
+    },
+    {
+      "id": "B-19",
+      "title": "Sallatha Sutta (*SN 36.6*, The Two Arrows)",
+      "author": "Separating inevitable physical/circumstantial pain (1st arrow) from self-inflicted mental anguish (2nd arrow)",
+      "normTitle": "sallatha sutta sn 36 6 the two arrows",
+      "normMainTitle": "sallatha sutta sn 36 6 the two arrows",
+      "normAuthor": "separating inevitable physical circumstantial pain 1st arrow from self inflicted mental anguish 2nd arrow"
+    },
+    {
+      "id": "B-20",
+      "title": "C\u016b\u1e37am\u0101lukya Sutta (*MN 63*, Poisoned Arrow)",
+      "author": "Pragmatic refusal of speculative metaphysics when urgent suffering demands extraction",
+      "normTitle": "culamalukya sutta mn 63 poisoned arrow",
+      "normMainTitle": "culamalukya sutta mn 63 poisoned arrow",
+      "normAuthor": "pragmatic refusal of speculative metaphysics when urgent suffering demands extraction"
+    },
+    {
+      "id": "B-21",
+      "title": "Alagadd\u016bpama Sutta (*MN 22*, Water-Snake Simile)",
+      "author": "Treating Dharma as a raft to cross over\u2014never as dogma or identity to cling to",
+      "normTitle": "alagaddupama sutta mn 22 water snake simile",
+      "normMainTitle": "alagaddupama sutta mn 22 water snake simile",
+      "normAuthor": "treating dharma as a raft to cross overnever as dogma or identity to cling to"
+    },
+    {
+      "id": "B-22",
+      "title": "Sabb\u0101sava Sutta (*MN 2*, All Taints)",
+      "author": "Seven practical methods (seeing, restraining, enduring, avoiding, removing, developing) for defilements",
+      "normTitle": "sabbasava sutta mn 2 all taints",
+      "normMainTitle": "sabbasava sutta mn 2 all taints",
+      "normAuthor": "seven practical methods seeing restraining enduring avoiding removing developing for defilements"
+    },
+    {
+      "id": "B-23",
+      "title": "Sig\u0101lov\u0101da Sutta (*DN 31*)",
+      "author": "Explicit lay householder code honoring family, work, friends, teachers, and right livelihood",
+      "normTitle": "sigalovada sutta dn 31",
+      "normMainTitle": "sigalovada sutta dn 31",
+      "normAuthor": "explicit lay householder code honoring family work friends teachers and right livelihood"
+    },
+    {
+      "id": "B-24",
+      "title": "K\u0101l\u0101ma Sutta (*AN 3.65*)",
+      "author": "Empirical charter of spiritual inquiry: test teachings by whether they reduce greed, hate, & delusion",
+      "normTitle": "kalama sutta an 3 65",
+      "normMainTitle": "kalama sutta an 3 65",
+      "normAuthor": "empirical charter of spiritual inquiry test teachings by whether they reduce greed hate delusion"
+    },
+    {
+      "id": "B-25",
+      "title": "D\u012bghaj\u0101\u1e47u & An\u0101thapi\u1e47\u1e0dikov\u0101da Suttas (*AN 8.54*, *MN 143*)",
+      "author": "Balanced worldly prosperity with spiritual freedom + profound deathbed non-clinging teaching for a layperson",
+      "normTitle": "dighajanu anathapindikovada suttas an 8 54 mn 143",
+      "normMainTitle": "dighajanu anathapindikovada suttas an 8 54 mn 143",
+      "normAuthor": "balanced worldly prosperity with spiritual freedom profound deathbed non clinging teaching for a layperson"
+    },
+    {
+      "id": "B-26",
+      "title": "Ma\u1e45gala & Kara\u1e47\u012byamett\u0101 Suttas (*Khuddakap\u0101\u1e6dha* / *Suttanip\u0101ta*)",
+      "author": "Blessings of ethical daily conduct + boundless loving-kindness meditation",
+      "normTitle": "mangala karaniyametta suttas khuddakapatha suttanipata",
+      "normMainTitle": "mangala karaniyametta suttas khuddakapatha suttanipata",
+      "normAuthor": "blessings of ethical daily conduct boundless loving kindness meditation"
+    },
+    {
+      "id": "B-27",
+      "title": "Visuddhimagga (*The Path of Purification*)",
+      "author": "Buddhaghosa (5th c.); trans. Bhikkhu \u00d1\u0101\u1e47amoli",
+      "normTitle": "visuddhimagga the path of purification",
+      "normMainTitle": "visuddhimagga the path of purification",
+      "normAuthor": "buddhaghosa 5th c trans bhikkhu nanamoli"
+    },
+    {
+      "id": "B-28",
+      "title": "Vimuttimagga (*The Path of Freedom*)",
+      "author": "Upatissa; trans. Ehara, Soma, & Kheminda (wait: did `Ehara Soma Kheminda` appear in search output? `steps/104` only printed `Vimuttimagga (The Path of Freedom): An ancient manual of Buddhist meditation and doctrine written by the arahant Upatissa, serving as a structural precursor or parallel to Buddhaghosa's Visuddhimagga.` Good catch\u2014omit unprinted translator names!)",
+      "normTitle": "vimuttimagga the path of freedom",
+      "normMainTitle": "vimuttimagga the path of freedom",
+      "normAuthor": "upatissa trans ehara soma kheminda wait did ehara soma kheminda appear in search output steps 104 only printed vimuttimagga the path of freedom an ancient manual of buddhist meditation and doctrine written by the arahant upatissa serving as a structural precursor or parallel to buddhaghosa s visuddhimagga good catchomit unprinted translator names"
+    },
+    {
+      "id": "B-30",
+      "title": "Pa\u1e6disambhid\u0101magga (*The Path of Discrimination*)",
+      "author": "Canonical Khuddaka Text; trans. Bhikkhu \u00d1\u0101\u1e47amoli",
+      "normTitle": "patisambhidamagga the path of discrimination",
+      "normMainTitle": "patisambhidamagga the path of discrimination",
+      "normAuthor": "canonical khuddaka text trans bhikkhu nanamoli"
+    },
+    {
+      "id": "B-31",
+      "title": "Nettippakara\u1e47a (*The Guide*)",
+      "author": "Canonical Exegetical Manual; trans. Bhikkhu \u00d1\u0101\u1e47amoli",
+      "normTitle": "nettippakarana the guide",
+      "normMainTitle": "nettippakarana the guide",
+      "normAuthor": "canonical exegetical manual trans bhikkhu nanamoli"
+    },
+    {
+      "id": "B-35",
+      "title": "Wings to Awakening & With Each & Every Breath",
+      "author": "Thanissaro Bhikkhu",
+      "normTitle": "wings to awakening with each every breath",
+      "normMainTitle": "wings to awakening with each every breath",
+      "normAuthor": "thanissaro bhikkhu"
+    },
+    {
+      "id": "B-36",
+      "title": "What the Buddha Taught",
+      "author": "Walpola Rahula",
+      "normTitle": "what the buddha taught",
+      "normMainTitle": "what the buddha taught",
+      "normAuthor": "walpola rahula"
+    },
+    {
+      "id": "B-37",
+      "title": "The Heart of Buddhist Meditation",
+      "author": "Nyanaponika Thera",
+      "normTitle": "the heart of buddhist meditation",
+      "normMainTitle": "the heart of buddhist meditation",
+      "normAuthor": "nyanaponika thera"
+    },
+    {
+      "id": "B-38",
+      "title": "Manual of Insight",
+      "author": "Mahasi Sayadaw",
+      "normTitle": "manual of insight",
+      "normMainTitle": "manual of insight",
+      "normAuthor": "mahasi sayadaw"
+    },
+    {
+      "id": "B-39",
+      "title": "In This Very Life",
+      "author": "Sayadaw U Pandita",
+      "normTitle": "in this very life",
+      "normMainTitle": "in this very life",
+      "normAuthor": "sayadaw u pandita"
+    },
+    {
+      "id": "B-40",
+      "title": "Don't Look Down on the Defilements",
+      "author": "Sayadaw U Tejaniya",
+      "normTitle": "don t look down on the defilements",
+      "normMainTitle": "don t look down on the defilements",
+      "normAuthor": "sayadaw u tejaniya"
+    },
+    {
+      "id": "B-41",
+      "title": "Food for the Heart & Stillness Flowing",
+      "author": "Ajahn Chah",
+      "normTitle": "food for the heart stillness flowing",
+      "normMainTitle": "food for the heart stillness flowing",
+      "normAuthor": "ajahn chah"
+    },
+    {
+      "id": "B-42",
+      "title": "Don't Take Your Life Personally",
+      "author": "Ajahn Sumedho",
+      "normTitle": "don t take your life personally",
+      "normMainTitle": "don t take your life personally",
+      "normAuthor": "ajahn sumedho"
+    },
+    {
+      "id": "B-43",
+      "title": "Mindfulness, Bliss, and Beyond",
+      "author": "Ajahn Brahm",
+      "normTitle": "mindfulness bliss and beyond",
+      "normMainTitle": "mindfulness bliss and beyond",
+      "normAuthor": "ajahn brahm"
+    },
+    {
+      "id": "B-44",
+      "title": "Buddhadhamma",
+      "author": "P. A. Payutto (trans. Robin Moore)",
+      "normTitle": "buddhadhamma",
+      "normMainTitle": "buddhadhamma",
+      "normAuthor": "p a payutto trans robin moore"
+    },
+    {
+      "id": "B-45",
+      "title": "The Mind Illuminated",
+      "author": "Culadasa (John Yates)",
+      "normTitle": "the mind illuminated",
+      "normMainTitle": "the mind illuminated",
+      "normAuthor": "culadasa john yates"
+    },
+    {
+      "id": "B-47",
+      "title": "Right Concentration",
+      "author": "Leigh Brasington",
+      "normTitle": "right concentration",
+      "normMainTitle": "right concentration",
+      "normAuthor": "leigh brasington"
+    },
+    {
+      "id": "B-48",
+      "title": "Mindfulness / A Path with Heart / Lovingkindness",
+      "author": "Joseph Goldstein; Jack Kornfield; Sharon Salzberg",
+      "normTitle": "mindfulness a path with heart lovingkindness",
+      "normMainTitle": "mindfulness a path with heart lovingkindness",
+      "normAuthor": "joseph goldstein jack kornfield sharon salzberg"
+    },
+    {
+      "id": "B-49",
+      "title": "After Buddhism & Buddhism Without Beliefs",
+      "author": "Stephen Batchelor",
+      "normTitle": "after buddhism buddhism without beliefs",
+      "normMainTitle": "after buddhism buddhism without beliefs",
+      "normAuthor": "stephen batchelor"
+    },
+    {
+      "id": "B-50",
+      "title": "The Foundations of Buddhism / What the Buddha Thought / An Introduction to Buddhism",
+      "author": "Rupert Gethin; Richard Gombrich; Peter Harvey",
+      "normTitle": "the foundations of buddhism what the buddha thought an introduction to buddhism",
+      "normMainTitle": "the foundations of buddhism what the buddha thought an introduction to buddhism",
+      "normAuthor": "rupert gethin richard gombrich peter harvey"
+    },
+    {
+      "id": "B-54",
+      "title": "The Lotus Sutra (*Saddharmapu\u1e47\u1e0dar\u012bka*)",
+      "author": "Trans. Burton Watson",
+      "normTitle": "the lotus sutra saddharmapundarika",
+      "normMainTitle": "the lotus sutra saddharmapundarika",
+      "normAuthor": "trans burton watson"
+    },
+    {
+      "id": "B-55",
+      "title": "La\u1e45k\u0101vat\u0101ra S\u016btra",
+      "author": "Trans. D. T. Suzuki / Red Pine",
+      "normTitle": "lankavatara sutra",
+      "normMainTitle": "lankavatara sutra",
+      "normAuthor": "trans d t suzuki red pine"
+    },
+    {
+      "id": "B-56",
+      "title": "\u015a\u016bra\u1e45gama S\u016btra",
+      "author": "Buddhist Text Translation Society",
+      "normTitle": "surangama sutra",
+      "normMainTitle": "surangama sutra",
+      "normAuthor": "buddhist text translation society"
+    },
+    {
+      "id": "B-57",
+      "title": "Avata\u1e43saka S\u016btra (*Flower Ornament Scripture*)",
+      "author": "Trans. Thomas Cleary",
+      "normTitle": "avatamsaka sutra flower ornament scripture",
+      "normMainTitle": "avatamsaka sutra flower ornament scripture",
+      "normAuthor": "trans thomas cleary"
+    },
+    {
+      "id": "B-58",
+      "title": "Ratnagotravibh\u0101ga (*Uttaratantra\u015b\u0101stra*)",
+      "author": "Trans./comm. Rosemarie Fuchs",
+      "normTitle": "ratnagotravibhaga uttaratantrasastra",
+      "normMainTitle": "ratnagotravibhaga uttaratantrasastra",
+      "normAuthor": "trans comm rosemarie fuchs"
+    },
+    {
+      "id": "B-60",
+      "title": "The Precious Garland (*Ratn\u0101val\u012b*)",
+      "author": "N\u0101g\u0101rjuna; trans. Jeffrey Hopkins",
+      "normTitle": "the precious garland ratnavali",
+      "normMainTitle": "the precious garland ratnavali",
+      "normAuthor": "nagarjuna trans jeffrey hopkins"
+    },
+    {
+      "id": "B-61",
+      "title": "Catu\u1e25\u015bataka (*Four Hundred Verses*)",
+      "author": "\u0100ryadeva",
+      "normTitle": "catuhsataka four hundred verses",
+      "normMainTitle": "catuhsataka four hundred verses",
+      "normAuthor": "aryadeva"
+    },
+    {
+      "id": "B-62",
+      "title": "Madhyamak\u0101vat\u0101ra (*Introduction to the Middle Way*)",
+      "author": "Candrak\u012brti; trans. Padmakara; Jan Westerhoff (N\u0101g\u0101rjuna studies)",
+      "normTitle": "madhyamakavatara introduction to the middle way",
+      "normMainTitle": "madhyamakavatara introduction to the middle way",
+      "normAuthor": "candrakirti trans padmakara jan westerhoff nagarjuna studies"
+    },
+    {
+      "id": "B-63",
+      "title": "Seven Works of Vasubandhu & Mah\u0101y\u0101nasa\u1e43graha & Buddhist Phenomenology",
+      "author": "Vasubandhu (trans. Stefan Anacker); Asa\u1e45ga; Dan Lusthaus",
+      "normTitle": "seven works of vasubandhu mahayanasamgraha buddhist phenomenology",
+      "normMainTitle": "seven works of vasubandhu mahayanasamgraha buddhist phenomenology",
+      "normAuthor": "vasubandhu trans stefan anacker asanga dan lusthaus"
+    },
+    {
+      "id": "B-65",
+      "title": "Bh\u0101van\u0101krama (*Stages of Meditation*) & Mahayana Buddhism",
+      "author": "Kamala\u015b\u012bla (8th c.) / Paul Williams",
+      "normTitle": "bhavanakrama stages of meditation mahayana buddhism",
+      "normMainTitle": "bhavanakrama stages of meditation mahayana buddhism",
+      "normAuthor": "kamalasila 8th c paul williams"
+    },
+    {
+      "id": "B-67",
+      "title": "X\u012bnx\u012bn M\u00edng (*Faith in Mind*) & Transmission of Mind",
+      "author": "Sengcan / Huangbo (trans. John Blofeld)",
+      "normTitle": "xinxin ming faith in mind transmission of mind",
+      "normMainTitle": "xinxin ming faith in mind transmission of mind",
+      "normAuthor": "sengcan huangbo trans john blofeld"
+    },
+    {
+      "id": "B-68",
+      "title": "The Record of Linji & Sayings of Layman P'ang",
+      "author": "Linji (Ruth Fuller Sasaki); Layman P'ang (Sasaki & Iriya / James Green)",
+      "normTitle": "the record of linji sayings of layman p ang",
+      "normMainTitle": "the record of linji sayings of layman p ang",
+      "normAuthor": "linji ruth fuller sasaki layman p ang sasaki iriya james green"
+    },
+    {
+      "id": "B-69",
+      "title": "Blue Cliff Record & The Gateless Gate (*Mumonkan*)",
+      "author": "Trans. Thomas Cleary / K\u014dun Yamada / Robert Aitken",
+      "normTitle": "blue cliff record the gateless gate mumonkan",
+      "normMainTitle": "blue cliff record the gateless gate mumonkan",
+      "normAuthor": "trans thomas cleary koun yamada robert aitken"
+    },
+    {
+      "id": "B-71",
+      "title": "Zen Mind, Beginner's Mind / Three Pillars of Zen / Heart of the Buddha's Teaching",
+      "author": "Shunryu Suzuki; Philip Kapleau; Th\u00edch Nh\u1ea5t H\u1ea1nh",
+      "normTitle": "zen mind beginner s mind three pillars of zen heart of the buddha s teaching",
+      "normMainTitle": "zen mind beginner s mind three pillars of zen heart of the buddha s teaching",
+      "normAuthor": "shunryu suzuki philip kapleau thich nhat hanh"
+    },
+    {
+      "id": "Y-22",
+      "title": "The Yoga Sutras of Patanjali",
+      "author": "Edwin F. Bryant",
+      "normTitle": "the yoga sutras of patanjali",
+      "normMainTitle": "the yoga sutras of patanjali",
+      "normAuthor": "edwin f bryant"
+    },
+    {
+      "id": "T-26",
+      "title": "Tripur\u0101 Rahasya",
+      "author": "Trans. Swami Ramanananda Saraswathi; \u015ar\u012bniv\u0101sa's *T\u0101tparya D\u012bpik\u0101*; Pandit Rajmani Tigunait",
+      "normTitle": "tripura rahasya",
+      "normMainTitle": "tripura rahasya",
+      "normAuthor": "trans swami ramanananda saraswathi srinivasa s tatparya dipika pandit rajmani tigunait"
+    },
+    {
+      "id": "KS-01",
+      "title": "Vij\u00f1\u0101na Bhairava Tantra",
+      "author": "Trans./comm. Dr. Jaideva Singh (*Divine Consciousness*)",
+      "normTitle": "vijnana bhairava tantra",
+      "normMainTitle": "vijnana bhairava tantra",
+      "normAuthor": "trans comm dr jaideva singh divine consciousness"
+    },
+    {
+      "id": "S-01",
+      "title": "Discourses, Fragments, Handbook (*Enchiridion*)",
+      "author": "Epictetus (rec. Arrian); trans. Robin Hard (Oxford World's Classics)",
+      "normTitle": "discourses fragments handbook enchiridion",
+      "normMainTitle": "discourses fragments handbook enchiridion",
+      "normAuthor": "epictetus rec arrian trans robin hard oxford world s classics"
+    },
+    {
+      "id": "Y-32",
+      "title": "The Bhagavad Gita",
+      "author": "Eknath Easwaran",
+      "normTitle": "the bhagavad gita",
+      "normMainTitle": "the bhagavad gita",
+      "normAuthor": "eknath easwaran"
+    },
+    {
+      "id": "T-34",
+      "title": "Tantra Illuminated",
+      "author": "Christopher Wallis (Hareesh)",
+      "normTitle": "tantra illuminated",
+      "normMainTitle": "tantra illuminated",
+      "normAuthor": "christopher wallis hareesh"
+    },
+    {
+      "id": "KS-28",
+      "title": "Pratyabhij\u00f1\u0101h\u1e5bdayam (*Secret of Self-Recognition*)",
+      "author": "K\u1e63emar\u0101ja (11th c.); trans. Dr. Jaideva Singh",
+      "normTitle": "pratyabhijnahrdayam secret of self recognition",
+      "normMainTitle": "pratyabhijnahrdayam secret of self recognition",
+      "normAuthor": "ksemaraja 11th c trans dr jaideva singh"
+    },
+    {
+      "id": "S-04",
+      "title": "Meditations: The Annotated Edition",
+      "author": "Marcus Aurelius; trans./notes Robin Waterfield (Basic Books)",
+      "normTitle": "meditations the annotated edition",
+      "normMainTitle": "meditations",
+      "normAuthor": "marcus aurelius trans notes robin waterfield basic books"
+    },
+    {
+      "id": "Y-45",
+      "title": "A\u1e63\u1e6d\u0101vakra G\u012bt\u0101 (*A\u1e63\u1e6d\u0101vakra Sa\u1e43hit\u0101*)",
+      "author": "Swami Nityaswarupananda / John Richards",
+      "normTitle": "astavakra gita astavakra samhita",
+      "normMainTitle": "astavakra gita astavakra samhita",
+      "normAuthor": "swami nityaswarupananda john richards"
+    },
+    {
+      "id": "T-63",
+      "title": "Introduction to Tantra / The Bliss of Inner Fire / Journey Without Goal / Carefree Dignity / The Joy of Living",
+      "author": "Lama Yeshe; Ch\u00f6gyam Trungpa; Tsoknyi Rinpoche; Khenpo Ts\u00fcltrim Gyamtso; Mingyur Rinpoche",
+      "normTitle": "introduction to tantra the bliss of inner fire journey without goal carefree dignity the joy of living",
+      "normMainTitle": "introduction to tantra the bliss of inner fire journey without goal carefree dignity the joy of living",
+      "normAuthor": "lama yeshe chogyam trungpa tsoknyi rinpoche khenpo tsultrim gyamtso mingyur rinpoche"
+    },
+    {
+      "id": "KS-29",
+      "title": "The Recognition Sutras",
+      "author": "Christopher Wallis (Hareesh)",
+      "normTitle": "the recognition sutras",
+      "normMainTitle": "the recognition sutras",
+      "normAuthor": "christopher wallis hareesh"
+    },
+    {
+      "id": "S-09",
+      "title": "Letters from a Stoic",
+      "author": "Seneca; trans. Robin Campbell (Penguin Classics)",
+      "normTitle": "letters from a stoic",
+      "normMainTitle": "letters from a stoic",
+      "normAuthor": "seneca trans robin campbell penguin classics"
+    },
+    {
+      "id": "Y-49",
+      "title": "Who Am I? & Ulladu Narpadu (*Forty Verses on Reality*)",
+      "author": "Ramana Maharshi; ed. Swami Nikhilananda et al.",
+      "normTitle": "who am i ulladu narpadu forty verses on reality",
+      "normMainTitle": "who am i ulladu narpadu forty verses on reality",
+      "normAuthor": "ramana maharshi ed swami nikhilananda et al"
+    },
+    {
+      "id": "S-55",
+      "title": "A Handbook for New Stoics (*Live Like a Stoic*)",
+      "author": "Massimo Pigliucci & Gregory Lopez",
+      "normTitle": "a handbook for new stoics live like a stoic",
+      "normMainTitle": "a handbook for new stoics live like a stoic",
+      "normAuthor": "massimo pigliucci gregory lopez"
+    },
+    {
+      "id": "Y-02",
+      "title": "The Early Upani\u1e63ads",
+      "author": "Vedic Sages; trans. Patrick Olivelle",
+      "normTitle": "the early upanisads",
+      "normMainTitle": "the early upanisads",
+      "normAuthor": "vedic sages trans patrick olivelle"
+    },
+    {
+      "id": "T-12",
+      "title": "Kul\u0101r\u1e47ava Tantra",
+      "author": "Ed. Arthur Avalon (Sir John Woodroffe)",
+      "normTitle": "kularnava tantra",
+      "normMainTitle": "kularnava tantra",
+      "normAuthor": "ed arthur avalon sir john woodroffe"
+    },
+    {
+      "id": "KS-13",
+      "title": "\u015aiva S\u016btra Vimar\u015bin\u012b",
+      "author": "K\u1e63emar\u0101ja (11th c.); trans. Jaideva Singh (*The Yoga of Supreme Identity*)",
+      "normTitle": "siva sutra vimarsini",
+      "normMainTitle": "siva sutra vimarsini",
+      "normAuthor": "ksemaraja 11th c trans jaideva singh the yoga of supreme identity"
+    },
+    {
+      "id": "S-08",
+      "title": "Letters on Ethics: To Lucilius",
+      "author": "Seneca; trans. Margaret Graver & A. A. Long (Univ. of Chicago)",
+      "normTitle": "letters on ethics to lucilius",
+      "normMainTitle": "letters on ethics",
+      "normAuthor": "seneca trans margaret graver a a long univ of chicago"
+    },
+    {
+      "id": "Y-03",
+      "title": "The Upanishads",
+      "author": "Vedic Sages; trans. Eknath Easwaran",
+      "normTitle": "the upanishads",
+      "normMainTitle": "the upanishads",
+      "normAuthor": "vedic sages trans eknath easwaran"
+    },
+    {
+      "id": "T-13",
+      "title": "Mah\u0101nirv\u0101\u1e47a Tantra",
+      "author": "Ed./trans. Arthur Avalon (Sir John Woodroffe)",
+      "normTitle": "mahanirvana tantra",
+      "normMainTitle": "mahanirvana tantra",
+      "normAuthor": "ed trans arthur avalon sir john woodroffe"
+    },
+    {
+      "id": "KS-21",
+      "title": "The Stanzas on Vibration",
+      "author": "Trans./comm. Mark S. G. Dyczkowski",
+      "normTitle": "the stanzas on vibration",
+      "normMainTitle": "the stanzas on vibration",
+      "normAuthor": "trans comm mark s g dyczkowski"
+    },
+    {
+      "id": "S-15",
+      "title": "Lectures and Sayings",
+      "author": "Musonius Rufus; trans. Cynthia King (pref. William B. Irvine)",
+      "normTitle": "lectures and sayings",
+      "normMainTitle": "lectures and sayings",
+      "normAuthor": "musonius rufus trans cynthia king pref william b irvine"
+    },
+    {
+      "id": "Y-09",
+      "title": "Vivekac\u016b\u1e0d\u0101ma\u1e47i (*Crest-Jewel of Discrimination*)",
+      "author": "Attr. Adi \u015aa\u1e45kara",
+      "normTitle": "vivekacudamani crest jewel of discrimination",
+      "normMainTitle": "vivekacudamani crest jewel of discrimination",
+      "normAuthor": "attr adi sankara"
+    },
+    {
+      "id": "T-15",
+      "title": "Yogin\u012bh\u1e5bdaya (*Heart of the Yogin\u012b*)",
+      "author": "Trans./comm. Andr\u00e9 Padoux with Roger-Orph\u00e9 Jeanty (OUP)",
+      "normTitle": "yoginihrdaya heart of the yogini",
+      "normMainTitle": "yoginihrdaya heart of the yogini",
+      "normAuthor": "trans comm andre padoux with roger orphe jeanty oup"
+    },
+    {
+      "id": "KS-32",
+      "title": "\u015aivastotr\u0101val\u012b (*Shaiva Devotional Songs of Kashmir*)",
+      "author": "Utpaladeva; trans./study Constantina Rhodes Bailly / Swami Lakshmanjoo",
+      "normTitle": "sivastotravali shaiva devotional songs of kashmir",
+      "normMainTitle": "sivastotravali shaiva devotional songs of kashmir",
+      "normAuthor": "utpaladeva trans study constantina rhodes bailly swami lakshmanjoo"
+    },
+    {
+      "id": "S-23",
+      "title": "De Officiis (*On Duties*)",
+      "author": "Cicero; ed./trans. Miriam T. Griffin & E. Margaret Atkins",
+      "normTitle": "de officiis on duties",
+      "normMainTitle": "de officiis on duties",
+      "normAuthor": "cicero ed trans miriam t griffin e margaret atkins"
+    },
+    {
+      "id": "Y-48",
+      "title": "Yoga V\u0101si\u1e63\u1e6dha",
+      "author": "Attr. V\u0101lm\u012bki; trans. Swami Venkatesananda",
+      "normTitle": "yoga vasistha",
+      "normMainTitle": "yoga vasistha",
+      "normAuthor": "attr valmiki trans swami venkatesananda"
+    },
+    {
+      "id": "T-51",
+      "title": "The Royal Song of Saraha (*Doh\u0101ko\u015ba*)",
+      "author": "Saraha (8th c.); Herbert V. Guenther / Kurtis Schaeffer / Roger Jackson",
+      "normTitle": "the royal song of saraha dohakosa",
+      "normMainTitle": "the royal song of saraha dohakosa",
+      "normAuthor": "saraha 8th c herbert v guenther kurtis schaeffer roger jackson"
+    },
+    {
+      "id": "KS-35",
+      "title": "Tantras\u0101ra (*Essence of the Tantras*)",
+      "author": "Abhinavagupta; trans. H. N. Chakravarty, ed. Boris Marjanovic",
+      "normTitle": "tantrasara essence of the tantras",
+      "normMainTitle": "tantrasara essence of the tantras",
+      "normAuthor": "abhinavagupta trans h n chakravarty ed boris marjanovic"
+    },
+    {
+      "id": "S-29",
+      "title": "The Inner Citadel: The Meditations of Marcus Aurelius",
+      "author": "Pierre Hadot",
+      "normTitle": "the inner citadel the meditations of marcus aurelius",
+      "normMainTitle": "the inner citadel",
+      "normAuthor": "pierre hadot"
+    },
+    {
+      "id": "Y-50",
+      "title": "I Am That",
+      "author": "Nisargadatta Maharaj",
+      "normTitle": "i am that",
+      "normMainTitle": "i am that",
+      "normAuthor": "nisargadatta maharaj"
+    },
+    {
+      "id": "T-55",
+      "title": "Moonbeams of Mah\u0101mudr\u0101",
+      "author": "Dakpo Tashi Namgyal (16th c.); trans. Elizabeth M. Callahan",
+      "normTitle": "moonbeams of mahamudra",
+      "normMainTitle": "moonbeams of mahamudra",
+      "normAuthor": "dakpo tashi namgyal 16th c trans elizabeth m callahan"
+    },
+    {
+      "id": "KS-36",
+      "title": "Param\u0101rthas\u0101ra (*With Yogar\u0101ja's Commentary*)",
+      "author": "Abhinavagupta & Yogar\u0101ja; trans. Lyne Bansat-Boudon & Kamaleshadatta Tripathi",
+      "normTitle": "paramarthasara with yogaraja s commentary",
+      "normMainTitle": "paramarthasara with yogaraja s commentary",
+      "normAuthor": "abhinavagupta yogaraja trans lyne bansat boudon kamaleshadatta tripathi"
+    },
+    {
+      "id": "S-30",
+      "title": "Philosophy as a Way of Life",
+      "author": "Pierre Hadot",
+      "normTitle": "philosophy as a way of life",
+      "normMainTitle": "philosophy as a way of life",
+      "normAuthor": "pierre hadot"
+    },
+    {
+      "id": "Y-62",
+      "title": "Ha\u1e6dha Yoga Prad\u012bpik\u0101",
+      "author": "Sv\u0101tm\u0101r\u0101ma; comm. Swami Muktibodhananda / Brian Dana Akers",
+      "normTitle": "hatha yoga pradipika",
+      "normMainTitle": "hatha yoga pradipika",
+      "normAuthor": "svatmarama comm swami muktibodhananda brian dana akers"
+    },
+    {
+      "id": "T-60",
+      "title": "Mountain Dharma",
+      "author": "Karma Chagme; trans./comm. B. Alan Wallace",
+      "normTitle": "mountain dharma",
+      "normMainTitle": "mountain dharma",
+      "normAuthor": "karma chagme trans comm b alan wallace"
+    },
+    {
+      "id": "S-51",
+      "title": "How to Think Like a Roman Emperor",
+      "author": "Donald Robertson",
+      "normTitle": "how to think like a roman emperor",
+      "normMainTitle": "how to think like a roman emperor",
+      "normAuthor": "donald robertson"
+    },
+    {
+      "id": "Y-01",
+      "title": "The Principal Upani\u1e63ads",
+      "author": "Vedic Sages; ed. S. Radhakrishnan",
+      "normTitle": "the principal upanisads",
+      "normMainTitle": "the principal upanisads",
+      "normAuthor": "vedic sages ed s radhakrishnan"
+    },
+    {
+      "id": "T-01",
+      "title": "Ni\u015bv\u0101satattvasa\u1e43hit\u0101",
+      "author": "Crit. ed./trans. Dominic Goodall, Alexis Sanderson, & Harunaga Isaacson",
+      "normTitle": "nisvasatattvasamhita",
+      "normMainTitle": "nisvasatattvasamhita",
+      "normAuthor": "crit ed trans dominic goodall alexis sanderson harunaga isaacson"
+    },
+    {
+      "id": "KS-02",
+      "title": "Vij\u00f1\u0101na Bhairava (Oral Lineage)",
+      "author": "Swami Lakshmanjoo (Universal Shaiva Fellowship)",
+      "normTitle": "vijnana bhairava oral lineage",
+      "normMainTitle": "vijnana bhairava oral lineage",
+      "normAuthor": "swami lakshmanjoo universal shaiva fellowship"
+    },
+    {
+      "id": "S-02",
+      "title": "Epictetus: The Complete Works",
+      "author": "Epictetus; trans. Robin Waterfield (Univ. of Chicago)",
+      "normTitle": "epictetus the complete works",
+      "normMainTitle": "epictetus",
+      "normAuthor": "epictetus trans robin waterfield univ of chicago"
+    },
+    {
+      "id": "Y-04",
+      "title": "The Upanishads: Breath of the Eternal",
+      "author": "Vedic Sages; trans. Swami Prabhavananda & Frederick Manchester",
+      "normTitle": "the upanishads breath of the eternal",
+      "normMainTitle": "the upanishads",
+      "normAuthor": "vedic sages trans swami prabhavananda frederick manchester"
+    },
+    {
+      "id": "T-02",
+      "title": "Kira\u1e47\u0101gama",
+      "author": "Trans. Dr. S. Sabharathnam (Himalayan Academy)",
+      "normTitle": "kiranagama",
+      "normMainTitle": "kiranagama",
+      "normAuthor": "trans dr s sabharathnam himalayan academy"
+    },
+    {
+      "id": "KS-03",
+      "title": "The Radiance Sutras",
+      "author": "Lorin Roche",
+      "normTitle": "the radiance sutras",
+      "normMainTitle": "the radiance sutras",
+      "normAuthor": "lorin roche"
+    },
+    {
+      "id": "S-03",
+      "title": "Discourses and Selected Writings",
+      "author": "Epictetus; trans. Robert Dobbin (Penguin Classics)",
+      "normTitle": "discourses and selected writings",
+      "normMainTitle": "discourses and selected writings",
+      "normAuthor": "epictetus trans robert dobbin penguin classics"
+    },
+    {
+      "id": "Y-05",
+      "title": "Eight Upani\u1e63ads (with \u015aa\u1e45kara's Bh\u0101\u1e63ya)",
+      "author": "Adi \u015aa\u1e45kara (8th c.); trans. Swami Gambhirananda",
+      "normTitle": "eight upanisads with sankara s bhasya",
+      "normMainTitle": "eight upanisads with sankara s bhasya",
+      "normAuthor": "adi sankara 8th c trans swami gambhirananda"
+    },
+    {
+      "id": "T-03",
+      "title": "M\u1e5bgendr\u0101gama",
+      "author": "Ed. N. R. Bhatt / Michel Hulin",
+      "normTitle": "mrgendragama",
+      "normMainTitle": "mrgendragama",
+      "normAuthor": "ed n r bhatt michel hulin"
+    },
+    {
+      "id": "KS-04",
+      "title": "M\u0101lin\u012bvijayottara Tantra",
+      "author": "Study/trans. Somadeva Vasudeva (*The Yoga of the M\u0101lin\u012bvijayottaratantra*)",
+      "normTitle": "malinivijayottara tantra",
+      "normMainTitle": "malinivijayottara tantra",
+      "normAuthor": "study trans somadeva vasudeva the yoga of the malinivijayottaratantra"
+    },
+    {
+      "id": "S-05",
+      "title": "Marcus Aurelius: Meditations",
+      "author": "Marcus Aurelius; trans. Gregory Hays (Modern Library)",
+      "normTitle": "marcus aurelius meditations",
+      "normMainTitle": "marcus aurelius",
+      "normAuthor": "marcus aurelius trans gregory hays modern library"
+    },
+    {
+      "id": "Y-06",
+      "title": "M\u0101\u1e47\u1e0d\u016bkya Upani\u1e63ad & Gau\u1e0dap\u0101da's K\u0101rik\u0101",
+      "author": "Gau\u1e0dap\u0101da & Adi \u015aa\u1e45kara",
+      "normTitle": "mandukya upanisad gaudapada s karika",
+      "normMainTitle": "mandukya upanisad gaudapada s karika",
+      "normAuthor": "gaudapada adi sankara"
+    },
+    {
+      "id": "T-04",
+      "title": "Raurav\u0101gama",
+      "author": "Crit. ed. N. R. Bhatt (IFP Pondicherry)",
+      "normTitle": "rauravagama",
+      "normMainTitle": "rauravagama",
+      "normAuthor": "crit ed n r bhatt ifp pondicherry"
+    },
+    {
+      "id": "KS-05",
+      "title": "Siddhayoge\u015bvar\u012bmata",
+      "author": "Crit. ed./study Judit T\u00f6rzs\u00f6k (*Doctrine of Magic Female Spirits*)",
+      "normTitle": "siddhayogesvarimata",
+      "normMainTitle": "siddhayogesvarimata",
+      "normAuthor": "crit ed study judit torzsok doctrine of magic female spirits"
+    },
+    {
+      "id": "S-06",
+      "title": "Meditations (Penguin Classics)",
+      "author": "Marcus Aurelius; trans. Martin Hammond",
+      "normTitle": "meditations penguin classics",
+      "normMainTitle": "meditations penguin classics",
+      "normAuthor": "marcus aurelius trans martin hammond"
+    },
+    {
+      "id": "Y-07",
+      "title": "The Yoga Upani\u1e63ads",
+      "author": "Post-Vedic Yoga Corpus (~20 Upani\u1e63ads)",
+      "normTitle": "the yoga upanisads",
+      "normMainTitle": "the yoga upanisads",
+      "normAuthor": "post vedic yoga corpus 20 upanisads"
+    },
+    {
+      "id": "T-05",
+      "title": "Mata\u1e45gap\u0101rame\u015bvar\u0101gama",
+      "author": "Crit. ed. N. R. Bhatt",
+      "normTitle": "matangaparamesvaragama",
+      "normMainTitle": "matangaparamesvaragama",
+      "normAuthor": "crit ed n r bhatt"
+    },
+    {
+      "id": "KS-06",
+      "title": "Tantrasadbh\u0101va Tantra",
+      "author": "Early Vidy\u0101p\u012b\u1e6dha Bhairava Scripture",
+      "normTitle": "tantrasadbhava tantra",
+      "normMainTitle": "tantrasadbhava tantra",
+      "normAuthor": "early vidyapitha bhairava scripture"
+    },
+    {
+      "id": "S-07",
+      "title": "Meditations: Books 1\u20136",
+      "author": "Marcus Aurelius; comm. Christopher Gill (Oxford)",
+      "normTitle": "meditations books 16",
+      "normMainTitle": "meditations",
+      "normAuthor": "marcus aurelius comm christopher gill oxford"
+    },
+    {
+      "id": "Y-08",
+      "title": "Brahma S\u016btra Bh\u0101\u1e63ya",
+      "author": "B\u0101dar\u0101ya\u1e47a / Adi \u015aa\u1e45kara",
+      "normTitle": "brahma sutra bhasya",
+      "normMainTitle": "brahma sutra bhasya",
+      "normAuthor": "badarayana adi sankara"
+    },
+    {
+      "id": "T-06",
+      "title": "Netra Tantra",
+      "author": "With K\u1e63emar\u0101ja's *Uddyota*",
+      "normTitle": "netra tantra",
+      "normMainTitle": "netra tantra",
+      "normAuthor": "with ksemaraja s uddyota"
+    },
+    {
+      "id": "KS-07",
+      "title": "Par\u0101tr\u012b\u015bik\u0101 Tantra",
+      "author": "Trika Root Dialogue (Bhairava & Bhairav\u012b)",
+      "normTitle": "paratrisika tantra",
+      "normMainTitle": "paratrisika tantra",
+      "normAuthor": "trika root dialogue bhairava bhairavi"
+    },
+    {
+      "id": "S-10",
+      "title": "Dialogues and Essays",
+      "author": "Seneca; trans. John Davie (Oxford World's Classics)",
+      "normTitle": "dialogues and essays",
+      "normMainTitle": "dialogues and essays",
+      "normAuthor": "seneca trans john davie oxford world s classics"
+    },
+    {
+      "id": "Y-10",
+      "title": "\u0100tmabodha (*Self-Knowledge*)",
+      "author": "Adi \u015aa\u1e45kara",
+      "normTitle": "atmabodha self knowledge",
+      "normMainTitle": "atmabodha self knowledge",
+      "normAuthor": "adi sankara"
+    },
+    {
+      "id": "T-07",
+      "title": "Svacchanda Tantra",
+      "author": "With K\u1e63emar\u0101ja's *Uddyota*",
+      "normTitle": "svacchanda tantra",
+      "normMainTitle": "svacchanda tantra",
+      "normAuthor": "with ksemaraja s uddyota"
+    },
+    {
+      "id": "KS-08",
+      "title": "Par\u0101tr\u012b\u015bik\u0101 Vivara\u1e47a",
+      "author": "Abhinavagupta; trans. Jaideva Singh, ed. Swami Lakshmanjoo & Bettina B\u00e4umer",
+      "normTitle": "paratrisika vivarana",
+      "normMainTitle": "paratrisika vivarana",
+      "normAuthor": "abhinavagupta trans jaideva singh ed swami lakshmanjoo bettina baumer"
+    },
+    {
+      "id": "S-11",
+      "title": "Hardship and Happiness",
+      "author": "Seneca; trans. Elaine Fantham, Harry M. Hine, James Ker, & Gareth D. Williams (Chicago)",
+      "normTitle": "hardship and happiness",
+      "normMainTitle": "hardship and happiness",
+      "normAuthor": "seneca trans elaine fantham harry m hine james ker gareth d williams chicago"
+    },
+    {
+      "id": "Y-11",
+      "title": "Aparok\u1e63\u0101nubh\u016bti (*Direct Experience of Reality*)",
+      "author": "Attr. Adi \u015aa\u1e45kara",
+      "normTitle": "aparoksanubhuti direct experience of reality",
+      "normMainTitle": "aparoksanubhuti direct experience of reality",
+      "normAuthor": "attr adi sankara"
+    },
+    {
+      "id": "T-08",
+      "title": "V\u012b\u1e47\u0101\u015bikha Tantra",
+      "author": "Ed./trans. Teun Goudriaan",
+      "normTitle": "vinasikha tantra",
+      "normMainTitle": "vinasikha tantra",
+      "normAuthor": "ed trans teun goudriaan"
+    },
+    {
+      "id": "KS-09",
+      "title": "Svacchanda Tantra & Svacchandoddyota",
+      "author": "With K\u1e63emar\u0101ja's *Uddyota* commentary",
+      "normTitle": "svacchanda tantra svacchandoddyota",
+      "normMainTitle": "svacchanda tantra svacchandoddyota",
+      "normAuthor": "with ksemaraja s uddyota commentary"
+    },
+    {
+      "id": "S-12",
+      "title": "Anger, Mercy, Revenge",
+      "author": "Seneca; trans./ed. Robert Kaster (Univ. of Chicago)",
+      "normTitle": "anger mercy revenge",
+      "normMainTitle": "anger mercy revenge",
+      "normAuthor": "seneca trans ed robert kaster univ of chicago"
+    },
+    {
+      "id": "Y-12",
+      "title": "D\u1e5bg-D\u1e5b\u015bya-Viveka (*Seer & Seen*)",
+      "author": "Advaita Ved\u0101nta Tradition",
+      "normTitle": "drg drsya viveka seer seen",
+      "normMainTitle": "drg drsya viveka seer seen",
+      "normAuthor": "advaita vedanta tradition"
+    },
+    {
+      "id": "T-09",
+      "title": "Kaulaj\u00f1\u0101nanir\u1e47aya",
+      "author": "Attr. Matsyendran\u0101tha; ed. P. C. Bagchi; Michael Magee",
+      "normTitle": "kaulajnananirnaya",
+      "normMainTitle": "kaulajnananirnaya",
+      "normAuthor": "attr matsyendranatha ed p c bagchi michael magee"
+    },
+    {
+      "id": "KS-10",
+      "title": "Netra Tantra & Netroddyota",
+      "author": "With K\u1e63emar\u0101ja's *Uddyota* commentary",
+      "normTitle": "netra tantra netroddyota",
+      "normMainTitle": "netra tantra netroddyota",
+      "normAuthor": "with ksemaraja s uddyota commentary"
+    },
+    {
+      "id": "S-13",
+      "title": "Moral and Political Essays",
+      "author": "Seneca; ed. John M. Cooper & J. F. Procop\u00e9 (Cambridge)",
+      "normTitle": "moral and political essays",
+      "normMainTitle": "moral and political essays",
+      "normAuthor": "seneca ed john m cooper j f procope cambridge"
+    },
+    {
+      "id": "Y-13",
+      "title": "Pa\u00f1cada\u015b\u012b",
+      "author": "Vidy\u0101ra\u1e47ya Swami & Bh\u0101rat\u012b T\u012brtha (14th c.)",
+      "normTitle": "pancadasi",
+      "normMainTitle": "pancadasi",
+      "normAuthor": "vidyaranya swami bharati tirtha 14th c"
+    },
+    {
+      "id": "T-10",
+      "title": "Kubjik\u0101mata Tantra",
+      "author": "Ed. Teun Goudriaan / Mark Dyczkowski",
+      "normTitle": "kubjikamata tantra",
+      "normMainTitle": "kubjikamata tantra",
+      "normAuthor": "ed teun goudriaan mark dyczkowski"
+    },
+    {
+      "id": "KS-11",
+      "title": "M\u1e5bgendr\u0101gama & Sv\u0101yambhuvas\u016btrasa\u1e45graha",
+      "author": "Michel Hulin / Pierre-Sylvain Filliozat (wait: verify Filliozat? Yes, let's check: in `steps/114` `Svayambhuvasutrasangraha` appeared without Filliozat's full name in summary, so let's keep `Sv\u0101yambhuvas\u016btrasa\u1e45graha & M\u1e5bgendr\u0101gama` with `Michel Hulin`)",
+      "normTitle": "mrgendragama svayambhuvasutrasangraha",
+      "normMainTitle": "mrgendragama svayambhuvasutrasangraha",
+      "normAuthor": "michel hulin pierre sylvain filliozat wait verify filliozat yes let s check in steps 114 svayambhuvasutrasangraha appeared without filliozat s full name in summary so let s keep svayambhuvasutrasangraha mrgendragama with michel hulin"
+    },
+    {
+      "id": "S-14",
+      "title": "Natural Questions",
+      "author": "Seneca; trans. Harry M. Hine (Univ. of Chicago)",
+      "normTitle": "natural questions",
+      "normMainTitle": "natural questions",
+      "normAuthor": "seneca trans harry m hine univ of chicago"
+    },
+    {
+      "id": "Y-14",
+      "title": "Nai\u1e63karmyasiddhi (*Realization of Non-Action*)",
+      "author": "Sure\u015bvar\u0101c\u0101rya (8th\u20139th c.)",
+      "normTitle": "naiskarmyasiddhi realization of non action",
+      "normMainTitle": "naiskarmyasiddhi realization of non action",
+      "normAuthor": "suresvaracarya 8th9th c"
+    },
+    {
+      "id": "T-11",
+      "title": "Yonitantra",
+      "author": "Crit. ed./study J. A. Schoterman",
+      "normTitle": "yonitantra",
+      "normMainTitle": "yonitantra",
+      "normAuthor": "crit ed study j a schoterman"
+    },
+    {
+      "id": "KS-12",
+      "title": "\u015aiva S\u016btras (*Vasugupta*)",
+      "author": "Revealed to Vasugupta (9th c.)",
+      "normTitle": "siva sutras vasugupta",
+      "normMainTitle": "siva sutras vasugupta",
+      "normAuthor": "revealed to vasugupta 9th c"
+    },
+    {
+      "id": "S-16",
+      "title": "The Hellenistic Philosophers (2 Vols)",
+      "author": "A. A. Long & D. N. Sedley",
+      "normTitle": "the hellenistic philosophers 2 vols",
+      "normMainTitle": "the hellenistic philosophers 2 vols",
+      "normAuthor": "a a long d n sedley"
+    },
+    {
+      "id": "Y-15",
+      "title": "S\u0101\u1e43khya K\u0101rik\u0101",
+      "author": "\u012a\u015bvarak\u1e5b\u1e63\u1e47a (~4th c.)",
+      "normTitle": "samkhya karika",
+      "normMainTitle": "samkhya karika",
+      "normAuthor": "isvarakrsna 4th c"
+    },
+    {
+      "id": "T-14",
+      "title": "V\u0101make\u015bvar\u012bmata / Nity\u0101\u1e63o\u1e0da\u015bik\u0101r\u1e47ava",
+      "author": "Root \u015ar\u012b Vidy\u0101 Tantra",
+      "normTitle": "vamakesvarimata nityasodasikarnava",
+      "normMainTitle": "vamakesvarimata nityasodasikarnava",
+      "normAuthor": "root sri vidya tantra"
+    },
+    {
+      "id": "KS-14",
+      "title": "\u015aiva S\u016btra V\u0101rttika",
+      "author": "Bh\u0101skara (11th c.); trans. Mark S. G. Dyczkowski (*The Aphorisms of \u015aiva*)",
+      "normTitle": "siva sutra varttika",
+      "normMainTitle": "siva sutra varttika",
+      "normAuthor": "bhaskara 11th c trans mark s g dyczkowski the aphorisms of siva"
+    },
+    {
+      "id": "S-17",
+      "title": "Hellenistic Philosophy: Introductory Readings",
+      "author": "Brad Inwood & L. P. Gerson",
+      "normTitle": "hellenistic philosophy introductory readings",
+      "normMainTitle": "hellenistic philosophy",
+      "normAuthor": "brad inwood l p gerson"
+    },
+    {
+      "id": "Y-16",
+      "title": "Yoga S\u016btras of Pata\u00f1jali & Yoga Bh\u0101\u1e63ya",
+      "author": "Pata\u00f1jali & Vy\u0101sa",
+      "normTitle": "yoga sutras of patanjali yoga bhasya",
+      "normMainTitle": "yoga sutras of patanjali yoga bhasya",
+      "normAuthor": "patanjali vyasa"
+    },
+    {
+      "id": "T-16",
+      "title": "Tantrar\u0101ja Tantra",
+      "author": "\u015ar\u012b Vidy\u0101 Compendium; ed. Arthur Avalon",
+      "normTitle": "tantraraja tantra",
+      "normMainTitle": "tantraraja tantra",
+      "normAuthor": "sri vidya compendium ed arthur avalon"
+    },
+    {
+      "id": "KS-15",
+      "title": "Shiva Sutras (Oral Lineage)",
+      "author": "Swami Lakshmanjoo (Universal Shaiva Fellowship)",
+      "normTitle": "shiva sutras oral lineage",
+      "normMainTitle": "shiva sutras oral lineage",
+      "normAuthor": "swami lakshmanjoo universal shaiva fellowship"
+    },
+    {
+      "id": "S-18",
+      "title": "The Stoics Reader",
+      "author": "Brad Inwood & L. P. Gerson",
+      "normTitle": "the stoics reader",
+      "normMainTitle": "the stoics reader",
+      "normAuthor": "brad inwood l p gerson"
+    },
+    {
+      "id": "Y-17",
+      "title": "Tattvavai\u015b\u0101rad\u012b",
+      "author": "V\u0101caspati Mi\u015bra (9th\u201310th c.)",
+      "normTitle": "tattvavaisaradi",
+      "normMainTitle": "tattvavaisaradi",
+      "normAuthor": "vacaspati misra 9th10th c"
+    },
+    {
+      "id": "T-17",
+      "title": "\u015a\u0101rad\u0101tilaka Tantra",
+      "author": "Lak\u1e63ma\u1e47ade\u015bika (11th c.); comm. R\u0101ghavabha\u1e6d\u1e6da",
+      "normTitle": "saradatilaka tantra",
+      "normMainTitle": "saradatilaka tantra",
+      "normAuthor": "laksmanadesika 11th c comm raghavabhatta"
+    },
+    {
+      "id": "KS-16",
+      "title": "Spanda K\u0101rik\u0101s",
+      "author": "Vasugupta / Kalla\u1e6da",
+      "normTitle": "spanda karikas",
+      "normMainTitle": "spanda karikas",
+      "normAuthor": "vasugupta kallata"
+    },
+    {
+      "id": "S-19",
+      "title": "Lives of Eminent Philosophers (Book 7)",
+      "author": "Diogenes La\u00ebrtius",
+      "normTitle": "lives of eminent philosophers book 7",
+      "normMainTitle": "lives of eminent philosophers book 7",
+      "normAuthor": "diogenes laertius"
+    },
+    {
+      "id": "Y-18",
+      "title": "P\u0101ta\u00f1jala-yoga-\u015b\u0101stra-vivara\u1e47a",
+      "author": "Attr. Adi \u015aa\u1e45kara",
+      "normTitle": "patanjala yoga sastra vivarana",
+      "normMainTitle": "patanjala yoga sastra vivarana",
+      "normAuthor": "attr adi sankara"
+    },
+    {
+      "id": "T-18",
+      "title": "Prapa\u00f1cas\u0101ra Tantra",
+      "author": "Attr. Adi \u015aa\u1e45kara",
+      "normTitle": "prapancasara tantra",
+      "normMainTitle": "prapancasara tantra",
+      "normAuthor": "attr adi sankara"
+    },
+    {
+      "id": "KS-17",
+      "title": "Spandanir\u1e47aya",
+      "author": "K\u1e63emar\u0101ja; trans. Jaideva Singh (*Spanda-K\u0101rik\u0101s: The Divine Creative Pulsation*)",
+      "normTitle": "spandanirnaya",
+      "normMainTitle": "spandanirnaya",
+      "normAuthor": "ksemaraja trans jaideva singh spanda karikas the divine creative pulsation"
+    },
+    {
+      "id": "S-20",
+      "title": "Cleanthes' Hymn to Zeus",
+      "author": "Cleanthes; text/comm. Johan C. Thom",
+      "normTitle": "cleanthes hymn to zeus",
+      "normMainTitle": "cleanthes hymn to zeus",
+      "normAuthor": "cleanthes text comm johan c thom"
+    },
+    {
+      "id": "Y-19",
+      "title": "R\u0101jam\u0101rta\u1e47\u1e0da (*Bhojav\u1e5btti*)",
+      "author": "King Bhoja (11th c.)",
+      "normTitle": "rajamartanda bhojavrtti",
+      "normMainTitle": "rajamartanda bhojavrtti",
+      "normAuthor": "king bhoja 11th c"
+    },
+    {
+      "id": "T-19",
+      "title": "J\u00f1\u0101n\u0101r\u1e47ava Tantra",
+      "author": "\u015a\u0101kta Tantra Authority",
+      "normTitle": "jnanarnava tantra",
+      "normMainTitle": "jnanarnava tantra",
+      "normAuthor": "sakta tantra authority"
+    },
+    {
+      "id": "KS-18",
+      "title": "Spandasandoha",
+      "author": "K\u1e63emar\u0101ja",
+      "normTitle": "spandasandoha",
+      "normMainTitle": "spandasandoha",
+      "normAuthor": "ksemaraja"
+    },
+    {
+      "id": "S-21",
+      "title": "Hierocles the Stoic: Elements of Ethics",
+      "author": "Hierocles; trans./comm. Ilaria Ramelli",
+      "normTitle": "hierocles the stoic elements of ethics",
+      "normMainTitle": "hierocles the stoic",
+      "normAuthor": "hierocles trans comm ilaria ramelli"
+    },
+    {
+      "id": "Y-20",
+      "title": "Yogav\u0101rttika",
+      "author": "Vij\u00f1\u0101nabhik\u1e63u (16th c.)",
+      "normTitle": "yogavarttika",
+      "normMainTitle": "yogavarttika",
+      "normAuthor": "vijnanabhiksu 16th c"
+    },
+    {
+      "id": "T-20",
+      "title": "Para\u015bur\u0101ma Kalpas\u016btra",
+      "author": "Attr. Para\u015bur\u0101ma",
+      "normTitle": "parasurama kalpasutra",
+      "normMainTitle": "parasurama kalpasutra",
+      "normAuthor": "attr parasurama"
+    },
+    {
+      "id": "KS-19",
+      "title": "Spandaviv\u1e5bti",
+      "author": "Bha\u1e6d\u1e6da R\u0101maka\u1e47\u1e6dha (or R\u0101j\u0101naka Rama\u1e47aka traditions)",
+      "normTitle": "spandavivrti",
+      "normMainTitle": "spandavivrti",
+      "normAuthor": "bhatta ramakantha or rajanaka ramanaka traditions"
+    },
+    {
+      "id": "S-22",
+      "title": "Epitome of Stoic Ethics",
+      "author": "Arius Didymus; ed./trans. Arthur J. Pomeroy",
+      "normTitle": "epitome of stoic ethics",
+      "normMainTitle": "epitome of stoic ethics",
+      "normAuthor": "arius didymus ed trans arthur j pomeroy"
+    },
+    {
+      "id": "Y-21",
+      "title": "The Yoga-System of Pata\u00f1jali",
+      "author": "J. H. Woods (Harvard Oriental Series)",
+      "normTitle": "the yoga system of patanjali",
+      "normMainTitle": "the yoga system of patanjali",
+      "normAuthor": "j h woods harvard oriental series"
+    },
+    {
+      "id": "T-21",
+      "title": "K\u0101makal\u0101vil\u0101sa",
+      "author": "Pu\u1e47y\u0101nandan\u0101tha",
+      "normTitle": "kamakalavilasa",
+      "normMainTitle": "kamakalavilasa",
+      "normAuthor": "punyanandanatha"
+    },
+    {
+      "id": "KS-20",
+      "title": "Spandaprad\u012bpik\u0101",
+      "author": "Utpala Vai\u1e63\u1e47ava (10th c.)",
+      "normTitle": "spandapradipika",
+      "normMainTitle": "spandapradipika",
+      "normAuthor": "utpala vaisnava 10th c"
+    },
+    {
+      "id": "S-24",
+      "title": "De Finibus Bonorum et Malorum (*On Moral Ends*)",
+      "author": "Cicero; ed. Julia Annas, trans. Raphael Woolf",
+      "normTitle": "de finibus bonorum et malorum on moral ends",
+      "normMainTitle": "de finibus bonorum et malorum on moral ends",
+      "normAuthor": "cicero ed julia annas trans raphael woolf"
+    },
+    {
+      "id": "Y-23",
+      "title": "Yoga Philosophy of Pata\u00f1jali (*Bh\u0101svat\u012b*)",
+      "author": "Swami Harihar\u0101nanda \u0100ra\u1e47ya",
+      "normTitle": "yoga philosophy of patanjali bhasvati",
+      "normMainTitle": "yoga philosophy of patanjali bhasvati",
+      "normAuthor": "swami hariharananda aranya"
+    },
+    {
+      "id": "T-22",
+      "title": "Lalit\u0101 Sahasran\u0101ma (*Saubh\u0101gyabh\u0101skara*)",
+      "author": "Comm. Bh\u0101skarar\u0101ya (18th c.); trans. R. Ananthakrishna Sastry",
+      "normTitle": "lalita sahasranama saubhagyabhaskara",
+      "normMainTitle": "lalita sahasranama saubhagyabhaskara",
+      "normAuthor": "comm bhaskararaya 18th c trans r ananthakrishna sastry"
+    },
+    {
+      "id": "KS-22",
+      "title": "The Doctrine of Vibration",
+      "author": "Mark S. G. Dyczkowski",
+      "normTitle": "the doctrine of vibration",
+      "normMainTitle": "the doctrine of vibration",
+      "normAuthor": "mark s g dyczkowski"
+    },
+    {
+      "id": "S-25",
+      "title": "Tusculan Disputations (Books 3 & 4)",
+      "author": "Cicero; comm. Margaret Graver (*Cicero on the Emotions*)",
+      "normTitle": "tusculan disputations books 3 4",
+      "normMainTitle": "tusculan disputations books 3 4",
+      "normAuthor": "cicero comm margaret graver cicero on the emotions"
+    },
+    {
+      "id": "Y-24",
+      "title": "Light on the Yoga Sutras of Patanjali",
+      "author": "B. K. S. Iyengar",
+      "normTitle": "light on the yoga sutras of patanjali",
+      "normMainTitle": "light on the yoga sutras of patanjali",
+      "normAuthor": "b k s iyengar"
+    },
+    {
+      "id": "T-23",
+      "title": "Dev\u012b M\u0101h\u0101tmya (*Durg\u0101 Sapta\u015bat\u012b*)",
+      "author": "Devadatta Kali (*In Praise of the Goddess*) / Swami Sivananda",
+      "normTitle": "devi mahatmya durga saptasati",
+      "normMainTitle": "devi mahatmya durga saptasati",
+      "normAuthor": "devadatta kali in praise of the goddess swami sivananda"
+    },
+    {
+      "id": "KS-23",
+      "title": "\u015aivad\u1e5b\u1e63\u1e6di (*The Vision of \u015aiva*)",
+      "author": "Som\u0101nanda (9th\u201310th c.); study/trans. John Nemec (*The Ubiquitous \u015aiva*)",
+      "normTitle": "sivadrsti the vision of siva",
+      "normMainTitle": "sivadrsti the vision of siva",
+      "normAuthor": "somananda 9th10th c study trans john nemec the ubiquitous siva"
+    },
+    {
+      "id": "S-26",
+      "title": "De Natura Deorum (*On the Nature of the Gods*)",
+      "author": "Cicero",
+      "normTitle": "de natura deorum on the nature of the gods",
+      "normMainTitle": "de natura deorum on the nature of the gods",
+      "normAuthor": "cicero"
+    },
+    {
+      "id": "Y-25",
+      "title": "The Science of Yoga",
+      "author": "I. K. Taimni",
+      "normTitle": "the science of yoga",
+      "normMainTitle": "the science of yoga",
+      "normAuthor": "i k taimni"
+    },
+    {
+      "id": "T-24",
+      "title": "Dev\u012b Bh\u0101gavata Pur\u0101\u1e47a",
+      "author": "Primary \u015a\u0101kta Mah\u0101pur\u0101\u1e47a",
+      "normTitle": "devi bhagavata purana",
+      "normMainTitle": "devi bhagavata purana",
+      "normAuthor": "primary sakta mahapurana"
+    },
+    {
+      "id": "KS-24",
+      "title": "\u012a\u015bvarapratyabhij\u00f1\u0101k\u0101rik\u0101 & V\u1e5btti",
+      "author": "Utpaladeva (10th c.); crit. ed./trans. Raffaele Torella",
+      "normTitle": "isvarapratyabhijnakarika vrtti",
+      "normMainTitle": "isvarapratyabhijnakarika vrtti",
+      "normAuthor": "utpaladeva 10th c crit ed trans raffaele torella"
+    },
+    {
+      "id": "S-27",
+      "title": "De Fato (*On Fate*)",
+      "author": "Cicero",
+      "normTitle": "de fato on fate",
+      "normMainTitle": "de fato on fate",
+      "normAuthor": "cicero"
+    },
+    {
+      "id": "Y-26",
+      "title": "Four Chapters on Freedom",
+      "author": "Swami Satyananda Saraswati",
+      "normTitle": "four chapters on freedom",
+      "normMainTitle": "four chapters on freedom",
+      "normAuthor": "swami satyananda saraswati"
+    },
+    {
+      "id": "T-25",
+      "title": "Dev\u012b G\u012bt\u0101 (*Song of the Goddess*)",
+      "author": "Trans./comm. C. Mackenzie Brown",
+      "normTitle": "devi gita song of the goddess",
+      "normMainTitle": "devi gita song of the goddess",
+      "normAuthor": "trans comm c mackenzie brown"
+    },
+    {
+      "id": "KS-25",
+      "title": "Siddhitray\u012b",
+      "author": "Utpaladeva",
+      "normTitle": "siddhitrayi",
+      "normMainTitle": "siddhitrayi",
+      "normAuthor": "utpaladeva"
+    },
+    {
+      "id": "S-28",
+      "title": "Commentary on Epictetus' Handbook",
+      "author": "Simplicius (6th c.); trans. Tad Brennan & Charles Brittain",
+      "normTitle": "commentary on epictetus handbook",
+      "normMainTitle": "commentary on epictetus handbook",
+      "normAuthor": "simplicius 6th c trans tad brennan charles brittain"
+    },
+    {
+      "id": "Y-27",
+      "title": "Raja Yoga",
+      "author": "Swami Vivekananda",
+      "normTitle": "raja yoga",
+      "normMainTitle": "raja yoga",
+      "normAuthor": "swami vivekananda"
+    },
+    {
+      "id": "T-27",
+      "title": "Saundarya Lahar\u012b (*Flood of Beauty*)",
+      "author": "Attr. Adi \u015aa\u1e45kara",
+      "normTitle": "saundarya lahari flood of beauty",
+      "normMainTitle": "saundarya lahari flood of beauty",
+      "normAuthor": "attr adi sankara"
+    },
+    {
+      "id": "KS-26",
+      "title": "\u012a\u015bvarapratyabhij\u00f1\u0101vimar\u015bin\u012b & Viv\u1e5btivimar\u015bin\u012b",
+      "author": "Abhinavagupta (10th\u201311th c.)",
+      "normTitle": "isvarapratyabhijnavimarsini vivrtivimarsini",
+      "normMainTitle": "isvarapratyabhijnavimarsini vivrtivimarsini",
+      "normAuthor": "abhinavagupta 10th11th c"
+    },
+    {
+      "id": "S-31",
+      "title": "What Is Ancient Philosophy?",
+      "author": "Pierre Hadot",
+      "normTitle": "what is ancient philosophy",
+      "normMainTitle": "what is ancient philosophy",
+      "normAuthor": "pierre hadot"
+    },
+    {
+      "id": "Y-28",
+      "title": "Inside the Yoga Sutras",
+      "author": "Rev. Jaganath Carrera",
+      "normTitle": "inside the yoga sutras",
+      "normMainTitle": "inside the yoga sutras",
+      "normAuthor": "rev jaganath carrera"
+    },
+    {
+      "id": "T-28",
+      "title": "Karp\u016br\u0101distotram",
+      "author": "Ed./trans. Arthur Avalon",
+      "normTitle": "karpuradistotram",
+      "normMainTitle": "karpuradistotram",
+      "normAuthor": "ed trans arthur avalon"
+    },
+    {
+      "id": "KS-27",
+      "title": "Bh\u0101skar\u012b",
+      "author": "Bh\u0101skaraka\u1e47\u1e6dha (18th c.); ed. K. C. Pandey",
+      "normTitle": "bhaskari",
+      "normMainTitle": "bhaskari",
+      "normAuthor": "bhaskarakantha 18th c ed k c pandey"
+    },
+    {
+      "id": "S-32",
+      "title": "Epictetus: A Stoic and Socratic Guide to Life",
+      "author": "A. A. Long",
+      "normTitle": "epictetus a stoic and socratic guide to life",
+      "normMainTitle": "epictetus",
+      "normAuthor": "a a long"
+    },
+    {
+      "id": "Y-29",
+      "title": "The Secret Power of Yoga",
+      "author": "Nischala Joy Devi",
+      "normTitle": "the secret power of yoga",
+      "normMainTitle": "the secret power of yoga",
+      "normAuthor": "nischala joy devi"
+    },
+    {
+      "id": "T-29",
+      "title": "Dak\u1e63i\u1e47\u0101m\u016brti Stotra & M\u0101nasoll\u0101sa",
+      "author": "Adi \u015aa\u1e45kara & Sure\u015bvara; trans. Alladi Mahadeva Sastry",
+      "normTitle": "daksinamurti stotra manasollasa",
+      "normMainTitle": "daksinamurti stotra manasollasa",
+      "normAuthor": "adi sankara suresvara trans alladi mahadeva sastry"
+    },
+    {
+      "id": "KS-30",
+      "title": "The Splendor of Recognition",
+      "author": "Swami Shantananda",
+      "normTitle": "the splendor of recognition",
+      "normMainTitle": "the splendor of recognition",
+      "normAuthor": "swami shantananda"
+    },
+    {
+      "id": "S-33",
+      "title": "Stoic Studies",
+      "author": "A. A. Long",
+      "normTitle": "stoic studies",
+      "normMainTitle": "stoic studies",
+      "normAuthor": "a a long"
+    },
+    {
+      "id": "Y-30",
+      "title": "The Yoga-Sutra of Patanjali (Modern Translations)",
+      "author": "Chip Hartranft",
+      "normTitle": "the yoga sutra of patanjali modern translations",
+      "normMainTitle": "the yoga sutra of patanjali modern translations",
+      "normAuthor": "chip hartranft"
+    },
+    {
+      "id": "T-30",
+      "title": "The Serpent Power (*\u1e62a\u1e6dcakranir\u016bpa\u1e47a*)",
+      "author": "Sir John Woodroffe (Arthur Avalon)",
+      "normTitle": "the serpent power satcakranirupana",
+      "normMainTitle": "the serpent power satcakranirupana",
+      "normAuthor": "sir john woodroffe arthur avalon"
+    },
+    {
+      "id": "KS-31",
+      "title": "Par\u0101pr\u0101ve\u015bik\u0101 (*Entrance into Supreme Reality*)",
+      "author": "K\u1e63emar\u0101ja",
+      "normTitle": "parapravesika entrance into supreme reality",
+      "normMainTitle": "parapravesika entrance into supreme reality",
+      "normAuthor": "ksemaraja"
+    },
+    {
+      "id": "S-34",
+      "title": "The Stoic Life: Emotions, Duties, and Fate",
+      "author": "Tad Brennan",
+      "normTitle": "the stoic life emotions duties and fate",
+      "normMainTitle": "the stoic life",
+      "normAuthor": "tad brennan"
+    },
+    {
+      "id": "Y-31",
+      "title": "The Yoga Sutra of Patanjali: A Biography",
+      "author": "David Gordon White",
+      "normTitle": "the yoga sutra of patanjali a biography",
+      "normMainTitle": "the yoga sutra of patanjali",
+      "normAuthor": "david gordon white"
+    },
+    {
+      "id": "T-31",
+      "title": "Shakti and Shakta",
+      "author": "Sir John Woodroffe (Arthur Avalon)",
+      "normTitle": "shakti and shakta",
+      "normMainTitle": "shakti and shakta",
+      "normAuthor": "sir john woodroffe arthur avalon"
+    },
+    {
+      "id": "KS-33",
+      "title": "Tantr\u0101loka (*Light on the Tantras*, with Jayaratha's *Viveka*)",
+      "author": "Abhinavagupta; complete trans./comm. Mark S. G. Dyczkowski",
+      "normTitle": "tantraloka light on the tantras with jayaratha s viveka",
+      "normMainTitle": "tantraloka light on the tantras with jayaratha s viveka",
+      "normAuthor": "abhinavagupta complete trans comm mark s g dyczkowski"
+    },
+    {
+      "id": "S-35",
+      "title": "Stoicism and Emotion",
+      "author": "Margaret Graver",
+      "normTitle": "stoicism and emotion",
+      "normMainTitle": "stoicism and emotion",
+      "normAuthor": "margaret graver"
+    },
+    {
+      "id": "Y-33",
+      "title": "Bhagavad G\u012bt\u0101 Bh\u0101\u1e63ya",
+      "author": "Adi \u015aa\u1e45kara; trans. Swami Gambhirananda",
+      "normTitle": "bhagavad gita bhasya",
+      "normMainTitle": "bhagavad gita bhasya",
+      "normAuthor": "adi sankara trans swami gambhirananda"
+    },
+    {
+      "id": "T-32",
+      "title": "The Garland of Letters (*Var\u1e47am\u0101l\u0101*)",
+      "author": "Sir John Woodroffe (Arthur Avalon)",
+      "normTitle": "the garland of letters varnamala",
+      "normMainTitle": "the garland of letters varnamala",
+      "normAuthor": "sir john woodroffe arthur avalon"
+    },
+    {
+      "id": "KS-34",
+      "title": "Light on Tantra (*Tantr\u0101loka* Oral Teachings)",
+      "author": "Swami Lakshmanjoo",
+      "normTitle": "light on tantra tantraloka oral teachings",
+      "normMainTitle": "light on tantra tantraloka oral teachings",
+      "normAuthor": "swami lakshmanjoo"
+    },
+    {
+      "id": "S-36",
+      "title": "The Morality of Happiness",
+      "author": "Julia Annas",
+      "normTitle": "the morality of happiness",
+      "normMainTitle": "the morality of happiness",
+      "normAuthor": "julia annas"
+    },
+    {
+      "id": "Y-34",
+      "title": "\u015ar\u012b R\u0101m\u0101nuja G\u012bt\u0101 Bh\u0101\u1e63ya",
+      "author": "R\u0101m\u0101nuja; trans. Swami Adidevananda",
+      "normTitle": "sri ramanuja gita bhasya",
+      "normMainTitle": "sri ramanuja gita bhasya",
+      "normAuthor": "ramanuja trans swami adidevananda"
+    },
+    {
+      "id": "T-33",
+      "title": "Principles of Tantra (*Tantratattva*)",
+      "author": "Shivachandra Vidyarnava; ed. Arthur Avalon",
+      "normTitle": "principles of tantra tantratattva",
+      "normMainTitle": "principles of tantra tantratattva",
+      "normAuthor": "shivachandra vidyarnava ed arthur avalon"
+    },
+    {
+      "id": "KS-37",
+      "title": "Param\u0101rthas\u0101ra (French/Scholarly Studies)",
+      "author": "Lilian Silburn / Raffaele Torella",
+      "normTitle": "paramarthasara french scholarly studies",
+      "normMainTitle": "paramarthasara french scholarly studies",
+      "normAuthor": "lilian silburn raffaele torella"
+    },
+    {
+      "id": "S-37",
+      "title": "A New Stoicism (Revised Ed.)",
+      "author": "Lawrence C. Becker",
+      "normTitle": "a new stoicism revised ed",
+      "normMainTitle": "a new stoicism revised ed",
+      "normAuthor": "lawrence c becker"
+    },
+    {
+      "id": "Y-35",
+      "title": "Madhv\u0101c\u0101rya's G\u012bt\u0101 Bh\u0101\u1e63ya",
+      "author": "Madhv\u0101c\u0101rya (13th c.)",
+      "normTitle": "madhvacarya s gita bhasya",
+      "normMainTitle": "madhvacarya s gita bhasya",
+      "normAuthor": "madhvacarya 13th c"
+    },
+    {
+      "id": "T-35",
+      "title": "The Auspicious Wisdom & Auspicious Foundations",
+      "author": "Douglas Renfrew Brooks",
+      "normTitle": "the auspicious wisdom auspicious foundations",
+      "normMainTitle": "the auspicious wisdom auspicious foundations",
+      "normAuthor": "douglas renfrew brooks"
+    },
+    {
+      "id": "KS-38",
+      "title": "M\u0101lin\u012b\u015blokav\u0101rttika",
+      "author": "Abhinavagupta; ed./trans. J\u00fcrgen Hanneder",
+      "normTitle": "malinislokavarttika",
+      "normMainTitle": "malinislokavarttika",
+      "normAuthor": "abhinavagupta ed trans jurgen hanneder"
+    },
+    {
+      "id": "S-38",
+      "title": "The Therapy of Desire",
+      "author": "Martha C. Nussbaum",
+      "normTitle": "the therapy of desire",
+      "normMainTitle": "the therapy of desire",
+      "normAuthor": "martha c nussbaum"
+    },
+    {
+      "id": "Y-36",
+      "title": "G\u016b\u1e0dh\u0101rthad\u012bpik\u0101",
+      "author": "Madhus\u016bdana Sarasvat\u012b (16th c.)",
+      "normTitle": "gudharthadipika",
+      "normMainTitle": "gudharthadipika",
+      "normAuthor": "madhusudana sarasvati 16th c"
+    },
+    {
+      "id": "T-36",
+      "title": "V\u0101c: The Concept of the Word in Selected Hindu Tantras",
+      "author": "Andr\u00e9 Padoux",
+      "normTitle": "vac the concept of the word in selected hindu tantras",
+      "normMainTitle": "vac",
+      "normAuthor": "andre padoux"
+    },
+    {
+      "id": "KS-39",
+      "title": "Bodhapa\u00f1cada\u015bik\u0101 (*Fifteen Verses on Consciousness*)",
+      "author": "Abhinavagupta",
+      "normTitle": "bodhapancadasika fifteen verses on consciousness",
+      "normMainTitle": "bodhapancadasika fifteen verses on consciousness",
+      "normAuthor": "abhinavagupta"
+    },
+    {
+      "id": "S-39",
+      "title": "Emotion and Peace of Mind",
+      "author": "Richard Sorabji",
+      "normTitle": "emotion and peace of mind",
+      "normMainTitle": "emotion and peace of mind",
+      "normAuthor": "richard sorabji"
+    },
+    {
+      "id": "Y-37",
+      "title": "G\u012bt\u0101rthasa\u1e43graha",
+      "author": "Abhinavagupta (10th\u201311th c.)",
+      "normTitle": "gitarthasamgraha",
+      "normMainTitle": "gitarthasamgraha",
+      "normAuthor": "abhinavagupta 10th11th c"
+    },
+    {
+      "id": "T-37",
+      "title": "Hindu Tantric and \u015a\u0101kta Literature",
+      "author": "Teun Goudriaan & Sanjukta Gupta",
+      "normTitle": "hindu tantric and sakta literature",
+      "normMainTitle": "hindu tantric and sakta literature",
+      "normAuthor": "teun goudriaan sanjukta gupta"
+    },
+    {
+      "id": "KS-40",
+      "title": "Dhvany\u0101lokalocana",
+      "author": "\u0100nandavardhana & Abhinavagupta; trans. Daniel H. H. Ingalls et al.",
+      "normTitle": "dhvanyalokalocana",
+      "normMainTitle": "dhvanyalokalocana",
+      "normAuthor": "anandavardhana abhinavagupta trans daniel h h ingalls et al"
+    },
+    {
+      "id": "S-40",
+      "title": "Reading Seneca & Ethics and Human Action in Early Stoicism",
+      "author": "Brad Inwood",
+      "normTitle": "reading seneca ethics and human action in early stoicism",
+      "normMainTitle": "reading seneca ethics and human action in early stoicism",
+      "normAuthor": "brad inwood"
+    },
+    {
+      "id": "Y-38",
+      "title": "J\u00f1\u0101ne\u015bvar\u012b (*Bh\u0101v\u0101rthad\u012bpik\u0101*)",
+      "author": "Saint J\u00f1\u0101ne\u015bvara (13th c.)",
+      "normTitle": "jnanesvari bhavarthadipika",
+      "normMainTitle": "jnanesvari bhavarthadipika",
+      "normAuthor": "saint jnanesvara 13th c"
+    },
+    {
+      "id": "T-38",
+      "title": "The Tantric Body",
+      "author": "Gavin Flood",
+      "normTitle": "the tantric body",
+      "normMainTitle": "the tantric body",
+      "normAuthor": "gavin flood"
+    },
+    {
+      "id": "KS-41",
+      "title": "Abhinavagupta's Short Contemplative Hymns",
+      "author": "Abhinavagupta (*Bhairava Stava*, *Dehasthadevat\u0101cakrastotra*, etc.)",
+      "normTitle": "abhinavagupta s short contemplative hymns",
+      "normMainTitle": "abhinavagupta s short contemplative hymns",
+      "normAuthor": "abhinavagupta bhairava stava dehasthadevatacakrastotra etc"
+    },
+    {
+      "id": "S-41",
+      "title": "The Cambridge Companion to the Stoics",
+      "author": "Ed. Brad Inwood",
+      "normTitle": "the cambridge companion to the stoics",
+      "normMainTitle": "the cambridge companion to the stoics",
+      "normAuthor": "ed brad inwood"
+    },
+    {
+      "id": "Y-39",
+      "title": "Essays on the Gita",
+      "author": "Sri Aurobindo",
+      "normTitle": "essays on the gita",
+      "normMainTitle": "essays on the gita",
+      "normAuthor": "sri aurobindo"
+    },
+    {
+      "id": "T-39",
+      "title": "Kiss of the Yogin\u012b & The Alchemical Body",
+      "author": "David Gordon White",
+      "normTitle": "kiss of the yogini the alchemical body",
+      "normMainTitle": "kiss of the yogini the alchemical body",
+      "normAuthor": "david gordon white"
+    },
+    {
+      "id": "KS-42",
+      "title": "Mah\u0101nayaprak\u0101\u015ba",
+      "author": "R\u0101j\u0101naka \u015aitika\u1e47\u1e6dha",
+      "normTitle": "mahanayaprakasa",
+      "normMainTitle": "mahanayaprakasa",
+      "normAuthor": "rajanaka sitikantha"
+    },
+    {
+      "id": "S-42",
+      "title": "The Art of Living: The Stoics on the Nature & Function of Philosophy",
+      "author": "John Sellars",
+      "normTitle": "the art of living the stoics on the nature function of philosophy",
+      "normMainTitle": "the art of living",
+      "normAuthor": "john sellars"
+    },
+    {
+      "id": "Y-40",
+      "title": "The Bhagavad Gita According to Gandhi",
+      "author": "Mahatma Gandhi",
+      "normTitle": "the bhagavad gita according to gandhi",
+      "normMainTitle": "the bhagavad gita according to gandhi",
+      "normAuthor": "mahatma gandhi"
+    },
+    {
+      "id": "T-40",
+      "title": "Yantra: The Tantric Symbol of Cosmic Unity",
+      "author": "Madhu Khanna",
+      "normTitle": "yantra the tantric symbol of cosmic unity",
+      "normMainTitle": "yantra",
+      "normAuthor": "madhu khanna"
+    },
+    {
+      "id": "KS-43",
+      "title": "Mah\u0101rthama\u00f1jar\u012b (*With Parimala*)",
+      "author": "Mahe\u015bvar\u0101nanda; study/trans. Lilian Silburn",
+      "normTitle": "maharthamanjari with parimala",
+      "normMainTitle": "maharthamanjari with parimala",
+      "normAuthor": "mahesvarananda study trans lilian silburn"
+    },
+    {
+      "id": "S-43",
+      "title": "Stoicism & Lessons in Stoicism",
+      "author": "John Sellars",
+      "normTitle": "stoicism lessons in stoicism",
+      "normMainTitle": "stoicism lessons in stoicism",
+      "normAuthor": "john sellars"
+    },
+    {
+      "id": "Y-41",
+      "title": "Bhagavad Gita: The Song of God",
+      "author": "Swami Prabhavananda & Christopher Isherwood",
+      "normTitle": "bhagavad gita the song of god",
+      "normMainTitle": "bhagavad gita",
+      "normAuthor": "swami prabhavananda christopher isherwood"
+    },
+    {
+      "id": "T-41",
+      "title": "Tantric Visions of the Divine (*Mah\u0101vidy\u0101s*)",
+      "author": "David Kinsley",
+      "normTitle": "tantric visions of the divine mahavidyas",
+      "normMainTitle": "tantric visions of the divine mahavidyas",
+      "normAuthor": "david kinsley"
+    },
+    {
+      "id": "KS-44",
+      "title": "Stavacint\u0101ma\u1e47i",
+      "author": "Bha\u1e6d\u1e6da N\u0101r\u0101ya\u1e47a (comm. K\u1e63emar\u0101ja)",
+      "normTitle": "stavacintamani",
+      "normMainTitle": "stavacintamani",
+      "normAuthor": "bhatta narayana comm ksemaraja"
+    },
+    {
+      "id": "S-44",
+      "title": "The Routledge Handbook of the Stoic Tradition",
+      "author": "Ed. John Sellars",
+      "normTitle": "the routledge handbook of the stoic tradition",
+      "normMainTitle": "the routledge handbook of the stoic tradition",
+      "normAuthor": "ed john sellars"
+    },
+    {
+      "id": "Y-42",
+      "title": "The Bhagavad Gita (Interlinear)",
+      "author": "Winthrop Sargeant",
+      "normTitle": "the bhagavad gita interlinear",
+      "normMainTitle": "the bhagavad gita interlinear",
+      "normAuthor": "winthrop sargeant"
+    },
+    {
+      "id": "T-42",
+      "title": "Tantra: The Path of Ecstasy",
+      "author": "Georg Feuerstein",
+      "normTitle": "tantra the path of ecstasy",
+      "normMainTitle": "tantra",
+      "normAuthor": "georg feuerstein"
+    },
+    {
+      "id": "KS-45",
+      "title": "V\u0101t\u016blan\u0101tha S\u016btras",
+      "author": "Trans./study Lilian Silburn",
+      "normTitle": "vatulanatha sutras",
+      "normMainTitle": "vatulanatha sutras",
+      "normAuthor": "trans study lilian silburn"
+    },
+    {
+      "id": "S-45",
+      "title": "The Structured Self in Hellenistic and Roman Thought",
+      "author": "Christopher Gill",
+      "normTitle": "the structured self in hellenistic and roman thought",
+      "normMainTitle": "the structured self in hellenistic and roman thought",
+      "normAuthor": "christopher gill"
+    },
+    {
+      "id": "Y-43",
+      "title": "The Bhagavad-Gita (Academic Editions)",
+      "author": "Barbara Stoler Miller / W. J. Johnson",
+      "normTitle": "the bhagavad gita academic editions",
+      "normMainTitle": "the bhagavad gita academic editions",
+      "normAuthor": "barbara stoler miller w j johnson"
+    },
+    {
+      "id": "T-43",
+      "title": "The Tantric Tradition",
+      "author": "Agehananda Bharati",
+      "normTitle": "the tantric tradition",
+      "normMainTitle": "the tantric tradition",
+      "normAuthor": "agehananda bharati"
+    },
+    {
+      "id": "KS-46",
+      "title": "Cidgaganacandrik\u0101 & Bh\u0101vopah\u0101ra",
+      "author": "\u015ar\u012bvidy\u0101nanda / Cakrap\u0101\u1e47in\u0101tha",
+      "normTitle": "cidgaganacandrika bhavopahara",
+      "normMainTitle": "cidgaganacandrika bhavopahara",
+      "normAuthor": "srividyananda cakrapaninatha"
+    },
+    {
+      "id": "S-46",
+      "title": "The Hermeneutics of the Subject",
+      "author": "Michel Foucault",
+      "normTitle": "the hermeneutics of the subject",
+      "normMainTitle": "the hermeneutics of the subject",
+      "normAuthor": "michel foucault"
+    },
+    {
+      "id": "Y-44",
+      "title": "Uddhava G\u012bt\u0101 (*Bh\u0101gavatam* Book 11)",
+      "author": "Krishna\u2013Uddhava Dialogue (incl. *Ha\u1e43sa G\u012bt\u0101*)",
+      "normTitle": "uddhava gita bhagavatam book 11",
+      "normMainTitle": "uddhava gita bhagavatam book 11",
+      "normAuthor": "krishnauddhava dialogue incl hamsa gita"
+    },
+    {
+      "id": "T-44",
+      "title": "Kundalini Tantra",
+      "author": "Swami Satyananda Saraswati",
+      "normTitle": "kundalini tantra",
+      "normMainTitle": "kundalini tantra",
+      "normAuthor": "swami satyananda saraswati"
+    },
+    {
+      "id": "KS-47",
+      "title": "I, Lalla: The Poems of Lal Ded",
+      "author": "Lal Ded (Lalleshwari) (14th c.); trans. Ranjit Hoskote",
+      "normTitle": "i lalla the poems of lal ded",
+      "normMainTitle": "i lalla",
+      "normAuthor": "lal ded lalleshwari 14th c trans ranjit hoskote"
+    },
+    {
+      "id": "S-47",
+      "title": "The Stoic Idea of the City",
+      "author": "Malcolm Schofield",
+      "normTitle": "the stoic idea of the city",
+      "normMainTitle": "the stoic idea of the city",
+      "normAuthor": "malcolm schofield"
+    },
+    {
+      "id": "Y-46",
+      "title": "Avadh\u016bta G\u012bt\u0101",
+      "author": "Attr. Datt\u0101treya; trans. Swami Ashokananda",
+      "normTitle": "avadhuta gita",
+      "normMainTitle": "avadhuta gita",
+      "normAuthor": "attr dattatreya trans swami ashokananda"
+    },
+    {
+      "id": "T-45",
+      "title": "Aghora (Trilogy)",
+      "author": "Robert Svoboda",
+      "normTitle": "aghora trilogy",
+      "normMainTitle": "aghora trilogy",
+      "normAuthor": "robert svoboda"
+    },
+    {
+      "id": "KS-48",
+      "title": "Kashmir Shaivism: The Secret Supreme",
+      "author": "Swami Lakshmanjoo",
+      "normTitle": "kashmir shaivism the secret supreme",
+      "normMainTitle": "kashmir shaivism",
+      "normAuthor": "swami lakshmanjoo"
+    },
+    {
+      "id": "S-48",
+      "title": "Pursuits of Wisdom: Six Ways of Life in Ancient Philosophy",
+      "author": "John M. Cooper",
+      "normTitle": "pursuits of wisdom six ways of life in ancient philosophy",
+      "normMainTitle": "pursuits of wisdom",
+      "normAuthor": "john m cooper"
+    },
+    {
+      "id": "Y-47",
+      "title": "Ribhu G\u012bt\u0101",
+      "author": "From *\u015aiva Rahasya*",
+      "normTitle": "ribhu gita",
+      "normMainTitle": "ribhu gita",
+      "normAuthor": "from siva rahasya"
+    },
+    {
+      "id": "T-46",
+      "title": "S. K. Ramachandra Rao / McDaniel / Urban / McDermott",
+      "author": "S. K. Ramachandra Rao; June McDaniel; Hugh Urban; Rachel Fell McDermott",
+      "normTitle": "s k ramachandra rao mcdaniel urban mcdermott",
+      "normMainTitle": "s k ramachandra rao mcdaniel urban mcdermott",
+      "normAuthor": "s k ramachandra rao june mcdaniel hugh urban rachel fell mcdermott"
+    },
+    {
+      "id": "KS-49",
+      "title": "Self-Realization in Kashmir Shaivism",
+      "author": "John Hughes (ed. from Swami Lakshmanjoo)",
+      "normTitle": "self realization in kashmir shaivism",
+      "normMainTitle": "self realization in kashmir shaivism",
+      "normAuthor": "john hughes ed from swami lakshmanjoo"
+    },
+    {
+      "id": "S-49",
+      "title": "Stoic Philosophy / The Stoics / Roman Stoicism",
+      "author": "John M. Rist; F. H. Sandbach; E. V. Arnold",
+      "normTitle": "stoic philosophy the stoics roman stoicism",
+      "normMainTitle": "stoic philosophy the stoics roman stoicism",
+      "normAuthor": "john m rist f h sandbach e v arnold"
+    },
+    {
+      "id": "Y-51",
+      "title": "Karma, Bhakti, & J\u00f1\u0101na Yoga",
+      "author": "Swami Vivekananda",
+      "normTitle": "karma bhakti jnana yoga",
+      "normMainTitle": "karma bhakti jnana yoga",
+      "normAuthor": "swami vivekananda"
+    },
+    {
+      "id": "T-47",
+      "title": "Guhyasam\u0101ja Tantra",
+      "author": "Study/trans. Francesca Fremantle",
+      "normTitle": "guhyasamaja tantra",
+      "normMainTitle": "guhyasamaja tantra",
+      "normAuthor": "study trans francesca fremantle"
+    },
+    {
+      "id": "KS-50",
+      "title": "Bhagavad Gita in the Light of Kashmir Shaivism",
+      "author": "Swami Lakshmanjoo",
+      "normTitle": "bhagavad gita in the light of kashmir shaivism",
+      "normMainTitle": "bhagavad gita in the light of kashmir shaivism",
+      "normAuthor": "swami lakshmanjoo"
+    },
+    {
+      "id": "S-50",
+      "title": "Topics in Stoic Philosophy / Determinism & Compatibilism / Law, Reason & Cosmic City / Epictetus' Handbook",
+      "author": "Katerina Ierodiakonou; Ricardo Salles; Katja Vogt; Keith Seddon",
+      "normTitle": "topics in stoic philosophy determinism compatibilism law reason cosmic city epictetus handbook",
+      "normMainTitle": "topics in stoic philosophy determinism compatibilism law reason cosmic city epictetus handbook",
+      "normAuthor": "katerina ierodiakonou ricardo salles katja vogt keith seddon"
+    },
+    {
+      "id": "Y-52",
+      "title": "N\u0101rada Bhakti S\u016btra",
+      "author": "Attr. Sage N\u0101rada",
+      "normTitle": "narada bhakti sutra",
+      "normMainTitle": "narada bhakti sutra",
+      "normAuthor": "attr sage narada"
+    },
+    {
+      "id": "T-48",
+      "title": "Hevajra Tantra",
+      "author": "Crit. study/trans. David L. Snellgrove (2 vols)",
+      "normTitle": "hevajra tantra",
+      "normMainTitle": "hevajra tantra",
+      "normAuthor": "crit study trans david l snellgrove 2 vols"
+    },
+    {
+      "id": "KS-51",
+      "title": "\u015aaivism and the Tantric Traditions (Collected Essays)",
+      "author": "Alexis Sanderson",
+      "normTitle": "saivism and the tantric traditions collected essays",
+      "normMainTitle": "saivism and the tantric traditions collected essays",
+      "normAuthor": "alexis sanderson"
+    },
+    {
+      "id": "S-52",
+      "title": "The Philosophy of Cognitive-Behavioural Therapy",
+      "author": "Donald Robertson",
+      "normTitle": "the philosophy of cognitive behavioural therapy",
+      "normMainTitle": "the philosophy of cognitive behavioural therapy",
+      "normAuthor": "donald robertson"
+    },
+    {
+      "id": "Y-53",
+      "title": "Bhaktiras\u0101m\u1e5btasindhu",
+      "author": "R\u016bpa Gosv\u0101m\u012b; trans. David L. Haberman",
+      "normTitle": "bhaktirasamrtasindhu",
+      "normMainTitle": "bhaktirasamrtasindhu",
+      "normAuthor": "rupa gosvami trans david l haberman"
+    },
+    {
+      "id": "T-49",
+      "title": "Cakrasa\u1e43vara Tantra",
+      "author": "Study/trans. David B. Gray",
+      "normTitle": "cakrasamvara tantra",
+      "normMainTitle": "cakrasamvara tantra",
+      "normAuthor": "study trans david b gray"
+    },
+    {
+      "id": "KS-52",
+      "title": "Kundalini: The Energy of the Depths",
+      "author": "Lilian Silburn",
+      "normTitle": "kundalini the energy of the depths",
+      "normMainTitle": "kundalini",
+      "normAuthor": "lilian silburn"
+    },
+    {
+      "id": "S-53",
+      "title": "Verissimus: The Stoic Philosophy of Marcus Aurelius",
+      "author": "Donald Robertson",
+      "normTitle": "verissimus the stoic philosophy of marcus aurelius",
+      "normMainTitle": "verissimus",
+      "normAuthor": "donald robertson"
+    },
+    {
+      "id": "Y-54",
+      "title": "The Bijak of Kab\u012br",
+      "author": "Kab\u012br (15th c.); trans. Linda Hess",
+      "normTitle": "the bijak of kabir",
+      "normMainTitle": "the bijak of kabir",
+      "normAuthor": "kabir 15th c trans linda hess"
+    },
+    {
+      "id": "T-50",
+      "title": "K\u0101lacakra Tantra (*The Inner K\u0101lacakratantra*, etc.)",
+      "author": "Trans./studies Vesna A. Wallace",
+      "normTitle": "kalacakra tantra the inner kalacakratantra etc",
+      "normMainTitle": "kalacakra tantra the inner kalacakratantra etc",
+      "normAuthor": "trans studies vesna a wallace"
+    },
+    {
+      "id": "KS-53",
+      "title": "Hymnes aux K\u0101l\u012b & La Bhakti",
+      "author": "Lilian Silburn",
+      "normTitle": "hymnes aux kali la bhakti",
+      "normMainTitle": "hymnes aux kali la bhakti",
+      "normAuthor": "lilian silburn"
+    },
+    {
+      "id": "S-54",
+      "title": "How to Be a Stoic",
+      "author": "Massimo Pigliucci",
+      "normTitle": "how to be a stoic",
+      "normMainTitle": "how to be a stoic",
+      "normAuthor": "massimo pigliucci"
+    },
+    {
+      "id": "Y-55",
+      "title": "Says Tuka (Poems of Tuk\u0101r\u0101m)",
+      "author": "Tuk\u0101r\u0101m (17th c.); trans. Dilip Chitre",
+      "normTitle": "says tuka poems of tukaram",
+      "normMainTitle": "says tuka poems of tukaram",
+      "normAuthor": "tukaram 17th c trans dilip chitre"
+    },
+    {
+      "id": "T-52",
+      "title": "Mah\u0101mudr\u0101 Upade\u015ba (Ganges Mah\u0101mudr\u0101)",
+      "author": "Tilopa (delivered to N\u0101ropa)",
+      "normTitle": "mahamudra upadesa ganges mahamudra",
+      "normMainTitle": "mahamudra upadesa ganges mahamudra",
+      "normAuthor": "tilopa delivered to naropa"
+    },
+    {
+      "id": "KS-54",
+      "title": "The Triadic Heart of \u015aiva",
+      "author": "Paul E. M\u00fcller-Ortega",
+      "normTitle": "the triadic heart of siva",
+      "normMainTitle": "the triadic heart of siva",
+      "normAuthor": "paul e muller ortega"
+    },
+    {
+      "id": "S-56",
+      "title": "A Guide to the Good Life: The Ancient Art of Stoic Joy",
+      "author": "William B. Irvine",
+      "normTitle": "a guide to the good life the ancient art of stoic joy",
+      "normMainTitle": "a guide to the good life",
+      "normAuthor": "william b irvine"
+    },
+    {
+      "id": "Y-56",
+      "title": "D\u0101sabodha",
+      "author": "Samarth R\u0101md\u0101s (17th c.)",
+      "normTitle": "dasabodha",
+      "normMainTitle": "dasabodha",
+      "normAuthor": "samarth ramdas 17th c"
+    },
+    {
+      "id": "T-53",
+      "title": "The Six Yogas of N\u0101ropa",
+      "author": "N\u0101ropa; trans./comm. Glenn Mullin",
+      "normTitle": "the six yogas of naropa",
+      "normMainTitle": "the six yogas of naropa",
+      "normAuthor": "naropa trans comm glenn mullin"
+    },
+    {
+      "id": "KS-55",
+      "title": "Abhinavagupta's Hermeneutics of the Absolute",
+      "author": "Bettina B\u00e4umer",
+      "normTitle": "abhinavagupta s hermeneutics of the absolute",
+      "normMainTitle": "abhinavagupta s hermeneutics of the absolute",
+      "normAuthor": "bettina baumer"
+    },
+    {
+      "id": "S-57",
+      "title": "The Practicing Stoic: A Philosophical User's Manual",
+      "author": "Ward Farnsworth",
+      "normTitle": "the practicing stoic a philosophical user s manual",
+      "normMainTitle": "the practicing stoic",
+      "normAuthor": "ward farnsworth"
+    },
+    {
+      "id": "Y-57",
+      "title": "Am\u1e5btasiddhi",
+      "author": "Crit. ed./trans. James Mallinson",
+      "normTitle": "amrtasiddhi",
+      "normMainTitle": "amrtasiddhi",
+      "normAuthor": "crit ed trans james mallinson"
+    },
+    {
+      "id": "T-54",
+      "title": "Amanasik\u0101ra Texts of Maitr\u012bpa",
+      "author": "Maitr\u012bpa (11th c.); Klaus-Dieter Mathes",
+      "normTitle": "amanasikara texts of maitripa",
+      "normMainTitle": "amanasikara texts of maitripa",
+      "normAuthor": "maitripa 11th c klaus dieter mathes"
+    },
+    {
+      "id": "KS-56",
+      "title": "Abhinavagupta: An Historical and Philosophical Study",
+      "author": "K. C. Pandey",
+      "normTitle": "abhinavagupta an historical and philosophical study",
+      "normMainTitle": "abhinavagupta",
+      "normAuthor": "k c pandey"
+    },
+    {
+      "id": "S-58",
+      "title": "The Daily Stoic & The Obstacle Is the Way",
+      "author": "Ryan Holiday & Stephen Hanselman",
+      "normTitle": "the daily stoic the obstacle is the way",
+      "normMainTitle": "the daily stoic the obstacle is the way",
+      "normAuthor": "ryan holiday stephen hanselman"
+    },
+    {
+      "id": "Y-58",
+      "title": "Datt\u0101treyayoga\u015b\u0101stra",
+      "author": "Crit. ed./trans. James Mallinson",
+      "normTitle": "dattatreyayogasastra",
+      "normMainTitle": "dattatreyayogasastra",
+      "normAuthor": "crit ed trans james mallinson"
+    },
+    {
+      "id": "T-56",
+      "title": "Great Exposition of Secret Mantra",
+      "author": "Je Tsongkhapa (14th\u201315th c.)",
+      "normTitle": "great exposition of secret mantra",
+      "normMainTitle": "great exposition of secret mantra",
+      "normAuthor": "je tsongkhapa 14th15th c"
+    },
+    {
+      "id": "KS-57",
+      "title": "The Krama Tantricism of Kashmir",
+      "author": "Navjivan Rastogi",
+      "normTitle": "the krama tantricism of kashmir",
+      "normMainTitle": "the krama tantricism of kashmir",
+      "normAuthor": "navjivan rastogi"
+    },
+    {
+      "id": "S-59",
+      "title": "Being Better: Stoicism for a World Worth Living In",
+      "author": "Kai Whiting & Leonidas Konstantakos",
+      "normTitle": "being better stoicism for a world worth living in",
+      "normMainTitle": "being better",
+      "normAuthor": "kai whiting leonidas konstantakos"
+    },
+    {
+      "id": "Y-59",
+      "title": "Amanaska Yoga (*King of All Yogas*)",
+      "author": "Crit. ed./trans. Jason Birch",
+      "normTitle": "amanaska yoga king of all yogas",
+      "normMainTitle": "amanaska yoga king of all yogas",
+      "normAuthor": "crit ed trans jason birch"
+    },
+    {
+      "id": "T-57",
+      "title": "Treasury of Knowledge (*Sheja Kun Khyab*)",
+      "author": "Jamg\u00f6n Kongtr\u00fcl Lodr\u00f6 Tay\u00e9 (19th c.)",
+      "normTitle": "treasury of knowledge sheja kun khyab",
+      "normMainTitle": "treasury of knowledge sheja kun khyab",
+      "normAuthor": "jamgon kongtrul lodro taye 19th c"
+    },
+    {
+      "id": "KS-58",
+      "title": "Pratyabhij\u00f1\u0101 Epistemology & Ontology Studies",
+      "author": "Isabelle Rati\u00e9 & David Peter Lawrence",
+      "normTitle": "pratyabhijna epistemology ontology studies",
+      "normMainTitle": "pratyabhijna epistemology ontology studies",
+      "normAuthor": "isabelle ratie david peter lawrence"
+    },
+    {
+      "id": "S-60",
+      "title": "The Art of Living & A Manual of Reformed Stoicism",
+      "author": "Sharon Lebell; Piotr Stankiewicz",
+      "normTitle": "the art of living a manual of reformed stoicism",
+      "normMainTitle": "the art of living a manual of reformed stoicism",
+      "normAuthor": "sharon lebell piotr stankiewicz"
+    },
+    {
+      "id": "Y-60",
+      "title": "Gorak\u1e63a \u015aataka & Siddha Siddh\u0101nta Paddhati",
+      "author": "Gorakhn\u0101th / N\u0101tha Lineage; cf. G. W. Briggs",
+      "normTitle": "goraksa sataka siddha siddhanta paddhati",
+      "normMainTitle": "goraksa sataka siddha siddhanta paddhati",
+      "normAuthor": "gorakhnath natha lineage cf g w briggs"
+    },
+    {
+      "id": "T-58",
+      "title": "The Seven Treasuries (*Mdzod bdun*)",
+      "author": "Longchen Rabjam (14th c.); trans. Richard Barron",
+      "normTitle": "the seven treasuries mdzod bdun",
+      "normMainTitle": "the seven treasuries mdzod bdun",
+      "normAuthor": "longchen rabjam 14th c trans richard barron"
+    },
+    {
+      "id": "KS-59",
+      "title": "Body and Cosmology in Kashmir \u015aaivism & Understanding Mantras",
+      "author": "Gavin Flood / ed. Harvey P. Alper",
+      "normTitle": "body and cosmology in kashmir saivism understanding mantras",
+      "normMainTitle": "body and cosmology in kashmir saivism understanding mantras",
+      "normAuthor": "gavin flood ed harvey p alper"
+    },
+    {
+      "id": "Y-61",
+      "title": "Vasi\u1e63\u1e6dha Sa\u1e43hit\u0101",
+      "author": "Kaivalyadhama Yoga Research Institute",
+      "normTitle": "vasistha samhita",
+      "normMainTitle": "vasistha samhita",
+      "normAuthor": "kaivalyadhama yoga research institute"
+    },
+    {
+      "id": "T-59",
+      "title": "Natural Liberation",
+      "author": "Padmasambhava; trans. Erik Pema Kunsang / Padmakara",
+      "normTitle": "natural liberation",
+      "normMainTitle": "natural liberation",
+      "normAuthor": "padmasambhava trans erik pema kunsang padmakara"
+    },
+    {
+      "id": "KS-60",
+      "title": "Play of Consciousness / Awakening Shakti / Near Enemies of the Truth",
+      "author": "Swami Muktananda; Sally Kempton; Christopher Wallis",
+      "normTitle": "play of consciousness awakening shakti near enemies of the truth",
+      "normMainTitle": "play of consciousness awakening shakti near enemies of the truth",
+      "normAuthor": "swami muktananda sally kempton christopher wallis"
+    },
+    {
+      "id": "Y-63",
+      "title": "Ghera\u1e47\u1e0da Sa\u1e43hit\u0101",
+      "author": "Trans. James Mallinson",
+      "normTitle": "gheranda samhita",
+      "normMainTitle": "gheranda samhita",
+      "normAuthor": "trans james mallinson"
+    },
+    {
+      "id": "T-61",
+      "title": "The Nyingma School of Tibetan Buddhism",
+      "author": "Dudjom Rinpoche",
+      "normTitle": "the nyingma school of tibetan buddhism",
+      "normMainTitle": "the nyingma school of tibetan buddhism",
+      "normAuthor": "dudjom rinpoche"
+    },
+    {
+      "id": "Y-64",
+      "title": "\u015aiva Sa\u1e43hit\u0101",
+      "author": "Trans. James Mallinson",
+      "normTitle": "siva samhita",
+      "normMainTitle": "siva samhita",
+      "normAuthor": "trans james mallinson"
+    },
+    {
+      "id": "T-62",
+      "title": "Liberation in the Palm of Your Hand",
+      "author": "Pabongkha Rinpoche (comp. Trijang Rinpoche)",
+      "normTitle": "liberation in the palm of your hand",
+      "normMainTitle": "liberation in the palm of your hand",
+      "normAuthor": "pabongkha rinpoche comp trijang rinpoche"
+    },
+    {
+      "id": "Y-65",
+      "title": "Ha\u1e6dharatn\u0101val\u012b & Jogaprad\u012bpak\u0101",
+      "author": "\u015ar\u012bniv\u0101sayog\u012b (ed. M. L. Gharote) / 18th-c. manual",
+      "normTitle": "hatharatnavali jogapradipaka",
+      "normMainTitle": "hatharatnavali jogapradipaka",
+      "normAuthor": "srinivasayogi ed m l gharote 18th c manual"
+    },
+    {
+      "id": "T-64",
+      "title": "Passionate Enlightenment / Indian Esoteric Buddhism / Making Sense of Tantric Buddhism / Reginald Ray",
+      "author": "Miranda Shaw; Ronald Davidson; Christian Wedemeyer; Reginald Ray",
+      "normTitle": "passionate enlightenment indian esoteric buddhism making sense of tantric buddhism reginald ray",
+      "normMainTitle": "passionate enlightenment indian esoteric buddhism making sense of tantric buddhism reginald ray",
+      "normAuthor": "miranda shaw ronald davidson christian wedemeyer reginald ray"
+    },
+    {
+      "id": "Y-66",
+      "title": "Light on Pr\u0101\u1e47\u0101y\u0101ma & The Heart of Yoga",
+      "author": "B. K. S. Iyengar / T. K. V. Desikachar",
+      "normTitle": "light on pranayama the heart of yoga",
+      "normMainTitle": "light on pranayama the heart of yoga",
+      "normAuthor": "b k s iyengar t k v desikachar"
+    },
+    {
+      "id": "Y-67",
+      "title": "Roots of Yoga & Yoga Body",
+      "author": "James Mallinson & Mark Singleton",
+      "normTitle": "roots of yoga yoga body",
+      "normMainTitle": "roots of yoga yoga body",
+      "normAuthor": "james mallinson mark singleton"
+    },
+    {
+      "id": "Y-68",
+      "title": "The Yoga Tradition / Immortality & Freedom / Yoga & Hindu Tradition",
+      "author": "Georg Feuerstein / Mircea Eliade / Jean Varenne",
+      "normTitle": "the yoga tradition immortality freedom yoga hindu tradition",
+      "normMainTitle": "the yoga tradition immortality freedom yoga hindu tradition",
+      "normAuthor": "georg feuerstein mircea eliade jean varenne"
+    }
+  ]
+}

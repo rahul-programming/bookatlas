@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-12-29T11:56:57.120907+00:00",
+  "totalBooks": 1,
+  "domains": [
+    {
+      "slug": "philosophy-contemplative",
+      "name": "Philosophy & Contemplative",
+      "description": "Classical and modern philosophy, ethics, epistemology, and contemplative traditions.",
+      "bookCount": 1,
+      "subtopics": [
+        {
+          "name": "Eastern & Contemplative",
+          "count": 1,
+          "books": [
+            {
+              "id": "BK-001",
+              "title": "Happiness A Guide to Developing Lifes Most Important Skill",
+              "author": "Matthieu Ricard"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tagIndex": {
+    "decision": [
+      "BK-001"
+    ],
+    "logic": [
+      "BK-001"
+    ],
+    "nature": [
+      "BK-001"
+    ],
+    "proof": [
+      "BK-001"
+    ]
+  }
+}

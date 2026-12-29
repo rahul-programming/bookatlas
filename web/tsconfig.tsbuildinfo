@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/BookReader.tsx","./src/components/ChartRenderer.tsx","./src/components/DiagramRenderer.tsx","./src/components/LibraryView.tsx","./src/components/PipelineView.tsx","./src/components/TableRenderer.tsx","./src/components/TaxonomyAtlasView.tsx","./src/lib/cache.ts","./src/lib/study.ts"],"version":"5.9.3"}

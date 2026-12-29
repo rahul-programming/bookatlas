@@ -1,0 +1,21 @@
+{
+  "mode": "active",
+  "reason": "",
+  "retryAfter": "",
+  "updatedAt": "2026-12-29T11:42:54.272762+00:00",
+  "chunksSinceResume": 0,
+  "lastBookId": "",
+  "lastChapter": 0,
+  "history": [
+    {
+      "event": "paused_quota",
+      "reason": "Smoke test",
+      "at": "2026-12-29T11:42:53.650624+00:00"
+    },
+    {
+      "event": "resumed",
+      "reason": "Manual/auto resume",
+      "at": "2026-12-29T11:42:54.272696+00:00"
+    }
+  ]
+}

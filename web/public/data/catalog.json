@@ -1,0 +1,37 @@
+{
+  "totalBooks": 1,
+  "verifiedBooks": 1,
+  "sourceFolder": "/home/antigravity/bookatlas/local-books",
+  "books": [
+    {
+      "id": "BK-001",
+      "slug": "happiness-a-guide-to-developing-lifes-most-important-skill",
+      "stream": "philosophy-contemplative",
+      "streamName": "Philosophy & Contemplative",
+      "subtheme": "Eastern & Contemplative",
+      "tags": [
+        "nature",
+        "logic",
+        "proof",
+        "decision"
+      ],
+      "tier": 1,
+      "priorityRank": 2,
+      "title": "Happiness A Guide to Developing Lifes Most Important Skill",
+      "author": "Matthieu Ricard",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (26 chapters).",
+      "bookClass": "local_book",
+      "status": "verified",
+      "sourceMode": "local_file",
+      "sourceFile": "/home/antigravity/bookatlas/local-books/Matthieu Ricard - Happiness A Guide to Developing Lifes Most Important Skill.pdf",
+      "estimatedOrigChars": 489624,
+      "minTargetChars": 146888,
+      "contentChars": 182069,
+      "actualChars": 288606,
+      "pctOfOriginal": 37.2,
+      "targetChapters": 26,
+      "chaptersDone": 26,
+      "contentHash": "32ec1609f057ce36"
+    }
+  ]
+}
