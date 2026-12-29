@@ -1,0 +1,96 @@
+{
+  "id": "BK-008-ch-17",
+  "order": 17,
+  "headline": "Knowledge of Dissolution and the Bursting of Perception's Bubble",
+  "sectionScope": "Chapter 3, pages 31–32",
+  "content": "Visual perception does not hold steady for minutes; each perceptual act bursts like a soap bubble in a fraction of a second, and rapid succession creates the illusion of continuous seeing. When insight matures, the mind sees this impermanence directly rather than metaphorically—unlike a newborn staring at a toy bear. Perceiving sights and sounds vanish in the immediate present marks **knowledge of dissolution** (*bhaṅga-ñāṇa*), the fifth of sixteen insight levels in Mahāsī Sayādaw's *Progress of Insight*, likened to raindrops bursting on water. This must be seen directly, not merely thought about, because watching phenomena disappear moment by moment breeds the disenchantment needed for Nibbāna.\n\nMost people accept that pain fades yet hope pleasure lasts—if not forever, at least for hours or years—so they cling to pleasant sights and sounds. Ending craving requires seeing a pleasant formation die out in less than a tick of the clock. As Mahāsī Sayādaw writes (*Great Discourse*), once people see nothing endures even a second, they find no lasting goodness in conditioned things and open to higher happiness.\n\nDissolution-knowledge exposes the three characteristics—impermanence, suffering, and nonselfness—by revealing how little control one has over mind and matter (*Mālukyaputta*). According to the *Visuddhimagga*, only this stage thoroughly dispels illusions of permanence, pleasantness, and ego. Crucially, conventional objects like chairs or trees do not pop like balloons; bare sensation (*nāma-rūpa*) dissolves. In Seurat's print, the eye switches quickly between dots and boats, never seeing both at once; likewise, ultimate and conventional truth never share one moment, though they appear consecutively.",
+  "keyTerms": [
+    {
+      "term": "Knowledge of Dissolution (bhaṅga-ñāṇa)",
+      "meaning": "The 5th of the 16 levels of insight (Mahāsī Sayādaw), in which mind and matter are directly seen bursting and vanishing moment by moment rather than merely inferred conceptually."
+    },
+    {
+      "term": "Disenchantment (nibbidā)",
+      "meaning": "The release of fascination with conditioned sights and sounds that arises from directly witnessing their instantaneous disappearance; a necessary precursor to Nibbāna."
+    },
+    {
+      "term": "Three Characteristics",
+      "meaning": "Impermanence, suffering (unsatisfactoriness), and nonselfness—known deeply enough to weaken mistaken views only once dissolution-knowledge is reached."
+    },
+    {
+      "term": "Nāma-rūpa",
+      "meaning": "Bare mental and physical phenomena (mere sensation) that are seen arising and vanishing in dissolution, distinct from enduring conventional forms like chairs or trees."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Visual Psychophysics",
+      "concept": "Temporal fusion of discrete frames",
+      "relation": "Just as cinema fuses rapid still frames into continuous motion, rapid perceptual acts create the illusion of staring continuously at an enduring object."
+    },
+    {
+      "stream": "Pointillist Art (Seurat)",
+      "concept": "Gestalt switching between dots and shapes",
+      "relation": "The eye cannot simultaneously perceive isolated paint specks and whole trees or boats, paralleling how consciousness alternates between ultimate sensation and conventional form."
+    }
+  ],
+  "keyTakeaway": "Direct knowledge of dissolution shatters the hidden assumption that pleasant sensations last, exposing the three characteristics and distinguishing bare vanishing sensation from stable conventional objects.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Knowledge of Dissolution Dismantles Clinging",
+    "caption": "From momentary perception of vanishing sensation to the overcoming of mistaken views.",
+    "nodes": [
+      {
+        "label": "Momentary Perceptual Burst",
+        "description": "Each instance of seeing or hearing lasts a fraction of a second, vanishing like raindrops bursting on water."
+      },
+      {
+        "label": "Knowledge of Dissolution (Stage 5)",
+        "description": "Direct observation of bare nāma-rūpa disappearing in the immediate present—not conceptual reflection."
+      },
+      {
+        "label": "Insight into Three Characteristics",
+        "description": "Seeing no control over vanishing phenomena exposes impermanence, unsatisfactoriness, and nonselfness."
+      },
+      {
+        "label": "Disenchantment & Letting Go",
+        "description": "Illusions of permanence, pleasantness, and ego-entity weaken, opening the way beyond craving to Nibbāna."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Ultimate Dissolution vs. Conventional Appearance",
+      "caption": "Contrasting the two mutually exclusive modes of perception described in pages 31–32.",
+      "headers": [
+        "Dimension",
+        "Conventional Reality",
+        "Ultimate Reality (Dissolution)"
+      ],
+      "rows": [
+        [
+          "Object perceived",
+          "Enduring forms (chairs, trees, boats)",
+          "Bare sensation (nāma-rūpa)"
+        ],
+        [
+          "Temporal behavior",
+          "Appears stable and continuous for minutes",
+          "Bursts and disappears like soap bubbles in a fraction of a second"
+        ],
+        [
+          "Emotional consequence",
+          "Sustains hope that pleasure can endure; fuels craving",
+          "Generates disenchantment and exposes lack of control"
+        ],
+        [
+          "Seurat print analogue",
+          "Stepping back to see familiar shapes of trees and boats",
+          "Focusing up close on isolated, scattered paint specks"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

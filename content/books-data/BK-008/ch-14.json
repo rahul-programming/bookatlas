@@ -1,0 +1,87 @@
+{
+  "id": "BK-008-ch-14",
+  "order": 14,
+  "headline": "Chapter 3 (pp. 25–26): Poppies, Blood, and Guarding the Sense Doors",
+  "sectionScope": "Chapter 3 — Freedom from defilements, the single tube of red pigment, and SN 35:120",
+  "content": "Returning awareness repeatedly to the present moment naturally arrests conceptualization without force, making nonself increasingly clear. During a genuine moment of *Just Seeing* or *Just Hearing*, no misperception occurs, so delusion cannot form—and without delusion, neither desire nor hatred can arise. Even a single unwholesome-free moment surpasses the highest mundane boon; footnote 22 notes that clear discernment of impermanence, suffering, or nonself during such experience can prevent rebirth in the lower realms, and a few successive moments of strong wisdom can even open stream-entry to Nibbāna.\n\nTo show how value judgments are fabricated after the fact, Thatcher imagines an artist using *one single tube of red pigment* to paint two canvases: a vase of poppies and a blood-stained dress. We admire one and recoil from the other, yet no paint came from a tube labeled \"Red Lovely\" or \"Red Ugly.\" Beauty and revulsion do not reside in matter; they are meanings twisted up afterward by the mind. In Just Seeing, neither \"scarlet,\" \"flower,\" nor \"blood\" appears, nor do positive or negative associations tug at awareness. After knowing the color-patch for an instant, the mind lets go without clinging even for a second.\n\nOrdinary perception, by contrast, lingers on petty details—\"I like the way her mouth turns up,\" \"His eyes are too small\"—handing the gavel over to the defilements (desire, hatred, and delusion). Citing *Saṃyutta Nikāya* 35:120 on guarding the sense doors (*\"having seen a form with the eye, a bhikkhu does not grasp its signs and features\"*), Thatcher explains that the meditator turns attention away from mundane shape-details toward what we normally overlook: the *knowing itself*, observing the mind as-it-apprehends-the-color. Far from being an abstraction, the bare color-patch is concrete reality, whereas the concepts layered atop it are the true abstractions. As Kapilavaddho Bhikkhu concluded, raw color is neither pleasant nor unpleasant, harmful nor harmless.",
+  "keyTerms": [
+    {
+      "term": "Defilements",
+      "meaning": "The unwholesome mental impurities—desire, hatred, and delusion—that cannot arise during a genuine moment of Just Seeing."
+    },
+    {
+      "term": "Guarding the sense doors (SN 35:120)",
+      "meaning": "Not grasping at the 'signs and features' (detailed shapes and qualities) of a seen form, shifting focus instead to the act of cognizing itself."
+    },
+    {
+      "term": "Stream-entry",
+      "meaning": "The first stage of awakening leading irreversibly to Nibbāna, possible when strong wisdom sustains successive moments of bare insight."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Aesthetics & Semiotics",
+      "concept": "Connotation vs. raw material medium",
+      "relation": "The poppies vs. bloody-dress experiment separates the neutral physical medium (one tube of red) from culturally and emotionally charged connotations."
+    },
+    {
+      "stream": "Philosophy of Mind",
+      "concept": "Inverted abstraction",
+      "relation": "Thatcher flips common sense on its head: bare sensory tint is concrete ultimate reality, while everyday labeled concepts ('flower,' 'blood') are the abstractions."
+    }
+  ],
+  "keyTakeaway": "Both poppies and a blood-stained dress are painted from the same neutral red pigment; by guarding the sense doors (SN 35:120) and watching the knowing itself rather than clinging to 'signs and features,' Just Seeing starves delusion, desire, and hatred.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Unwise Attention vs. Guarding the Sense Doors (SN 35:120)",
+    "caption": "How the same red pigment leads either to defilements or to non-clinging insight.",
+    "comparison": {
+      "sideA": {
+        "title": "Ordinary Perception (Unwise Attention)",
+        "items": [
+          "Dwells on petty details ('signs and features')",
+          "Labels forms ('poppies,' 'blood,' 'nice mouth')",
+          "Issues verdicts of lovely vs. ugly",
+          "Delivers the gavel to desire, hatred, and delusion"
+        ]
+      },
+      "sideB": {
+        "title": "Just Seeing (Guarding Sense Doors)",
+        "items": [
+          "Ignores mundane comparative details",
+          "Recognizes all red tints as fundamentally equal",
+          "Focuses on the knowing itself (mind apprehending color)",
+          "Knows for an instant and lets go with zero clinging"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Single Tube of Red Pigment Thought Experiment",
+      "caption": "Demonstrating that pleasant and unpleasant judgments reside in the mind, not in matter.",
+      "headers": [
+        "Canvas",
+        "Physical Material (Rūpa)",
+        "Superimposed Mental Association",
+        "Reaction in Just Seeing"
+      ],
+      "rows": [
+        [
+          "Vase of poppies",
+          "Identical red pigment",
+          "\"Red Lovely\" — beauty, admiration, desire",
+          "Neutral color-patch; no thought, instant release"
+        ],
+        [
+          "Blood-stained dress",
+          "Identical red pigment",
+          "\"Red Ugly\" — danger, revulsion, aversion",
+          "Neutral color-patch; no thought, instant release"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

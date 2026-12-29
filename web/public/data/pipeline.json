@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:47:25.709501+00:00",
+  "generatedAt": "2026-12-29T17:51:57.744637+00:00",
   "sourceFolder": "/home/antigravity/bookatlas/local-books",
   "quota": {
     "mode": "active",
@@ -24,11 +24,11 @@
   },
   "summary": {
     "totalBooks": 10,
-    "verified": 8,
+    "verified": 9,
     "inProgress": 0,
     "paused": 0,
-    "pending": 2,
-    "chaptersDone": 158,
+    "pending": 1,
+    "chaptersDone": 206,
     "chaptersTotal": 289
   },
   "queue": [
@@ -38,15 +38,6 @@
       "status": "pending",
       "chaptersDone": 0,
       "targetChapters": 83,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
-    {
-      "id": "BK-008",
-      "title": "Just Seeing",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 48,
       "pctOfOriginal": 0.0,
       "pausedReason": ""
     }

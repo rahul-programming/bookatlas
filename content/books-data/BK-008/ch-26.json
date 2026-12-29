@@ -1,0 +1,96 @@
+{
+  "id": "BK-008-ch-26",
+  "order": 26,
+  "headline": "Why Single Objects Splinter Across the Five Sense-Doors",
+  "sectionScope": "Chapter 4, pp. 47–48",
+  "content": "Continuing from Achan Kor's warning against stopping at the 'outer shell' of bone and muscle, Thatcher explains why body parts remain concepts. A muscle is pictured as something that can be both seen and touched, yet in the ultimate sense a real material form (*rúpa*) is experienced through only one of the five sense-doors. A smell cannot be seen, a sound cannot be smelled, and a taste cannot be heard. As Ven. Kapilavaddho noted, you cannot touch what you see; any object imagined as simultaneously visible and tangible is a conceptual construct known only through the mind-door (while each of the five sense-impressions appears through its own physical sense-door and the mind-door).\n\nUltimately, any person or object we love or hate resolves without remainder into momentary, impersonal units of color, sound, smell, taste, tactile form, consciousness, and mental factors. What we call a 'man' or a 'woman'—even a beloved spouse—is a composite assembled over separate moments by memory. Looking at a spouse yields only bare color until the mind sculpts three dimensions and adds labels like raven hair or sea-green eyes. Sound vibrations carry no owner named Dave or Mary. Touching a dear one's hand contacts only *rúpa* made of earth, air, water, and fire obeying natural laws, never ego's property.\n\nAlthough seeing, hearing, and touching feel simultaneous, slowing the perceptual movie reveals they arise one at a time in rapid succession—we cannot simultaneously see and hear a flock of pigeons. Thatcher illustrates this with a gardenia flower: conventionally, waxy softness and fragrance appear to spring from a single object called 'the flower.' In ultimate reality, bare scent and softness come first and arise from separate clusters of causes through separate sense-doors (nose and touch, plus color via the eye). By connecting those dots into a single 'gardenia' and treating the construct as the root of its sensations, the mind gets caught in its own creation and suffers from believing it objectively real.",
+  "keyTerms": [
+    {
+      "term": "Five sense-doors",
+      "meaning": "The five physical channels (eye, ear, nose, tongue, body) through which ultimate material forms are individually received, distinct from the mind-door where concepts appear."
+    },
+    {
+      "term": "Splintering of a Thing",
+      "meaning": "Thatcher's description of how a single conventional object like a gardenia breaks down into separate rúpas—scent, touch, and color—when viewed ultimately."
+    },
+    {
+      "term": "Perceptual movie",
+      "meaning": "The rapid succession of discrete sense-events that appear simultaneous only because they rush past consciousness so quickly."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Cognitive Science",
+      "concept": "Multisensory binding problem",
+      "relation": "Thatcher's account of memory connecting separate color, scent, and touch events into a single 'gardenia' mirrors how the brain binds distinct sensory streams into one unified percept."
+    },
+    {
+      "stream": "Empiricist Philosophy",
+      "concept": "Bundle theory of objects",
+      "relation": "Her claim that no flower exists behind or prior to bare scent, softness, and color parallels the philosophical view that objects are bundles of impressions rather than underlying substances."
+    }
+  ],
+  "keyTakeaway": "Conventional objects like a spouse or a gardenia never enter a single physical sense-door; they are mental composites stitched together by memory from separate, non-simultaneous, impersonal sense-impressions.",
+  "diagram": {
+    "type": "flow",
+    "title": "How the Mind Constructs a 'Gardenia'",
+    "caption": "From separate causal lines and sense-doors to a unified conventional concept.",
+    "nodes": [
+      {
+        "label": "Separate Causal Clusters",
+        "description": "Fragrance, waxy softness, and color arise from distinct causal conditions rather than one root."
+      },
+      {
+        "label": "Discrete Sense-Doors",
+        "description": "Nose receives scent, skin receives softness, and eye receives color—each one at a time."
+      },
+      {
+        "label": "Rapid Succession",
+        "description": "Discrete perceptual blips flash so fast they appear to arrive simultaneously."
+      },
+      {
+        "label": "Memory Connects the Dots",
+        "description": "The mind draws an unbroken line across separate sensations via the mind-door."
+      },
+      {
+        "label": "Conceptual 'Thing' & Clinging",
+        "description": "The label 'gardenia' is mistaken for an objectively real source, inviting attachment and suffering."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Deconstructing the Gardenia Across Sense-Doors",
+      "caption": "Contrast between one conventional object and multiple ultimate rúpas.",
+      "headers": [
+        "Sensory Channel",
+        "Conventional Assumption",
+        "Ultimate Reality Experienced"
+      ],
+      "rows": [
+        [
+          "Nose-door",
+          "Smelling a gardenia",
+          "Fragrance (scent rúpa) only"
+        ],
+        [
+          "Body-door",
+          "Holding a flower",
+          "Softness/waxiness (tactile rúpa) only"
+        ],
+        [
+          "Eye-door",
+          "Seeing a blossom",
+          "Color-patch (visible form rúpa) only"
+        ],
+        [
+          "Mind-door",
+          "One unified object",
+          "Concept stitched together from separate memories"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

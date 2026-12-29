@@ -1,0 +1,90 @@
+{
+  "id": "BK-008-ch-37",
+  "order": 37,
+  "headline": "Real Objects, the Four Foundations, and Observing the Knower With the Object",
+  "sectionScope": "Chapter 6 (pp. 69–70): Broad mindfulness without labeling, real vs. conceptual objects, the Four Foundations of Mindfulness, and the dual set of object plus knower",
+  "content": "When clear comprehension (*sampajañña*) matures alongside mindfulness and wise attention, verbal labeling is no longer necessary to keep attention from straying. When phenomena move too fast to name, Mahāsi Sayādaw (*Practical Insight*, p. 23) advises a collective label such as \"feeling\" or \"knowing,\" or shifting from the abdomen to broader awareness across all six sense doors. Footnote 67 quotes Tullius (*Vipassanā Bhāvanā*, p. 38): knowing the sitting posture is *sati*, knowing it is sitting *rūpa* is *sampajañña*. \"Just Seeing\" generally occurs from the second phase of stage 4 through stage 12.\n\n**Real Objects & Four Foundations.** Quoting Ven. Sujīva (*Wisdom Treasury*, p. 8), Thatcher stresses that *vipassanā* targets *real* objects—non-relative phenomena with intrinsic qualities like bodily motion—not conceptual shapes, words, or labels such as man, car, house, or flower. Valid objects fall under the Four Foundations of Mindfulness: body, feeling, consciousness, and mind-objects, reducible to *rūpa* (four postures as tactile pressure or motion, color, sound, scent, flavor) and *nāma* (pleasant/unpleasant feelings, mind with or without greed, hatred, or delusion, wandering mind, restlessness, lust, anger, sleepiness). Early accuracy is uneven; Achan Sobin compares it to a chicken pecking the ground for grain.\n\n**Object Plus Knower.** Every moment holds two inseparable halves: an object and the impersonal knowing mind; neither can exist without the other. Without juggling two objects at once, observe *the act of knowing x* on every occasion of noting. Footnote 68 explains that separating discrete form from cognizing mind erodes the perception of compactness (*ghanasaññā*) that otherwise sustains belief in selfhood.",
+  "keyTerms": [
+    {
+      "term": "Real Object (Paramattha)",
+      "meaning": "A non-conceptual phenomenon with its own intrinsic qualities (such as bodily motion), contrasted with imagined constructs like 'car,' 'house,' or 'flower.'"
+    },
+    {
+      "term": "Four Foundations of Mindfulness",
+      "meaning": "Body, feeling, consciousness, and mind-objects—the four traditional categories encompassing all valid vipassanā targets, reducible to rūpa and nāma."
+    },
+    {
+      "term": "Ghanasaññā (Perception of Compactness)",
+      "meaning": "The illusion of solid, seamless wholes that sustains belief in selfhood; eroded by analyzing each moment into discrete object and cognizing mind."
+    },
+    {
+      "term": "The Act of Knowing X",
+      "meaning": "The correct dual target of mindfulness: observing one object together with the impersonal consciousness that knows it, not two separate objects."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Epistemology",
+      "concept": "Raw sense-data vs. conceptual categorization",
+      "relation": "Ven. Sujīva's distinction between bodily motion and concepts like 'house' or 'car' echoes distinguishing direct sensory qualities from semantic overlays."
+    },
+    {
+      "stream": "Philosophy of Mind",
+      "concept": "Intentionality (object-directed consciousness)",
+      "relation": "Consciousness cannot arise without an object, nor can an object be known without consciousness—an inseparable relational dyad."
+    }
+  ],
+  "keyTakeaway": "As sampajañña strengthens, labeling loosens into broad six-sense awareness aimed at real (non-conceptual) nāma-rūpa phenomena—always observing the inseparable dyad of the object and the impersonal mind knowing it.",
+  "diagram": {
+    "type": "flow",
+    "title": "Structure of a Valid Vipassanā Moment",
+    "caption": "How real objects from the Four Foundations pair inseparably with impersonal knowing consciousness.",
+    "nodes": [
+      {
+        "label": "Real Object (Not Concept)",
+        "description": "Skip labels like 'car' or 'house'; target intrinsic phenomena like motion, color, sound, or feeling."
+      },
+      {
+        "label": "Classify as Nāma or Rūpa",
+        "description": "Four Foundations (body, feeling, consciousness, mind-objects) reduce to material or mental events."
+      },
+      {
+        "label": "Pair With the Knower",
+        "description": "Include the impersonal consciousness sensing the object—observing 'the act of knowing x.'"
+      },
+      {
+        "label": "Erode Compactness",
+        "description": "Discrete awareness of object plus mind dissolves ghanasaññā and the illusion of selfhood."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Valid Objects Under the Four Foundations (Rūpa vs. Nāma)",
+      "caption": "Examples of non-conceptual phenomena appropriate for insight observation.",
+      "headers": [
+        "Category",
+        "Examples from the Text",
+        "Key Distinction"
+      ],
+      "rows": [
+        [
+          "Rūpa (Material)",
+          "Four postures as tactile pressure/motion (incl. abdomen), color, sound, scent, flavor",
+          "Lacks consciousness; experienced directly at sense doors"
+        ],
+        [
+          "Nāma (Mental)",
+          "Pleasant/unpleasant feeling, mind with/without greed/hatred/delusion, restlessness, lust, anger, sleepiness",
+          "Cognizing or affective events arising with mental factors"
+        ],
+        [
+          "Not Valid (Conceptual)",
+          "Shapes, forms, words, 'man,' 'car,' 'house,' 'flower'",
+          "Relative mental constructs rather than ultimate real phenomena"
+        ]
+      ]
+    }
+  ]
+}

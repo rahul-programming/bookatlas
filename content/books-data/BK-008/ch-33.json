@@ -1,0 +1,100 @@
+{
+  "id": "BK-008-ch-33",
+  "order": 33,
+  "headline": "Dropping the 'I', Single-Object Focus, and the Juggler's Touch-and-Go",
+  "sectionScope": "Chapter 6 (pp. 61–62): Mental noting, walking meditation, releasing ego-identification, one sense-datum at a time, and the Seurat juggler analogy",
+  "content": "Thatcher opens with universal mental noting: hearing a sound, note \"hearing\"; pain or pleasure, \"pain,\" \"pleasure,\" or \"feeling\"; confusion, \"confusion.\" Whatever arises is known and let go. On an intensive retreat, sitting abdominal-motion practice alternates equally with walking meditation, where the student ignores the abdomen and attends solely to the foot's movement.\n\n**Dropping the \"I.\"** To accelerate insight, strip away ego-identification and know only the bare phenomenon. Instead of \"I am feeling\" or \"I am hearing,\" know simply *feeling*, *hearing*, *moving*. A leg cramp is labeled \"pain\" or \"feeling,\" neither owned as \"me\" nor tied to a body part. Step back and observe the mind-body process like a specimen under a microscope. Self-belief cannot be willed away, but ceasing to reinforce it yields glimpses of impersonal sensations known by an impersonal mind.\n\n**One Sense-Datum at a Time.** Observing two impressions at once scatters awareness. Watching the abdomen, ignore sights, sounds, and smells; chewing, track only taste or jaw motion. Know one object per moment—switching briefly to a loud sound (\"hearing\"), then returning. Experience breaks into discrete moments like beads on a string, revealing arising, persisting, and vanishing. When two objects compete, pick the more vivid one or the one triggering stronger craving or aversion.\n\n**The Juggler from Seurat.** To distinguish *vipassanā* from concentration, Thatcher imagines the top-hatted man in Seurat's *Island* stepping out of the canvas to juggle three yellow dots. A juggler's focus is touch-and-go—\"Focus and forget it\"—and the meditator needs both halves.",
+  "keyTerms": [
+    {
+      "term": "Mental Noting",
+      "meaning": "Silently labeling whatever physical or mental phenomenon arises—such as 'hearing,' 'pain,' or 'confusion'—without elaborating on it or claiming it as 'mine.'"
+    },
+    {
+      "term": "Single Sense-Datum Focus",
+      "meaning": "Attending to exactly one sensory or mental object per moment so that experience resolves into discrete 'beads on a string' rather than a vague blur."
+    },
+    {
+      "term": "Three Phases of a Moment",
+      "meaning": "Arising, persisting, and vanishing—the cycle visible within each isolated segment of experience when attention is focused rather than scattered."
+    },
+    {
+      "term": "Touch-and-Go Focus",
+      "meaning": "The 'focus and forget it' mode of vipassanā attention, likened to a juggler catching a ball cleanly and immediately releasing it."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Phenomenology",
+      "concept": "Epoché / bracketing the ego",
+      "relation": "Noting 'pain' rather than 'my leg hurts' parallels bracketing habitual conceptual overlays to examine raw subjective phenomena."
+    },
+    {
+      "stream": "Cognitive Psychology",
+      "concept": "Selective attention vs. divided attention",
+      "relation": "Thatcher's warning that tracking multiple sense-doors simultaneously blurs awareness reflects cognitive limits on multitasking."
+    }
+  ],
+  "keyTakeaway": "Vipassanā accelerates when the meditator drops the 'I' label, isolates one vivid sense-datum per moment like a bead on a string, and adopts a juggler's 'focus and forget it' attention.",
+  "diagram": {
+    "type": "flow",
+    "title": "Single-Object Vipassanā Noting Cycle",
+    "caption": "How isolating one sense-datum per moment reveals arising, persisting, and vanishing.",
+    "nodes": [
+      {
+        "label": "1. Sense Contact",
+        "description": "A phenomenon appears at a sense door (sound, pain, abdominal motion, or thought)."
+      },
+      {
+        "label": "2. Select One Object",
+        "description": "Ignore competing impressions; if simultaneous, pick the most vivid or reaction-triggering one."
+      },
+      {
+        "label": "3. Bare Label (No 'I')",
+        "description": "Note impersonally ('hearing,' 'feeling,' 'moving') without attaching ownership or body concepts."
+      },
+      {
+        "label": "4. Track & Release",
+        "description": "Observe arising, persisting, and vanishing like a specimen under a microscope, then let go."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Conventional vs. Impersonal Vipassanā Noting",
+      "caption": "Shifting language and attention from ego-centered ownership to bare phenomenal events.",
+      "headers": [
+        "Experience",
+        "Conventional / Ego-Linked",
+        "Vipassanā Noting",
+        "Attentional Rule"
+      ],
+      "rows": [
+        [
+          "Auditory stimulus",
+          "\"I am hearing a noise\"",
+          "\"Hearing\"",
+          "Switch briefly from abdomen if loud, then return"
+        ],
+        [
+          "Leg cramp",
+          "\"My leg is hurting me\"",
+          "\"Pain\" or \"feeling\"",
+          "Drop body-part link and self-ownership"
+        ],
+        [
+          "Walking step",
+          "\"I am walking forward\"",
+          "\"Moving\"",
+          "Ignore abdominal motion during walking periods"
+        ],
+        [
+          "Competing sensations",
+          "Vague awareness of whole stream",
+          "Note the single most vivid datum",
+          "Prefer the object triggering more craving or hatred"
+        ]
+      ]
+    }
+  ]
+}

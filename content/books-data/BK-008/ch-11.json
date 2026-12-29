@@ -1,0 +1,91 @@
+{
+  "id": "BK-008-ch-11",
+  "order": 11,
+  "headline": "Chapter 2 (pp. 19–21): Momentary Flux, the Eye-Door, and Pure Color",
+  "sectionScope": "Chapter 2 conclusion — Imperceptible flux, coexisting truths, sensory doors, and neutral tint",
+  "content": "Though fundamental, *nāma* and *rūpa* flash and vanish \"faster than lightning.\" Ordinarily invisible, this flux—an ongoing \"firework-show\" beneath solid-looking lamps, boats, and trees—becomes directly observable through insight meditation. Nobody sees atoms whizzing through a house, yet we trust verified physics rather than declaring our home a \"neutron-free zone.\" Thatcher asks whether contemplatives who verify ultimate truth directly deserve the same open-mindedness.\n\nJust as Seurat's green specks and lawn share the same canvas, conventional and ultimate reality occupy the exact same space in our body and mind, differing completely in quality. Unlike particles or dots, however, *nāma-rūpa* cannot be zoomed in on spatially with instruments; glimpsing it requires the eye of knowledge—keeping the mind in *time*, in the absolute now.\n\nOrdinarily an image entering sight is instantly labeled a tree, boat, or umbrella. Yet Nyanatiloka's *Buddhist Dictionary* notes that eye-consciousness sees only \"colors and differences of light,\" never three-dimensional bodies. Objects arrive through six sensory \"doors\" (eye, ear, nose, tongue, body, and mind), and *color* alone enters the eye-door (even within a few seconds, many brief seeing-moments alternate rapidly with thoughts). No sailboat, tree, or moon physically taps the optic lens like a pool ball; named objects are assembled afterward at the mind-door by memory and thought. Ultimately, viewing Seurat's painting and the \"real\" park are identical—both yield neutral color-patches. Red is praised on lips yet disliked in eyes; value is never inherent in tint.",
+  "keyTerms": [
+    {
+      "term": "Sensory doors",
+      "meaning": "The six channels through which objects are perceived: eye, ear, nose, tongue, body, and mind. Each admits only its own class of object."
+    },
+    {
+      "term": "Eye-door (pure color)",
+      "meaning": "The visual sense channel, through which only light manifesting as color can enter—never three-dimensional named objects like moons or trees."
+    },
+    {
+      "term": "Mind-door",
+      "meaning": "The mental channel where memory and conceptual thought synthesize brief blips of color into conventional objects ('tree,' 'boat,' 'moon')."
+    },
+    {
+      "term": "Eye of knowledge",
+      "meaning": "Direct meditative discernment of nāma-rūpa in the present moment, as opposed to spatial magnification by physical instruments."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Philosophy of Science",
+      "concept": "Trust in empirically verified unobservables",
+      "relation": "Just as laypeople accept neutrons and protons inside ordinary furniture based on experimental verification, Thatcher argues contemplatives' direct verification of nāma-rūpa merits open-minded testing."
+    },
+    {
+      "stream": "Sensory Neuroscience",
+      "concept": "Retinal transduction vs. cortical object binding",
+      "relation": "Separating raw color/light at the eye-door from conceptual objects assembled at the mind-door mirrors the distinction between early visual reception and higher-order cognitive categorization."
+    }
+  ],
+  "keyTakeaway": "Conventional and ultimate truth occupy the same space, but ultimate truth is revealed through time (present-moment awareness) rather than zooming in spatially: the eye sees only neutral color and light, while named things are constructed afterward at the mind-door.",
+  "diagram": {
+    "type": "flow",
+    "title": "Eye-Door Reception vs. Mind-Door Construction",
+    "caption": "Why we never literally see a moon, boat, or tree with the physical eye.",
+    "nodes": [
+      {
+        "label": "Eye-Door Contact",
+        "description": "Light manifesting as bare color contacts the eye organ—no 3D object clicks against the lens."
+      },
+      {
+        "label": "Eye-Consciousness",
+        "description": "A brief, neutral moment of seeing registers only tint and differences of light."
+      },
+      {
+        "label": "Mind-Door Synthesis",
+        "description": "Memory and conceptual thought pile words onto momentary blips of color."
+      },
+      {
+        "label": "Named Thing & Judgment",
+        "description": "Concepts like 'boat,' 'moon,' 'good,' or 'bad' arise—none of which existed in the raw red or green tint."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Comparing Visual Inquiry vs. Scientific Magnification",
+      "caption": "How perceiving nāma-rūpa differs from zooming closer into pigment or atoms.",
+      "headers": [
+        "Dimension",
+        "Physical / Optical Zoom",
+        "Vipassanā (Ultimate Seeing)"
+      ],
+      "rows": [
+        [
+          "Axis of Investigation",
+          "Space (magnification)",
+          "Time (the absolute present moment)"
+        ],
+        [
+          "Instrument",
+          "Physical eye or laboratory tools",
+          "Eye of knowledge (mindfulness + insight)"
+        ],
+        [
+          "What Is Perceived",
+          "Pigment dots, atoms, neutrons",
+          "Arising and vanishing of nāma-rūpa"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

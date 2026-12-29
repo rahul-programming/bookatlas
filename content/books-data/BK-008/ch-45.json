@@ -1,0 +1,76 @@
+{
+  "id": "BK-008-ch-45",
+  "order": 45,
+  "headline": "Dots Without Sailness or Dogness: The Secret of Automatic Nonattachment",
+  "sectionScope": "Chapter 7 (pp. 85–86): Seurat's pointillist specks, identity as relational construct, nonattachment without suppression, and the hot glass dish analogy",
+  "content": "Returning to Seurat's print reveals a striking contrast. Stepping back, boats, people, and trees spring into view, immediately inviting comparison and preference. Standing close, only impersonal dots remain—and no speck is prettier or uglier than another. If we plucked one white dot from the sail and another from the dog, shook them like dice, and tossed them on a table, we could never tell them apart. An individual speck possesses no intrinsic \"sailness\" or \"dogness\"; identity emerges only when the viewer's mind fences a cluster of dots together with a name.\n\nLikewise, the identities we project onto objects, beings, and even our own \"self\" are illusions propped up by relative meaning and past memory. When we stop blending past with present and view one bare moment at a time, conventional differences dissolve into empty phenomenal sparks. Just as infatuation with a single white dot is unthinkable, nāma-rūpa offers barren soil for craving or aversion.\n\nHere lies the secret of nonattachment: once we confirm a thing's conventional label, judgments of good and bad have already crept in. Observing pure phenomena before the mind crowns them with names makes letting go not merely easy, but inevitable—each nāma-rūpa flashes out long before a label can stick. Linked end to end, these brief moments of Just Knowing build a bridge to freedom.\n\nEquanimity does not require forcing or suppressing desire while eyeing a lovely form. A neatly clipped topiary still regrows unless its roots are dug out; similarly, unwholesome impulses persist until delusion is uprooted. When the mind sees forms as empty oscillations, letting go becomes automatic—like immediately dropping a hot glass dish picked up by mistake. Ultimately, whether a mirage is labeled \"garden\" or \"garbage\" hardly matters, since it evaporates before any tag can cling.",
+  "keyTerms": [
+    {
+      "term": "Seurat's Dots Analogy",
+      "meaning": "A pointillist metaphor showing that intrinsic 'sailness' or 'dogness' does not exist in isolated specks—only in conceptual grouping by the viewer."
+    },
+    {
+      "term": "Barren Soil for Attachment",
+      "meaning": "The nature of bare nāma-rūpa: because it sparks out instantaneously without conventional identity, craving and aversion cannot gain a foothold."
+    },
+    {
+      "term": "Topiary Simile",
+      "meaning": "Illustrates that outward behavioral control or suppression merely trims defilements; lasting freedom requires uprooting delusion at the source."
+    },
+    {
+      "term": "Hot Glass Dish Analogy",
+      "meaning": "Captures effortless, automatic nonattachment: just as a hand drops a burning dish without deliberation, clear vision drops fleeting phenomena instantly."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Visual Art & Perception (Pointillism)",
+      "concept": "Emergent Gestalt vs. Atomic Stimulus",
+      "relation": "Just as Seurat's individual paint dots lack representational meaning until grouped at a distance, bare sensory moments carry no emotional valence until labeled conceptually."
+    },
+    {
+      "stream": "Behavioral Psychology",
+      "concept": "Suppression vs. Root-Level Extinction",
+      "relation": "Trying to suppress craving resembles clipping a topiary—temporary cosmetic restraint that fails to remove the underlying cognitive distortion driving the impulse."
+    }
+  ],
+  "keyTakeaway": "Attachment takes root only after the mind fences bare phenomena inside a conventional name; seeing each moment directly as an empty, fleeting speck makes letting go as automatic as dropping a hot dish—no suppression required.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Two Ways of Viewing Seurat's Print: Distance vs. Close-Up",
+    "caption": "How perceptual framing determines whether craving and aversion can arise (pp. 85–86).",
+    "nodes": [
+      {
+        "label": "Stepping Back (Conventional View)",
+        "description": "Dots grouped under names ('sail,' 'dog,' 'self'); relative differences spark comparison."
+      },
+      {
+        "label": "Preference & Clinging",
+        "description": "Labels invite liking and disliking; trying to unknot passed attachment only deepens entanglement."
+      },
+      {
+        "label": "Standing Close (Bare Nāma-Rūpa)",
+        "description": "One moment at a time, stripped of past memory—only neutral, indistinguishable sparks."
+      },
+      {
+        "label": "Automatic Letting Go",
+        "description": "Like dropping a hot glass dish, equanimity arises effortlessly with nothing left to cling to."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Conventional Aggregates vs. Bare Phenomena",
+      "caption": "Contrasting distant conceptual viewing with close-up vipassanā seeing (pp. 85–86).",
+      "headers": ["Dimension", "Distant / Conceptual View", "Close-Up / Bare Seeing"],
+      "rows": [
+        ["In Seurat's Print", "Boats, sails, people, and dogs", "Indistinguishable white/colored specks"],
+        ["Identity", "Constructed by grouping and naming", "No inherent 'sailness,' 'dogness,' or 'self'"],
+        ["Emotional Soil", "Fertile ground for liking, disliking, comparison", "Barren soil; neutral bursts vanishing instantly"],
+        ["How Letting Go Works", "Forced suppression (like clipping a topiary)", "Automatic release (like dropping a hot glass dish)"]
+      ]
+    }
+  ]
+}

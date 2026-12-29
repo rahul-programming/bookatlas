@@ -1,0 +1,83 @@
+{
+  "id": "BK-008-ch-15",
+  "order": 15,
+  "headline": "Chapter 3 (pp. 27–28): Letting Seeing Be, Concepts, and Bodily Touches",
+  "sectionScope": "Chapter 3 — SN 35:95, proper role of concepts, all five senses, and overcoming skepticism",
+  "content": "*Just Seeing* catches color hitting the retina before memory tags it as \"white,\" \"green,\" \"sail,\" or \"leaf,\" leaving experience untouched without bias—in harmony with the Buddha's command in SN 35:95: *\"On seeing, let seeing be.\"* Because awareness stays poised before liking and disliking erupt, craving loses its grip and the mind rests at ease. Thatcher clarifies that this is *not* sensory suppression through deep absorption (*jhāna*); impressions are still known, but without agitation. More broadly, \"stopping short\" means gently tugging the wandering mind back on its leash whenever it drifts into past or future, redirecting relaxed yet continuous vigilance to whatever sight, sound, thought, or emotion arises right now.\n\nAddressing a frequent confusion, Thatcher explains that concepts are not the enemy. Conventional thinking is essential for practical life—without it we could not safely cross a street. Trouble arises only when we mistake concepts for absolute entities, letting \"shadows of real things\" hide the three ultimate marks of impermanence, unsatisfactoriness, and nonself. Rather than abolishing concepts, insight distinguishes them cleanly from momentary raw sensations that vanish like \"raindrops soon dried by the wind.\"\n\nEverything said of seeing applies equally to *Just Hearing*, *Just Smelling*, *Just Tasting*, and *Just Touching*—all sensory flashes of equal worth. In formal vipassanā, however, tactile impressions (*touches*) serve as the primary object because they are easiest to observe: not only skin sensations of pressure, heat, or cold, but also *bodily motion* (such as lifting a hand or leg). Finally, Thatcher reassures skeptics that doubt is natural before direct practice. Even renowned teachers Achan Sobin Namto (who went on to teach the Bāhiya method for fifty years) and Mahāsi Sayādaw himself initially doubted the method until firsthand trial revealed its power.",
+  "keyTerms": [
+    {
+      "term": "\"On seeing, let seeing be\" (SN 35:95)",
+      "meaning": "Canonical formula for remaining with bare visual contact without suppressing sensation or slipping into liking, disliking, and suffering."
+    },
+    {
+      "term": "Jhāna",
+      "meaning": "Deep meditative absorption that temporarily suppresses external sense-impressions—contrasted here with vipassanā, which remains aware of sensations without reacting."
+    },
+    {
+      "term": "Bodily motion (tactile object)",
+      "meaning": "Physical movement of a limb experienced through the tactile sense; the easiest and primary anchor object in formal vipassanā practice."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Map vs. Territory (Korzybski)",
+      "concept": "Useful abstractions vs. mistaken identity",
+      "relation": "Thatcher's insistence that concepts are vital for crossing streets yet dangerous when mistaken for absolute entities mirrors Korzybski's principle: 'the map is not the territory.'"
+    },
+    {
+      "stream": "Empirical Methodology",
+      "concept": "Direct trial resolves prior skepticism",
+      "relation": "Both Achan Sobin Namto and Mahāsi Sayādaw doubted Just Seeing until testing it personally—reflecting Buddhism's 'come and see' empirical spirit."
+    }
+  ],
+  "keyTakeaway": "Concepts are indispensable tools for daily life, not enemies; suffering comes only from mistaking them for ultimate entities. Formal vipassanā trains relaxed vigilance—especially through tactile motion—to recognize bare flashes before craving takes hold.",
+  "diagram": {
+    "type": "flow",
+    "title": "Returning the Wandering Mind to Bare Experience",
+    "caption": "Continuous yet relaxed vigilance—not sensory suppression (jhāna).",
+    "nodes": [
+      {
+        "label": "Sense Contact Arises",
+        "description": "Sight, sound, scent, taste, tactile touch, or bodily movement appears right now."
+      },
+      {
+        "label": "Mind Wanders / Conceptualizes",
+        "description": "Consciousness drifts into past memories, future plans, or labels mistaken for absolutes."
+      },
+      {
+        "label": "Gentle Tug on the Leash",
+        "description": "Relaxed vigilance notices the drift without forcing thoughts away."
+      },
+      {
+        "label": "Back to 'Raindrops'",
+        "description": "Returns to the present-moment flash of sensation, knowing it and letting it go."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Three Clarifications About Vipassanā Practice (pp. 27–28)",
+      "caption": "Addressing common misconceptions and doubts.",
+      "headers": [
+        "Common Misconception",
+        "Thatcher's Clarification"
+      ],
+      "rows": [
+        [
+          "\"Letting seeing be\" suppresses sensory input",
+          "Unlike jhāna, sensations stay fully conscious—the mind simply stops before liking/disliking."
+        ],
+        [
+          "Concepts are bad and must be abolished",
+          "Concepts are needed to cross the street; we only need to stop mistaking them for ultimate entities."
+        ],
+        [
+          "Just Seeing sounds impossible in real life",
+          "Even Mahāsi Sayādaw and Achan Sobin Namto doubted it until direct practice dispelled their skepticism."
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

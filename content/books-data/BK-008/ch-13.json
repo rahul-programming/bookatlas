@@ -1,0 +1,87 @@
+{
+  "id": "BK-008-ch-13",
+  "order": 13,
+  "headline": "Chapter 3 (pp. 23–24): Not by Ego Will — Impersonal Moments of Consciousness",
+  "sectionScope": "Chapter 3 — Conditions for Just Seeing, Kapilavaddho Bhikkhu, Mahāsi Sayādaw, and momentary death",
+  "content": "Continuing from the window scene where \"pure sensation unencumbered by meaning\" peels free from labels like \"gray\" or \"green,\" Thatcher corrects a common misunderstanding: *Just Seeing* cannot be forced on demand. Desire and ego cannot decide, \"Now I will Just See.\" Only *sati* (mindfulness) and *paññā* (wisdom) can do that—spontaneously, when the right conditions of mind are present. Just as one cannot become a champion swimmer by wishing alone, the mind must be trained through the Eightfold Path; thus Just Seeing depends on cultivation, not chance.\n\nWhen mindfulness is swift enough to meet the opening instant of perception, conventional Things—trees, grasslands, even one's own hand—cannot be identified. Achan Sobin Namto writes that sharp present-moment focus prevents the eye from identifying objects and prevents sound from concretizing as speech or music. The English monk Kapilavaddho Bhikkhu recounted looking casually at his left hand when it suddenly lost all solidity, presenting pure color—echoing Mahāsi Sayādaw's teaching that prompt mindful noting leaves \"no room for the illusion of hand, leg, and so forth.\"\n\nEqually radical, Just Seeing exposes the absence of an \"I.\" Normally we say \"I am seeing,\" yet during bare perception the *I-feeling* vanishes: awareness happens without belonging to \"me.\" Consciousness itself is not a soul or ego, but a rapid succession of separate, impersonal moments that arise and perish one after another. The mind that sees dies quickly, and a different consciousness hears. Quoting Nyanatiloka's *Buddhist Dictionary*, Thatcher notes that in the strictest sense *death* occurs every moment as each *nāma-rūpa* combination dissolves: the past moment has lived, the future has not yet lived, and the present lives only right now. Instead of forcing conceptualizing to stop, the meditator simply notes each arising blip of color, sound, or movement.",
+  "keyTerms": [
+    {
+      "term": "Sati & paññā",
+      "meaning": "Mindfulness and wisdom: the trained mental faculties—not the ego or desire—that spontaneously perform Just Seeing when cultivated via the Eightfold Path."
+    },
+    {
+      "term": "Momentary death",
+      "meaning": "The continuous dissolution of each momentary nāma-rūpa combination, cited from Nyanatiloka's Buddhist Dictionary (past has lived, future has not, present lives only now)."
+    },
+    {
+      "term": "Nonself (impersonal consciousness)",
+      "meaning": "The insight that consciousness is not a continuous 'I' or soul carried between acts, but a chain of discrete knowing moments."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Skill Acquisition & Athletics",
+      "concept": "Training conditions vs. wishing",
+      "relation": "Thatcher compares cultivating sati and paññā on the Eightfold Path to training to become a champion swimmer—neither happens by sheer willpower on demand."
+    },
+    {
+      "stream": "Process Philosophy",
+      "concept": "Discrete events over enduring substance",
+      "relation": "Consciousness depicted as separate moments dying and arising sequentially parallels Whitehead's event-based ontology rejecting a permanent ego-substance."
+    }
+  ],
+  "keyTakeaway": "The ego cannot force Just Seeing; only trained mindfulness (sati) and wisdom (paññā) catch the bare moment before concepts form, revealing consciousness as a rapid chain of impersonal, momentary births and deaths.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Momentary Chain of Nāma-Rūpa",
+    "caption": "Each perceptual event arises, knows, and dies completely before the next begins—with no self crossing over.",
+    "nodes": [
+      {
+        "label": "Nāma-Rūpa Arises",
+        "description": "A single impersonal consciousness pairs with one bare object (color, sound, or movement)."
+      },
+      {
+        "label": "Present-Moment Knowing",
+        "description": "Sati notes the bare datum directly; the 'I-feeling' and hand/tree labels have no opening."
+      },
+      {
+        "label": "Momentary Dissolution",
+        "description": "Both the seeing consciousness and the color vanish completely—'momentary death.'"
+      },
+      {
+        "label": "Next Blip Forms",
+        "description": "A brand-new, separate consciousness immediately arises to know the next sensory object."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Ordinary Assumption vs. Direct Insight in Chapter 3 (pp. 23–24)",
+      "caption": "Contrasting ego-driven assumptions with what Kapilavaddho Bhikkhu, Mahāsi Sayādaw, and Nyanatiloka describe.",
+      "headers": [
+        "Topic",
+        "Ordinary Assumption",
+        "Insight / Just Seeing"
+      ],
+      "rows": [
+        [
+          "Who triggers Just Seeing?",
+          "\"I\" can decide to do it by willpower",
+          "Sati and paññā arise spontaneously when cultivated via the Eightfold Path"
+        ],
+        [
+          "Looking at a hand",
+          "A solid, owned body part (\"my hand\")",
+          "Pure color without solidity or illusion of hand/leg"
+        ],
+        [
+          "Continuity of mind",
+          "One enduring \"I\" or soul seeing and hearing",
+          "Separate, momentary blips born and dying every instant"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

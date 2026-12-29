@@ -1,0 +1,87 @@
+{
+  "id": "BK-008-ch-07",
+  "order": 7,
+  "headline": "Ephemeral Pleasure, the Personal Movie, and the Lute Simile",
+  "sectionScope": "Chapter 1, Part 6 (pp. 11–12)",
+  "content": "The Buddha never denied sensory pleasure—only its stability. Because lovely forms change, pleasure is threaded through with disappointment (*\"Where joy most revels,\"* Shakespeare wrote, *\"grief doth most lament\"*). As **SN 35:136** observes, devas and humans delight in objects, yet live woefully precisely because objects cease. Wanting pleasant sights and sounds breeds conflict—from mothers, sons, brothers, and friends disputing (evoking Helen of Troy, \"Lady of Sorrows\") to everyday friction over wrong paint colors, damaged cars, botched haircuts, and endless regrets over \"the other blouse, carpet, or house.\"\n\nEven neutral sights—like a blank wall—trigger a subtler illusion: mistaking a momentary flash of color for a persisting Thing. While we label oil paintings stable and sunsets fleeting, *every* image becomes transitory once it enters awareness. The wood and pigment may remain in the hallway conventionally, yet the instant we look out the window at poplars, oatgrass, and mountains, the particular experience of Seurat's color vanishes from our **personal movie**. Thatcher anchors this in **Buddhaghosa's *The Path of Purification* (XX, 96)**: just as a lute's sound has no storehouse before playing and leaves no storehouse after ceasing—arising through lute and effort, then vanishing—so all material and immaterial states arise and vanish.\n\nMemory complicates the illusion: recalling Seurat's painting while gazing out the window is *recollecting*, not seeing. Strictly speaking, **consciousness can know only one object at a time** (fn. 8). Trapped inside a closed circle of perception—unable to verify whether store mannequins come alive after we leave—we illuminate only one momentary piece at a time, rendering whatever awareness touches momentary.",
+  "keyTerms": [
+    {
+      "term": "Personal Movie",
+      "meaning": "Thatcher's metaphor for the continuous stream of perception in which every sight—even an oil painting—is only a momentary passing frame."
+    },
+    {
+      "term": "Lute Simile (Visuddhimagga XX, 96)",
+      "meaning": "Buddhaghosa's teaching that conditioned states, like a lute's music, have no pre-existing storehouse or post-cessation repository; they arise dependently and vanish."
+    },
+    {
+      "term": "Single-Object Consciousness",
+      "meaning": "The strict Buddhist principle that consciousness can know only one object at a time; remembering a painting is distinct from seeing it."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Literature & Classical Myth",
+      "concept": "Tragic volatility of beauty",
+      "relation": "Shakespeare's line and Helen of Troy ('Lady of Sorrows') echo the Buddha's warning that attachment to fleeting beauty breeds grief and conflict."
+    },
+    {
+      "stream": "Epistemology & Phenomenology",
+      "concept": "Limits of perceptual certainty",
+      "relation": "The closed circle of perception—never knowing directly what happens outside the current frame—echoes philosophical questions about unperceived continuity."
+    }
+  ],
+  "keyTakeaway": "Every experience—whether a sunset, a painting, or a memory—exists only as a single passing frame in consciousness with no permanent storehouse before or after, as Buddhaghosa's lute simile makes clear.",
+  "diagram": {
+    "type": "timeline",
+    "title": "The Life Cycle of a Visual Moment (Lute Simile)",
+    "caption": "Every frame of the personal movie arises from conditions and vanishes without residue.",
+    "nodes": [
+      {
+        "label": "Before Arising",
+        "description": "No hidden 'storehouse' holds the sound of a lute or the visual impression of a painting."
+      },
+      {
+        "label": "Conditional Contact",
+        "description": "Like lute plus effort, light, eye, and attention meet to generate one momentary frame."
+      },
+      {
+        "label": "Immediate Vanishing",
+        "description": "Turning toward the window ends that frame of Seurat completely; the wood stays conventionally, the sight does not."
+      },
+      {
+        "label": "Distinct Recollection",
+        "description": "Later memory creates a new mental object; it is remembering, not seeing, since consciousness knows one object at a time."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Conventional Object vs. Momentary Perceptual Frame",
+      "caption": "Distinguishing enduring physical assumptions from direct awareness.",
+      "headers": [
+        "Aspect",
+        "Conventional View ('Out There')",
+        "Perceptual Stream ('Personal Movie')"
+      ],
+      "rows": [
+        [
+          "Oil Painting",
+          "Regarded as a stable object one can return to anytime",
+          "Exists only as a fleeting tingle of color during active viewing."
+        ],
+        [
+          "Sunset / Window View",
+          "Recognized as ephemeral",
+          "Equally momentary—replaced frame by frame as gaze shifts."
+        ],
+        [
+          "Remembering the Painting",
+          "Feels like 'still seeing' the picture in mind",
+          "A separate mental event; consciousness cannot see and remember simultaneously."
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

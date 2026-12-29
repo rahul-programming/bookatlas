@@ -1,0 +1,89 @@
+{
+  "id": "BK-008-ch-21",
+  "order": 21,
+  "headline": "Equanimity, the Illusion of Saññā, and Seeing Through the Movie",
+  "sectionScope": "Chapter 4, pages 37–38",
+  "content": "When Just Seeing occurs, harmful intention is impossible because the mind is momentarily pure, free of destructive emotions, and resting in total equanimity. As Mahāsī Sayādaw writes in *Mālukyaputta* and *Sallekha Sutta*, no defilements or ill-will can arise when every sight, sound, thought, and feeling is seen passing away instantly. Seeing color instead of a clerk is not a defensive fantasy or intellectualizing; rather, everyday perception is the intellectualization, while bare sense-impressions are raw, unadulterated reality—*nāma-rūpa* that must be witnessed directly rather than merely believed.\n\nStill, the goal is not to wander permanently through a desert of empty tint unable to recognize people or objects. Conventional perception remains necessary for communication, livelihood, and even learning the Dhamma (\"It is with concepts that we learn to turn to realities,\" notes Ven. Sujīva). What is sobering is that most people live behind an unpierced shell of ignorance.\n\nAt the 1895 screening of *The Arrival of the Train*, some viewers reportedly bolted toward the back of the hall, mistaking a projected image for a real oncoming locomotive. Similarly, perception (*saññā*) deceives unmindful observers into treating fleeting sensations as lasting, desirable, or owned human beings—like wild forest deer chasing a mirage of water (*Great Discourse*). Practitioners who see through conventions can keep watching the movie and functioning in the world without believing the illusion. As Tan Achan Kor emphasizes, even a single moment of insight into impermanence, suffering, and not-self pierces ignorance and transforms life. Because mindfulness is a fluctuating, conditioned factor—weak at first—Mahāsī Sayādaw notes that apprehending ultimate reality requires strengthening mindfulness, concentration, and wisdom together.",
+  "keyTerms": [
+    {
+      "term": "Saññā (Perception)",
+      "meaning": "The mental factor that labels and interprets bare sense-data; likened by Mahāsī Sayādaw to a mirage that deceives beings into chasing illusions as real water."
+    },
+    {
+      "term": "Equanimity (Upekkhā)",
+      "meaning": "The balanced, pure state present during Just Seeing, entirely free of greed, anger, and harmful intention."
+    },
+    {
+      "term": "Concepts as Stepping Stones",
+      "meaning": "Ven. Sujīva's principle that conventional labels remain obligatory for daily life and for pointing students toward ultimate realities."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Film History & Media Theory",
+      "concept": "1895 Arrival of the Train reaction",
+      "relation": "Just as early filmgoers fled a moving picture as if it were solid danger, ordinary perception treats fleeting sensory projections as substantial, lasting beings."
+    },
+    {
+      "stream": "Epistemology",
+      "concept": "Raw sensation vs. naive realism",
+      "relation": "Reverses the common assumption that bare color is abstract theory; everyday conceptualized perception is the constructed interpretation."
+    }
+  ],
+  "keyTakeaway": "Insight does not abolish conventional life—it lets us watch the 'movie' without fleeing the screen or chasing mirages, freeing the mind from ill-will and ignorance even in brief flashes of wisdom.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Unmindful vs. Insightful Engagement with Conventional Reality",
+    "caption": "Contrasting being fooled by perception's mirage with functioning freely within concepts.",
+    "comparison": {
+      "sideA": {
+        "title": "Unmindful View (Mirage / Film Panic)",
+        "points": [
+          "Takes saññā's labels as lasting, desirable, and ownable",
+          "Reacts like 1895 viewers fleeing a projected train",
+          "Chases sensory illusions like forest deer seeking a mirage",
+          "Remains in ceaseless imaginings and ill-will"
+        ]
+      },
+      "sideB": {
+        "title": "Insightful View (Watching the Movie)",
+        "points": [
+          "Uses concepts practically for speech, work, and learning Dhamma",
+          "Knows bare sense-impressions are primary, labels secondary",
+          "Penetrates impermanence, suffering, and not-self—even briefly",
+          "Mind rests in pure equanimity, free of defilements and ill-will"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Key Analogies for Perception's Conjuring Trick",
+      "caption": "Similes used on pages 37–38 to distinguish ultimate seeing from conceptual illusion.",
+      "headers": [
+        "Analogy",
+        "Conventional Illusion",
+        "Insight Parallel"
+      ],
+      "rows": [
+        [
+          "1895 Arrival of the Train",
+          "Viewers mistake flat moving image for a real, dangerous train",
+          "Meditator watches the 'movie' without believing it is substantial or threatening"
+        ],
+        [
+          "Desert mirage (Mahāsī)",
+          "Forest deer rush toward illusory water or houses",
+          "Seeing through saññā stops endless chasing of sensory objects"
+        ],
+        [
+          "Color vs. clerk",
+          "Assumes seeing pure color is an intellectual detachment",
+          "Everyday perception is intellectualization; bare color is unadulterated reality"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

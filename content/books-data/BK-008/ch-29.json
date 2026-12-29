@@ -1,0 +1,91 @@
+{
+  "id": "BK-008-ch-29",
+  "order": 29,
+  "headline": "Discrete Fade-Outs, the Triad of Seeing, and Perception Without a Doer",
+  "sectionScope": "Chapter 5, pp. 53–54",
+  "content": "Thatcher unpacks Mahási Sayádaw's insight that apparent motion consists of stationary, vanishing events. Conventionally, an approaching man looks like one continuous shape from point A to point B. With strong insight, he appears as discrete forms arising and dying out right where they appeared—'quick, blurring fade-outs' while noting 'seeing, seeing.' Thatcher gives two analogies: a domino line of dragon-shaped fireworks, each dying where it bursts yet looking like a flying dragon south; and an animated film of stationary frames simulating motion. As Mahási Sayádaw states, absolute realities never travel across space; impermanence is simply hidden by continuity.\n\nTurning to the Buddha's injunction to know the eye, Thatcher rejects the impression of a 'live camera' fused to an 'I.' The eye is an unconscious mechanism with no desire to see; only the mind wants to see. Quoting SN 12:43, she outlines the triad of contact: dependent on eye and visible forms, eye-consciousness arises, and their coincidence—requiring light and attention—is contact. Like sound springing automatically from a struck drum, seeing arises whenever those four conditions align.\n\nAll three factors are void of self and self's property (SN 35:85). Eyes obey physical law, color-patches ignore our wishes, and even seeing-consciousness fails to arise at will in darkness or blindness. No manager sits in a control-booth turning dials: there is no seer, only seeing; no hearer, only hearing. Because the eye's particles form and perish every second like meteors, equating the eye with self equates self with something unstable and momentary.",
+  "keyTerms": [
+    {
+      "term": "Impermanence hidden by continuity",
+      "meaning": "Mahási Sayádaw's explanation (Fundamentals of Insight, p. 35) for why people mistake rapidly succeeding forms for a single unchanging object moving through space."
+    },
+    {
+      "term": "Triad of contact (SN 12:43)",
+      "meaning": "The dependent arising of eye-consciousness (seeing) from the eye and visible forms, whose simultaneous coincidence—with light and attention—is contact."
+    },
+    {
+      "term": "No seer, just seeing",
+      "meaning": "The realization that visual perception occurs without a central doer, manager, or self sitting inside a control-booth."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Cinema & Animation",
+      "concept": "Persistence of vision / frame succession",
+      "relation": "Just as stationary cartoon frames projected in sequence simulate continuous motion, discrete sensory events create the illusion of an advancing figure."
+    },
+    {
+      "stream": "Acoustics & Causality",
+      "concept": "Stick striking a drum",
+      "relation": "Thatcher compares seeing to sound issuing mechanically from a struck drum: neither asks permission from a self once the necessary physical conditions coincide."
+    }
+  ],
+  "keyTakeaway": "Apparent movement is a string of stationary, vanishing frames, and every act of seeing arises impersonally from the triad of eye, visible form, and eye-consciousness with no seer behind it.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Conditional Triad of Seeing (SN 12:43)",
+    "caption": "Seeing arises automatically when four conditions coincide—without a manager or self.",
+    "nodes": [
+      {
+        "label": "Functioning Eye",
+        "description": "Unconscious, momentary physical organ obeying natural law, not ego's wishes."
+      },
+      {
+        "label": "Visible Form + Light",
+        "description": "Impersonal color-patches indifferent to personal liking or aversion."
+      },
+      {
+        "label": "Attention",
+        "description": "Present-moment orientation allowing the perceptual event to register."
+      },
+      {
+        "label": "Eye-Consciousness",
+        "description": "Bare seeing-event arising automatically; cannot be forced by willpower alone."
+      },
+      {
+        "label": "Contact (No Seer)",
+        "description": "Coincidence of eye, form, and consciousness—pure process with no control-booth self."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Why None of the Three Terms in Seeing Can Be 'Self'",
+      "caption": "Summary of Thatcher's application of SN 35:85 to visual perception.",
+      "headers": [
+        "Component of Triad",
+        "Why It Seems Personal",
+        "Why It Is Void of Self"
+      ],
+      "rows": [
+        [
+          "Physical Eye",
+          "Feels like a live camera fused to 'I'",
+          "Unconscious mechanism whose particles form and perish every second"
+        ],
+        [
+          "Visible Form",
+          "Experienced as 'my' view or environment",
+          "Indifferent color-patches obeying natural laws, not our wishes"
+        ],
+        [
+          "Eye-Consciousness",
+          "Feels closest to or identical with 'me'",
+          "Cannot arise at will in darkness or blindness; depends strictly on conditions"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

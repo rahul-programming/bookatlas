@@ -1,0 +1,88 @@
+{
+  "id": "BK-008-ch-10",
+  "order": 10,
+  "headline": "Chapter 2 (pp. 17–18): Mind and Matter — Knower, Object, and Conventional Labels",
+  "sectionScope": "Chapter 2 — Functional pairing of nāma and rūpa, objects (ārammaṇa), and sammuti-sacca",
+  "content": "The mundane universe consists solely of *nāma* and *rūpa*, alongside supramundane *Nibbāna* (visible even in this world). In vipassanā, *rūpa* means bare sense-impressions—color, sound, flavor, scent, and touches (hardness/softness, temperature, and bodily motion)—our only direct experience of materiality. Crucially, *rūpa* is unconscious: sound cannot hear and color cannot see. It must meet a mind to be experienced, hence *nāma-rūpa*.\n\n*Nāma* and *rūpa* serve two complementary functions each moment: *knowing* (always *nāma*) and *being known* (the object, *ārammaṇa*). An object is anything known across the six doors: form, sound, scent, taste, tangibles, or mental objects. While *rūpas* are always objects, *nāma*—thoughts, emotions, feelings—can be known by a *subsequent* moment of *nāma*. Footnote 14 clarifies why two knowers never coexist: consciousness A observes a sound and dies; consciousness B immediately arises and observes A (technically a split-second past, yet treated as present). In each moment, one impersonal, nonself knower meets one object, colliding and dissolving.\n\nUltimate realities are not distant abstractions: people debate Seurat's artistic merit, yet no one denies seeing color. With only two components, ultimate truth is simpler than conventional truth (*sammuti-sacca*), where names proliferate endlessly. In Achan Sobin Namto's example, English says \"bell,\" French \"cloche,\" and Thai \"rakang.\" Words vary and provoke dispute, yet neither bell nor *cloche* enters the ear—only the sound (*rūpa*), which is ultimate truth.",
+  "keyTerms": [
+    {
+      "term": "Nāma-rūpa",
+      "meaning": "Mind-and-matter: the coupled functioning of knowing consciousness (nāma) and known sense-impression or mental object (rūpa or prior nāma)."
+    },
+    {
+      "term": "Ārammaṇa",
+      "meaning": "Object of awareness: any of the six directly experienced phenomena—visible form, sound, scent, taste, tangibles, or mental objects."
+    },
+    {
+      "term": "Sammuti-sacca",
+      "meaning": "Conventional truth: conceptual objects (tree, boat, person) and linguistic labels that vary across cultures and proliferate endlessly."
+    },
+    {
+      "term": "Tactile rūpa (touches)",
+      "meaning": "Direct bodily impressions of hardness/softness, temperature, and bodily motion perceived through the tactile sense."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Structural Linguistics",
+      "concept": "Arbitrariness of the signifier",
+      "relation": "Achan Sobin Namto's bell/cloche/rakang example echoes Saussure's distinction between culturally variable linguistic labels and the underlying sensory referent."
+    },
+    {
+      "stream": "Phenomenology",
+      "concept": "Intentionality of consciousness",
+      "relation": "Each moment pairing one knower (nāma) with one object (ārammaṇa) parallels Brentano and Husserl's view that consciousness is always consciousness-of-something."
+    }
+  ],
+  "keyTakeaway": "Every moment of experience is simply an impersonal knower (nāma) colliding with a single object (ārammaṇa)—either bare materiality (rūpa) or a prior mental state—while culturally variable labels like 'bell' belong only to conventional truth (sammuti-sacca).",
+  "diagram": {
+    "type": "comparison",
+    "title": "Nāma (Knower) vs. Rūpa (Material Object)",
+    "caption": "Complementary roles in every momentary event of experience.",
+    "comparison": {
+      "sideA": {
+        "title": "Nāma (Mind)",
+        "items": [
+          "Formless and intangible",
+          "Performs the function of knowing",
+          "Impersonal, nonself (not an ego)",
+          "Can also become the object of a subsequent nāma"
+        ]
+      },
+      "sideB": {
+        "title": "Rūpa (Matter)",
+        "items": [
+          "Has form (color, sound, scent, flavor, touch)",
+          "Always performs the function of being known",
+          "Insensient—sound cannot hear, color cannot see",
+          "Includes bodily motion via the tactile sense"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Conventional Labels vs. Ultimate Sound (Achan Sobin Namto's Example)",
+      "caption": "Contrasting variable sammuti-sacca with direct paramattha-sacca.",
+      "headers": [
+        "Truth Level",
+        "Example",
+        "Variability"
+      ],
+      "rows": [
+        [
+          "Conventional (sammuti-sacca)",
+          "\"Bell\" (English), \"cloche\" (French), \"rakang\" (Thai)",
+          "Relative; changes by language, culture, and person"
+        ],
+        [
+          "Ultimate (paramattha-sacca)",
+          "The bare sound-impression (rūpa) heard when struck",
+          "Direct, undeniable, non-debatable sensory reality"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

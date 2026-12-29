@@ -1,0 +1,95 @@
+{
+  "id": "BK-008-ch-35",
+  "order": 35,
+  "headline": "Noting Intentions, Caution Before the Sixteen Stages, and Insight #1: Nāma vs. Rūpa",
+  "sectionScope": "Chapter 6 (pp. 65–66): Retreat vs. daily life, precautions on reading the sixteen stages of insight, and distinguishing mind from matter",
+  "content": "Thatcher notes that step-by-step noting of mundane actions—eating, bathroom use, bedtime—applies to intensive retreats, not ordinary life. Before moving (say, reaching for a cup), observe the subtle intention or \"flare of wanting\" behind the impulse, exposing firsthand how contact ignites fetters like craving.\n\n**Caution Before the Sixteen Stages.** Before surveying the sixteen stages of insight-knowledge (n. 60, `vipassanadhura.com/sixteen.htm`), Thatcher relays Mahāsi Sayādaw's warning (*Practical Insight*, p. 35): students meditating under a teacher should skip to Chapter Seven. These descriptions serve unguided or advanced practitioners. Because they are *conceptual*, not *practical* knowledge, not everyone experiences every detail, and fast-moving stages may go unnoticed (n. 61). Worse, the subconscious can fabricate preconceived states indistinguishable from genuine insight. Both pride at progress and discouragement at delay should simply be noted without emotional entanglement. Used honestly, however, theoretical maps build confidence when stages match expectation and warn against clinging to traps like the \"imperfections of insight.\"\n\n**Stage 1: Mind (*Nāma*) vs. Matter (*Rūpa*).** Normally, breathing and awareness of it feel fused into \"me.\" Mahāsi Sayādaw (*Fundamentals of Insight*, p. 29) asks you to shake an index finger: the intending mind and the shaking feel like one thing. At stage 1, experience splits cleanly into two functional parts (Mahāthera Matara, *Seven Stages of Purification*, p. 19): abdominal motion (*rūpa*, matter) and the knowing of it (*nāma*, mind).",
+  "keyTerms": [
+    {
+      "term": "Flare of Wanting",
+      "meaning": "The subtle mental intention that precedes reaching for an object like a cup; noting it exposes how sense contact triggers craving."
+    },
+    {
+      "term": "Conceptual vs. Practical Knowledge",
+      "meaning": "Reading maps of insight stages (conceptual) versus directly verifying phenomena in meditation (practical)."
+    },
+    {
+      "term": "Nāma (Mind)",
+      "meaning": "The mental knowing event—distinct from the material object it cognizes—first clearly differentiated at insight stage 1."
+    },
+    {
+      "term": "Rūpa (Matter)",
+      "meaning": "The physical/material phenomenon itself, such as abdominal movement, separated functionally from awareness at stage 1."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Research Methodology",
+      "concept": "Expectancy / demand characteristics",
+      "relation": "Thatcher's warning that reading the sixteen stages can cause the subconscious to fabricate them mirrors how prior expectations distort experimental observation."
+    },
+    {
+      "stream": "Philosophy of Mind",
+      "concept": "Dual-aspect discrimination in experience",
+      "relation": "Distinguishing the intending/knowing mind from the moving finger separates subjective cognition from physical event without positing a permanent ego."
+    }
+  ],
+  "keyTakeaway": "Before detailing the sixteen stages of insight, Thatcher stresses that conceptual maps can induce fabrication or ego reactions—yet the first true breakthrough simply separates mind (nāma) from matter (rūpa) in direct experience.",
+  "diagram": {
+    "type": "flow",
+    "title": "Handling Theoretical Knowledge of Insight Stages",
+    "caption": "Weighing the risks of expectancy against the benefits of avoiding attachment traps.",
+    "nodes": [
+      {
+        "label": "1. Check Context",
+        "description": "Have a teacher? Skip to Chapter 7. Practicing solo or already advanced? Read cautiously."
+      },
+      {
+        "label": "2. Avoid Fabrication",
+        "description": "Do not force experience into a preconceived checklist; watch for subconscious imitations."
+      },
+      {
+        "label": "3. Note Reactions",
+        "description": "Treat both pride at apparent progress and discouragement at slowness as objects to note."
+      },
+      {
+        "label": "4. Use as Map, Not Goal",
+        "description": "Let predictability build confidence and flag traps like the imperfections of insight."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Risks vs. Benefits of Studying the Sixteen Stages",
+      "caption": "Why Mahāsi Sayādaw advises supervised beginners to wait while solo students may proceed carefully.",
+      "headers": [
+        "Dimension",
+        "Potential Drawback",
+        "Skillful Benefit"
+      ],
+      "rows": [
+        [
+          "Expectation",
+          "Anticipating results slows organic progress",
+          "Predictability boosts faith when stages occur naturally"
+        ],
+        [
+          "Mental illusions",
+          "Subconscious may fabricate expected experiences",
+          "Forewarning flags 'imperfections of insight' to avoid clinging"
+        ],
+        [
+          "Emotional tone",
+          "Triggers pride (success) or discouragement (delay)",
+          "Both reactions become objects of honest self-examination"
+        ],
+        [
+          "Knowledge type",
+          "Mistaking conceptual map for practical realization",
+          "Orients unguided practitioners navigating unfamiliar shifts"
+        ]
+      ]
+    }
+  ]
+}

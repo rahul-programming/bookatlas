@@ -1,0 +1,102 @@
+{
+  "id": "BK-008-ch-34",
+  "order": 34,
+  "headline": "Know and Let Go: Continuous Mindfulness Across Every Transition",
+  "sectionScope": "Chapter 6 (pp. 63–64): Two halves of the juggler's motto, vipassanā vs. concentration practice, and continuity of awareness in posture changes",
+  "content": "Unpacking \"focus and forget it,\" Thatcher compares the meditator to the juggler who fixes his gaze on the next ball without dwelling on the last. Remain in the present moment or miss what has already passed. One abdominal rise lasts two to three seconds; stay evenly alert across its full arc—beginning, middle, and end—smoothly, without chopping it into segments. Do the same when the abdomen falls or the foot steps forward.\n\n**\"Forget It\": Vipassanā vs. Concentration.** Once a ball is caught, the juggler releases it to catch the next; admiring it ruins the act. Likewise, rest attention on any form for one moment only. If a sound recurs, note \"hearing… hearing… hearing…\" across separate moments, letting go after each. Repeated noting may resemble concentration, yet they are worlds apart: concentration clamps seamlessly onto one object so time seems stopped, whereas *vipassanā* notes, drops, and refocuses, exposing the mind's movement and rapid arising-and-passing. Mahāsi Sayādaw (*Great Discourse*, p. 71, n. 59) observes that even a pleasant sight vanishes once noted, recurring only to vanish again. Because conditioned mind and matter never stand still, the motto is: \"know—and let go.\"\n\n**Continuity of Mindfulness.** One day of continuous mindfulness outweighs seven of interrupted practice—meaning unbroken awareness across daily transitions, not just sitting hours. On retreat, never stand abruptly after sitting; note the *intention* to move, then break the shift into small, discrete movements. Move slowly and mindfully when eating, bathing, or going to bed, unless an action like splashing water on the face prevents slowness.",
+  "keyTerms": [
+    {
+      "term": "Focus and Forget It",
+      "meaning": "The dual motto of vipassanā: track an object smoothly across its entire duration, then drop it completely so the mind can meet the next present moment."
+    },
+    {
+      "term": "Momentary Noting vs. Concentration",
+      "meaning": "Observing a recurring object repeatedly as discrete vanishing units (vipassanā) versus holding uninterrupted, static focus on a single object (concentration)."
+    },
+    {
+      "term": "Continuous Mindfulness",
+      "meaning": "Uninterrupted awareness maintained across postures and mundane retreat activities, valued above longer stretches of disconnected formal sitting."
+    },
+    {
+      "term": "Intention to Move",
+      "meaning": "The mental impulse preceding any posture change; observing it first turns habitual transitions into insight practice."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Performance & Athletics",
+      "concept": "Dynamic tracking and release",
+      "relation": "Just as a juggler cannot admire a caught ball without dropping the next, skilled awareness requires rapid release to track real-time change."
+    },
+    {
+      "stream": "Philosophy of Time",
+      "concept": "Flux (Heraclitus) vs. stasis",
+      "relation": "Concentration freezes perception so time seems stopped, whereas vipassanā aligns directly with the momentary flux of conditioned phenomena."
+    }
+  ],
+  "keyTakeaway": "True vipassanā differs fundamentally from static concentration: by knowing each object smoothly from start to finish and immediately dropping it—even during ordinary posture shifts—the mind keeps pace with moment-to-moment change.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Vipassanā Noting vs. Concentration Practice",
+    "caption": "Why noting the 'same' sound repeatedly differs radically from fixing attention on it seamlessly.",
+    "comparison": {
+      "sideA": {
+        "title": "Vipassanā ('Know & Let Go')",
+        "points": [
+          "Focuses smoothly across one arc (arising, persisting, vanishing)",
+          "Drops the object immediately after noting",
+          "Re-observes recurring sounds as discrete units ('hearing... hearing...')",
+          "Reveals the mind's movement and ceaseless flux of mind-matter"
+        ]
+      },
+      "sideB": {
+        "title": "Concentration Practice",
+        "points": [
+          "Holds uninterrupted attention fixed on a single object",
+          "Does not release the object at the end of each moment",
+          "No separation perceived between successive moments",
+          "Mind perceives no movement; time seems to stop"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Retreat Continuity Across Activities",
+      "caption": "Applying unbroken, step-by-step awareness outside formal sitting periods.",
+      "headers": [
+        "Context",
+        "Conventional Habit",
+        "Mindful Retreat Approach",
+        "Guiding Principle"
+      ],
+      "rows": [
+        [
+          "Abdominal rising (2–3 sec)",
+          "Notice only the middle peak",
+          "Track start, middle, and end as one smooth arc",
+          "Even alertness without mental chopping"
+        ],
+        [
+          "End of sitting period",
+          "Stand up abruptly and stretch",
+          "Note intention to move, then break transition into small steps",
+          "Observe intention before physical action"
+        ],
+        [
+          "Eating, bathroom, bedtime",
+          "Move automatically between sits",
+          "Slow down and note every discrete physical movement",
+          "1 day continuous > 7 days interrupted"
+        ],
+        [
+          "Splashing water on face",
+          "N/A (cannot be done slowly)",
+          "Maintain awareness at natural speed",
+          "Move slowly unless action prevents it"
+        ]
+      ]
+    }
+  ]
+}

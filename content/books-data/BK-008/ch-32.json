@@ -1,0 +1,107 @@
+{
+  "id": "BK-008-ch-32",
+  "order": 32,
+  "headline": "Balancing Focus, Mental Noting, and the Rising-Falling Meditation Method",
+  "sectionScope": "Chapter 6, pp. 59–60",
+  "content": "Thatcher explains how beginning meditators calibrate momentary concentration (*samádhi*) and mindfulness so neither overwhelms the other. While concentration prevents drifting, too much early *samádhi* slows progress; the two must be adjusted equally until objects come into sharp focus, like dialing two binocular lenses. Alongside them, wise attention (*yoniso manasikāra*) anchors awareness in the present, checking desire when food smells tempting ('I'm hungry! How long till lunch?') or checking aversion when knee pain strikes so the student observes the pain before moving.\n\nBecause untrained minds constantly escape into memories or plans—neither of which is a present object—beginners use a temporary crutch called a 'mental note' or label (to be dropped once mindfulness and clear comprehension strengthen). A label is a simple one- or two-word silent tag describing an object generally rather than conventionally: note 'hearing' instead of 'dog barking,' or 'pain'/'feeling' instead of 'sharp pain in my knee.' Long phrases take too long and miss the next arising object. Effective noting keeps pace with sense-impressions, curbs aversion toward pain, desire toward pleasure, and delusion toward neutral objects, and immediately lets go—forgetting even what was noted one moment earlier.\n\nThe core exercise tracks abdominal respiration: silently label the expansion on inhalation 'rising' and contraction on exhalation 'falling.' Holding onto 'falling' once 'rising' begins strays into memory, because the previous movement no longer exists. Each new rising or falling is not a continuous loop or the same event cycling back, but a discrete newborn event separated by a split-second pause. As Achan Sobin notes, the last breath is past, the next has not arrived—only the present breath is real. Whenever the mind drifts, note 'thinking' and return to rising-falling, while also noting secondary phenomena such as 'itching' or 'smelling.'",
+  "keyTerms": [
+    {
+      "term": "Binocular lens balance",
+      "meaning": "Thatcher's analogy for developing mindfulness and concentration at an equal rate until objects of awareness snap clearly into focus."
+    },
+    {
+      "term": "Mental note (label)",
+      "meaning": "A temporary one- or two-word silent cue (e.g., 'hearing,' 'pain,' 'thinking') naming a phenomenon generally to anchor bare attention without indulging stories."
+    },
+    {
+      "term": "Rising and falling",
+      "meaning": "The primary vipassanā anchor tracking abdominal expansion and contraction as discrete, present-moment events separated by split-second pauses."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Optics",
+      "concept": "Dual-lens binocular calibration",
+      "relation": "Adjusting concentration and mindfulness together until experience clarifies mirrors focusing two binocular lenses rather than cranking one knob alone."
+    },
+    {
+      "stream": "Attentional Psychology",
+      "concept": "Affect labeling as cognitive defusion",
+      "relation": "Using minimal generic labels ('pain' instead of 'sharp pain in my knee') reduces reactive storytelling and emotional entanglement."
+    }
+  ],
+  "keyTakeaway": "By balancing mindfulness with concentration and applying brief, generic mental labels to the discrete rising-falling breath and passing sensations, beginners anchor awareness in the real present and drop each event immediately after noting it.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Moment-to-Moment Noting Loop",
+    "caption": "Anchoring awareness on abdominal rising-falling while accommodating passing phenomena.",
+    "nodes": [
+      {
+        "label": "Observe Rising / Falling",
+        "description": "Silently note abdominal expansion ('rising') and contraction ('falling') as discrete present events."
+      },
+      {
+        "label": "Notice Secondary Object",
+        "description": "When mind wanders or a sensation appears, register it immediately with a 1–2 word label ('thinking,' 'itching,' 'smelling')."
+      },
+      {
+        "label": "Release Immediately",
+        "description": "Let go of and forget the noted object so awareness does not cling to a vanished past."
+      },
+      {
+        "label": "Return to Present Breath",
+        "description": "With wise attention checking craving or aversion, resume watching the new present-moment rising or falling."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Effective Vipassanā Mental Notes vs. Conventional Labels",
+      "caption": "Keeping labels short and general prevents drifting into conceptual stories.",
+      "headers": [
+        "Experience",
+        "Conventional Description (Avoid)",
+        "Vipassanā Mental Note (Use)"
+      ],
+      "rows": [
+        [
+          "Auditory impression",
+          "Dog barking",
+          "Hearing"
+        ],
+        [
+          "Unpleasant sensation",
+          "Sharp pain in my knee",
+          "Pain / Feeling"
+        ],
+        [
+          "Abdominal inhalation",
+          "Remembering last breath",
+          "Rising"
+        ],
+        [
+          "Abdominal exhalation",
+          "Anticipating next breath",
+          "Falling"
+        ],
+        [
+          "Mind wandering",
+          "Continuing the memory or plan",
+          "Thinking"
+        ],
+        [
+          "Itch or scent",
+          "Reacting with irritation or craving",
+          "Itching / Smelling"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Rising-and-Falling Meditation with Brief Mental Noting",
+      "fullText": "Observe the abdominal motions that occur during respiration. As you inhale and the abdomen expands, silently note 'rising.' As you exhale and the abdomen contracts, silently note 'falling.' Watch only the immediate present moment: do not linger on the falling motion once rising has begun, and recognize the split-second pause between rising and falling so each breath is seen as a new, discrete event rather than a continuous loop. Keep mental notes limited to one or two easily recalled, general words (for example, 'hearing' rather than 'dog barking,' 'pain' or 'feeling' rather than 'sharp pain in my knee'), and drop each object immediately after noting it. When your mind wanders into memories or plans, mentally note 'thinking' and return to rising and falling. When secondary phenomena appear—such as an itch or a scent—note them simply ('itching,' 'smelling') before resuming the primary object. Check desires and aversions with wise attention (for example, observing pain before shifting the body), and treat mental noting as a temporary support to be dropped once mindfulness and clear comprehension grow strong."
+    }
+  ]
+}

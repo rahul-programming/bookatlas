@@ -1,0 +1,98 @@
+{
+  "id": "BK-008-ch-12",
+  "order": 12,
+  "headline": "Chapter 3 (pp. 21–22): Seeing vs. Recognizing — Stopping at the Bare Datum",
+  "sectionScope": "Chapter 3 opening — Two-phase perception, saññā (memory), Bāhiya instruction, and the window experiment",
+  "content": "Turning from Seurat's painting to daily life, Chapter 3 asks if we can separate familiar trees, houses, and people from bare sensory data. Buddhism splits visual perception into two rapid phases: (1) *seeing* and (2) *recognizing*. First comes a split-second of bare seeing—an unadulterated color-patch, the true, non-conceptual object of mindfulness. Immediately afterward, *saññā* (perception/memory) registers distinctive marks and matches past inventory: *\"I've seen something like this—yes, it's called a branch.\"* Yet by the time the label arrives, the raw visual form has vanished. Recognizing therefore means \"seeing\" via memory—an altered mix of remembered color and concept, not present reality. The same two-phase sequence governs pure sound-waves, fragrances, flavors, and touches.\n\nBecause these stages blur seamlessly, mindfulness (*sati*) is trained to intercept perception right at bare reception—before labeling starts. Footnote 18 cites Bhikkhu Anālayo on the *Bāhiya* instruction, emphasizing that mindfulness (not the ego) performs this interception.\n\nThatcher then turns to an open window overlooking backlit grass, poplar trees, and a squirrel shaking branches. Normally we note gray bark and heart-shaped leaves. Shutting the eyes for a count of ten and reopening them triggers a shift: as meditator E. H. Shattock described across a lake, the tree remains bare form and color rather than leaves and branches—mere lines and patches of tint peeled away from the background.",
+  "keyTerms": [
+    {
+      "term": "Saññā",
+      "meaning": "Perception/recognition: the mental factor that notes an object's distinctive marks and recalls past associations to label it (functioning as memory)."
+    },
+    {
+      "term": "Two phases of perception",
+      "meaning": "First, bare seeing (pure sensory reception); second, recognizing (conceptual labeling via saññā/memory)."
+    },
+    {
+      "term": "Bāhiya instruction",
+      "meaning": "The canonical teaching directing bare awareness to whatever is seen, heard, sensed, or cognized—intercepting the perceptual sequence before concepts form."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Cognitive Psychology",
+      "concept": "Bottom-up sensation vs. top-down recognition",
+      "relation": "Buddhism's two-phase model parallels the cognitive distinction between raw bottom-up sensory intake and memory-driven top-down categorization."
+    },
+    {
+      "stream": "Visual Arts",
+      "concept": "Eye-reset / 'fresh eyes' technique",
+      "relation": "Closing the eyes for a count of ten before looking at the poplars resembles painters momentarily resetting vision to see raw values and shapes rather than named objects."
+    }
+  ],
+  "keyTakeaway": "Recognizing a tree is really 'seeing' through memory (saññā), because by the time a label arrives the raw color-patch has already vanished; Just Seeing uses mindfulness to stop at the first, bare phase of perception.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Two-Phase Perceptual Sequence",
+    "caption": "Mindfulness intercepts perception between raw reception and memory-based labeling.",
+    "nodes": [
+      {
+        "label": "Phase 1: Bare Seeing",
+        "description": "Instantaneous apprehension of unadulterated color-patch—pure ultimate datum."
+      },
+      {
+        "label": "Mindfulness Intercept (Bāhiya)",
+        "description": "Sati stops short here, observing the bare phenomenon as it appears and passes away."
+      },
+      {
+        "label": "Memory Lookup (Saññā)",
+        "description": "Without interception, mind searches past inventory for matching marks ('branch,' 'leaf')."
+      },
+      {
+        "label": "Phase 2: Recognizing",
+        "description": "By the time the name lands, raw color is gone; one perceives a conceptual composite."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Bare Seeing vs. Memory-Based Recognition Across the Senses",
+      "caption": "Every sense modality follows the same two-stage pattern.",
+      "headers": [
+        "Sense",
+        "Phase 1: Bare Reception (Ultimate)",
+        "Phase 2: Recognition (Conceptual)"
+      ],
+      "rows": [
+        [
+          "Sight",
+          "Pure color-patch / tint",
+          "\"Branch,\" \"heart-shaped leaf,\" \"poplar\""
+        ],
+        [
+          "Hearing",
+          "Pure sound-waves",
+          "Named source or spoken words"
+        ],
+        [
+          "Smell",
+          "Bare fragrance",
+          "Identified scent name"
+        ],
+        [
+          "Taste & Touch",
+          "Raw flavor or tactile sensation",
+          "Named food, texture, or object"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "The Ten-Count Window Reset",
+      "type": "experiment",
+      "instructions": "Stand before a window facing a tree or natural scene. Notice the familiar concepts ('bark,' 'leaves,' 'branches'). Close your eyes for a count of ten, then quickly open them. Observe the immediate instant of lines and patches of tint before memory re-labels them as named objects."
+    }
+  ]
+}

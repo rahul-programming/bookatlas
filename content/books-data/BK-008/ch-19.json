@@ -1,0 +1,80 @@
+{
+  "id": "BK-008-ch-19",
+  "order": 19,
+  "headline": "Framed Patches of Color: Why Ultimate Seeing Cannot Get Angry",
+  "sectionScope": "Chapter 4 opening, page 34",
+  "content": "Paintings, windows, and mirrors all possess frames, yet whatever lies inside wood borders or above a bathroom sink is ultimately equal: bare *rūpa*. The black dot reflected in a mirror and called \"the pupil of my eye\" bears no ego-tag; it is no more personal than a black speck in Seurat's print.\n\nThe same lens transforms interpersonal hurt. Suppose a scowling store clerk sparks annoyance. Conventionally, a rude person confronts \"me\"; ultimately, white, brown, or yellow tints—which cannot feel anger—merely bend downward or shift sideways inside a flat visual sign called a \"face.\" Such minor color-rearrangements give no real cause to disturb peace of mind. Distress arises precisely because we interpret color as a person. Seen in ultimate terms, no permanent being or conniving self lurks behind the clerk's appearance, so anger cannot take hold.",
+  "keyTerms": [
+    {
+      "term": "Rūpa (Material Form)",
+      "meaning": "The bare visual patch of tint caught in any frame—painting, window, or mirror—equal in ultimate status and devoid of selfhood."
+    },
+    {
+      "term": "Visual Sign ('Face')",
+      "meaning": "A conventional configuration of flat color-patches interpreted as a person's expression, rather than an enduring entity in space."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Aesthetics & Visual Art",
+      "concept": "Framing effects on equal raw pigment",
+      "relation": "Whether enclosed in a gilt frame, window, or mirror, identical pigment lacks ownership or emotional intent until the viewer projects a narrative onto it."
+    }
+  ],
+  "keyTakeaway": "When an angry face is viewed as shifting patches of impersonal color rather than a conniving self behind a mask, the trigger for resentment dissolves and the mind does not suffer.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Two Ways of Viewing the Scowling Store Clerk",
+    "caption": "Why suffering accompanies the conventional interpretation but cannot arise in ultimate seeing.",
+    "comparison": {
+      "sideA": {
+        "title": "Conventional View ('A Person')",
+        "points": [
+          "Treats mirror dots and appearances as 'my eye' or 'someone's face'",
+          "Assumes a permanent, conniving self concealed behind the surface",
+          "Interprets shifting facial lines as personal rudeness or a snub",
+          "Produces annoyance, hurt, and toppled peace of mind"
+        ]
+      },
+      "sideB": {
+        "title": "Ultimate View ('Bare Rūpa')",
+        "points": [
+          "Sees paintings, windows, and mirrors as equal frames of tint",
+          "Recognizes blackness has no 'property of self' tag",
+          "Perceives flat color-patches bending downward a few degrees",
+          "Colors cannot be angry; the mind stays calm and does not suffer"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Deconstructing Everyday Frames into Rūpa",
+      "caption": "How familiar framed images lose their ego-charge when seen as bare color.",
+      "headers": [
+        "Framed Image",
+        "Conventional Label",
+        "Ultimate Reality"
+      ],
+      "rows": [
+        [
+          "Black dot in bathroom mirror",
+          "\"The pupil of my eye\"",
+          "An impersonal dot of black tint, equal to a speck in Seurat's print"
+        ],
+        [
+          "Twisted expression on clerk",
+          "\"An angry, rude person\"",
+          "Bands of white, brown, or yellow tint bending slightly downward or sideways"
+        ],
+        [
+          "Surface in front of viewer",
+          "Exterior mask hiding a soul or self",
+          "A flat appearance with no permanent being concealed behind it"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

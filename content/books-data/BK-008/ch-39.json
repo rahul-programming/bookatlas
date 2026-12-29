@@ -1,0 +1,100 @@
+{
+  "id": "BK-008-ch-39",
+  "order": 39,
+  "headline": "Insight Stages 5–11: Dissolution, Disenchantment, and Impersonal Equanimity",
+  "sectionScope": "Chapter 6 (pp. 73–74): SN 35:95 ('just see'), stage 5 (knowledge of dissolution), stages 6–8 (disenchantment), effort in 9–10, and stage 11 (equanimity about formations)",
+  "content": "As conventional labeling fades, pleasant and painful feelings disappear as soon as noted, past events lose their sting, and cravings—even longing for a retreat tea break—quiet down. Quoting the Buddha (SN 35:95), Thatcher recalls: \"If, when you see, you just see it; when you hear, you just hear it… you will realize that the sense-objects you perceive have nothing to do with you.\" Sights, sounds, and thoughts are freestanding vibrations in space, neither inside nor outside an \"I.\"\n\n**Stage 5: Knowledge of Dissolution.** At this watershed insight, both object and noting consciousness visibly dissolve second by second. Mahāsi Sayādaw (*Mālukyaputta*, p. 18; *Sallekha Sutta*, p. 265) reports consciousness seeming to flutter into nothingness—sometimes causing temporary hazy eyesight—while mental images of abdomen, body, or hand disappear, leaving disjointed vanishing units. As if crawling backward out of himself, the student untangles from mental and physical formations.\n\n**Stages 6–10: Disenchantment and Effort.** In stages 6–8, momentary phenomena look fearsome, dangerous, then insipid and undesirable. Unlike ordinary angst, boredom, or depression born of unfulfilled desire, this stems from unbiased insight into instability. Even exquisite sights or tastes disappoint, driving intensified effort toward *Nibbāna* across stages 9 and 10.\n\n**Stage 11: Equanimity About Formations.** Fear fades; attractive and repulsive objects alike appear neutral and are met impartially. Noting hums effortlessly \"as if powered by some machine\" off a \"cosmic conveyor belt,\" even overriding deliberate attempts to think or stand when mindfulness notices the intention first (n. 73, *Practical Insight*, p. 28). Even mindfulness itself is revealed as impersonal—nonself.",
+  "keyTerms": [
+    {
+      "term": "Knowledge of Dissolution (Stage 5)",
+      "meaning": "The watershed stage where both the noted object and the noting consciousness are seen rapidly vanishing as disjointed units."
+    },
+    {
+      "term": "Disenchantment (Stages 6–8)",
+      "meaning": "Seeing conditioned phenomena as fearsome, dangerous, and insipid—born not of depression or unmet desire, but of clear insight into instability."
+    },
+    {
+      "term": "Equanimity About Formations (Stage 11)",
+      "meaning": "Impartial neutrality toward all conditioned phenomena, where noting hums effortlessly like a machine without liking, disliking, or fear."
+    },
+    {
+      "term": "Freestanding Vibrations",
+      "meaning": "Sensations experienced as neither 'inside' nor 'outside' an 'I,' realizing SN 35:95's 'in the seen, only the seen.'"
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Clinical Psychology",
+      "concept": "Existential clarity vs. depressive anhedonia",
+      "relation": "Thatcher sharply distinguishes insight-born disenchantment (stages 6–8) from everyday depression or boredom rooted in unfulfilled desires."
+    },
+    {
+      "stream": "Automated Control Systems",
+      "concept": "Autonomous momentum",
+      "relation": "At stage 11, noting runs like a 'cosmic conveyor belt' that overrides deliberate volition—illustrating that wholesome mental factors act without an ego-operator."
+    }
+  ],
+  "keyTakeaway": "From stage 5's rapid dissolution through stages 6–8's sober disenchantment to stage 11's effortless equanimity, mindfulness eventually overtakes even deliberate intention—proving that practice itself is impersonal and nonself.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Middle to High Insight Trajectory: Stages 5 to 11",
+    "caption": "From witnessing rapid vanishing to effortless, ego-less equanimity toward all formations.",
+    "nodes": [
+      {
+        "label": "Stage 5: Dissolution",
+        "description": "Both object and noting mind vanish rapidly; mental pictures of body parts drop away."
+      },
+      {
+        "label": "Stages 6–8: Disenchantment",
+        "description": "Formations appear fearsome, dangerous, then insipid; distinct from ordinary angst or depression."
+      },
+      {
+        "label": "Stages 9–10: Accelerating Effort",
+        "description": "Seeing instability clearly, the student intensifies effort toward Nibbāna as the only happiness."
+      },
+      {
+        "label": "Stage 11: Equanimity About Formations",
+        "description": "Fear lifts; noting hums effortlessly like a machine, even overriding deliberate intent to move."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Distinguishing Disenchantment (Stages 6–8) From Everyday Moods",
+      "caption": "Why insight-driven neutrality and dispassion differ fundamentally from depression or boredom.",
+      "headers": [
+        "Feature",
+        "Everyday Angst / Depression",
+        "Insight Disenchantment (Stages 6–8)",
+        "Equanimity (Stage 11)"
+      ],
+      "rows": [
+        [
+          "Cause",
+          "Unfulfilled desires or aversions",
+          "Unbiased insight into mind-matter instability",
+          "Waning of liking, disliking, and fear"
+        ],
+        [
+          "View of pleasant objects",
+          "Still craved (or envied)",
+          "Even exquisite sensations seem insipid",
+          "Attractive and repulsive both appear neutral"
+        ],
+        [
+          "Motivational direction",
+          "Withdrawal, frustration, lethargy",
+          "Accelerating effort toward Nibbāna",
+          "Impartial, effortless, non-resistant awareness"
+        ],
+        [
+          "Sense of 'self'",
+          "Heavy self-preoccupation",
+          "Separating from conditioned formations",
+          "Mindfulness runs autonomously ('nonself')"
+        ]
+      ]
+    }
+  ]
+}

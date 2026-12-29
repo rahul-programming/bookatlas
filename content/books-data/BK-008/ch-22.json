@@ -1,0 +1,93 @@
+{
+  "id": "BK-008-ch-22",
+  "order": 22,
+  "headline": "Two Kinds of Mindfulness: Ordinary Awareness vs. Vipassanā-Sati",
+  "sectionScope": "Chapter 4, pages 39–40",
+  "content": "Beginners still perceive conventional objects during meditation yet are said to possess mindfulness (*sati*). This requires distinguishing two grades of *sati*: (1) ordinary, mundane mindfulness—often called \"awareness\"—which knows a conventional object (like giving food to monks or noticing one is eating a pear rather than washing a plate); and (2) strong *vipassanā*-mindfulness, which knows an ultimate object (*nāma* or *rūpa*) in the immediate present with bare attention, supported by concentration and wisdom.\n\nDaily life mostly operates on ordinary mindfulness. Just Seeing, Hearing, and Knowing demand the stronger variety, which initially appears only in split-second, spontaneous bursts. It cannot be willed or scheduled like raising an arm—likened to catching a fish in a pond bare-handed. Yet because those bursts depend on knowable conditions rather than pure chance, practitioners can still cultivate their causes.\n\nA meditator still uses conventional perception safely in traffic or near fire while gradually becoming more aware of thoughts and motives. Between stretches of conceptual awareness, flashes of keen *sati* arise spontaneously as mindfulness and wisdom mature. Why isn't ordinary mindfulness enough? Noting \"touching the desk\" or \"hearing cathedral bells\" prevents daydreaming and yields mild insight, but it fails to reveal nonselfness clearly or break attachment to pleasant sensations. As Tan Achan Kor warns, labeling \"bark of a dog\" or \"sound of a cow\" drags thought-formations, pleasure, displeasure, and attachment along with it, obscuring bare arising and disbanding. Ordinary mindfulness paired with clear comprehension (*sampajañña*)—which sits on a continuum with wisdom (*paññā*)—is therefore necessary, yet insufficient on its own for reaching Nibbāna.",
+  "keyTerms": [
+    {
+      "term": "Ordinary (Mundane) Sati",
+      "meaning": "General awareness of conventional objects and wholesome daily activities (e.g., washing plates, walking to work); necessary but insufficient alone for Nibbāna."
+    },
+    {
+      "term": "Vipassanā-Mindfulness (Strong Sati)",
+      "meaning": "Keen bare attention supported by concentration and wisdom that apprehends ultimate nāma or rūpa in the immediate present, initially arising in fleeting spontaneous bursts."
+    },
+    {
+      "term": "Clear Comprehension (Sampajañña)",
+      "meaning": "Right or suitable knowledge accompanying mindfulness (e.g., weighing whether an action is beneficial); in formal vipassanā it merges into a continuum with wisdom (paññā)."
+    },
+    {
+      "term": "Arising and Disbanding",
+      "meaning": "Tan Achan Kor's phrase for the moment-to-moment appearing and vanishing of bare sensations such as sound, obscured whenever verbal labeling intervenes."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Skill Acquisition & Attention",
+      "concept": "Indirect cultivation of non-voluntary states",
+      "relation": "Just as one cannot force insight on demand—like catching a fish bare-handed—practitioners cultivate surrounding conditions rather than commanding the flash directly."
+    }
+  ],
+  "keyTakeaway": "Mundane awareness keeps daily life mindful and supports deeper practice, but only strong, non-conceptual vipassanā-mindfulness—cultivated indirectly through its causes—cuts through labeling to reveal bare arising and passing away.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Two Grades of Mindfulness (Sati)",
+    "caption": "Comparing mundane awareness of concepts with vipassanā-mindfulness of ultimate realities.",
+    "comparison": {
+      "sideA": {
+        "title": "Ordinary Sati ('Awareness')",
+        "points": [
+          "Knows conventional objects (pear, plate, traffic, dog bark)",
+          "Accessible in daily life; prevents daydreaming and careless acts",
+          "Accompanied by labels, thought-formations, and subtle liking/disliking",
+          "Necessary foundation, but insufficient alone to realize nonselfness or Nibbāna"
+        ]
+      },
+      "sideB": {
+        "title": "Strong Vipassanā-Sati (Bare Attention)",
+        "points": [
+          "Knows ultimate objects (bare nāma or rūpa) in the immediate present",
+          "Supported by intensified concentration and wisdom (paññā)",
+          "Arises initially in spontaneous, fleeting, non-willed bursts",
+          "Watches bare arising and disbanding, cutting deeply enough to reach Nibbāna"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Practicing Sati Across Daily Life and Liberation Goals",
+      "caption": "Teacher perspectives summarized on pages 39–40 (Achan Naeb's disciple, Achan Sobin, Ayya Khema, Tan Achan Kor).",
+      "headers": [
+        "Aspect",
+        "Ordinary Mindfulness",
+        "Vipassanā-Mindfulness"
+      ],
+      "rows": [
+        [
+          "Object known",
+          "Conventional concepts & wholesome actions",
+          "Bare nāma or rūpa in the present moment"
+        ],
+        [
+          "Voluntary control",
+          "Can be intentionally maintained while doing chores",
+          "Elusive—cannot be willed on demand (like catching a fish by hand)"
+        ],
+        [
+          "Role of labeling",
+          "Uses labels ('eating a pear', 'bark of a dog')",
+          "Drops labels to watch bare arising and disbanding"
+        ],
+        [
+          "Sufficiency for Nibbāna",
+          "Necessary support alongside clear comprehension",
+          "Essential for penetrating nonselfness and ending craving"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

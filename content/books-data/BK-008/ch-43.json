@@ -1,0 +1,85 @@
+{
+  "id": "BK-008-ch-43",
+  "order": 43,
+  "headline": "Insight Leading to Emergence: The Split-Second Leap to Nibbāna",
+  "sectionScope": "Chapter 6 (pp. 81–82): Emergence-knowledge (No. 12), adaptation, change of lineage, Path and Fruition, culla sotāpanna, and the three destroyed fetters",
+  "content": "Echoing Acharn Kor, insight sometimes arises even without deliberate intention to look within. At the threshold of breakthrough, this happens in split-seconds: in a single moment, the student glimpses the dissolution of one nāma-rūpa with unprecedented sharpness—like watching a firework burst—while directly perceiving impermanence, unsatisfactoriness, or nonself. Any ultimate object will suffice, echoing the Dhammapada verse praising even one day lived seeing the arising and ceasing of mental and physical states over a century lived blind to them.\n\nHere mindfulness and wisdom play distinct roles: mindfulness merely sees the object, whereas wisdom penetrates its three characteristics. Though every practitioner sees all three, one trait stands out at this summit depending on temperament—like facets of a single crystal.\n\nThis flash begins \"insight leading to emergence\" (No. 12), a rapid series of three or four mind-moments (up to ten according to Mahāsi Sayādaw) that marks the finale of mundane vipassanā. Its last moment is adaptation (anuloma), followed immediately by a single moment of \"change of lineage\" (gotrabhū, No. 13), transitioning from ordinary worldling to Noble One. Path Knowledge (No. 14) then realizes Nibbāna directly, Fruition Knowledge (No. 15) experiences it for two or three more moments, and Reviewing Knowledge (No. 16) looks back on what occurred—the whole sequence flashing past like a single thought.\n\nMost meditators initially fall back from the first moment of emergence-knowledge to equanimity because wisdom and supporting factors are not yet ripe. Even so, reaching this threshold greatly strengthens confidence and earns the designation culla sotāpanna (\"lesser streamwinner\"), traditionally safeguarding against sub-human rebirth for one to three lifetimes. When the sticks finally burst into flame and Nibbāna is realized, all nāma-rūpa and formations cease, and wisdom permanently destroys the first three fetters: personality-belief, doubt about the teachings, and misplaced faith in rites and rituals.",
+  "keyTerms": [
+    {
+      "term": "Insight Leading to Emergence (No. 12)",
+      "meaning": "The final, ultra-rapid mundane vipassanā stage (three to ten mind-moments) culminating in knowledge of adaptation (anuloma)."
+    },
+    {
+      "term": "Gotrabhū (Change of Lineage, No. 13)",
+      "meaning": "A single mind-moment marking the irreversible transition from ordinary worldling to Noble One, immediately preceding Path Knowledge."
+    },
+    {
+      "term": "Path & Fruition Knowledge (Nos. 14–15)",
+      "meaning": "The brief moments of direct Nibbāna realization in which nāma-rūpa cease and the lower fetters are permanently eradicated."
+    },
+    {
+      "term": "Culla Sotāpanna",
+      "meaning": "\"Lesser streamwinner\"—a meditator who tastes emergence-knowledge before falling back to equanimity, gaining deep confidence and protection from lower rebirth."
+    },
+    {
+      "term": "Three Lower Fetters",
+      "meaning": "Personality-belief, doubt about the Buddhist teachings, and misplaced faith in rites and rituals—eradicated permanently at the first stage of enlightenment."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Theravāda Commentarial Schema",
+      "concept": "16-Stage vs. 17-Stage Models",
+      "relation": "Mahāsi Sayādaw distinguishes adaptation (anuloma) as a separate level (13 of 17), whereas standard presentations group emergence and adaptation together (No. 12 of 16)."
+    },
+    {
+      "stream": "Physics & Phase Transitions",
+      "concept": "Critical Ignition Threshold",
+      "relation": "The author's image of \"sticks bursting into flame\" captures a nonlinear phase shift: long, gradual rubbing yields a sudden, irreversible qualitative transition."
+    }
+  ],
+  "keyTakeaway": "When years of gentle noticing ripen into rapid emergence-knowledge, a few split-second moments suffice for wisdom to leap past mundane nāma-rūpa, realize the unconditioned peace of Nibbāna, and permanently sever the first three fetters.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "The Split-Second Awakening Sequence (Insight Knowledges 11–16)",
+    "caption": "From mature equanimity about formations through emergence, Nibbāna realization, and reviewing (pp. 81–82).",
+    "nodes": [
+      {
+        "label": "Equanimity (No. 11)",
+        "description": "Balanced, rapid vipassanā where insight may still fall back or ripen toward emergence."
+      },
+      {
+        "label": "Emergence & Anuloma (No. 12)",
+        "description": "3–10 ultra-fast moments seeing dissolution and one dominant characteristic (firework burst)."
+      },
+      {
+        "label": "Gotrabhū / Change of Lineage (No. 13)",
+        "description": "Single transitional mind-moment from ordinary person to Noble One."
+      },
+      {
+        "label": "Path & Fruition (Nos. 14–15)",
+        "description": "Nāma-rūpa cease; Nibbāna is directly realized and the three lower fetters are destroyed."
+      },
+      {
+        "label": "Reviewing Knowledge (No. 16)",
+        "description": "Mind returns to mundane consciousness and reviews the awakening experience."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Comparison of Key Awakening Thresholds",
+      "caption": "Summary of the stages and fetters discussed in Chapter 6 (pp. 81–82).",
+      "headers": ["Stage", "Numbering (16 / 17 Model)", "Core Feature", "Outcome"],
+      "rows": [
+        ["Emergence & Anuloma", "No. 12 / Nos. 12–13", "Ultra-rapid glimpse of dissolution & one characteristic", "Culla sotāpanna if falling back; else unstoppable leap"],
+        ["Change of Lineage (Gotrabhū)", "No. 13 / No. 14", "Single transitional mind-moment", "Crosses from ordinary worldling to Noble One"],
+        ["Path Knowledge", "No. 14 / No. 15", "Realizes Nibbāna; void of formations", "Destroys personality-belief, doubt, and rite-clinging"],
+        ["Fruition Knowledge", "No. 15 / No. 16", "2–3 moments of Nibbāna immediately following Path", "Stabilizes the realization"],
+        ["Reviewing Knowledge", "No. 16 / No. 17", "Return to mundane consciousness", "Reflects on what has been realized"]
+      ]
+    }
+  ]
+}

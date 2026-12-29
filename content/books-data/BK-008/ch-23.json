@@ -1,0 +1,86 @@
+{
+  "id": "BK-008-ch-23",
+  "order": 23,
+  "headline": "Moving Closer in Time: Right Understanding and the Sixteen Rungs",
+  "sectionScope": "Chapter 4, pages 41–42",
+  "content": "Studying Seurat's painting from ten yards away for years would never reveal that its seemingly solid boats and trees are riddled with gaps; one must step closer. Distance distorts time just as it distorts space. Anyone who has not experienced the pure present blurs multiple temporal dots together, producing enduring beings, a conjured self, and judgments of good and bad. As Tan Achan Kor warns, looking inward through concepts and labels yields nothing but concepts arising, changing, and disbanding.\n\n**Right understanding** in insight meditation begins intellectually: distinguishing concepts from ultimate realities, knowing that *vipassanā* aims at bare attention without verbalization, and recognizing each flare of color, sound, or movement as impersonal. Beginners naturally start with conventional objects, yet right understanding prevents clinging to labels longer than necessary, guarding against the deeply rooted view of a self who sees and hears.\n\nBecause stopping at \"just seeing\" is genuinely difficult (*Mālukyaputta*), dedicated training matters. Mindfulness should not be confined to one hour, yet setting aside formal *vipassanā* time frees the mind from everyday hazards—letting rice boil over or cutting a finger—so it can lay down judgment and abide with inconstancy in the pure present. Reaching even the first level of awakening requires climbing the sixteen rungs of insight (Mahāsī Sayādaw splits stage 12 into two in *Progress of Insight*, yielding seventeen). The dividing line is stage 5, **knowledge of dissolution**. Before it, conventional notions linger—as in the *Visuddhimagga* image of stage 4 seeing \"lights and flowers on the pagoda platform, or fishes and turtles in the sea.\" Once dissolution arrives, both observed object and observing mind vanish repeatedly, and conventional ideas fall away until meditation ends.",
+  "keyTerms": [
+    {
+      "term": "Temporal Proximity",
+      "meaning": "The parallel to spatial closeness in viewing Seurat's print: only in the pure present are discrete moments revealed instead of blurred enduring entities."
+    },
+    {
+      "term": "Right Understanding (in Vipassanā)",
+      "meaning": "Initially recognizing the difference between concepts and ultimate realities, aiming at bare non-verbal observation of impersonal phenomena."
+    },
+    {
+      "term": "Sixteen Rungs of Insight",
+      "meaning": "The sequential stages of vipassanā insight leading to awakening (17 when Mahāsī Sayādaw divides stage 12), with stage 5 marking the drop of conventional notions."
+    },
+    {
+      "term": "Stage 4 vs. Stage 5 Demarcation",
+      "meaning": "At stage 4, conventional imagery still appears (lights, flowers, fishes, turtles); at stage 5 (dissolution), attention locks solely onto cessation and disappearance."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Physics & Optics",
+      "concept": "Resolution limit and sampling distance",
+      "relation": "Viewing a pointillist canvas from afar masks discrete gaps; similarly, slow temporal resolution blends discrete mental moments into continuous objects."
+    }
+  ],
+  "keyTakeaway": "Right understanding orients beginners beyond labels, formal practice creates a safe space to drop concepts, and crossing from stage 4 to stage 5 (dissolution) marks the decisive shift from conventional images to pure cessation.",
+  "diagram": {
+    "type": "timeline",
+    "title": "From Distant Concepts to Stage 5 Dissolution",
+    "caption": "Progression of vipassanā resolution described on pages 41–42.",
+    "nodes": [
+      {
+        "label": "Right Understanding (Orientation)",
+        "description": "Intellectually distinguish concepts from bare realities; set aim on impersonal, non-verbal observation."
+      },
+      {
+        "label": "Formal Vipassanā Training",
+        "description": "Dedicated sitting/practice drops daily worries (boiling rice, cuts) so attention can rest in the pure present."
+      },
+      {
+        "label": "Insight Stage 4 (Conventional Images Linger)",
+        "description": "Visuddhimagga notes pagoda lights, flowers, fishes, and turtles still appear alongside strong concentration."
+      },
+      {
+        "label": "Insight Stage 5 — Knowledge of Dissolution",
+        "description": "Line of demarcation: both observed object and observing mind vanish repeatedly; conventional names drop away."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Before vs. At Knowledge of Dissolution (Stages 4 & 5)",
+      "caption": "The turning point on the 16-rung (or 17-stage) ladder of insight.",
+      "headers": [
+        "Feature",
+        "Before Stage 5 (Early Insight)",
+        "At Stage 5 (Dissolution)"
+      ],
+      "rows": [
+        [
+          "Role of concepts",
+          "Conventional notions and names still linger",
+          "Name and form do not arise during meditation (return afterward)"
+        ],
+        [
+          "Visuddhimagga image",
+          "Lights and flowers on a pagoda platform; fishes and turtles in the sea",
+          "Attention fixed strictly on cessation, disappearance, and dissolution"
+        ],
+        [
+          "Mindfulness required",
+          "Mundane sati suffices to begin noting",
+          "Strong vipassanā-sati observing ultimate realities is mandatory"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

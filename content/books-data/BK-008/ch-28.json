@@ -1,0 +1,92 @@
+{
+  "id": "BK-008-ch-28",
+  "order": 28,
+  "headline": "Is Visual Movement a Mirage? Separating Sight from Inferred Motion",
+  "sectionScope": "Chapter 5, pp. 51–52",
+  "content": "Opening Chapter 5 beneath a darkening mountain sky, Thatcher watches poplar branches, drifting shadows, falling meteors, a rolling trashcan, and bobbing cosmos stems—hollow like the plantain trunk in SN 22:95, where the Buddha compares form to foam, feeling to a bubble, perception to a mirage, and consciousness to a conjuring-trick. This sparks a radical doubt: could all visual movement itself be a mirage?\n\nEveryday life already shows how easily sight deceives. Magicians and con artists exploit it; a plastic vase disguised as glass flies upward when lifted because we misjudged its weight; a laser hologram-rose mimics a real blossom; and a glowing red stove burner 'looks hot,' though heat cannot be seen and is only inferred from past experience. Quoting Mahási Sayádaw (*Dependent Origination*, pp. 80–81), Thatcher emphasizes that solidity, heat, and motion can be known directly only through touch. A rock looks hard only by habitual inference—an illusion exposed whenever someone steps on seemingly solid ground and sinks into a quagmire or grabs a hot iron bar.\n\nHarder to accept is that visual motion is likewise inferred rather than seen. Brushing teeth, stirring tea, exercising, typing, or watching objects run and spin all feel directly visible. Yet, as Mahási Sayádaw states, we infer movement because we see an object first here and then there. In his teaching story, a layman shook a pillow before a monk and asked what elements he saw passing away. When the monk answered 'the element of motion,' the layman corrected him: at the moment of seeing, only visual form can be known empirically; motion belongs to body-contact. Because ultimate visual forms arise and wink out instantly, no single form lasts long enough to travel from one spot to another before vanishing.",
+  "keyTerms": [
+    {
+      "term": "SN 22:95 similes",
+      "meaning": "The Buddha's images comparing form to foam, feeling to a bubble, perception to a mirage, formations to a hollow plantain trunk, and consciousness to a conjuring-trick."
+    },
+    {
+      "term": "Inferred motion",
+      "meaning": "The habitual assumption that an object is visibly moving because the eye sees forms appearing first in one location and then in another."
+    },
+    {
+      "term": "Element of motion",
+      "meaning": "A primary physical quality that, according to Mahási Sayádaw and the pillow-shaking story, can be known directly only through body-contact (touch), not sight."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Perceptual Psychology",
+      "concept": "Visual inference & illusions",
+      "relation": "Misjudging a plastic vase's weight or inferring heat from a red burner mirrors how predictive visual processing blends bare optical input with learned memory."
+    },
+    {
+      "stream": "Empiricism",
+      "concept": "Direct datum vs. secondary inference",
+      "relation": "The layman's correction of the monk insists on reporting strictly what is empirically given in the eye-moment rather than adding tactile concepts."
+    }
+  ],
+  "keyTakeaway": "Solidity, weight, heat, and even motion are never directly seen; sight delivers only momentary visual forms that arise and vanish too instantly to move across space.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Seeing Becomes Inferred Motion",
+    "caption": "Distinguishing direct empirical sight from habitual mental inference.",
+    "nodes": [
+      {
+        "label": "Momentary Visual Form",
+        "description": "Eye receives an instant color/appearance that arises and dies out at one spot."
+      },
+      {
+        "label": "Next Form Appears Nearby",
+        "description": "A distinct subsequent visual form arises slightly shifted in location."
+      },
+      {
+        "label": "Habitual Memory Bridge",
+        "description": "Past experience links 'here' and 'there' alongside tactile memories."
+      },
+      {
+        "label": "Inferred Motion",
+        "description": "The mind concludes it directly 'sees' solidity, heat, or the element of motion."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "What Looks Visible vs. How It Is Actually Known",
+      "caption": "Everyday examples illustrating the gap between visual appearance and direct knowledge.",
+      "headers": [
+        "Perceived Quality",
+        "Everyday Example",
+        "Actual Mode of Knowing"
+      ],
+      "rows": [
+        [
+          "Weight",
+          "Plastic vase mistaken for heavy glass",
+          "Inference from appearance; known by lifting/touch"
+        ],
+        [
+          "Heat",
+          "Glowing red stove burner or hot iron bar",
+          "Inference from past experience; known by touch"
+        ],
+        [
+          "Solidity",
+          "Rock or quagmire disguised as firm ground",
+          "Inference from surface look; known by body-contact"
+        ],
+        [
+          "Motion",
+          "Shaken pillow, stirring wrist, rolling can",
+          "Inferred from seeing 'here then there'; motion known by touch"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

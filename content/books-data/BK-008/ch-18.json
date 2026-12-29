@@ -1,0 +1,87 @@
+{
+  "id": "BK-008-ch-18",
+  "order": 18,
+  "headline": "Alternating Between Name and Reality Without Clinging to Either",
+  "sectionScope": "Chapter 3, pages 33–34",
+  "content": "Within seconds, consciousness can shift from bare visible form arising and passing away to labeling it a sail or a twig. Direct experience confirms Mahāsī Sayādaw's saying (*Practical Insight*): when a name arises, reality hides; when reality appears, designation vanishes.\n\nUntil final exit from *saṃsāra*, the mind alternates between ultimate and conventional modes by conditions, not mere will. Resuming insight practice after weak mindfulness resembles returning home after errands (*Hemavata Sutta*): desire and ill-will fade as insight returns. One thus engages daily life and glimpses *nāma-rūpa* without clinging to either—or even Nibbāna—since, as Achan Kor notes, all conditioned and conditionless phenomena are not-self.",
+  "keyTerms": [
+    {
+      "term": "Designation (Name / Label)",
+      "meaning": "The conventional concept (such as 'sail' or 'twig') that conceals bare ultimate reality when it arises in consciousness."
+    },
+    {
+      "term": "Saṃsāra",
+      "meaning": "The round of rebirth, prior to whose final exit the mind continues shifting between conventional and ultimate perception according to conditions."
+    },
+    {
+      "term": "Conditioned vs. Conditionless",
+      "meaning": "A distinction cited from Achan Kor indicating that neither ordinary phenomena nor Nibbāna itself should be clung to as a self."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Philosophy of Language",
+      "concept": "Concept masking raw sense-datum",
+      "relation": "The saying that naming conceals reality echoes phenomenological critiques in which linguistic categorization obscures direct pre-reflective experience."
+    }
+  ],
+  "keyTakeaway": "Consciousness naturally shifts between ultimate reality and conventional labels depending on conditions; mature practice returns to insight like coming home without clinging to either view or even to Nibbāna.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Conditional Shift Between Reality and Designation",
+    "caption": "How consciousness alternates between bare experience, labeling, and restored mindfulness.",
+    "nodes": [
+      {
+        "label": "Bare Reality Revealed",
+        "description": "Visible form is seen arising and passing away; names and designations disappear."
+      },
+      {
+        "label": "Conventional Labeling",
+        "description": "Mind gears down to grasp concepts like 'sail' or 'twig'; ultimate reality lies hidden."
+      },
+      {
+        "label": "Daily Engagement & Risk",
+        "description": "Working and conversing require concepts, though weak mindfulness can invite desire or ill-will."
+      },
+      {
+        "label": "Returning Home to Insight",
+        "description": "Resuming mindfulness retrieves direct insight into the three characteristics without clinging."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Conditions of Alternating Perception",
+      "caption": "Summary of the chapter's distinctions between naming, reality, and non-clinging.",
+      "headers": [
+        "State",
+        "What Appears",
+        "Effect / Simile"
+      ],
+      "rows": [
+        [
+          "Ultimate reality revealed",
+          "Visible form arising and passing away",
+          "Name or designation disappears"
+        ],
+        [
+          "Designation arises",
+          "Conventional label (e.g., sail, twig)",
+          "Ultimate reality lies hidden; enables work and conversation"
+        ],
+        [
+          "Resumed mindfulness",
+          "Three characteristics / nāma-rūpa",
+          "Like returning to the comfort and security of home at night"
+        ],
+        [
+          "Non-clinging attitude",
+          "Conditioned and conditionless phenomena",
+          "Not-self; neither view nor Nibbāna is latched onto"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

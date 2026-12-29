@@ -1,0 +1,92 @@
+{
+  "id": "BK-008-ch-06",
+  "order": 6,
+  "headline": "Pendulum Swings, Autonomy, and the Yoked-Oxen Simile",
+  "sectionScope": "Chapter 1, Part 5 (pp. 9–10)",
+  "content": "Thatcher cites **Saṃyutta Nikāya 35:152** for the Buddha's direct diagnostic method: upon seeing an object with the eye, simply recognize within oneself whether lust (desire), aversion, or ignorance—the failure to realize the Four Noble Truths—is present, or recognize that they are absent. Rather than forcefully suppressing impurities, **constant attention** dissolves them as soon as they are caught; and when they are absent, one simply knows that too.\n\nBecause impressions stream continuously through all six senses, liking and disliking swing the mind like a tethered ball—chasing charming sights, swerving away from angry faces, never resting even in dreams. With every pendulum swing, **autonomy dribbles out**. People fiercely resist being controlled by others yet overlook how often their gaze is unconsciously reeled toward a pretty face, the new moon, a drinking sparrow, or a sunlit twig—and how rarely toward a rusted can or brick wall. Looking at beauty itself is not wrong; attachment and unawareness are. Even the Great Masters who commanded beauty on canvas were likely still mastered by beauty in their hearts, exemplifying **SN 35:202**: dwelling without mindfulness of the body, *\"visible objects overcome a monk, a monk overcomes not objects.\"*\n\nWhere does this emotional force reside—in the object or the eye? Thatcher quotes the classic **SN 35:191** dialogue comparing a black ox and a white ox tied by a single rope. Neither ox is the bond for the other; the **rope** uniting them is the bond. Likewise, neither eye nor visible form enslaves us—only the **desire and lust** arising between them. Relying on uncontrollable conditions for happiness guarantees distress the moment pleasant forms change.",
+  "keyTerms": [
+    {
+      "term": "Ignorance (Avijjā / Moha)",
+      "meaning": "Not a lack of formal education, but failure to realize the Four Noble Truths (fn. 7, p. 9)."
+    },
+    {
+      "term": "SN 35:152 Method",
+      "meaning": "Observing eye-object contact and plainly noting whether lust, aversion, or ignorance is present or absent inside oneself."
+    },
+    {
+      "term": "Yoked-Oxen Simile (SN 35:191)",
+      "meaning": "A black ox and white ox represent eye and object; the rope tying them represents the desire and lust that form the true bond."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Attention Economy & Behavioral Design",
+      "concept": "Unconscious visual capture",
+      "relation": "Thatcher's observation of how effortlessly eyes swivel toward pleasing shapes mirrors modern insights into how visual stimuli siphon autonomy."
+    },
+    {
+      "stream": "Relational Metaphysics",
+      "concept": "Dyadic bond vs. intrinsic property",
+      "relation": "The yoked-oxen simile reframes emotional compulsion not as an intrinsic trait of the eye or image, but as the relational rope of craving between them."
+    }
+  ],
+  "keyTakeaway": "Objects do not inherently enslave us, nor do our eyes—as the yoked-oxen simile (SN 35:191) proves, desire and lust form the rope between them, which steady non-suppressive recognition (SN 35:152) loosens.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Yoked-Oxen Model of Visual Bondage (SN 35:191)",
+    "caption": "Why neither eye nor image is the culprit—the bond is the craving between them.",
+    "nodes": [
+      {
+        "label": "White Ox: The Eye",
+        "description": "The visual sense-organ itself—not inherently a source of bondage."
+      },
+      {
+        "label": "The Rope: Desire & Lust",
+        "description": "The reactive attachment (lobha) and aversion (dosa) tying observer to object."
+      },
+      {
+        "label": "Black Ox: Visible Form",
+        "description": "The painted canvas, beautiful face, or brick wall—neutral until clung to."
+      },
+      {
+        "label": "Release via SN 35:152",
+        "description": "Recognizing the presence or absence of lust, aversion, or ignorance cuts the rope."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Canonical Sutta References in Chapter 1, Part 5",
+      "caption": "Three Saṃyutta Nikāya teachings explaining visual capture and release.",
+      "headers": [
+        "Reference",
+        "Core Teaching",
+        "Practical Implication"
+      ],
+      "rows": [
+        [
+          "SN 35:152",
+          "Recognize presence or absence of lust, aversion, or ignorance upon seeing.",
+          "Replace suppression with calm, continuous awareness."
+        ],
+        [
+          "SN 35:202",
+          "Without body mindfulness, visible objects overcome a monk.",
+          "Even artistic mastery over beauty does not yield inner sovereignty."
+        ],
+        [
+          "SN 35:191",
+          "Two oxen tied by a rope illustrate eye, object, and the bond of desire.",
+          "Stop blaming sights or eyes; observe and undo the craving between them."
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "One-Day Gaze-Tracking & SN 35:152 Recognition Exercise (pp. 9–10)",
+      "fullText": "1. Track for one day how many times your gaze is unconsciously reeled toward pleasing shapes (a beautiful face, the new moon, a sparrow drinking, a bare twig gilded by light) versus how rarely it rests on neutral sights (a rusted can, a brick wall). Notice how much freedom of mind is forfeited to sights.\n2. Whenever you see an object with the eye, apply the SN 35:152 method rather than suppressing reactions: recognize plainly within yourself either 'I have lust [desire], aversion, or ignorance,' or 'I have not lust, aversion, or ignorance.'\n3. Remember there is nothing wrong with looking at anything; what troubles the heart is attachment and lack of awareness. When impurities are noticed early enough, they disappear as soon as they are sensed."
+    }
+  ]
+}

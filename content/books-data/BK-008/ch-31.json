@@ -1,0 +1,96 @@
+{
+  "id": "BK-008-ch-31",
+  "order": 31,
+  "headline": "Cultivating the Fire of Wisdom: Vipassanā Factors and Momentary Concentration",
+  "sectionScope": "Chapter 6, pp. 57–58",
+  "content": "How do we shift from conventional to ultimate seeing? Not by willpower alone, just as someone who never touched a piano cannot will themselves to play Chopin. Just Seeing requires creating conditions through daily *vipassanā*—possible in any quiet room, garden, or office break, no forest cave needed. Cultivating wise attention (*yoniso manasikāra*), mindfulness (*sati*), and clear comprehension (*sampajañña*) aims at moments of supramundane wisdom.\n\nAchan Sobin explains these cooperating factors through rubbing two dry sticks for fire. The sticks are *náma* (mind) and *rúpa* (matter), observed moment to moment. Wise attention keeps the mind on task and checks its pace. Initial weak heat—too faint to boil water or fry a fish—resembles clear comprehension, early *vipassanā-ñāṇa*, not yet able to burn off greed, hatred, and delusion. Smelling smoke marks mundane wisdom: seeing impermanence, suffering, or nonself in a single instance of *náma-rúpa*. Harmonized flame is supramundane wisdom, consuming the fetters and transforming an ordinary person into a Noble One (streamwinner, once-returner, non-returner, or arahant).\n\nWhether practiced thirty minutes daily or on retreats slowing down every activity, mindfulness works like a camera registering present objects with bare, non-verbal attention. Like a baby's walker, fledgling mindfulness needs momentary concentration to suppress the five hindrances (lust, ill-will, sleepiness, restlessness, doubt). Citing Mahási Sayádaw, Thatcher notes *vipassanā* can begin directly without prior *jhāna* absorption.",
+  "keyTerms": [
+    {
+      "term": "Yoniso manasikāra (Wise attention)",
+      "meaning": "The guiding factor that keeps the mind continuously on the present-moment task of observing náma and rúpa, checking whether effort is too slow."
+    },
+    {
+      "term": "Sampajañña (Clear comprehension)",
+      "meaning": "The beginning of insight-knowledge (vipassanā-ñāṇa), likened to weak heat before smoke or fire—not yet strong enough to burn off defilements."
+    },
+    {
+      "term": "Momentary concentration",
+      "meaning": "Sufficient moment-to-moment samádhi to support bare mindfulness like a baby's walker and suppress the five hindrances without prior jhána absorption."
+    },
+    {
+      "term": "Four Noble Ones",
+      "meaning": "The stages of awakening where deeper fetters are destroyed: streamwinner (sotápanna), once-returner (sakadágámi), non-returner (anágámi), and holy one (arahant)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Skill Acquisition",
+      "concept": "Conditioned practice vs. raw willpower",
+      "relation": "Just as playing a Chopin waltz requires daily instrument practice rather than willpower alone, Just Seeing develops through systematic training of attention."
+    },
+    {
+      "stream": "Experimental Observation",
+      "concept": "Unbiased recording instrument",
+      "relation": "Thatcher compares bare mindfulness to a camera that registers form without evaluating, verbalizing, or interpreting the frame."
+    }
+  ],
+  "keyTakeaway": "Just Seeing is trained through daily vipassanā conditions rather than willpower, rubbing náma and rúpa together with wise attention, bare camera-like mindfulness, and momentary concentration until wisdom ignites.",
+  "diagram": {
+    "type": "flow",
+    "title": "Achan Sobin's Fire-Stick Analogy for Insight",
+    "caption": "Progressive stages from steady observation of náma-rúpa to supramundane wisdom.",
+    "nodes": [
+      {
+        "label": "Rubbing Two Sticks",
+        "description": "Continuous moment-to-moment observation of náma (mind) and rúpa (matter), guided by wise attention."
+      },
+      {
+        "label": "Weak Heat",
+        "description": "Clear comprehension / early vipassanā-ñāṇa; cannot yet boil water or burn off greed, hatred, and delusion."
+      },
+      {
+        "label": "Smelling Smoke",
+        "description": "Mundane wisdom—directly seeing impermanence, suffering, or nonself in one instance of náma-rúpa."
+      },
+      {
+        "label": "Fire Consumes Fetters",
+        "description": "Supramundane wisdom—wholesome factors harmonize and transform the practitioner into a Noble One."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Core Factors in Early Vipassanā Training",
+      "caption": "Distinct roles of the mental qualities introduced in Chapter 6.",
+      "headers": [
+        "Factor",
+        "Analogy in Text",
+        "Function in Practice"
+      ],
+      "rows": [
+        [
+          "Wise Attention (yoniso manasikāra)",
+          "Monitoring the speed of rubbing sticks",
+          "Keeps awareness directed to present náma and rúpa"
+        ],
+        [
+          "Mindfulness (sati)",
+          "A camera taking an unevaluated picture",
+          "Knows present-moment objects with bare, non-verbal attention"
+        ],
+        [
+          "Momentary Concentration",
+          "A baby's walker",
+          "Stabilizes fledgling mindfulness and suppresses the five hindrances"
+        ],
+        [
+          "Clear Comprehension (sampajañña)",
+          "Initial weak heat from friction",
+          "Early insight-knowledge prior to burning off defilements"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

@@ -1,0 +1,91 @@
+{
+  "id": "BK-008-ch-05",
+  "order": 5,
+  "headline": "The Chain Reaction of Valuation, Fetters, and the Three Roots",
+  "sectionScope": "Chapter 1, Part 4 (pp. 7–8)",
+  "content": "Once labels fire, a rapid chain reaction follows: imagination lends Seurat's print the dip of sailboats, cool prickly lawn, and warm sunlight on upturned faces, and in a blink **liking and disliking** join in (*\"I like the sailboat—but not the plum dress\"*). Turning to evening clouds framed by the window summons even stronger unasked-for memories—a loved one's face, sunlight on a white curtain, wildflowers in an abandoned lot. If ink on paper can pull cords of feeling, how much more so \"real\" sights?\n\nDesire arises because a lovely sight sparks a pleasant feeling we want to prolong. Mistaking both contact and pleasure for stable, the mind tries to snare the image in a web of attachment—yet as image and pleasure slip away, *\"the weaver who's caught in a web of wanting\"* is trapped by what \"catches the eye.\" Thatcher illustrates this volatility with two everyday mirrors: a spouse's face whose smile lifts your mood until a frown reverses it, and your own face in the mirror. Strictly speaking, a mirror holds only a patch of color, not an \"I\"; yet spotting wrinkles or white hairs sparks distress only because you link that image to the concept of **\"self\"** (unlike an elderly stranger's face, which leaves you unshaken).\n\nAll such emotional swings reflect the **ten mental fetters**—sensual craving, ill-will, conceit, wrong views, doubt, attachment to rituals, existential craving, envy, stinginess, and ignorance—mental ropes binding beings to suffering. All ten grow from three dormant unwholesome roots: **greed (*lobha*)**, **hatred (*dosa*)**, and **delusion (*moha*)**. Every visual reaction falls into one of three modes: liking (the sprout of greed), disliking (rooted in hatred), or indifferent unawareness (shrouded in ignorance). Among the fifty-two mental factors (*cetasika*)—neutral, wholesome, and unwholesome—greed and hatred lie dormant until an appropriate object wakes them. Burning off that haze starts simply by watching the mind react to sense-impressions.",
+  "keyTerms": [
+    {
+      "term": "Lobha, Dosa, Moha",
+      "meaning": "The three unwholesome roots—greed (lobha), hatred (dosa), and delusion (moha)—from which all ten fetters spring."
+    },
+    {
+      "term": "Ten Fetters",
+      "meaning": "Sensual craving, ill-will, conceit, wrong views, doubt, attachment to rituals, existential craving, envy, stinginess, and ignorance."
+    },
+    {
+      "term": "Cetasika (Fifty-Two Mental Factors)",
+      "meaning": "Morally neutral (e.g., volition, feeling, attention), wholesome (e.g., compassion, mindfulness), and unwholesome (e.g., greed, delusion) factors accompanying consciousness."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Behavioral Economics & Psychology",
+      "concept": "Affective tagging & self-referential bias",
+      "relation": "Just as wrinkles distress us only when tied to 'self'—not on a stranger—cognitive bias amplifies emotional valence whenever identity is attached to a cue."
+    },
+    {
+      "stream": "Systems Thinking",
+      "concept": "Latent triggers & cascading feedback",
+      "relation": "Dormant greed and hatred behave like latent state variables activated instantaneously by provocative sensory inputs."
+    }
+  ],
+  "keyTakeaway": "Every reaction to a sight—liking, disliking, or indifferent mist—traces back to greed (lobha), hatred (dosa), and delusion (moha), which weave the ten fetters whenever a color-patch is mistaken for a lasting pleasure or tied to 'self.'",
+  "diagram": {
+    "type": "cycle",
+    "title": "How a Color-Patch Weaves the Web of Wanting",
+    "caption": "The recurring loop from eye contact to dormant fetters (pp. 7–8).",
+    "nodes": [
+      {
+        "label": "1. Sensory Contact",
+        "description": "A color-patch (painting, clouds, spouse's smile, mirror reflection) meets the eye."
+      },
+      {
+        "label": "2. Labeling & Self-Link",
+        "description": "Memory animates the image and may attach it to the concept of 'self.'"
+      },
+      {
+        "label": "3. Pleasant / Unpleasant / Neutral Feeling",
+        "description": "Imagination and valuation spark liking, disliking, or indifferent haze."
+      },
+      {
+        "label": "4. Root Activation (Lobha / Dosa / Moha)",
+        "description": "Dormant greed, hatred, or delusion flare up, weaving the ten fetters."
+      },
+      {
+        "label": "5. Instability & Entanglement",
+        "description": "Because the feeling cannot last, the weaver gets caught in wanting and distress."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Three Modes of Visual Reaction and Their Roots",
+      "caption": "Mapping mild everyday reactions to the three unwholesome roots.",
+      "headers": [
+        "Everyday Reaction",
+        "Underlying Root (Pāli)",
+        "Example from Chapter 1"
+      ],
+      "rows": [
+        [
+          "Liking / Attraction",
+          "Greed / Desire (lobha)",
+          "Admiring evening clouds, sailboat, or a younger mirror reflection."
+        ],
+        [
+          "Disliking / Aversion",
+          "Hatred (dosa)",
+          "Disliking the plum dress, a spouse's frown, or signs of aging."
+        ],
+        [
+          "Indifference (with unawareness)",
+          "Delusion / Ignorance (moha)",
+          "Viewing neutral sights through the mist of ignorance."
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

@@ -76,19 +76,14 @@
       "updatedAt": "2026-12-29T17:47:25.379886+00:00"
     },
     "BK-008": {
-      "status": "pending",
-      "chapters_done": 0,
+      "status": "verified",
+      "chapters_done": 48,
       "target_chapters": 48,
-      "content_chars": 0,
-      "actual_chars": 0,
-      "pct_of_original": 0.0,
-      "errors": [
-        "BK-008: missing meta.json",
-        "BK-008: 0/48 chapters generated",
-        "BK-008: total prose 0 < 30% floor 90,296",
-        "BK-008: missing extras.json"
-      ],
-      "updatedAt": "2026-12-29T17:43:00.930792+00:00"
+      "content_chars": 117481,
+      "actual_chars": 335566,
+      "pct_of_original": 39.0,
+      "errors": [],
+      "updatedAt": "2026-12-29T17:51:57.407428+00:00"
     },
     "BK-009": {
       "status": "verified",

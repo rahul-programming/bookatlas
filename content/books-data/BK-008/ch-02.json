@@ -1,0 +1,79 @@
+{
+  "id": "BK-008-ch-02",
+  "order": 2,
+  "headline": "Hanging Seurat Opposite the Buddha: Breaking Seeing Into Components",
+  "sectionScope": "Chapter 1, Part 1 (pp. 1–2)",
+  "content": "Chapter 1 opens with the spontaneous composition of a present moment: hammer and nails, a wall, jasmine scent rising from a teapot, a friend's framed art print, and ourselves hoisting the heavy wood-and-glass frame onto a nail. The print is Georges Seurat's *A Sunday Afternoon on the Island of La Grande Jatte*—Parisians lounging and walking beside the Seine under golden light and long shadows. As the eye darts across trees, people, and boats, we notice our lack of art expertise and imagine needing an \"artist's eye\" to decode line, color, and perspective.\n\nBy chance, the print hangs directly opposite a photograph of the Buddha statue at Sri Lanka's **Jayanthi Vihāra**. Catching sight of that serene gaze scatters artistic concerns and raises a deeper question: *\"What would the Buddha have seen, looking at Seurat's painting?\"* Better yet, how can we see with the eye of wisdom so as to crack ignorance itself and become free of unease? Into the stillness—broken by the scent of rain and *Pok! Pok!* of drops hitting flagstones—flashes a line from **Majjhima Nikāya 10**: *\"Here, O bhikkhus, a bhikkhu knows the eye and material forms and the fetter that arises dependent on both.\"*\n\nThough seeing feels like one seamless event, this sutta splits it into three distinct components: (1) the eye itself, (2) images—the colored shapes seen, and (3) the mental states that bubble up where eye and image intersect. Thatcher acknowledges that artists and thinkers have long praised observation: Leonardo da Vinci urged noticing the tenderness on faces in cloudy twilight streets, and fictional sleuth Sherlock Holmes deduces a horse's weight and breed from a single horseshoe. Yet such feats only refine everyday **conceptualization**—the rapid thinking by which the mind leaps from seeing an unnamed color-patch to perceiving a pigeon, plane, or kite.",
+  "keyTerms": [
+    {
+      "term": "Three Components of Seeing (MN 10)",
+      "meaning": "The eye (sense-organ), material forms (colored shapes), and the mental fetter that arises dependent on both."
+    },
+    {
+      "term": "Conceptualization",
+      "meaning": "The everyday mental leap from raw, unnamed color-patches to interpreted, named categories (such as distinguishing a pigeon from a plane or kite)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Visual Arts (Leonardo da Vinci)",
+      "concept": "Skillful visual observation",
+      "relation": "Artists decode line, color, and light for beauty and craft, extending the same interpretive perception used in everyday life."
+    },
+    {
+      "stream": "Detective Fiction (Sherlock Holmes)",
+      "concept": "Deductive scrutiny",
+      "relation": "Inferring a horse's breed and weight from a horseshoe relies on sharpening conceptual leaps rather than questioning how perception arises."
+    }
+  ],
+  "keyTakeaway": "Unlike artistic or detective observation—which merely refines conceptual interpretation—the Buddha's starting point in MN 10 breaks seeing into three distinct elements: the eye, visible color-shapes, and the mental fetter arising from their contact.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Threefold Anatomy of Seeing (MN 10)",
+    "caption": "Splitting a seemingly seamless visual event into its causal components.",
+    "nodes": [
+      {
+        "label": "1. The Eye",
+        "description": "The physical sense-organ through which visual impressions enter awareness."
+      },
+      {
+        "label": "2. Material Forms",
+        "description": "Raw colored shapes (such as patches on Seurat's canvas or a moving speck in the sky)."
+      },
+      {
+        "label": "3. Dependent Mental Fetter",
+        "description": "The reactive mental states that bubble to life at the intersection of eye and image."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Three Ways of Looking at a Scene",
+      "caption": "Contrasting conventional mastery with the liberating inquiry raised by the Buddha's gaze.",
+      "headers": [
+        "Perspective",
+        "Example in Text",
+        "Aim of Observation"
+      ],
+      "rows": [
+        [
+          "Artist's Eye",
+          "Seurat's La Grande Jatte; da Vinci's twilight faces",
+          "Decode line, color, perspective, and aesthetic beauty."
+        ],
+        [
+          "Detective's Eye",
+          "Sherlock Holmes examining a horseshoe",
+          "Deduce facts and extend everyday conceptual interpretation."
+        ],
+        [
+          "Buddha's Eye (MN 10)",
+          "Statue at Jayanthi Vihāra; raindrop recollection",
+          "Know eye, material forms, and dependent fetter to crack ignorance."
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

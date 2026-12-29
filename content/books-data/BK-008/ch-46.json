@@ -1,0 +1,76 @@
+{
+  "id": "BK-008-ch-46",
+  "order": 46,
+  "headline": "Conventions on the Shelf: Neutral Objects, Effortless Ethics, and Genuine Gold",
+  "sectionScope": "Chapter 7 (pp. 87–88): Neutral objects vs. nāma-rūpa, how arahants use concepts without attachment, effortless morality, and the three marks",
+  "content": "What about neutral objects, like the wall behind Seurat's print, that stir neither liking nor disliking? Seeing a wall still involves perceiving a relatively permanent \"Thing\" lasting years rather than a momentary burst of whiteness. While daily life ignores neutral objects, bare nāma-rūpa is impossible to ignore—it commands vivid attention precisely because ordinary inventory never reveals it.\n\nNor does ultimate truth flatten life into unvarying beige. Awakened beings still distinguish a pen from a cup, milk from coffee, and a blooming white hawthorn from a garbage-strewn alley; names simply sit on a shelf, lifted or dropped as needed without wrong view or attachment. The mind grows lighter, free of partiality's suffering.\n\nMore importantly, penetrating delusion never dissolves morality into amoral sensation. Unlike unliberated beings who can commit grave harm if pushed hard enough, an enlightened person's ethical purity is effortless and unbreakable—incapable of killing or stealing under any provocation.\n\nOrdinary people can only compare one pleasant sensation with another, like gullible children staking their lives on imitation beads. An arahant compares even the finest sense-pleasure against Nibbāna and finds no contest—like holding twenty-four-carat gold. As Mahāsi Sayādaw writes in his Sallekha Sutta discourse, witnessing the complete extinction of ever-arising phenomena reveals the highest bliss, showing ordinary flux to be painful (dukkha) by comparison.\n\nThe Buddha declares nāma-rūpa to be impermanent (anicca), unsatisfactory (dukkha—fleeting as lights flickering on a river), and impersonal (anattā—immune to anyone's willpower, arising only through conditions and lacking any intrinsic identity).",
+  "keyTerms": [
+    {
+      "term": "Neutral Object vs. Nāma-Rūpa",
+      "meaning": "Even an indifferent wall is normally cognized as a persistent Thing; bare nāma-rūpa is an arising-and-vanishing sensory burst that commands fresh attention."
+    },
+    {
+      "term": "Conventions on the Shelf",
+      "meaning": "Arahants still use conceptual names functionally when communicating or acting, but without wrong view, preference, or clinging."
+    },
+    {
+      "term": "Imitation Beads vs. 24-Carat Gold",
+      "meaning": "Analogy contrasting fleeting sensory pleasures (prized by ordinary folk) with the incomparable bliss of Nibbāna known directly by awakened ones."
+    },
+    {
+      "term": "Three Marks (Anicca, Dukkha, Anattā)",
+      "meaning": "Impermanence, unsatisfactoriness (inability to last), and impersonality (beyond willful control, conditioned, and devoid of intrinsic identity)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Moral Philosophy (Virtue Ethics)",
+      "concept": "Spontaneous vs. Forced Virtue",
+      "relation": "Just as mature virtue ethics envisions goodness flowing effortlessly from purified character rather than rule-enforcement, an arahant's ethics arise naturally from innate purity of mind."
+    },
+    {
+      "stream": "Philosophy of Language",
+      "concept": "Pragmatic Instrumentalism",
+      "relation": "Keeping names 'on the shelf' to pick up or set down as needed reflects treating conventional language as a useful tool rather than a mirror of absolute entities."
+    }
+  ],
+  "keyTakeaway": "Seeing ultimate reality neither blinds you to daily distinctions nor undermines ethics: arahants keep concepts lightly on the shelf, act with effortless moral purity, and treasure Nibbāna's 24-carat peace far above fleeting sensory baubles.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "How Liberated Awareness Relates to Concepts and Ethics",
+    "caption": "Ordinary perception fuses concepts with clinging; awakened perception separates utility from attachment (pp. 87–88).",
+    "nodes": [
+      {
+        "label": "Sensory Flux (Nāma-Rūpa)",
+        "description": "Seen clearly as impermanent, unsatisfactory (dukkha), and beyond personal control (anattā)."
+      },
+      {
+        "label": "Conventions on the Shelf",
+        "description": "Pen, cup, hawthorn, and garbage remain recognizable—picked up for utility without wrong view."
+      },
+      {
+        "label": "No Partiality or Clinging",
+        "description": "Compared with Nibbāna's 24-carat bliss, sensory highs and lows lose power to sway the mind."
+      },
+      {
+        "label": "Effortless Ethical Purity",
+        "description": "Innate freedom from greed, hatred, and delusion makes harming others impossible."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Ordinary Mind vs. Arahant in Everyday Life",
+      "caption": "Comparing how unliberated and liberated minds handle neutral objects, concepts, ethics, and pleasure (pp. 87–88).",
+      "headers": ["Domain", "Ordinary Person", "Enlightened Person (Arahant)"],
+      "rows": [
+        ["Neutral Objects", "Ignored as persistent 'Things' (e.g., a wall)", "Seen vividly as momentary bursts of nāma-rūpa"],
+        ["Concepts & Names", "Fused with wrong view and partiality", "Kept 'on the shelf'—used functionally without clinging"],
+        ["Ethical Conduct", "Vulnerable to harmful acts under strong provocation", "Effortlessly pure; incapable of killing or stealing"],
+        ["Value Comparison", "Compares pleasant sensations to other sensations", "Compares all sensations to Nibbāna (real gold vs. beads)"]
+      ]
+    }
+  ]
+}

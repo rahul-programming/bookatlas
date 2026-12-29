@@ -1,0 +1,93 @@
+{
+  "id": "BK-008-ch-16",
+  "order": 16,
+  "headline": "Chapter 3 (pp. 29–30): Not an Infant's Un-Knowing — Discerning Impermanence",
+  "sectionScope": "Chapter 3 — Direct testing, Four Foundations of Mindfulness, infant comparison, and anicca as momentaneity",
+  "content": "Only direct meditation practice can verify *Just Seeing* (and *Nibbāna*), because ultimate truth rests on direct vision, not prior reasoning. Mahāsi Sayādaw overcame early skepticism once he seriously practiced the *Four Foundations of Mindfulness* (*Satipaṭṭhāna*: body, feelings, consciousness, mind-objects), finding it leaves no room for absent-mindedness. No special aptitude is required—only earnest training—to \"taste the dhamma\" (the true nature of conditioned and unconditioned realities) directly.\n\nThatcher next answers a key objection: isn't perceiving unnamed color-patches merely regressing to infancy—a passive *un-knowing*? No, she replies, because raw color or sound is *not* the goal of meditation. Liberation from suffering requires directly seeing the *impermanence* (*anicca*) of every impression. Mindful interception temporarily suspends delusion and craving (which end permanently only at full enlightenment). Unlike a meditator, an infant still reaches to grasp pleasing color-patches—unaware they are momentary and ownerless.\n\nTrue *Just Seeing* therefore knows forms as impermanent, impersonal, and ownerless, naturally loosening infatuation. Footnote 30 cites Mahāsi Sayādaw's *Great Discourse on Not Self*: knowing shapes isn't self-clinging (awakened ones still recognize conventional forms), nor does missing shapes erase ego (as babies show). Ven. Sujīva advises attending specifically to the inherent *sign of impermanence*, priming the mind with right view rather than bias. And *anicca* means *momentaneity*: even while watching TV for an hour, each act of seeing never lasts an hour.",
+  "keyTerms": [
+    {
+      "term": "Four Foundations of Mindfulness (Satipaṭṭhāna)",
+      "meaning": "The four domains for cultivating sati: (1) body, (2) feelings, (3) consciousness, and (4) mind-objects."
+    },
+    {
+      "term": "Dhamma (true nature)",
+      "meaning": "In footnote 29, the true nature of realities—both conditioned (nāma-rūpa) and unconditioned (Nibbāna)."
+    },
+    {
+      "term": "Anicca (momentaneity)",
+      "meaning": "Impermanence defined strictly as moment-to-moment arising and vanishing, rather than gradual decay over hours or years."
+    },
+    {
+      "term": "Right view (priming attention)",
+      "meaning": "Oriented awareness that discerns inherent impermanence without imposing preconceived conceptual bias onto phenomena."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Developmental Psychology",
+      "concept": "Pre-verbal perception vs. metacognitive insight",
+      "relation": "Thatcher distinguishes an infant's pre-verbal perception (which still grasps pleasurably) from an adult meditator's mindful discernment of transience and ownerlessness."
+    },
+    {
+      "stream": "Frame-by-Frame Film / Video",
+      "concept": "Illusion of continuous viewing",
+      "relation": "Just as an hour-long TV program consists of fleeting frames rather than one static image, Thatcher notes that 'watching TV for an hour' is actually countless momentary acts of seeing."
+    }
+  ],
+  "keyTakeaway": "Just Seeing is not a regression to an infant's pre-verbal gaze, because a baby still grasps unnamed color-patches. True Just Seeing combines bare awareness with direct discernment of anicca (momentaneity), impersonality, and ownerlessness.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Infant's Pre-Verbal Seeing vs. Meditator's Just Seeing",
+    "caption": "Why bare perception alone is not the goal—impermanence must be directly discerned.",
+    "comparison": {
+      "sideA": {
+        "title": "Infant in the Crib",
+        "items": [
+          "Does not know conventional names ('teddy bear')",
+          "Passive un-knowing without mindfulness or wisdom",
+          "Reaches out to grasp pleasing color-patches",
+          "Self-view and craving remain fully intact"
+        ]
+      },
+      "sideB": {
+        "title": "Vipassanā Meditator",
+        "items": [
+          "Intercepts naming via sati and paññā",
+          "Deliberately primed with right view (Ven. Sujīva)",
+          "Discerns momentaneity (anicca), impersonality, ownerlessness",
+          "Infatuation and craving naturally diminish"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Three Essential Distinctions in Chapter 3 (pp. 29–30)",
+      "caption": "Summarizing Mahāsi Sayādaw, Ven. Sujīva, and Thatcher's definition of anicca.",
+      "headers": [
+        "Concept",
+        "What It Is NOT",
+        "What It Actually Means"
+      ],
+      "rows": [
+        [
+          "Verifying Just Seeing",
+          "Reasoning it out beforehand conceptually",
+          "Direct trial via the Four Foundations of Mindfulness (tasting dhamma)"
+        ],
+        [
+          "Goal of Just Seeing",
+          "Merely seeing blank color-patches like an infant",
+          "Liberation from suffering by seeing impermanence and ownerlessness"
+        ],
+        [
+          "Impermanence (anicca)",
+          "A single act of watching TV lasting one hour",
+          "Momentaneity: instantaneous arising and vanishing in each blip"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

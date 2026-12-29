@@ -1,0 +1,67 @@
+{
+  "id": "BK-008-ch-44",
+  "order": 44,
+  "headline": "After Stream-Entry: Climbing Four Ladders and the Pianist's Art",
+  "sectionScope": "Chapter 6 (pp. 83–85): Post-awakening fluctuation, renewed effort for higher paths, and the celebrated pianist analogy",
+  "content": "Becoming a streamwinner does not keep a meditator fixed at equanimity about formations. As Mahāsi Sayādaw notes, upon resuming vipassanā, bodily and mental processes appear coarse again—like the knowledge of arising and passing away (No. 4). Reaching higher paths requires developing insight anew, though far faster: regaining equanimity may take only a day or an hour. Like climbing four ladders, each stage demands fresh effort.\n\nWhat never fluctuates is the streamwinner's firsthand certainty that Nibbāna is real and the guarantee of final awakening within seven lifetimes. Unlike ordinary beings cycling endlessly through saṁsāra, the streamwinner has cut the circle—the goal of insight meditation.\n\nLike a celebrated pianist who plays splendidly one night and only passably the next, peak brilliance cannot be willed—yet it would never happen without years of training. So too, wisdom flashes forth unpredictably when conditions ripen.",
+  "keyTerms": [
+    {
+      "term": "Streamwinner (Sotāpanna)",
+      "meaning": "A Noble One who has reached the first stage of enlightenment, directly knowing Nibbāna and guaranteed final liberation within seven lifetimes."
+    },
+    {
+      "term": "Arising and Passing Away (No. 4)",
+      "meaning": "The earlier, coarser stage of insight to which even Noble disciples commonly return when resuming practice for higher paths."
+    },
+    {
+      "term": "Fruition Attainment",
+      "meaning": "Re-experiencing the already-achieved realization of Nibbāna, which is easier than developing fresh insight for the next higher path."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Musical Performance",
+      "concept": "Prepared Spontaneity",
+      "relation": "A celebrated pianist cannot will inspiration on a specific evening, yet years of training make luminous performances possible whenever conditions align."
+    }
+  ],
+  "keyTakeaway": "Stream-entry guarantees final freedom within seven lifetimes, yet each higher path is a new ladder requiring fresh effort—and like a concert pianist's finest night, awakening flashes forth unpredictably once patient training sets the conditions.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Post-Stream-Entry Practice: Four Ladders to Final Liberation",
+    "caption": "Why even Noble Ones rebuild from Stage 4 when aiming for higher paths (pp. 83–84).",
+    "nodes": [
+      {
+        "label": "Stream-Entry Achieved",
+        "description": "Direct certainty of Nibbāna; maximum of seven lifetimes remaining in saṁsāra."
+      },
+      {
+        "label": "Resume Practice at Stage 4",
+        "description": "Phenomena initially appear coarser again (knowledge of arising and passing away)."
+      },
+      {
+        "label": "Swiftly Rebuild to Equanimity",
+        "description": "Effort develops insight anew—often in one day or even one hour."
+      },
+      {
+        "label": "Higher Path Realization",
+        "description": "Fresh effort climbs the next ladder toward complete liberation."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "What Fluctuates vs. What Remains Fixed After Stream-Entry",
+      "caption": "Distinguishing momentary practice variation from irreversible attainment (pp. 83–84).",
+      "headers": ["Aspect", "Fluctuates?", "Explanation"],
+      "rows": [
+        ["Mindfulness & insight level", "Yes", "May drop back to Stage 4 (arising and passing away) when resuming practice"],
+        ["Effort for higher paths", "Yes", "Each higher path requires developing insight anew, like climbing four ladders"],
+        ["Speed of returning to equanimity", "Faster", "Can often be regained in a single day or hour compared with initial training"],
+        ["Knowledge of Nibbāna's reality", "No", "Irreversible direct certainty; guaranteed liberation within seven lifetimes"]
+      ]
+    }
+  ]
+}

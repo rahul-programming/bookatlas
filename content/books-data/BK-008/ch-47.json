@@ -1,0 +1,76 @@
+{
+  "id": "BK-008-ch-47",
+  "order": 47,
+  "headline": "A Group of Bones on the Road: Seeing the Dhamma and Turning to the Open Sea",
+  "sectionScope": "Chapter 7 (pp. 89–91): Paradox of non-disappointment, the monk and the smiling woman, Saṁyutta Nikāya inversion, seeing the Buddha, and closing reflection",
+  "content": "Once impermanence, unsatisfactoriness, and nonself stamp their seal on the mind, everything appears inverted—yet, paradoxically, one is not disappointed. Seeing those traits severs attachment and halts the machine of suffering, so the world returns like an indestructible treasure.\n\nAn old story captures how radically perspective can revolve. Walking on morning alms-round, a monk passed a richly dressed woman fleeing a quarrel with her husband; she smiled, revealing her teeth. Where an ordinary passerby might see friendliness, a detective suspicion, and an artist light and shadow, the monk saw something utterly different. When her husband ran up asking if a woman had passed, the Elder replied: \"Whether it was a man or woman that passed I noticed not; but only that, on this road, there goes a group of bones.\" Rather than mourning lost plastic pearls, he gained genuine ones—penetrating the non-worth of nāma-rūpa and attaining full enlightenment right there.\n\nUltimate truth inverts worldly values. As the Saṁyutta Nikāya (3:12) says, what gods and humans call happiness (sukha), the noble ones know as dukkha, and what the world fears—the dissolution of body-self and freedom from objects—sages realize as the highest happiness.\n\nYet windows open everywhere inside saṁsāra's canvas: even a glimpse of teeth or a park painting can pour the light of Dhamma through the mind, turning one into the stream toward Nibbāna—the fourth, unchanging ultimate reality. Gazing at a Buddha-picture on a wall is not really seeing the Buddha; as SN 22:87 declares, \"Whoever sees the dhamma sees me.\" With cold tea and darkness closing over the hall, museums, earth, and stars, the book closes with a quiet urgency: turn now to the present moment, and cut a fissure from dukkha's stream toward the open sea of freedom.",
+  "keyTerms": [
+    {
+      "term": "The Elder & the Group of Bones",
+      "meaning": "Classic Theravāda story illustrating how seeing bare physical elements rather than conventional gender or allure triggered immediate full awakening."
+    },
+    {
+      "term": "Plastic Pearls vs. Genuine Pearls",
+      "meaning": "Rebuts the fear that seeing ultimate truth is bleak or life-denying: trading illusions for liberation is joyous gain, not loss."
+    },
+    {
+      "term": "Fourth Ultimate Reality (Nibbāna)",
+      "meaning": "Unlike changing nāma-rūpa, Nibbāna is unconditioned, permanent happiness—realized by turning against the daily flood of sense-objects."
+    },
+    {
+      "term": "Seeing the Dhamma = Seeing the Buddha",
+      "meaning": "From Saṁyutta Nikāya 22:87: truly seeing the Buddha means perceiving nāma-rūpa arising and passing away and then Nibbāna, not gazing at an image."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Epistemology & Perspective Shifts",
+      "concept": "Observer-Dependent Framing",
+      "relation": "The detective, artist, ordinary passerby, and monk each look at the identical scene yet extract radically different realities depending on their governing mental frame."
+    },
+    {
+      "stream": "Philosophy of Liberation",
+      "concept": "Axiological Inversion",
+      "relation": "Like Plato's allegory of the cave where sunlight initially looks strange to prisoners, SN 3:12 describes a complete reversal between worldly 'happiness' and enlightened freedom."
+    }
+  ],
+  "keyTakeaway": "Ultimate truth inverts worldly values—turning fleeting 'happiness' into dukkha and letting go into liberation—yet anyone can crack the code through a single present-moment window, seeing the Dhamma directly and stepping toward Nibbāna's open sea.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "From Worldly Seeing to Seeing the Dhamma",
+    "caption": "How a radical shift in perception cuts a fissure out of dukkha's stream toward Nibbāna (pp. 89–91).",
+    "nodes": [
+      {
+        "label": "Multiple Conventional Lenses",
+        "description": "Passerby (friendliness), detective (clues), artist (proportions and shadows) remain inside concepts."
+      },
+      {
+        "label": "Window of Direct Insight",
+        "description": "The Elder sees bare elements ('a group of bones'); the three marks stamp the mind."
+      },
+      {
+        "label": "Axiological Inversion (SN 3:12)",
+        "description": "Worldly sukha is seen as dukkha; release from objects becomes genuine, unshakable bliss."
+      },
+      {
+        "label": "Nibbāna: The Open Sea",
+        "description": "Seeing the Dhamma directly (not a picture) realizes the fourth, unchanging ultimate reality."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Four Perspectives on the Smiling Woman",
+      "caption": "How different frames interpret the exact same roadside encounter (pp. 89–90).",
+      "headers": ["Observer", "What Is Seen", "Underlying Mode"],
+      "rows": [
+        ["Ordinary Passerby", "A friendly smiling woman", "Conventional social perception"],
+        ["Detective", "Glances over the shoulder, gold bracelets", "Analytical / investigative concept"],
+        ["Artist", "Facial proportions, sari shadows", "Aesthetic / compositional framing"],
+        ["The Elder (Monk)", "'A group of bones' on the road", "Ultimate insight penetrating form → arahantship"]
+      ]
+    }
+  ]
+}
