@@ -3,19 +3,31 @@ import {
   Activity,
   BookMarked,
   BookmarkCheck,
+  CheckCircle2,
   ChevronDown,
   Compass,
+  Heart,
   RefreshCw,
   Sparkles,
 } from "lucide-react";
-import { LibraryView } from "./components/LibraryView";
+import { LibraryView, type LibraryListFilter } from "./components/LibraryView";
 import {
   fetchVersionManifest,
   idbListKeys,
   loadCachedJson,
   syncChangedCachedBooks,
 } from "./lib/cache";
-import { loadCurrentlyReading, loadCurrentlyReadingAsync, saveCurrentlyReading } from "./lib/study";
+import {
+  loadCompleted,
+  loadCompletedAsync,
+  loadCurrentlyReading,
+  loadCurrentlyReadingAsync,
+  loadFavorites,
+  loadFavoritesAsync,
+  saveCompleted,
+  saveCurrentlyReading,
+  saveFavorites,
+} from "./lib/study";
 import type {
   CatalogPayload,
   DomainSlug,
@@ -37,7 +49,7 @@ const TaxonomyAtlasView = lazy(() =>
 );
 
 type RouteState =
-  | { view: "library"; stream: DomainSlug | "all"; subtheme: string; readingOnly?: boolean }
+  | { view: "library"; stream: DomainSlug | "all"; subtheme: string; listFilter: LibraryListFilter }
   | { view: "book"; bookId: string }
   | { view: "pipeline" }
   | { view: "atlas" };
@@ -50,22 +62,27 @@ function parseRouteString(rawHash: string): RouteState {
     return { view: "book", bookId: h.slice(5).toUpperCase() };
   }
   if (h === "reading") {
-    return { view: "library", stream: "all", subtheme: "", readingOnly: true };
+    return { view: "library", stream: "all", subtheme: "", listFilter: "reading" };
+  }
+  if (h === "favorites") {
+    return { view: "library", stream: "all", subtheme: "", listFilter: "favorites" };
+  }
+  if (h === "completed") {
+    return { view: "library", stream: "all", subtheme: "", listFilter: "completed" };
   }
   if (h.startsWith("stream/")) {
     const rest = h.slice(7);
     if (rest.endsWith("/reading")) {
-      const stream = (rest.slice(0, -8) || "all") as DomainSlug | "all";
-      return { view: "library", stream, subtheme: "", readingOnly: true };
+      return { view: "library", stream: (rest.slice(0, -8) || "all") as DomainSlug | "all", subtheme: "", listFilter: "reading" };
     }
     const [streamPart, subEncoded] = rest.split("/sub/");
     const stream = (streamPart || "all") as DomainSlug | "all";
     const subtheme = subEncoded ? decodeURIComponent(subEncoded) : "";
-    return { view: "library", stream, subtheme, readingOnly: false };
+    return { view: "library", stream, subtheme, listFilter: "all" };
   }
   if (h === "pipeline") return { view: "pipeline" };
   if (h === "atlas") return { view: "atlas" };
-  return { view: "library", stream: "all", subtheme: "", readingOnly: false };
+  return { view: "library", stream: "all", subtheme: "", listFilter: "all" };
 }
 
 function getInitialRoute(): RouteState {
@@ -77,15 +94,18 @@ function getInitialRoute(): RouteState {
     window.location.hash = saved;
     return parseRouteString(saved);
   }
-  return { view: "library", stream: "all", subtheme: "", readingOnly: false };
+  return { view: "library", stream: "all", subtheme: "", listFilter: "all" };
 }
 
 function routeToHash(route: RouteState): string {
   if (route.view === "book") return `#/book/${route.bookId}`;
   if (route.view === "pipeline") return "#/pipeline";
   if (route.view === "atlas") return "#/atlas";
-  if (route.readingOnly) {
-    return route.stream === "all" ? "#/reading" : `#/stream/${route.stream}/reading`;
+  if (route.listFilter !== "all" && route.stream === "all") {
+    return `#/${route.listFilter}`;
+  }
+  if (route.listFilter === "reading" && route.stream !== "all") {
+    return `#/stream/${route.stream}/reading`;
   }
   if (route.stream !== "all") {
     return route.subtheme
@@ -110,6 +130,8 @@ export function App() {
   const [pipeline, setPipeline] = useState<PipelinePayload | null>(null);
   const [cachedIds, setCachedIds] = useState<Set<string>>(new Set());
   const [readingIds, setReadingIds] = useState<string[]>(loadCurrentlyReading);
+  const [favoriteIds, setFavoriteIds] = useState<string[]>(loadFavorites);
+  const [completedIds, setCompletedIds] = useState<string[]>(loadCompleted);
   const [openMenu, setOpenMenu] = useState<DomainSlug | null>(null);
   const [menuPos, setMenuPos] = useState<{ left: number; top: number }>({ left: 12, top: 44 });
   const [searchQuery, setSearchQuery] = useState("");
@@ -198,6 +220,8 @@ export function App() {
 
   useEffect(() => {
     loadCurrentlyReadingAsync().then(setReadingIds);
+    loadFavoritesAsync().then(setFavoriteIds);
+    loadCompletedAsync().then(setCompletedIds);
     syncData(false);
     let lastFocusCheck = Date.now();
     const onFocus = () => {
@@ -249,14 +273,44 @@ export function App() {
 
   const toggleReading = useCallback((bid: string) => {
     setReadingIds((prev) => {
-      const exists = prev.includes(bid);
-      const next = exists ? prev.filter((x) => x !== bid) : [bid, ...prev];
+      const next = prev.includes(bid) ? prev.filter((x) => x !== bid) : [bid, ...prev];
       void saveCurrentlyReading(next);
       return next;
     });
   }, []);
 
+  const toggleFavorite = useCallback((bid: string) => {
+    setFavoriteIds((prev) => {
+      const next = prev.includes(bid) ? prev.filter((x) => x !== bid) : [bid, ...prev];
+      void saveFavorites(next);
+      return next;
+    });
+  }, []);
+
+  const toggleCompleted = useCallback((bid: string) => {
+    setCompletedIds((prev) => {
+      const next = prev.includes(bid) ? prev.filter((x) => x !== bid) : [bid, ...prev];
+      void saveCompleted(next);
+      return next;
+    });
+  }, []);
+
   const books = catalog?.books || [];
+  const validBookIds = useMemo(() => new Set(books.map((b) => b.id)), [books]);
+
+  // Only count IDs that actually exist in BookAtlas catalog (never stale/foreign IDs)
+  const validReadingIds = useMemo(
+    () => (catalog ? readingIds.filter((id) => validBookIds.has(id)) : []),
+    [catalog, readingIds, validBookIds]
+  );
+  const validFavoriteIds = useMemo(
+    () => (catalog ? favoriteIds.filter((id) => validBookIds.has(id)) : []),
+    [catalog, favoriteIds, validBookIds]
+  );
+  const validCompletedIds = useMemo(
+    () => (catalog ? completedIds.filter((id) => validBookIds.has(id)) : []),
+    [catalog, completedIds, validBookIds]
+  );
 
   const domainMenuItems = useMemo(() => {
     const seen = new Map<string, string>();
@@ -289,12 +343,11 @@ export function App() {
     <div>
       {progressPct > 0 && <div className="top-progress" style={{ width: `${progressPct}%` }} />}
 
-      {/* Compact Single Top Bar: All GetEnlightened UI features + Dynamic Domain Sub-Menus + Quota Status */}
       <header className="top-chrome" ref={navBarRef}>
         <nav className="top-nav-bar" aria-label="Main Menu">
           <button
             className="brand-btn"
-            onClick={() => navigate({ view: "library", stream: "all", subtheme: "" })}
+            onClick={() => navigate({ view: "library", stream: "all", subtheme: "", listFilter: "all" })}
           >
             <Sparkles size={16} color="var(--accent)" />
             <span>BookAtlas</span>
@@ -302,20 +355,38 @@ export function App() {
 
           <button
             className={`menu-btn ${
-              route.view === "library" && route.stream === "all" && !route.readingOnly ? "active" : ""
+              route.view === "library" && route.stream === "all" && route.listFilter === "all" ? "active" : ""
             }`}
-            onClick={() => navigate({ view: "library", stream: "all", subtheme: "", readingOnly: false })}
+            onClick={() => navigate({ view: "library", stream: "all", subtheme: "", listFilter: "all" })}
           >
             <BookMarked size={14} /> All Books
           </button>
 
           <button
             className={`menu-btn ${
-              route.view === "library" && route.stream === "all" && route.readingOnly ? "active" : ""
+              route.view === "library" && route.stream === "all" && route.listFilter === "reading" ? "active" : ""
             }`}
-            onClick={() => navigate({ view: "library", stream: "all", subtheme: "", readingOnly: true })}
+            onClick={() => navigate({ view: "library", stream: "all", subtheme: "", listFilter: "reading" })}
           >
-            <BookmarkCheck size={14} /> Currently Reading ({readingIds.length})
+            <BookmarkCheck size={14} /> Currently Reading ({validReadingIds.length})
+          </button>
+
+          <button
+            className={`menu-btn ${
+              route.view === "library" && route.stream === "all" && route.listFilter === "favorites" ? "active" : ""
+            }`}
+            onClick={() => navigate({ view: "library", stream: "all", subtheme: "", listFilter: "favorites" })}
+          >
+            <Heart size={14} /> Favorites ({validFavoriteIds.length})
+          </button>
+
+          <button
+            className={`menu-btn ${
+              route.view === "library" && route.stream === "all" && route.listFilter === "completed" ? "active" : ""
+            }`}
+            onClick={() => navigate({ view: "library", stream: "all", subtheme: "", listFilter: "completed" })}
+          >
+            <CheckCircle2 size={14} /> Completed ({validCompletedIds.length})
           </button>
 
           {domainMenuItems.slice(0, 6).map(([slug, label]) => {
@@ -443,16 +514,16 @@ export function App() {
               const subs = subthemesByDomain[openMenu] || [];
               const streamCount = books.filter((b) => b.stream === openMenu).length;
               const streamReadingCount = books.filter(
-                (b) => b.stream === openMenu && readingIds.includes(b.id)
+                (b) => b.stream === openMenu && validReadingIds.includes(b.id)
               ).length;
               return (
                 <>
                   <button
                     className={`submenu-item ${
-                      isStreamActive && !route.subtheme && !route.readingOnly ? "active" : ""
+                      isStreamActive && !route.subtheme && route.listFilter === "all" ? "active" : ""
                     }`}
                     onClick={() =>
-                      navigate({ view: "library", stream: openMenu, subtheme: "", readingOnly: false })
+                      navigate({ view: "library", stream: openMenu, subtheme: "", listFilter: "all" })
                     }
                   >
                     <span>All {label}</span>
@@ -461,9 +532,9 @@ export function App() {
                     </span>
                   </button>
                   <button
-                    className={`submenu-item ${isStreamActive && route.readingOnly ? "active" : ""}`}
+                    className={`submenu-item ${isStreamActive && route.listFilter === "reading" ? "active" : ""}`}
                     onClick={() =>
-                      navigate({ view: "library", stream: openMenu, subtheme: "", readingOnly: true })
+                      navigate({ view: "library", stream: openMenu, subtheme: "", listFilter: "reading" })
                     }
                   >
                     <span>Currently Reading</span>
@@ -479,7 +550,7 @@ export function App() {
                         isStreamActive && route.subtheme === sub.name ? "active" : ""
                       }`}
                       onClick={() =>
-                        navigate({ view: "library", stream: openMenu, subtheme: sub.name })
+                        navigate({ view: "library", stream: openMenu, subtheme: sub.name, listFilter: "all" })
                       }
                     >
                       <span>{sub.name}</span>
@@ -503,23 +574,27 @@ export function App() {
                 books={books}
                 activeStream={route.stream}
                 activeSubtheme={route.subtheme}
-                readingOnly={Boolean(route.readingOnly)}
-                readingIds={readingIds}
+                listFilter={route.listFilter}
+                readingIds={validReadingIds}
+                favoriteIds={validFavoriteIds}
+                completedIds={validCompletedIds}
                 searchQuery={searchQuery}
                 cachedBookIds={cachedIds}
                 onSearchChange={setSearchQuery}
                 onOpenBook={(bookId) => navigate({ view: "book", bookId })}
                 onToggleReading={toggleReading}
-                onToggleReadingFilter={() =>
+                onToggleFavorite={toggleFavorite}
+                onToggleCompleted={toggleCompleted}
+                onSetListFilter={(filter) =>
                   navigate({
                     view: "library",
                     stream: route.stream,
                     subtheme: "",
-                    readingOnly: !route.readingOnly,
+                    listFilter: filter,
                   })
                 }
                 onClearSubtheme={() =>
-                  navigate({ view: "library", stream: route.stream, subtheme: "", readingOnly: false })
+                  navigate({ view: "library", stream: route.stream, subtheme: "", listFilter: "all" })
                 }
                 onClearSearch={() => setSearchQuery("")}
               />
@@ -529,9 +604,13 @@ export function App() {
               <BookReader
                 catalogBook={activeBook}
                 remoteHash={version?.files[`books/${activeBook.id}.json`]}
-                inReadingList={readingIds.includes(activeBook.id)}
+                inReadingList={validReadingIds.includes(activeBook.id)}
+                inFavorites={validFavoriteIds.includes(activeBook.id)}
+                inCompleted={validCompletedIds.includes(activeBook.id)}
                 onToggleReading={() => toggleReading(activeBook.id)}
-                onBack={() => navigate({ view: "library", stream: "all", subtheme: "", readingOnly: false })}
+                onToggleFavorite={() => toggleFavorite(activeBook.id)}
+                onToggleCompleted={() => toggleCompleted(activeBook.id)}
+                onBack={() => navigate({ view: "library", stream: "all", subtheme: "", listFilter: "all" })}
                 onBookCached={handleBookCached}
                 onActiveChapterProgress={setProgressPct}
               />
@@ -543,7 +622,7 @@ export function App() {
                   <p>Book `{route.bookId}` not found or not yet synthesized.</p>
                   <button
                     className="icon-btn"
-                    onClick={() => navigate({ view: "library", stream: "all", subtheme: "" })}
+                    onClick={() => navigate({ view: "library", stream: "all", subtheme: "", listFilter: "all" })}
                   >
                     Return to All Books
                   </button>
@@ -555,7 +634,7 @@ export function App() {
               <TaxonomyAtlasView
                 taxonomy={taxonomy}
                 onSelectDomain={(slug, sub) =>
-                  navigate({ view: "library", stream: slug, subtheme: sub || "", readingOnly: false })
+                  navigate({ view: "library", stream: slug, subtheme: sub || "", listFilter: "all" })
                 }
                 onOpenBook={(bookId) => navigate({ view: "book", bookId })}
               />

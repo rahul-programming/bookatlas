@@ -1,6 +1,19 @@
 import { useMemo, useState } from "react";
-import { Bookmark, BookmarkCheck, BookmarkPlus, BookOpen, Grid3X3, List, Search, X } from "lucide-react";
-import type { CatalogBook, StreamSlug } from "../types";
+import {
+  Bookmark,
+  BookmarkCheck,
+  BookmarkPlus,
+  BookOpen,
+  CheckCircle2,
+  Grid3X3,
+  Heart,
+  List,
+  Search,
+  X,
+} from "lucide-react";
+import type { CatalogBook, DomainSlug } from "../types";
+
+export type LibraryListFilter = "all" | "reading" | "favorites" | "completed";
 
 export interface BookMarker {
   chIndex: number;
@@ -11,12 +24,8 @@ export interface BookMarker {
 
 export function getBookMarker(bookId: string): BookMarker | null {
   try {
-    const raw = localStorage.getItem(`ge_book_marker_${bookId}`);
+    const raw = localStorage.getItem(`ba_book_marker_${bookId}`);
     if (raw) return JSON.parse(raw) as BookMarker;
-    const legacy = localStorage.getItem(`ge_last_ch_${bookId}`);
-    if (legacy !== null) {
-      return { chIndex: Number(legacy) || 0, tab: "chapters", scrollY: 0, updatedAt: 0 };
-    }
     return null;
   } catch {
     return null;
@@ -25,16 +34,20 @@ export function getBookMarker(bookId: string): BookMarker | null {
 
 interface Props {
   books: CatalogBook[];
-  activeStream: StreamSlug | "all";
+  activeStream: DomainSlug | "all";
   activeSubtheme: string;
-  readingOnly: boolean;
+  listFilter: LibraryListFilter;
   readingIds: string[];
+  favoriteIds: string[];
+  completedIds: string[];
   searchQuery: string;
   cachedBookIds: Set<string>;
   onSearchChange: (value: string) => void;
   onOpenBook: (bookId: string) => void;
   onToggleReading: (bookId: string) => void;
-  onToggleReadingFilter: () => void;
+  onToggleFavorite: (bookId: string) => void;
+  onToggleCompleted: (bookId: string) => void;
+  onSetListFilter: (filter: LibraryListFilter) => void;
   onClearSubtheme: () => void;
   onClearSearch: () => void;
 }
@@ -43,14 +56,18 @@ export function LibraryView({
   books,
   activeStream,
   activeSubtheme,
-  readingOnly,
+  listFilter,
   readingIds,
+  favoriteIds,
+  completedIds,
   searchQuery,
   cachedBookIds: _cachedBookIds,
   onSearchChange,
   onOpenBook,
   onToggleReading,
-  onToggleReadingFilter,
+  onToggleFavorite,
+  onToggleCompleted,
+  onSetListFilter,
   onClearSubtheme,
   onClearSearch,
 }: Props) {
@@ -59,6 +76,8 @@ export function LibraryView({
   const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
 
   const readingSet = useMemo(() => new Set(readingIds), [readingIds]);
+  const favoriteSet = useMemo(() => new Set(favoriteIds), [favoriteIds]);
+  const completedSet = useMemo(() => new Set(completedIds), [completedIds]);
 
   const filtered = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -66,7 +85,9 @@ export function LibraryView({
       .filter((b) => {
         if (activeStream !== "all" && b.stream !== activeStream) return false;
         if (activeSubtheme && b.subtheme !== activeSubtheme) return false;
-        if (readingOnly && !readingSet.has(b.id)) return false;
+        if (listFilter === "reading" && !readingSet.has(b.id)) return false;
+        if (listFilter === "favorites" && !favoriteSet.has(b.id)) return false;
+        if (listFilter === "completed" && !completedSet.has(b.id)) return false;
         if (tierFilter && b.tier !== tierFilter) return false;
         if (statusFilter !== "all" && b.status !== statusFilter) return false;
         if (q) {
@@ -80,14 +101,33 @@ export function LibraryView({
         if (b.status === "verified" && a.status !== "verified") return 1;
         return a.priorityRank - b.priorityRank;
       });
-  }, [books, activeStream, activeSubtheme, readingOnly, readingSet, tierFilter, statusFilter, searchQuery]);
+  }, [
+    books,
+    activeStream,
+    activeSubtheme,
+    listFilter,
+    readingSet,
+    favoriteSet,
+    completedSet,
+    tierFilter,
+    statusFilter,
+    searchQuery,
+  ]);
 
   const readyCount = useMemo(() => books.filter((b) => b.status === "verified").length, [books]);
+
+  const emptyMessage =
+    listFilter === "reading"
+      ? "No books in Currently Reading yet. Click '+ Reading' on any book card to add it."
+      : listFilter === "favorites"
+      ? "No favorite books yet. Click 'Favorite' on any book card to save it here."
+      : listFilter === "completed"
+      ? "No completed books yet. Click 'Complete' on any book card once you finish reading."
+      : "No matching books found.";
 
   return (
     <div className="wide-measure">
       <div className="card">
-        {/* Search Box Alongside Filters — Zero Hero Clutter */}
         <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center", marginBottom: 10 }}>
           <div className="inline-search-wrap">
             <Search
@@ -105,7 +145,7 @@ export function LibraryView({
               className="inline-search-input"
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
-              placeholder="Search books by title, author, ID (e.g. Y-22)..."
+              placeholder="Search books by title, author, ID..."
               aria-label="Search books"
             />
             {searchQuery && (
@@ -146,11 +186,27 @@ export function LibraryView({
           </select>
 
           <button
-            className={`icon-btn ${readingOnly ? "active" : ""}`}
-            onClick={onToggleReadingFilter}
+            className={`icon-btn ${listFilter === "reading" ? "active" : ""}`}
+            onClick={() => onSetListFilter(listFilter === "reading" ? "all" : "reading")}
             title="Filter by Currently Reading"
           >
-            <BookmarkCheck size={14} /> Currently Reading
+            <BookmarkCheck size={14} /> Reading
+          </button>
+
+          <button
+            className={`icon-btn ${listFilter === "favorites" ? "active" : ""}`}
+            onClick={() => onSetListFilter(listFilter === "favorites" ? "all" : "favorites")}
+            title="Filter by Favorites"
+          >
+            <Heart size={14} /> Favorites
+          </button>
+
+          <button
+            className={`icon-btn ${listFilter === "completed" ? "active" : ""}`}
+            onClick={() => onSetListFilter(listFilter === "completed" ? "all" : "completed")}
+            title="Filter by Completed"
+          >
+            <CheckCircle2 size={14} /> Completed
           </button>
 
           <div style={{ display: "flex", gap: 4 }}>
@@ -184,15 +240,15 @@ export function LibraryView({
 
         {filtered.length === 0 ? (
           <div className="card-alt" style={{ textAlign: "center", padding: "24px 16px", color: "var(--muted)" }}>
-            {readingOnly
-              ? "No books in Currently Reading for this view. Click '+ Reading' on any book card to add it."
-              : "No matching books found."}
+            {emptyMessage}
           </div>
         ) : viewMode === "grid" ? (
           <div className="grid-2">
             {filtered.map((b) => {
               const isReady = b.status === "verified";
               const isReading = readingSet.has(b.id);
+              const isFav = favoriteSet.has(b.id);
+              const isDone = completedSet.has(b.id);
               const marker = getBookMarker(b.id);
               return (
                 <div
@@ -224,6 +280,11 @@ export function LibraryView({
                           <Bookmark size={12} /> Ch.{marker.chIndex + 1}/{b.targetChapters}
                         </span>
                       )}
+                      {isDone && (
+                        <span className="badge badge-ok">
+                          <CheckCircle2 size={12} /> Completed
+                        </span>
+                      )}
                       {!isReady && <span className="badge">Queued</span>}
                     </div>
                     <div style={{ fontWeight: 700, fontSize: "1rem", marginBottom: 2 }}>{b.title}</div>
@@ -245,17 +306,43 @@ export function LibraryView({
                       marginTop: 2,
                     }}
                   >
-                    <button
-                      className={`icon-btn ${isReading ? "active" : ""}`}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onToggleReading(b.id);
-                      }}
-                      title={isReading ? "Remove from Currently Reading" : "Add to Currently Reading"}
-                    >
-                      {isReading ? <BookmarkCheck size={14} /> : <BookmarkPlus size={14} />}
-                      {isReading ? "Reading" : "+ Reading"}
-                    </button>
+                    <div style={{ display: "flex", flexWrap: "wrap", gap: 5 }}>
+                      <button
+                        className={`icon-btn ${isReading ? "active" : ""}`}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onToggleReading(b.id);
+                        }}
+                        title={isReading ? "Remove from Currently Reading" : "Add to Currently Reading"}
+                      >
+                        {isReading ? <BookmarkCheck size={14} /> : <BookmarkPlus size={14} />}
+                        {isReading ? "Reading" : "+ Reading"}
+                      </button>
+
+                      <button
+                        className={`icon-btn ${isFav ? "active" : ""}`}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onToggleFavorite(b.id);
+                        }}
+                        title={isFav ? "Remove from Favorites" : "Add to Favorites"}
+                      >
+                        <Heart size={14} fill={isFav ? "currentColor" : "none"} />
+                        {isFav ? "Favorited" : "Favorite"}
+                      </button>
+
+                      <button
+                        className={`icon-btn ${isDone ? "active" : ""}`}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onToggleCompleted(b.id);
+                        }}
+                        title={isDone ? "Mark as Not Completed" : "Mark as Completed"}
+                      >
+                        <CheckCircle2 size={14} />
+                        {isDone ? "Done" : "Complete"}
+                      </button>
+                    </div>
 
                     {isReady ? (
                       <button
