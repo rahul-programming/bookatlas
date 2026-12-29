@@ -189,9 +189,7 @@ export function BookReader({
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
   const articleRef = useRef<HTMLElement | null>(null);
   const fsOverlayRef = useRef<HTMLDivElement | null>(null);
-  const fsLastScrollRef = useRef(0);
   const fsIgnoreScrollUntilRef = useRef(0);
-  const [fsBarHidden, setFsBarHidden] = useState(false);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -209,8 +207,6 @@ export function BookReader({
     window.addEventListener("keydown", onKey);
     if (fullScreen) {
       document.body.style.overflow = "hidden";
-      setFsBarHidden(false);
-      fsLastScrollRef.current = 0;
     } else {
       document.body.style.overflow = "";
     }
@@ -223,10 +219,6 @@ export function BookReader({
   useEffect(() => {
     if (fullScreen && fsOverlayRef.current) {
       fsOverlayRef.current.scrollTop = 0;
-      fsLastScrollRef.current = 0;
-      if (Date.now() >= fsIgnoreScrollUntilRef.current) {
-        setFsBarHidden(false);
-      }
     }
   }, [chIndex, fullScreen]);
 
@@ -1545,51 +1537,7 @@ export function BookReader({
           role="dialog"
           aria-modal="true"
           aria-label="Full screen chapter reader"
-          onScroll={(e) => {
-            if (Date.now() < fsIgnoreScrollUntilRef.current) return;
-            const top = e.currentTarget.scrollTop;
-            const delta = top - fsLastScrollRef.current;
-            if (top <= 16) {
-              setFsBarHidden(false);
-            } else if (delta > 8 && top > 48) {
-              setFsBarHidden(true);
-            } else if (delta < -14) {
-              setFsBarHidden(false);
-            }
-            fsLastScrollRef.current = top;
-          }}
         >
-          <div className={`fullscreen-reader-bar ${fsBarHidden ? "hidden" : ""}`}>
-            <div style={{ display: "flex", alignItems: "center", gap: 8, minWidth: 0 }}>
-              <button
-                className="icon-btn active"
-                onClick={() => setFullScreen(false)}
-                title="Exit Full Screen (Esc)"
-              >
-                <Minimize2 size={14} /> Exit Full Screen
-              </button>
-              <span className="mono" style={{ fontSize: "0.78rem", color: "var(--muted)" }}>
-                Ch.{safeIdx + 1}/{chapters.length} · {book.title}
-              </span>
-            </div>
-            <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
-              <button
-                className="icon-btn"
-                disabled={safeIdx === 0}
-                onClick={() => jumpToChapter(Math.max(0, safeIdx - 1))}
-              >
-                <ChevronLeft size={14} /> Prev
-              </button>
-              <button
-                className="icon-btn"
-                disabled={safeIdx >= chapters.length - 1}
-                onClick={() => jumpToChapter(Math.min(chapters.length - 1, safeIdx + 1))}
-              >
-                Next <ChevronRight size={14} />
-              </button>
-            </div>
-          </div>
-
           <div
             className="fullscreen-reader-body"
             onMouseUp={handleTextSelection}
