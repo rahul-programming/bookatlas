@@ -171,6 +171,7 @@ export interface BookChapter {
   diagram?: BookDiagram;
   charts?: BookChart[];
   tables?: BookTable[];
+  exercises?: { title: string; fullText: string }[];
   origChars?: number;
   minTargetChars?: number;
   generatedContentChars?: number;

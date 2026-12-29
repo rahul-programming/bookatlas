@@ -55,32 +55,7 @@
       "Reinforced Habit (More Intrusive Imagery & Stronger Craving)"
     ]
   },
-  "charts": [
-    {
-      "type": "donut",
-      "title": "Components of Obsessive Suffering",
-      "caption": "Ricard describes obsession as a chronic, anxious mix of equal parts desire and repulsion, insatiability and exhaustion.",
-      "unit": "equal parts",
-      "data": [
-        {
-          "label": "Desire",
-          "value": 25
-        },
-        {
-          "label": "Repulsion",
-          "value": 25
-        },
-        {
-          "label": "Insatiability",
-          "value": 25
-        },
-        {
-          "label": "Exhaustion",
-          "value": 25
-        }
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Altruistic Love vs. Possessive Attachment",

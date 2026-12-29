@@ -104,7 +104,7 @@ export function TaxonomyAtlasView({ taxonomy, onSelectDomain, onOpenBook }: Prop
                               onClick={() => onOpenBook(bk.id)}
                               title={`${bk.title} by ${bk.author}`}
                             >
-                              {bk.id}: {bk.title.length > 26 ? `${bk.title.slice(0, 25)}…` : bk.title}
+                              {bk.id}: {bk.title}
                             </button>
                           ))}
                         </div>

@@ -80,9 +80,18 @@
       "caption": "Approximate share of our happiness potential attributed to external conditions, genetics, and modifiable lifestyle/mental factors (remainder after 10–15% and ~25%).",
       "unit": "%",
       "data": [
-        { "label": "Outward Conditions (midpoint of 10–15%)", "value": 12.5 },
-        { "label": "Genetic Predisposition (blueprint)", "value": 25 },
-        { "label": "Modifiable Factors (mind & way of life)", "value": 62.5 }
+        {
+          "label": "Outward Conditions (midpoint of 10–15%)",
+          "value": 12.5
+        },
+        {
+          "label": "Genetic Predisposition (blueprint)",
+          "value": 25
+        },
+        {
+          "label": "Modifiable Factors (mind & way of life)",
+          "value": 62.5
+        }
       ]
     },
     {
@@ -91,8 +100,14 @@
       "caption": "Percentage of people reporting headaches while on vacation versus while working (cited in Chapter 15).",
       "unit": "%",
       "data": [
-        { "label": "On Vacation", "value": 3 },
-        { "label": "Working", "value": 21 }
+        {
+          "label": "On Vacation",
+          "value": 3
+        },
+        {
+          "label": "Working",
+          "value": 21
+        }
       ]
     }
   ],
@@ -100,22 +115,53 @@
     {
       "title": "Three Domains of Simplicity in Daily Life",
       "caption": "How Ricard applies Thoreau's call to simplify across behavior, communication, and thought.",
-      "headers": ["Domain", "What to Simplify", "Resulting Quality"],
+      "headers": [
+        "Domain",
+        "What to Simplify",
+        "Resulting Quality"
+      ],
       "rows": [
-        ["Acts", "Chasing a thousand trivial activities driven by subtle inertia", "Growing freedom and focus on what truly matters"],
-        ["Speech", "Pointless chatter, gossip, lies, and hurtful remarks (\"echoes of echoes\")", "Appropriate speech that is gentle or firm and altruistic"],
-        ["Thoughts", "Restless mental clutter and attachment to past or future", "Clarity of mind like still water revealing the lake bottom"]
+        [
+          "Acts",
+          "Chasing a thousand trivial activities driven by subtle inertia",
+          "Growing freedom and focus on what truly matters"
+        ],
+        [
+          "Speech",
+          "Pointless chatter, gossip, lies, and hurtful remarks (\"echoes of echoes\")",
+          "Appropriate speech that is gentle or firm and altruistic"
+        ],
+        [
+          "Thoughts",
+          "Restless mental clutter and attachment to past or future",
+          "Clarity of mind like still water revealing the lake bottom"
+        ]
       ]
     },
     {
       "title": "Key General Conditions Linked to Happiness",
       "caption": "Summary of correlations drawn from surveys across roughly seventy countries.",
-      "headers": ["Factor", "Observed Relationship with Happiness"],
+      "headers": [
+        "Factor",
+        "Observed Relationship with Happiness"
+      ],
       "rows": [
-        ["Governance & Peace", "Higher in peaceful democracies guaranteeing basic security, autonomy, and rights; lower under military rule"],
-        ["Relationships & Community", "Stronger with volunteering, clubs, sports, music, and stable marriage or cohabitation"],
-        ["Work & Retirement", "Higher with paying work than unemployment; homemakers match professionals; retirement often boosts satisfaction"],
-        ["Television Viewing", "Minimal benefit overall; heavy viewers (US/EU average 3.5 hrs/day) are less happy"]
+        [
+          "Governance & Peace",
+          "Higher in peaceful democracies guaranteeing basic security, autonomy, and rights; lower under military rule"
+        ],
+        [
+          "Relationships & Community",
+          "Stronger with volunteering, clubs, sports, music, and stable marriage or cohabitation"
+        ],
+        [
+          "Work & Retirement",
+          "Higher with paying work than unemployment; homemakers match professionals; retirement often boosts satisfaction"
+        ],
+        [
+          "Television Viewing",
+          "Minimal benefit overall; heavy viewers (US/EU average 3.5 hrs/day) are less happy"
+        ]
       ]
     }
   ]

@@ -49,35 +49,67 @@
     "title": "Motivation vs. Outward Form in Ethics",
     "caption": "Why Buddhist ethics evaluates the mind behind an act rather than outward appearance alone (Chapter 22).",
     "quadrants": [
-      {"label": "Altruistic Motivation + Gentle Form", "description": "Clearly ethical: kindness, truthful help, and everyday care that ease suffering"},
-      {"label": "Altruistic Motivation + Harsh Form", "description": "Ethical exception: a mother shoving her child out of traffic, or a white lie to save a life from a killer"},
-      {"label": "Malicious Motivation + Gentle Form", "description": "Deceptively unethical: smiling flattery used by a con artist to exploit someone"},
-      {"label": "Malicious Motivation + Harsh Form", "description": "Clearly unethical: violence, cruelty, vengeance, or the death penalty intended to inflict suffering"}
+      {
+        "label": "Altruistic Motivation + Gentle Form",
+        "description": "Clearly ethical: kindness, truthful help, and everyday care that ease suffering"
+      },
+      {
+        "label": "Altruistic Motivation + Harsh Form",
+        "description": "Ethical exception: a mother shoving her child out of traffic, or a white lie to save a life from a killer"
+      },
+      {
+        "label": "Malicious Motivation + Gentle Form",
+        "description": "Deceptively unethical: smiling flattery used by a con artist to exploit someone"
+      },
+      {
+        "label": "Malicious Motivation + Harsh Form",
+        "description": "Clearly unethical: violence, cruelty, vengeance, or the death penalty intended to inflict suffering"
+      }
     ]
   },
-  "charts": [
-    {
-      "type": "bar",
-      "title": "Classic Moral Dilemma: Comparing Lives at Stake",
-      "caption": "Scale contrast discussed in Comte-Sponville's and Dostoevsky's dilemma (Chapter 22) when weighing unavoidable suffering.",
-      "unit": "lives",
-      "data": [
-        {"label": "One innocent child", "value": 1},
-        {"label": "Thousand innocents", "value": 1000}
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Comparison of Ethical Frameworks in Chapter 22",
       "caption": "Key strengths and limitations evaluated by Matthieu Ricard.",
-      "headers": ["Framework", "Core Criterion", "Strength", "Buddhist Critique / Distinction"],
+      "headers": [
+        "Framework",
+        "Core Criterion",
+        "Strength",
+        "Buddhist Critique / Distinction"
+      ],
       "rows": [
-        ["Divine / Absolute Codes", "Transcendent commandments or ideals", "Clear reference points", "Treats Good/Evil as external absolutes rather than states of mind"],
-        ["Kantian Duty", "Universal, impartial moral law", "Protects against self-serving bias", "Dismisses empathy and ignores concrete lived context"],
-        ["Classical Utilitarianism", "Greatest happiness for greatest number", "Humane focus on collective welfare", "Confuses superficial pleasure with deep, lasting well-being"],
-        ["Buddhist Pragmatic Ethics", "Altruistic motivation + wisdom", "Spontaneous, contextual, inner transformation", "Requires vigilance so flexibility is never hijacked by selfishness"]
+        [
+          "Divine / Absolute Codes",
+          "Transcendent commandments or ideals",
+          "Clear reference points",
+          "Treats Good/Evil as external absolutes rather than states of mind"
+        ],
+        [
+          "Kantian Duty",
+          "Universal, impartial moral law",
+          "Protects against self-serving bias",
+          "Dismisses empathy and ignores concrete lived context"
+        ],
+        [
+          "Classical Utilitarianism",
+          "Greatest happiness for greatest number",
+          "Humane focus on collective welfare",
+          "Confuses superficial pleasure with deep, lasting well-being"
+        ],
+        [
+          "Buddhist Pragmatic Ethics",
+          "Altruistic motivation + wisdom",
+          "Spontaneous, contextual, inner transformation",
+          "Requires vigilance so flexibility is never hijacked by selfishness"
+        ]
       ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Enter into the flow of \"open presence\"",
+      "fullText": "Sit in a comfortable meditation position, eyes gently open, posture straight, and quiet your mind. Then try to make your mind as vast as the sky. Don't focus on anything in particular. Remain relaxed and calm and yet fully aware. Let your mind remain free from mental constructs, yet clear, vivid, and all-pervading. Effortless, yet undistracted. Without trying to actively block sensory perceptions, recollections, and imagination, feel that you are simply uninfluenced by them. Remain at ease. Perceptions cannot alter the basic serene vastness of your mind. Whenever thoughts arise, let them undo themselves as they form, as a drawing made on the surface of the water leaves no trace. Experience the peace you feel for a few moments after the exercise.\n\nETHICS AS THE SCIENCE OF HAPPINESS It is not possible to live happily if one does not lead a beautiful, righteous, and wise life, or to lead a beautiful, righteous, and wise life if one is not happy. EPICURUS W hat are the criteria that qualify an act as good or bad? Buddhist ethics is not just ways of acting, but a way of being. A human being endowed with loving-kindness, compassion, and wisdom will spontaneously act in an ethical way because he or she is \"good at heart.\" In Buddhism, an act is essentially unethical if its aim is to cause suffering and ethical if it is meant to bring genuine well-being to others. It is the motivation, altruistic or malicious, that qualifies the action as being \"good\" or \"bad,\" just as a crystal takes the color of the cloth upon which it rests. Ethics also affects our own well-being: making others suffer will bring suffering onto ourselves, either immediately or in the long term, while bringing happiness to others is ultimately the best way to guarantee our own. Through the interplay of the laws of cause and effect, which Buddhism calls karma - the laws governing the conse-"
     }
   ]
 }

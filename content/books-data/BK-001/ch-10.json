@@ -56,32 +56,7 @@
       "Broaden Horizon (Sky / Plane Perspective + Compassion)"
     ]
   },
-  "charts": [
-    {
-      "type": "horizontal_bar",
-      "title": "Core Remedies & Perspectives in Chapter 8",
-      "caption": "Count of distinct elements explicitly presented in this section (guided exercises, personal anger incidents, literary/scientific citations).",
-      "unit": "Count",
-      "data": [
-        {
-          "label": "Quotes & Cited Figures (Lamartine, Solomon, Khyentse, Boileau, Varela)",
-          "value": 5
-        },
-        {
-          "label": "Personal Anger Incidents Analyzed (Bhutan, Nepal)",
-          "value": 2
-        },
-        {
-          "label": "Guided Meditation Exercises (Resting in Awareness, Stormy Sea)",
-          "value": 2
-        },
-        {
-          "label": "Key Teaching Parables (Man Struck by Arrow)",
-          "value": 1
-        }
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Reactive vs. Constructive Responses in Ricard's Personal Examples",
@@ -106,6 +81,16 @@
           "Firmly state the facts, recognize her disturbed mind, gently help her out of confusion"
         ]
       ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Resting in awareness",
+      "fullText": "Look at what is behind the curtain of discursive thoughts. Try to find a waking presence there, free of mental fabrications, transparent, luminous, untroubled by thoughts of the past, the present, or the future. Try to rest in the present moment, free of concepts. Watch the nature of the gap between thoughts, which is free from mental constructs. Gradually extend the interval between the disappearance of one thought and the emergence of the next. Remain in a state of simplicity that is free of mental constructs, yet perfectly aware; beyond effort, yet alert and mindful. As you thus observe the wellspring of thoughts, it is possible to break their endless proliferation. HAVING MORE THAN ONE STRING TO YOUR Bow As the pain that afflicts us grows stronger, our mental universe contracts. Events and thoughts continually rebound off the walls of our circumscribed inner prison. They speed up and gather force, every ricochet inflicting new wounds. We must therefore broaden our inner horizons to the point where there are no walls for negative emotion to bounce off of. When these"
+    },
+    {
+      "title": "When you feel overwhelmed by emotions",
+      "fullText": "Imagine a stormy sea with breakers as big as houses. Each wave is more monstrous than the last. They are about to engulf your boat, your very life hangs on those few extra yards in the rushing wall of water. Then imagine observing the same scene from a highflying plane. From that perspective, the waves seem to form a delicate blue-and-white mosaic, barely trembling on the surface of the water. From that height in the silence of space, your eye sees these almost motionless patterns, and your mind immerses itself in clear and luminous sky. The waves of anger or obsession seem real enough, but remind yourself that they are merely fab104"
     }
   ]
 }

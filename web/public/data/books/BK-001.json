@@ -19,7 +19,7 @@
   "estimatedOrigChars": 489624,
   "minTargetChars": 146888,
   "contentChars": 182069,
-  "actualChars": 335687,
+  "actualChars": 347204,
   "pctOfOriginal": 37.2,
   "onePageSummary": {
     "elevatorPitch": "Blending Tibetan Buddhist contemplative wisdom with modern cognitive science and Western philosophy, Matthieu Ricard argues that genuine happiness (sukha) is not a fleeting pleasure or stroke of luck, but an optimal way of being that anyone can cultivate as a skill through sustained mental training.",
@@ -191,32 +191,7 @@
           }
         ]
       },
-      "charts": [
-        {
-          "type": "horizontal_bar",
-          "title": "Architecture of Happiness (24 Chapters by Thematic Part)",
-          "caption": "Count of numbered chapters mapped to the book's major thematic progression in the Table of Contents.",
-          "unit": "chapters",
-          "data": [
-            {
-              "label": "Foundations & Definitions (Ch. 1–5)",
-              "value": 5
-            },
-            {
-              "label": "Suffering, Ego & Emotions (Ch. 6–14)",
-              "value": 9
-            },
-            {
-              "label": "Society & Neuroscience (Ch. 15–16)",
-              "value": 2
-            },
-            {
-              "label": "Virtues, Time, Ethics & Death (Ch. 17–24)",
-              "value": 8
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Notable Voices Framing Happiness in the Front Matter",
@@ -329,36 +304,7 @@
           }
         ]
       },
-      "charts": [
-        {
-          "type": "bar",
-          "title": "Key Quantified Milestones in Ricard's Introduction",
-          "caption": "Concrete figures cited by Ricard regarding his monastic life, humanitarian foundation, and publishing reach.",
-          "unit": "count / years",
-          "data": [
-            {
-              "label": "Years with Kangyur Rinpoche (Darjeeling)",
-              "value": 7
-            },
-            {
-              "label": "Years with Dilgo Khyentse Rinpoche",
-              "value": 13
-            },
-            {
-              "label": "Languages of Monk & Philosopher",
-              "value": 21
-            },
-            {
-              "label": "Clinics & schools built (Asia)",
-              "value": 30
-            },
-            {
-              "label": "Monthly living cost in India ($)",
-              "value": 50
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Competing Definitions of Happiness Surveyed in Chapter 1",
@@ -485,28 +431,7 @@
           }
         }
       },
-      "charts": [
-        {
-          "type": "donut",
-          "title": "Core Dimensions of Sukha as Defined in Chapter 1",
-          "caption": "Qualitative conceptual balance of the three inseparable elements Ricard identifies in sukha (equal illustrative weighting).",
-          "unit": "equal parts",
-          "data": [
-            {
-              "label": "Freedom from mental toxins & blindness",
-              "value": 34
-            },
-            {
-              "label": "Wisdom seeing reality without veils",
-              "value": 33
-            },
-            {
-              "label": "Inner freedom & radiating loving-kindness",
-              "value": 33
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Key Analogies in Chapter 1 & Chapter 2 Opening",
@@ -620,32 +545,7 @@
           }
         ]
       },
-      "charts": [
-        {
-          "type": "horizontal_bar",
-          "title": "Illustrative Decay of Repeated Stimulus Pleasure",
-          "caption": "Conceptual pattern described in Chapter 4 (meal, wood fire, Bach prelude): pleasure peaks, turns neutral, then grows aversive upon forced repetition.",
-          "unit": "relative valence",
-          "data": [
-            {
-              "label": "Initial contact (pleasant stimulus)",
-              "value": 90
-            },
-            {
-              "label": "Moderate enjoyment",
-              "value": 65
-            },
-            {
-              "label": "Satiation (neutral / indifferent)",
-              "value": 20
-            },
-            {
-              "label": "Forced repetition (fatigue / disgust)",
-              "value": -40
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Two Practical Exercises Introduced in Chapters 2 and 3",
@@ -667,6 +567,16 @@
               "Build clear, stable mindfulness as a foundation for all other mental training."
             ]
           ]
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Examining the causes of happiness",
+          "fullText": "Take a quiet moment alone and try to find out what really makes you happy. Is your happiness derived mainly from outer circumstances? How much of it is due to your state of mind and the way you experience the world? If happiness comes from outer circumstances, check how stable or fragile they are. If it is due to a state of mind, consider how you can further cultivate it.\n\nA Two-WAY MIRROR: LOOKING WITHIN, LOOKING WITHOUT Seeking happiness outside ourselves is like waiting for sunshine in a cave facing north. TIBETAN SAYING W hile everyone wants to be happy one way or another, there's a big difference between aspiration and achievement. That is the tragedy of human beings. We fear misery but run to it. We want happiness but turn away from it. The very means used to ease suffering often fuel it. How could such a misjudgment occur? Because we are confused about how to go about it. We look for happiness outside ourselves when it is basically an inner state of being. If it were an exterior condition, it would be forever beyond our reach. Our desires are boundless and our control over the world is limited, temporary, and, more often than not, illusory. We forge bonds of friendship, start families, live in society, work to improve the material conditions of our existence - is that enough to define happiness? No. We can have \"everything"
+        },
+        {
+          "title": "Developing attention",
+          "fullText": "Sit quietly in your meditation posture and focus all your attention upon a chosen object. It can be an object in your room, your breath, or your own mind. Inevitably as you do this, your mind will wander. Each time it does, gently bring it back to the object of concentration, like a butterfly that returns again and again to the flower it feeds on. As you persevere, your concentration will become more clear and stable. If you feel sleepy, assume a straighter posture and lift your gaze slightly upward to revive your awareness. Conversely, if your mind becomes agitated, relax your posture, direct your gaze slightly downward, and let any inner tension dissolve. Cultivating attention and mindfulness in this way is a precious tool for all other kinds of meditation.\n\nFALSE FRIENDS Those who seek happiness in pleasure, wealth, glory, power, and heroics are as naive as the child who tries to catch a rainbow and wear it as a coat. DILGO KHYENTSE RINPOCHE I f we wish to identify the external factors and mental attitudes that favor genuine happiness and those that are prejudicial to it, we must first learn to distinguish between happiness and certain conditions that may appear similar to it but are actually very different. HAPPINESS AND PLEASURE: THE GREAT MIX-UP The most common error is to confuse pleasure for happiness. Pleasure, says the Hindu proverb, \"is only the shadow of happiness.\" It is the direct result of pleasurable sensual, esthetic, or intellectual stimuli. The fleeting experience of pleasure is dependent upon circumstance, on a specific location or moment in time. It is unstable by nature, and the sensation it evokes soon becomes neutral or even unpleasant. Likewise, when re-"
         }
       ],
       "origChars": 18942,
@@ -794,6 +704,12 @@
           ]
         }
       ],
+      "exercises": [
+        {
+          "title": "Distinguishing happiness from pleasure",
+          "fullText": "Bring to your mind a past experience of physical pleasure, with all its intensity. Remember how you enjoyed it at first and then how it gradually changed into a neutral feeling and maybe even waned into lassitude and lack of interest. Did it bring you a sense of inner or lasting fulfillment? Then remember an occasion of inner joy and happiness. Recall how you felt, for example, when you made someone else really happy, or when you peacefully enjoyed the company of a loved one or the sight of beautiful natural scenery. Consider the lasting effect this experience had on your mind and how it still nourishes a sense of fulfillment. Compare the quality of such a state of being with that of a fleeting sensation of pleasure. Learn to value these moments of deep well-being and aspire to find ways to develop them further."
+        }
+      ],
       "origChars": 19402,
       "minTargetChars": 5821,
       "generatedContentChars": 6751,
@@ -877,30 +793,6 @@
               "value": 2
             }
           ]
-        },
-        {
-          "type": "bar",
-          "title": "Condensing Human History in the Persian King Fable",
-          "caption": "The progressive abridgment requested by the king over twelve years before hearing the final three-word summary: 'They suffer, Majesty.'",
-          "unit": "Volumes",
-          "data": [
-            {
-              "label": "Year 5 Draft",
-              "value": 36
-            },
-            {
-              "label": "Year 7 Draft",
-              "value": 10
-            },
-            {
-              "label": "Year 10 Draft",
-              "value": 1
-            },
-            {
-              "label": "Final Request (1/10th)",
-              "value": 0.1
-            }
-          ]
         }
       ],
       "tables": [
@@ -933,6 +825,12 @@
               "Mental confusion, ignorance, ego-clinging, self-centeredness attracting pain"
             ]
           ]
+        }
+      ],
+      "exercises": [
+        {
+          "title": "How to begin to meditate",
+          "fullText": "No matter what your outer circumstances might be, there is always, deep within you, a potential for flourishing. This is a potential for loving-kindness, compassion, and inner peace. Try to get in touch with and experience this potential that is always present, like a nugget of gold, in your heart and mind. This potential needs to be developed and matured in order to achieve a more stable sense of well-being. However, this will not happen by itself. You need to develop it as a skill. For that, begin by becoming more familiar with your own mind. This is the beginning of meditation. Sit quietly, in a comfortable but balanced posture. Whether you sit cross-legged on a cushion or more conventionally on a chair, try to keep your back straight, yet without being tense. Rest your hands on your knees or thighs or in your lap, keep your eyes lightly gazing in the space in front of you, and breathe naturally. Watch your mind, the coming and going of thoughts. At first it might seem that instead of diminishing, thoughts rush through your mind like a waterfall. Just watch them arising and let them come and go, without trying to stop them but without fueling them either. Take a moment at the end of the practice to savor the warmth and joy that result from a calmer mind."
         }
       ],
       "origChars": 18253,
@@ -1134,22 +1032,6 @@
               "value": 7
             }
           ]
-        },
-        {
-          "type": "donut",
-          "title": "Anatomy of a Punch: Body Pain vs. Ego Pain",
-          "caption": "From the Hong Kong practitioner's realization after being struck during teachings in Nepal.",
-          "unit": "Minutes",
-          "data": [
-            {
-              "label": "Physical Body Pain",
-              "value": 1
-            },
-            {
-              "label": "Wounded Ego Irritation",
-              "value": 59
-            }
-          ]
         }
       ],
       "tables": [
@@ -1182,6 +1064,16 @@
               "Ownership ('mine') creates attachment pain"
             ]
           ]
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Using mental imagery",
+          "fullText": "When a powerful feeling of desire, envy, pride, aggression, or greed plagues your mind, try to imagine situations that are sources of peace. Transport yourself mentally to the shores of a placid lake or to a high mountaintop overlooking a broad vista. Imagine yourself sitting serenely, your mind as vast and clear as a cloudless sky, as calm as a windless ocean. Experience this calmness. Watch your inner tempests subside and let this feeling of peace grow anew in your mind. Understand that even if your wounds are deep, they do not touch the essential nature of"
+        },
+        {
+          "title": "Training in the exchange of happiness and suffering",
+          "fullText": "Begin by generating a powerful feeling of warmth, loving-kindness, and compassion for all beings. Then imagine those who are enduring suffering similar to or worse than your own. As you breathe out, visualize that you are sending them all your happiness, vitality, good fortune, health, and so on, on your breath in the form of cool, white, luminous nectar. Picture them fully absorbing the nectar, which soothes their pain and fulfills their aspirations. If their life is in danger of being cut short, imagine that it has been prolonged; if they are sick, imagine that they are healed; if they are poor and helpless, imagine that they have obtained what they need; if they are unhappy, that they have become full of joy. When you inhale, visualize your heart as a bright, luminous sphere. Imagine that you are taking upon yourself, in the form of a gray cloud, the disease, confusion, and mental toxins of these people, which disappears into the white light of your heart without leaving any trace. This will transform both your own suffering and that of others. There is no sense that you are being burdened by them. When you are taking upon yourself and dissolving their sufferings, feel a great happiness, without attachment or clinging."
         }
       ],
       "origChars": 18489,
@@ -1264,36 +1156,7 @@
           }
         }
       },
-      "charts": [
-        {
-          "type": "bar",
-          "title": "Concentric Levels of Egocentric Framing (Dalai Lama in Mexico)",
-          "caption": "The five nested steps illustrating how placing any point at the 'center' collapses inward to pure self-centeredness.",
-          "unit": "Scale Rank",
-          "data": [
-            {
-              "label": "1. Country (Mexico)",
-              "value": 5
-            },
-            {
-              "label": "2. City (Mexico City)",
-              "value": 4
-            },
-            {
-              "label": "3. My House",
-              "value": 3
-            },
-            {
-              "label": "4. My Family",
-              "value": 2
-            },
-            {
-              "label": "5. 'I' (Center of World)",
-              "value": 1
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "The Three Aspects of Personal Identity",
@@ -1389,32 +1252,7 @@
           "Broaden Horizon (Sky / Plane Perspective + Compassion)"
         ]
       },
-      "charts": [
-        {
-          "type": "horizontal_bar",
-          "title": "Core Remedies & Perspectives in Chapter 8",
-          "caption": "Count of distinct elements explicitly presented in this section (guided exercises, personal anger incidents, literary/scientific citations).",
-          "unit": "Count",
-          "data": [
-            {
-              "label": "Quotes & Cited Figures (Lamartine, Solomon, Khyentse, Boileau, Varela)",
-              "value": 5
-            },
-            {
-              "label": "Personal Anger Incidents Analyzed (Bhutan, Nepal)",
-              "value": 2
-            },
-            {
-              "label": "Guided Meditation Exercises (Resting in Awareness, Stormy Sea)",
-              "value": 2
-            },
-            {
-              "label": "Key Teaching Parables (Man Struck by Arrow)",
-              "value": 1
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Reactive vs. Constructive Responses in Ricard's Personal Examples",
@@ -1439,6 +1277,16 @@
               "Firmly state the facts, recognize her disturbed mind, gently help her out of confusion"
             ]
           ]
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Resting in awareness",
+          "fullText": "Look at what is behind the curtain of discursive thoughts. Try to find a waking presence there, free of mental fabrications, transparent, luminous, untroubled by thoughts of the past, the present, or the future. Try to rest in the present moment, free of concepts. Watch the nature of the gap between thoughts, which is free from mental constructs. Gradually extend the interval between the disappearance of one thought and the emergence of the next. Remain in a state of simplicity that is free of mental constructs, yet perfectly aware; beyond effort, yet alert and mindful. As you thus observe the wellspring of thoughts, it is possible to break their endless proliferation. HAVING MORE THAN ONE STRING TO YOUR Bow As the pain that afflicts us grows stronger, our mental universe contracts. Events and thoughts continually rebound off the walls of our circumscribed inner prison. They speed up and gather force, every ricochet inflicting new wounds. We must therefore broaden our inner horizons to the point where there are no walls for negative emotion to bounce off of. When these"
+        },
+        {
+          "title": "When you feel overwhelmed by emotions",
+          "fullText": "Imagine a stormy sea with breakers as big as houses. Each wave is more monstrous than the last. They are about to engulf your boat, your very life hangs on those few extra yards in the rushing wall of water. Then imagine observing the same scene from a highflying plane. From that perspective, the waves seem to form a delicate blue-and-white mosaic, barely trembling on the surface of the water. From that height in the silence of space, your eye sees these almost motionless patterns, and your mind immerses itself in clear and luminous sky. The waves of anger or obsession seem real enough, but remind yourself that they are merely fab104"
         }
       ],
       "origChars": 19330,
@@ -1625,28 +1473,7 @@
           "Mindful Path: Recognize & Apply Antidote or Liberation → Dissolves Without Trace"
         ]
       },
-      "charts": [
-        {
-          "type": "bar",
-          "title": "Symbolic Buddhist Taxonomy of Mental States",
-          "caption": "Numeric scale used in traditional texts to convey the structure and vast variety of negative emotions.",
-          "unit": "states (log-conceptual)",
-          "data": [
-            {
-              "label": "Root Poisons",
-              "value": 3
-            },
-            {
-              "label": "Major Poisons",
-              "value": 5
-            },
-            {
-              "label": "Negative Mental States",
-              "value": 60
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Incompatible Mental Pairs and Antidotes",
@@ -1688,6 +1515,12 @@
               "Restless proliferation dissolves when the mind settles"
             ]
           ]
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Calming the mind and looking within",
+          "fullText": "Sit in a comfortable position. Your body remains in an erect but not tense posture with eyes gently open. For five minutes, breathe calmly, noticing the in-and-out flow of your breath. Experience the gradual calming of chaotic thoughts. When thoughts arise, neither attempt to block them nor let them multiply. Simply continue to watch your breath. Next, instead of paying attention to outer sights, sounds, and events, turn your \"gaze\" inward and \"look\" at the mind itself. \"Looking\" here means observing your awareness itself, not the content of your thoughts. Let the mind gently come to rest, as a tired traveler finds a pleasant meadow in which to sit for a while. Then, with a deep feeling of appreciation, think of the value of human existence and of its extraordinary potential for flourishing. Be aware, too, that this precious life will not last forever and that it is essential to make the best possible use of it. Sincerely examine"
         }
       ],
       "origChars": 18576,
@@ -1751,28 +1584,7 @@
           "Stage 3 — At Emergence: Recognize thought's empty nature directly so it dissolves harmlessly"
         ]
       },
-      "charts": [
-        {
-          "type": "horizontal_bar",
-          "title": "Spectrum of Mental Health Targets",
-          "caption": "Conceptual continuum illustrating Seligman's observation that psychoanalysis aims at 'zero' while positive psychology and Buddhism aim beyond.",
-          "unit": "scale (-10 to +10)",
-          "data": [
-            {
-              "label": "Pathology Starting Point",
-              "value": -10
-            },
-            {
-              "label": "Traditional Clinical Goal (Normal)",
-              "value": 0
-            },
-            {
-              "label": "Optimal Flourishing (Sukha)",
-              "value": 10
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Three Levels of Desire",
@@ -1799,6 +1611,12 @@
               "Long-term quality depends on deepest values: altruism vs. status/possession"
             ]
           ]
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Freeing Emotions Directly",
+          "fullText": "Bring to mind a situation in which you felt very angry and try to relive this experience. When anger arises, focus your attention on the anger itself instead of on its object. Don't unite with the anger but look at it as a separate phenomenon. As you keep on just observing the anger, it will gradually evaporate under your gaze. It may keep on surging in your mind and you may feel unable to pacify it. It remains so vivid because your mind is drawn helplessly and repeatedly"
         }
       ],
       "origChars": 18601,
@@ -1863,32 +1681,7 @@
           "Reinforced Habit (More Intrusive Imagery & Stronger Craving)"
         ]
       },
-      "charts": [
-        {
-          "type": "donut",
-          "title": "Components of Obsessive Suffering",
-          "caption": "Ricard describes obsession as a chronic, anxious mix of equal parts desire and repulsion, insatiability and exhaustion.",
-          "unit": "equal parts",
-          "data": [
-            {
-              "label": "Desire",
-              "value": 25
-            },
-            {
-              "label": "Repulsion",
-              "value": 25
-            },
-            {
-              "label": "Insatiability",
-              "value": 25
-            },
-            {
-              "label": "Exhaustion",
-              "value": 25
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Altruistic Love vs. Possessive Attachment",
@@ -1984,28 +1777,7 @@
           "Internal & Directed (Inner Freedom): Free from ego's dictatorship, steering steadily toward wisdom and compassion"
         ]
       },
-      "charts": [
-        {
-          "type": "bar",
-          "title": "Key Contrasts in Responding to Harm",
-          "caption": "Qualitative comparison of long-term psychological impact highlighted in Chapter 12 testimonies (conceptual scale 1–10).",
-          "unit": "inner peace index (conceptual)",
-          "data": [
-            {
-              "label": "Vengeance / Resentment",
-              "value": 1
-            },
-            {
-              "label": "Leniency / Denial",
-              "value": 4
-            },
-            {
-              "label": "Forgiveness + Firm Justice",
-              "value": 9
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Testimonies Against Vengeance in Chapter 12",
@@ -2042,6 +1814,12 @@
               "Met responsible general 20 years later and found hatred pointless"
             ]
           ]
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Meditate on love and compassion",
+          "fullText": "Meditating is a method of learning to experience things in a new way. Bring realistically to mind the suffering of someone who is dear to you. You will soon feel a deep wish and resolve to ease her suffering and remove its cause. Let this feeling of compassion fill your mind and remain in it for a while. Then extend that same feeling to all beings, realizing that they all aspire to be free from suffering. Combine this boundless compassion with a sense of readiness to do whatever is necessary to remedy their sufferings. Dwell as long as you can in that feeling of all-embracing experience of compassion. If while contemplating on the countless sufferings of living beings you feel powerless and lose courage, shift your attention to those who enjoy some form of happiness and have admirable human qualities. Fully rejoice in these and cultivate enthusiastic joy. This will act as an antidote to depression and envy. Another method is to shift your meditation to impartiality. Extend your feelings of love and compassion to all beings equally - dear ones, strangers, and enemies. Remember that no matter how they might threaten you, they all strive to achieve happiness and avoid suffering. You can also focus on selfless love, the fervent wish that all beings may find happiness and the causes of happiness. Let loving-kindness permeate your mind and rest in this all-encompassing feeling of altruistic love."
         }
       ],
       "origChars": 18547,
@@ -2310,34 +2088,6 @@
               "value": 34
             }
           ]
-        },
-        {
-          "type": "horizontal_bar",
-          "title": "Social Indicators of Declining Well-Being",
-          "caption": "Selected percentage figures cited in Chapter 15 comparing historical and later Western baselines.",
-          "unit": "%",
-          "data": [
-            {
-              "label": "Social Trust (US/UK, 1960)",
-              "value": 58
-            },
-            {
-              "label": "Social Trust (US/UK, 1998)",
-              "value": 30
-            },
-            {
-              "label": "Sweden Student Suicide Increase (since 1950)",
-              "value": 260
-            },
-            {
-              "label": "US Crime Increase (1950–1980)",
-              "value": 300
-            },
-            {
-              "label": "UK Crime Increase (1950–1980)",
-              "value": 500
-            }
-          ]
         }
       ],
       "tables": [
@@ -2491,22 +2241,6 @@
             {
               "label": "\"Very Happy\" Later Share",
               "value": 29
-            }
-          ]
-        },
-        {
-          "type": "horizontal_bar",
-          "title": "Key Lab & Policy Metrics Cited in Section 18",
-          "caption": "Bhutan's forested-land mandate and Fred Gage's rat hippocampal neuron growth in an enriched environment.",
-          "unit": "%",
-          "data": [
-            {
-              "label": "Bhutan Legal Minimum Forest Cover",
-              "value": 60
-            },
-            {
-              "label": "Older Rat Hippocampal Neuron Growth (45 days)",
-              "value": 15
             }
           ]
         }
@@ -2822,22 +2556,6 @@
               "value": 85
             }
           ]
-        },
-        {
-          "type": "horizontal_bar",
-          "title": "Scale of Batson's Research & Ceyrac's Service",
-          "caption": "Concrete historical and research milestones highlighted in Chapter 17 (counts, not percentages).",
-          "unit": "count",
-          "data": [
-            {
-              "label": "Batson Empathy-Altruism Experiments",
-              "value": 25
-            },
-            {
-              "label": "Years of Father Pierre Ceyrac's Service",
-              "value": 60
-            }
-          ]
         }
       ],
       "tables": [
@@ -2977,34 +2695,6 @@
         }
       },
       "charts": [
-        {
-          "type": "horizontal_bar",
-          "title": "Reported Quantitative Outcomes Linked to Optimism & Hope",
-          "caption": "Key empirical and illustrative figures cited in Chapter 19 comparing optimistic/hopeful and pessimistic groups.",
-          "unit": "relative / count",
-          "data": [
-            {
-              "label": "Optimist projects completed (of 100)",
-              "value": 50
-            },
-            {
-              "label": "Pessimist projects completed (of 10)",
-              "value": 5
-            },
-            {
-              "label": "Optimist longevity advantage (%)",
-              "value": 19
-            },
-            {
-              "label": "Added years for octogenarian",
-              "value": 16
-            },
-            {
-              "label": "Pessimist depression risk (x)",
-              "value": 8
-            }
-          ]
-        },
         {
           "type": "bar",
           "title": "Humanitarian Projects Completed in Tibet (5 Years)",
@@ -3178,6 +2868,20 @@
           ]
         }
       ],
+      "exercises": [
+        {
+          "title": "Experiment with experiencing the same situation",
+          "fullText": "through the eyes of optimism and pessimism. Take, for example, an airplane voyage: Imagine that you are on a long airplane trip en route to a strange city to begin a new job. Suddenly the airplane encounters turbulence. You can see the plane's wings tilting up and down and you visualize the ensuing disaster. Once the turbulence settles down, you realize your seat is too small. You can't find a comfortable position, and your mind is filled with complaints about the state of airplane travel. You are annoyed that the air hostess is taking forever to bring your drink. When you think ahead to your new job, you feel certain that the people you will meet"
+        },
+        {
+          "title": "Appreciate the Value of Time, Savor the Present",
+          "fullText": "Moment Turn your mind inward and appreciate the richness of every single moment that passes by. Instead of being an endless succession of feelings, images, and scattered thoughts, time becomes pure awareness, like a luminous stream of melted gold. When past thoughts have ceased, and future thoughts have not yet arisen, in the interval is there not a perception of nowness, a pristine, clear, awake, and bare freshness? Remain in it for a while, without grasping at anything, like a small child looking at a vast landscape.\n\nONE WITH THE FLOW OF TIME A good life is one that is characterized by complete absorption in what one does. JEANNE NAKAMURA AND MIHALY CSIKSZENTMIHALYI W e all have had the experience of being intensely absorbed in an activity, an experiment, or a feeling. This is what psychologist Mihaly Csikszentmihalyi, a leading psychologist at the Claremont Graduate University, calls flow. In the 1960s, studying the creative process, Csikszentmihalyi was struck by the fact that when the creation of a painting was going well, the artist was completely absorbed in his work and stayed with it to completion, unaware of being tired, hungry, or uncomfortable. But when the work was done, his interest dropped away abruptly. He had experienced the state of flow, during which the fact of being immersed in what we are doing counts for more than the end result. Intrigued by this phenomenon, Csikszentmihalyi interviewed numerous artists, mountain climbers, chess players, surgeons, writers, and manual laborers for whom the sheer en-"
+        },
+        {
+          "title": "Practice \"attentive walking\"",
+          "fullText": "These are the instructions of the Vietnamese Buddhist master Thich Nhat Hanh: \"Walking just for the pleasure of walking, freely and firmly, without hurrying. We are present in every step. When we wish to speak, we stop walking and lend all our attention to the person before us, to speaking and to listening .... Stop, look around, arid see how wonderful life is: the trees, the white clouds, the infinite sky. Listen to the birds, delight in the light breeze. Let us walk as free people and feel our steps growing lighter as we walk. Let us appreciate every step we take.\"6 GIVING FLOW ITS FULL VALUE The experience of flow encourages us to persist at any given activity and to return to it. It can also, in certain cases, develop into a habit or even a dependency; flow does not only involve constructive and positive activities. The gambler in the grips of"
+        }
+      ],
       "origChars": 18871,
       "minTargetChars": 5662,
       "generatedContentChars": 6742,
@@ -3252,24 +2956,7 @@
           }
         ]
       },
-      "charts": [
-        {
-          "type": "bar",
-          "title": "Classic Moral Dilemma: Comparing Lives at Stake",
-          "caption": "Scale contrast discussed in Comte-Sponville's and Dostoevsky's dilemma (Chapter 22) when weighing unavoidable suffering.",
-          "unit": "lives",
-          "data": [
-            {
-              "label": "One innocent child",
-              "value": 1
-            },
-            {
-              "label": "Thousand innocents",
-              "value": 1000
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Comparison of Ethical Frameworks in Chapter 22",
@@ -3306,6 +2993,12 @@
               "Requires vigilance so flexibility is never hijacked by selfishness"
             ]
           ]
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Enter into the flow of \"open presence\"",
+          "fullText": "Sit in a comfortable meditation position, eyes gently open, posture straight, and quiet your mind. Then try to make your mind as vast as the sky. Don't focus on anything in particular. Remain relaxed and calm and yet fully aware. Let your mind remain free from mental constructs, yet clear, vivid, and all-pervading. Effortless, yet undistracted. Without trying to actively block sensory perceptions, recollections, and imagination, feel that you are simply uninfluenced by them. Remain at ease. Perceptions cannot alter the basic serene vastness of your mind. Whenever thoughts arise, let them undo themselves as they form, as a drawing made on the surface of the water leaves no trace. Experience the peace you feel for a few moments after the exercise.\n\nETHICS AS THE SCIENCE OF HAPPINESS It is not possible to live happily if one does not lead a beautiful, righteous, and wise life, or to lead a beautiful, righteous, and wise life if one is not happy. EPICURUS W hat are the criteria that qualify an act as good or bad? Buddhist ethics is not just ways of acting, but a way of being. A human being endowed with loving-kindness, compassion, and wisdom will spontaneously act in an ethical way because he or she is \"good at heart.\" In Buddhism, an act is essentially unethical if its aim is to cause suffering and ethical if it is meant to bring genuine well-being to others. It is the motivation, altruistic or malicious, that qualifies the action as being \"good\" or \"bad,\" just as a crystal takes the color of the cloth upon which it rests. Ethics also affects our own well-being: making others suffer will bring suffering onto ourselves, either immediately or in the long term, while bringing happiness to others is ultimately the best way to guarantee our own. Through the interplay of the laws of cause and effect, which Buddhism calls karma - the laws governing the conse-"
         }
       ],
       "origChars": 19602,
@@ -3378,28 +3071,7 @@
           }
         ]
       },
-      "charts": [
-        {
-          "type": "horizontal_bar",
-          "title": "Three Stages of the Apprenticeship Path",
-          "caption": "Conceptual progression described in Chapter 24 from receiving instruction to embodied transformation.",
-          "unit": "depth score",
-          "data": [
-            {
-              "label": "1. Listening (receiving teachings)",
-              "value": 33
-            },
-            {
-              "label": "2. Thinking (testing like gold)",
-              "value": 66
-            },
-            {
-              "label": "3. Meditating (familiarization)",
-              "value": 100
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Attitudes Toward Death Across Traditions",
@@ -3502,32 +3174,7 @@
           }
         ]
       },
-      "charts": [
-        {
-          "type": "donut",
-          "title": "Distribution of Traditions in Notes (Ch. 1–9)",
-          "caption": "Relative composition of source types documented in the opening Notes section of this slice (approximate category count).",
-          "unit": "citations",
-          "data": [
-            {
-              "label": "Psychology & Neuroscience",
-              "value": 24
-            },
-            {
-              "label": "Western Philosophy & Essays",
-              "value": 16
-            },
-            {
-              "label": "Literature & Memoirs",
-              "value": 7
-            },
-            {
-              "label": "Buddhist & Contemplative Works",
-              "value": 6
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Key Spiritual Mentors & Collaborators Acknowledged",
@@ -3630,32 +3277,7 @@
           }
         ]
       },
-      "charts": [
-        {
-          "type": "horizontal_bar",
-          "title": "Scale Indicators Cited in the Notes (Ch. 15–24)",
-          "caption": "Notable quantitative figures appearing directly in the bibliographic citations of this section.",
-          "unit": "count / years",
-          "data": [
-            {
-              "label": "Veenhoven happiness publications",
-              "value": 2475
-            },
-            {
-              "label": "Widowed persons study (Kaprio et al.)",
-              "value": 95647
-            },
-            {
-              "label": "Mayo Clinic optimism follow-up (yrs)",
-              "value": 30
-            },
-            {
-              "label": "Ricard Himalayan study (yrs)",
-              "value": 35
-            }
-          ]
-        }
-      ],
+      "charts": [],
       "tables": [
         {
           "title": "Major Empirical Research Strands Referenced (Ch. 9–24)",
@@ -4946,5 +4568,5 @@
       ]
     }
   ],
-  "verifiedAt": "2026-12-29T12:09:10.858887+00:00"
+  "verifiedAt": "2026-12-29T12:18:04.426917+00:00"
 }

@@ -76,22 +76,6 @@
           "value": 7
         }
       ]
-    },
-    {
-      "type": "donut",
-      "title": "Anatomy of a Punch: Body Pain vs. Ego Pain",
-      "caption": "From the Hong Kong practitioner's realization after being struck during teachings in Nepal.",
-      "unit": "Minutes",
-      "data": [
-        {
-          "label": "Physical Body Pain",
-          "value": 1
-        },
-        {
-          "label": "Wounded Ego Irritation",
-          "value": 59
-        }
-      ]
     }
   ],
   "tables": [
@@ -124,6 +108,16 @@
           "Ownership ('mine') creates attachment pain"
         ]
       ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Using mental imagery",
+      "fullText": "When a powerful feeling of desire, envy, pride, aggression, or greed plagues your mind, try to imagine situations that are sources of peace. Transport yourself mentally to the shores of a placid lake or to a high mountaintop overlooking a broad vista. Imagine yourself sitting serenely, your mind as vast and clear as a cloudless sky, as calm as a windless ocean. Experience this calmness. Watch your inner tempests subside and let this feeling of peace grow anew in your mind. Understand that even if your wounds are deep, they do not touch the essential nature of"
+    },
+    {
+      "title": "Training in the exchange of happiness and suffering",
+      "fullText": "Begin by generating a powerful feeling of warmth, loving-kindness, and compassion for all beings. Then imagine those who are enduring suffering similar to or worse than your own. As you breathe out, visualize that you are sending them all your happiness, vitality, good fortune, health, and so on, on your breath in the form of cool, white, luminous nectar. Picture them fully absorbing the nectar, which soothes their pain and fulfills their aspirations. If their life is in danger of being cut short, imagine that it has been prolonged; if they are sick, imagine that they are healed; if they are poor and helpless, imagine that they have obtained what they need; if they are unhappy, that they have become full of joy. When you inhale, visualize your heart as a bright, luminous sphere. Imagine that you are taking upon yourself, in the form of a gray cloud, the disease, confusion, and mental toxins of these people, which disappears into the white light of your heart without leaving any trace. This will transform both your own suffering and that of others. There is no sense that you are being burdened by them. When you are taking upon yourself and dissolving their sufferings, feel a great happiness, without attachment or clinging."
     }
   ]
 }

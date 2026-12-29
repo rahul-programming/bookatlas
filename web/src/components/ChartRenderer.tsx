@@ -15,6 +15,24 @@ function colorAt(idx: number, override?: string): string {
   return override || PALETTE[idx % PALETTE.length];
 }
 
+function wrapSvgLabel(label: string, maxChars = 16): string[] {
+  const words = label.split(/\s+/);
+  const lines: string[] = [];
+  let cur = "";
+  for (const w of words) {
+    if (!cur) {
+      cur = w;
+    } else if (cur.length + 1 + w.length <= maxChars) {
+      cur += ` ${w}`;
+    } else {
+      lines.push(cur);
+      cur = w;
+    }
+  }
+  if (cur) lines.push(cur);
+  return lines;
+}
+
 export function ChartRenderer({ chart }: { chart?: BookChart }) {
   if (!chart || !chart.data || chart.data.length === 0) return null;
 
@@ -31,12 +49,12 @@ export function ChartRenderer({ chart }: { chart?: BookChart }) {
         {chart.title}
       </div>
       {chart.caption && (
-        <div style={{ fontSize: "0.84rem", color: "var(--muted)", marginBottom: 12 }}>
+        <div style={{ fontSize: "0.84rem", color: "var(--muted)", marginBottom: 12, lineHeight: 1.45 }}>
           {chart.caption}
         </div>
       )}
 
-      {(chart.type === "horizontal_bar" || chart.type === "stacked_bar") && (
+      {(chart.type === "horizontal_bar" || chart.type === "stacked_bar" || chart.type === "bar") && (
         <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
           {chart.type === "stacked_bar" && (
             <div
@@ -60,133 +78,164 @@ export function ChartRenderer({ chart }: { chart?: BookChart }) {
               ))}
             </div>
           )}
-          {chart.data.map((d, i) => {
-            const pct = Math.round((Math.max(0, d.value) / maxVal) * 100);
-            const sharePct = Math.round((Math.max(0, d.value) / totalVal) * 100);
-            const col = colorAt(i, d.color);
-            return (
-              <div key={i}>
-                <div
-                  style={{
-                    display: "flex",
-                    justifyContent: "space-between",
-                    fontSize: "0.82rem",
-                    marginBottom: 4,
-                  }}
-                >
-                  <span style={{ display: "inline-flex", alignItems: "center", gap: 6, fontWeight: 600 }}>
-                    <span
-                      style={{
-                        width: 10,
-                        height: 10,
-                        borderRadius: 2,
-                        background: col,
-                        display: "inline-block",
-                      }}
-                    />
-                    {d.label}
-                  </span>
-                  <span className="mono" style={{ color: "var(--muted)" }}>
-                    {d.value.toLocaleString()}
-                    {unit} {chart.type === "stacked_bar" ? `(${sharePct}%)` : ""}
-                  </span>
-                </div>
-                {chart.type === "horizontal_bar" && (
+
+          {chart.type === "bar" && (
+            <div
+              style={{
+                display: "grid",
+                gridTemplateColumns: `repeat(${Math.min(chart.data.length, 4)}, minmax(0, 1fr))`,
+                gap: 12,
+                alignItems: "end",
+                paddingTop: 12,
+                borderBottom: "1px solid var(--border)",
+                paddingBottom: 10,
+              }}
+            >
+              {chart.data.map((d, i) => {
+                const hPct = Math.max(4, Math.round((Math.max(0, d.value) / maxVal) * 100));
+                const col = colorAt(i, d.color);
+                return (
                   <div
+                    key={i}
                     style={{
-                      width: "100%",
-                      height: 10,
-                      borderRadius: 5,
-                      background: "var(--surface)",
-                      border: "1px solid var(--border)",
-                      overflow: "hidden",
+                      display: "flex",
+                      flexDirection: "column",
+                      alignItems: "center",
+                      gap: 6,
+                      minWidth: 0,
                     }}
                   >
+                    <span className="mono" style={{ fontSize: "0.78rem", color: "var(--text)", fontWeight: 700 }}>
+                      {d.value.toLocaleString()}
+                      {unit}
+                    </span>
                     <div
                       style={{
-                        width: `${pct}%`,
-                        height: "100%",
-                        background: col,
-                        borderRadius: 4,
+                        width: "100%",
+                        maxWidth: 64,
+                        height: 110,
+                        display: "flex",
+                        alignItems: "flex-end",
+                        justifyContent: "center",
                       }}
-                    />
+                    >
+                      <div
+                        style={{
+                          width: "100%",
+                          height: `${hPct}%`,
+                          background: col,
+                          borderRadius: "6px 6px 2px 2px",
+                        }}
+                      />
+                    </div>
+                    <div
+                      style={{
+                        fontSize: "0.78rem",
+                        color: "var(--muted)",
+                        textAlign: "center",
+                        lineHeight: 1.35,
+                        wordBreak: "break-word",
+                      }}
+                    >
+                      {d.label}
+                    </div>
                   </div>
-                )}
-                {d.note && (
-                  <div style={{ fontSize: "0.76rem", color: "var(--muted)", marginTop: 2 }}>{d.note}</div>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      )}
+                );
+              })}
+            </div>
+          )}
 
-      {chart.type === "bar" && (
-        <div style={{ overflowX: "auto" }}>
-          <svg
-            viewBox={`0 0 ${Math.max(360, chart.data.length * 76)} 200`}
-            style={{ width: "100%", maxHeight: 220, display: "block" }}
-            role="img"
-            aria-label={chart.title}
-          >
-            {chart.data.map((d, i) => {
-              const barW = 42;
-              const gap = 30;
-              const x = 24 + i * (barW + gap);
-              const h = Math.max(4, Math.round((Math.max(0, d.value) / maxVal) * 130));
-              const y = 152 - h;
+          {chart.type !== "bar" &&
+            chart.data.map((d, i) => {
+              const pct = Math.round((Math.max(0, d.value) / maxVal) * 100);
+              const sharePct = Math.round((Math.max(0, d.value) / totalVal) * 100);
               const col = colorAt(i, d.color);
               return (
-                <g key={i}>
-                  <rect x={x} y={y} width={barW} height={h} rx={5} fill={col} />
-                  <text
-                    x={x + barW / 2}
-                    y={y - 6}
-                    textAnchor="middle"
-                    fill="var(--text)"
-                    fontSize="11"
-                    fontFamily="ui-monospace, monospace"
+                <div key={i}>
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "baseline",
+                      gap: 10,
+                      fontSize: "0.84rem",
+                      marginBottom: 4,
+                    }}
                   >
-                    {d.value}
-                    {unit}
-                  </text>
-                  <text
-                    x={x + barW / 2}
-                    y={172}
-                    textAnchor="middle"
-                    fill="var(--muted)"
-                    fontSize="11"
-                  >
-                    {d.label.length > 10 ? `${d.label.slice(0, 9)}…` : d.label}
-                  </text>
-                </g>
+                    <span style={{ display: "inline-flex", alignItems: "flex-start", gap: 6, fontWeight: 600, lineHeight: 1.35 }}>
+                      <span
+                        style={{
+                          width: 10,
+                          height: 10,
+                          marginTop: 4,
+                          borderRadius: 2,
+                          background: col,
+                          flexShrink: 0,
+                          display: "inline-block",
+                        }}
+                      />
+                      <span>{d.label}</span>
+                    </span>
+                    <span className="mono" style={{ color: "var(--muted)", whiteSpace: "nowrap", flexShrink: 0 }}>
+                      {d.value.toLocaleString()}
+                      {unit} {chart.type === "stacked_bar" ? `(${sharePct}%)` : ""}
+                    </span>
+                  </div>
+                  {chart.type === "horizontal_bar" && (
+                    <div
+                      style={{
+                        width: "100%",
+                        height: 10,
+                        borderRadius: 5,
+                        background: "var(--surface)",
+                        border: "1px solid var(--border)",
+                        overflow: "hidden",
+                      }}
+                    >
+                      <div
+                        style={{
+                          width: `${pct}%`,
+                          height: "100%",
+                          background: col,
+                          borderRadius: 4,
+                        }}
+                      />
+                    </div>
+                  )}
+                  {d.note && (
+                    <div style={{ fontSize: "0.78rem", color: "var(--muted)", marginTop: 3, lineHeight: 1.4 }}>
+                      {d.note}
+                    </div>
+                  )}
+                </div>
               );
             })}
-            <line x1="12" y1="152" x2={Math.max(348, chart.data.length * 76 - 12)} y2="152" stroke="var(--border)" strokeWidth="1" />
-          </svg>
         </div>
       )}
 
       {chart.type === "line" && (
         <div style={{ overflowX: "auto" }}>
           {(() => {
-            const width = Math.max(360, chart.data.length * 72);
-            const padX = 32;
+            const width = Math.max(420, chart.data.length * 105);
+            const padX = 48;
             const stepX = chart.data.length > 1 ? (width - padX * 2) / (chart.data.length - 1) : 0;
             const pts = chart.data.map((d, i) => ({
               x: padX + i * stepX,
-              y: 148 - (Math.max(0, d.value) / maxVal) * 120,
+              y: 140 - (Math.max(0, d.value) / maxVal) * 108,
               d,
+              lines: wrapSvgLabel(d.label, 14),
             }));
+            const maxLines = Math.max(...pts.map((p) => p.lines.length), 1);
+            const svgH = 166 + maxLines * 14;
             const poly = pts.map((p) => `${p.x},${p.y}`).join(" ");
             return (
               <svg
-                viewBox={`0 0 ${width} 195`}
-                style={{ width: "100%", maxHeight: 215, display: "block" }}
+                viewBox={`0 0 ${width} ${svgH}`}
+                style={{ width: "100%", display: "block" }}
                 role="img"
                 aria-label={chart.title}
               >
-                <line x1={padX} y1={148} x2={width - padX} y2={148} stroke="var(--border)" strokeWidth="1" />
+                <line x1={padX - 12} y1={140} x2={width - padX + 12} y2={140} stroke="var(--border)" strokeWidth="1" />
                 <polyline fill="none" stroke="var(--accent)" strokeWidth="2.5" points={poly} />
                 {pts.map((p, i) => (
                   <g key={i}>
@@ -199,11 +248,15 @@ export function ChartRenderer({ chart }: { chart?: BookChart }) {
                       fontSize="11"
                       fontFamily="ui-monospace, monospace"
                     >
-                      {p.d.value}
+                      {p.d.value.toLocaleString()}
                       {unit}
                     </text>
-                    <text x={p.x} y={169} textAnchor="middle" fill="var(--muted)" fontSize="11">
-                      {p.d.label.length > 10 ? `${p.d.label.slice(0, 9)}…` : p.d.label}
+                    <text x={p.x} y={158} textAnchor="middle" fill="var(--muted)" fontSize="11">
+                      {p.lines.map((ln, li) => (
+                        <tspan key={li} x={p.x} dy={li === 0 ? 0 : 14}>
+                          {ln}
+                        </tspan>
+                      ))}
                     </text>
                   </g>
                 ))}
@@ -215,7 +268,7 @@ export function ChartRenderer({ chart }: { chart?: BookChart }) {
 
       {chart.type === "donut" && (
         <div style={{ display: "flex", flexWrap: "wrap", gap: 18, alignItems: "center" }}>
-          <svg viewBox="0 0 140 140" width={136} height={136} role="img" aria-label={chart.title}>
+          <svg viewBox="0 0 140 140" width={136} height={136} role="img" aria-label={chart.title} style={{ flexShrink: 0 }}>
             {(() => {
               const r = 50;
               const c = 2 * Math.PI * r;
@@ -242,25 +295,37 @@ export function ChartRenderer({ chart }: { chart?: BookChart }) {
               });
             })()}
           </svg>
-          <div style={{ display: "flex", flexDirection: "column", gap: 6, flex: "1 1 180px" }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: 8, flex: "1 1 200px", minWidth: 0 }}>
             {chart.data.map((d, i) => {
               const pct = Math.round((Math.max(0, d.value) / totalVal) * 100);
               return (
-                <div key={i} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: "0.84rem" }}>
-                  <span style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+                <div
+                  key={i}
+                  style={{
+                    display: "flex",
+                    alignItems: "flex-start",
+                    justifyContent: "space-between",
+                    gap: 10,
+                    fontSize: "0.85rem",
+                    lineHeight: 1.35,
+                  }}
+                >
+                  <span style={{ display: "inline-flex", alignItems: "flex-start", gap: 6 }}>
                     <span
                       style={{
                         width: 10,
                         height: 10,
+                        marginTop: 4,
                         borderRadius: 2,
                         background: colorAt(i, d.color),
+                        flexShrink: 0,
                         display: "inline-block",
                       }}
                     />
-                    {d.label}
+                    <span>{d.label}</span>
                   </span>
-                  <span className="mono" style={{ color: "var(--muted)" }}>
-                    {d.value}
+                  <span className="mono" style={{ color: "var(--muted)", whiteSpace: "nowrap", flexShrink: 0 }}>
+                    {d.value.toLocaleString()}
                     {unit} ({pct}%)
                   </span>
                 </div>

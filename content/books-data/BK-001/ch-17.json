@@ -49,10 +49,26 @@
     "title": "The Hedonic Treadmill & Social Comparison Loop",
     "caption": "How acquiring goods and comparing with peers creates chronic discontent rather than lasting fulfillment.",
     "nodes": [
-      { "id": "n1", "label": "Desire & Comparison", "description": "Measuring oneself against peers' possessions and status" },
-      { "id": "n2", "label": "New Acquisition", "description": "Buying a car, gadget, or upgrade triggers brief excitement" },
-      { "id": "n3", "label": "Rapid Adaptation", "description": "Novelty fades; baseline satisfaction returns to where it started" },
-      { "id": "n4", "label": "Renewed Discontent", "description": "A newer model appears; envy fuels the urge to run faster again" }
+      {
+        "id": "n1",
+        "label": "Desire & Comparison",
+        "description": "Measuring oneself against peers' possessions and status"
+      },
+      {
+        "id": "n2",
+        "label": "New Acquisition",
+        "description": "Buying a car, gadget, or upgrade triggers brief excitement"
+      },
+      {
+        "id": "n3",
+        "label": "Rapid Adaptation",
+        "description": "Novelty fades; baseline satisfaction returns to where it started"
+      },
+      {
+        "id": "n4",
+        "label": "Renewed Discontent",
+        "description": "A newer model appears; envy fuels the urge to run faster again"
+      }
     ]
   },
   "charts": [
@@ -62,21 +78,14 @@
       "caption": "Percentage of nuns still alive at age 85 based on positive emotion expressed in early-life autobiographies (D. Danner et al., n=178).",
       "unit": "%",
       "data": [
-        { "label": "Most Happy Quarter", "value": 90 },
-        { "label": "Least Happy Quarter", "value": 34 }
-      ]
-    },
-    {
-      "type": "horizontal_bar",
-      "title": "Social Indicators of Declining Well-Being",
-      "caption": "Selected percentage figures cited in Chapter 15 comparing historical and later Western baselines.",
-      "unit": "%",
-      "data": [
-        { "label": "Social Trust (US/UK, 1960)", "value": 58 },
-        { "label": "Social Trust (US/UK, 1998)", "value": 30 },
-        { "label": "Sweden Student Suicide Increase (since 1950)", "value": 260 },
-        { "label": "US Crime Increase (1950–1980)", "value": 300 },
-        { "label": "UK Crime Increase (1950–1980)", "value": 500 }
+        {
+          "label": "Most Happy Quarter",
+          "value": 90
+        },
+        {
+          "label": "Least Happy Quarter",
+          "value": 34
+        }
       ]
     }
   ],
@@ -84,22 +93,58 @@
     {
       "title": "Competing Estimates of Heritability",
       "caption": "How researchers interpret identical-twin and adoption data on happiness and personality.",
-      "headers": ["Perspective", "Estimated Share", "Key Argument"],
+      "headers": [
+        "Perspective",
+        "Estimated Share",
+        "Key Argument"
+      ],
       "rows": [
-        ["Tellegen et al.", "45% happiness / ~50% personality traits", "Identical twins separated at birth resemble each other more than fraternal twins raised together"],
-        ["Critics / Plasticity View", "≤ 25% of personality variables", "Adopted twins usually land in caring, affluent families; genes act as modifiable blueprints"],
-        ["Epigenetic Evidence (Meaney)", "Environmentally gated expression", "High-caring maternal grooming silences stress genes via methylation; low-caring effects are reversible"]
+        [
+          "Tellegen et al.",
+          "45% happiness / ~50% personality traits",
+          "Identical twins separated at birth resemble each other more than fraternal twins raised together"
+        ],
+        [
+          "Critics / Plasticity View",
+          "≤ 25% of personality variables",
+          "Adopted twins usually land in caring, affluent families; genes act as modifiable blueprints"
+        ],
+        [
+          "Epigenetic Evidence (Meaney)",
+          "Environmentally gated expression",
+          "High-caring maternal grooming silences stress genes via methylation; low-caring effects are reversible"
+        ]
       ]
     },
     {
       "title": "Historical Shifts in Depression and Suicide",
       "caption": "Key epidemiological figures contrasted by Ricard despite rising material living standards.",
-      "headers": ["Indicator", "Earlier Baseline", "Contemporary Figure"],
+      "headers": [
+        "Indicator",
+        "Earlier Baseline",
+        "Contemporary Figure"
+      ],
       "rows": [
-        ["Depression Prevalence", "1960 baseline", "10× more prevalent"],
-        ["Mean Age of First Depression", "29 years (40 years ago)", "14 years"],
-        ["Global Suicide Share", "—", "2% of all annual deaths (above war and murder)"],
-        ["People Saying Most Can Be Trusted", "58% (1960, US & UK)", "30% (1998)"]
+        [
+          "Depression Prevalence",
+          "1960 baseline",
+          "10× more prevalent"
+        ],
+        [
+          "Mean Age of First Depression",
+          "29 years (40 years ago)",
+          "14 years"
+        ],
+        [
+          "Global Suicide Share",
+          "—",
+          "2% of all annual deaths (above war and murder)"
+        ],
+        [
+          "People Saying Most Can Be Trusted",
+          "58% (1960, US & UK)",
+          "30% (1998)"
+        ]
       ]
     }
   ]

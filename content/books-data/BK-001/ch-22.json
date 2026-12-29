@@ -49,10 +49,22 @@
     "title": "Four Qualities That Restore Golden Time",
     "caption": "Practical qualities identified in Chapter 20 for transforming our daily relationship with time.",
     "nodes": [
-      {"label": "Mindfulness", "description": "Remains alert to the passage of time instead of drifting unaware"},
-      {"label": "Proper Motivation", "description": "Colors each moment with altruism and meaningful value"},
-      {"label": "Diligence", "description": "Puts time to constructive use rather than procrastinating"},
-      {"label": "Inner Freedom", "description": "Prevents disturbing emotions from monopolizing our hours"}
+      {
+        "label": "Mindfulness",
+        "description": "Remains alert to the passage of time instead of drifting unaware"
+      },
+      {
+        "label": "Proper Motivation",
+        "description": "Colors each moment with altruism and meaningful value"
+      },
+      {
+        "label": "Diligence",
+        "description": "Puts time to constructive use rather than procrastinating"
+      },
+      {
+        "label": "Inner Freedom",
+        "description": "Prevents disturbing emotions from monopolizing our hours"
+      }
     ]
   },
   "charts": [
@@ -62,8 +74,14 @@
       "caption": "Prevalence cited in Chapter 20 as evidence of ego-bound isolation.",
       "unit": "%",
       "data": [
-        {"label": "Report weekly intense loneliness", "value": 15},
-        {"label": "Do not report weekly intense loneliness", "value": 85}
+        {
+          "label": "Report weekly intense loneliness",
+          "value": 15
+        },
+        {
+          "label": "Do not report weekly intense loneliness",
+          "value": 85
+        }
       ]
     }
   ],
@@ -71,12 +89,46 @@
     {
       "title": "Three Experiences of Time",
       "caption": "Comparison of golden, leaden, and wasted time in Chapter 20.",
-      "headers": ["Category", "Typical Expression", "Inner Condition", "Outcome"],
+      "headers": [
+        "Category",
+        "Typical Expression",
+        "Inner Condition",
+        "Outcome"
+      ],
       "rows": [
-        ["Golden time", "Creating, serving, or contemplating", "Presence, clarity, and intrinsic value", "Every moment feels rich and meaningful"],
-        ["Leaden time", "\"Killing time\" in idleness", "Impatience with waiting, boredom, or solitude", "Time weighs like a burden and countdown to death"],
-        ["Wasted time", "Chasing distractions and chatter", "Mental confusion and wandering", "Existing long without truly living (Seneca)"]
+        [
+          "Golden time",
+          "Creating, serving, or contemplating",
+          "Presence, clarity, and intrinsic value",
+          "Every moment feels rich and meaningful"
+        ],
+        [
+          "Leaden time",
+          "\"Killing time\" in idleness",
+          "Impatience with waiting, boredom, or solitude",
+          "Time weighs like a burden and countdown to death"
+        ],
+        [
+          "Wasted time",
+          "Chasing distractions and chatter",
+          "Mental confusion and wandering",
+          "Existing long without truly living (Seneca)"
+        ]
       ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Experiment with experiencing the same situation",
+      "fullText": "through the eyes of optimism and pessimism. Take, for example, an airplane voyage: Imagine that you are on a long airplane trip en route to a strange city to begin a new job. Suddenly the airplane encounters turbulence. You can see the plane's wings tilting up and down and you visualize the ensuing disaster. Once the turbulence settles down, you realize your seat is too small. You can't find a comfortable position, and your mind is filled with complaints about the state of airplane travel. You are annoyed that the air hostess is taking forever to bring your drink. When you think ahead to your new job, you feel certain that the people you will meet"
+    },
+    {
+      "title": "Appreciate the Value of Time, Savor the Present",
+      "fullText": "Moment Turn your mind inward and appreciate the richness of every single moment that passes by. Instead of being an endless succession of feelings, images, and scattered thoughts, time becomes pure awareness, like a luminous stream of melted gold. When past thoughts have ceased, and future thoughts have not yet arisen, in the interval is there not a perception of nowness, a pristine, clear, awake, and bare freshness? Remain in it for a while, without grasping at anything, like a small child looking at a vast landscape.\n\nONE WITH THE FLOW OF TIME A good life is one that is characterized by complete absorption in what one does. JEANNE NAKAMURA AND MIHALY CSIKSZENTMIHALYI W e all have had the experience of being intensely absorbed in an activity, an experiment, or a feeling. This is what psychologist Mihaly Csikszentmihalyi, a leading psychologist at the Claremont Graduate University, calls flow. In the 1960s, studying the creative process, Csikszentmihalyi was struck by the fact that when the creation of a painting was going well, the artist was completely absorbed in his work and stayed with it to completion, unaware of being tired, hungry, or uncomfortable. But when the work was done, his interest dropped away abruptly. He had experienced the state of flow, during which the fact of being immersed in what we are doing counts for more than the end result. Intrigued by this phenomenon, Csikszentmihalyi interviewed numerous artists, mountain climbers, chess players, surgeons, writers, and manual laborers for whom the sheer en-"
+    },
+    {
+      "title": "Practice \"attentive walking\"",
+      "fullText": "These are the instructions of the Vietnamese Buddhist master Thich Nhat Hanh: \"Walking just for the pleasure of walking, freely and firmly, without hurrying. We are present in every step. When we wish to speak, we stop walking and lend all our attention to the person before us, to speaking and to listening .... Stop, look around, arid see how wonderful life is: the trees, the white clouds, the infinite sky. Listen to the birds, delight in the light breeze. Let us walk as free people and feel our steps growing lighter as we walk. Let us appreciate every step we take.\"6 GIVING FLOW ITS FULL VALUE The experience of flow encourages us to persist at any given activity and to return to it. It can also, in certain cases, develop into a habit or even a dependency; flow does not only involve constructive and positive activities. The gambler in the grips of"
     }
   ]
 }

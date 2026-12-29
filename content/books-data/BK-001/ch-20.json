@@ -76,18 +76,14 @@
       "caption": "Approximate percentage identified as enduring true altruists in behavioral research cited by Ricard (Chapter 17).",
       "unit": "%",
       "data": [
-        { "label": "True Altruists", "value": 15 },
-        { "label": "Other Response Profiles", "value": 85 }
-      ]
-    },
-    {
-      "type": "horizontal_bar",
-      "title": "Scale of Batson's Research & Ceyrac's Service",
-      "caption": "Concrete historical and research milestones highlighted in Chapter 17 (counts, not percentages).",
-      "unit": "count",
-      "data": [
-        { "label": "Batson Empathy-Altruism Experiments", "value": 25 },
-        { "label": "Years of Father Pierre Ceyrac's Service", "value": 60 }
+        {
+          "label": "True Altruists",
+          "value": 15
+        },
+        {
+          "label": "Other Response Profiles",
+          "value": 85
+        }
       ]
     }
   ],
@@ -95,21 +91,53 @@
     {
       "title": "Three Perspectives on Human Selfishness vs. Altruism",
       "caption": "How philosophy, evolutionary theory, and psychology evaluate whether true selflessness exists.",
-      "headers": ["Field / Thinker", "Core Claim", "Implication"],
+      "headers": [
+        "Field / Thinker",
+        "Core Claim",
+        "Implication"
+      ],
       "rows": [
-        ["Thomas Hobbes", "All charity merely eases the giver's own distress", "Frames apparent altruism as disguised egoism"],
-        ["Elliott Sober (Evolutionary Model)", "Groups of cooperating altruists out-compete selfish rivals", "Cooperation carries a definite evolutionary advantage"],
-        ["Daniel Batson (Psychology)", "25+ experiments support the empathy-altruism hypothesis", "True altruists (~15%) help even when escaping unnoticed"]
+        [
+          "Thomas Hobbes",
+          "All charity merely eases the giver's own distress",
+          "Frames apparent altruism as disguised egoism"
+        ],
+        [
+          "Elliott Sober (Evolutionary Model)",
+          "Groups of cooperating altruists out-compete selfish rivals",
+          "Cooperation carries a definite evolutionary advantage"
+        ],
+        [
+          "Daniel Batson (Psychology)",
+          "25+ experiments support the empathy-altruism hypothesis",
+          "True altruists (~15%) help even when escaping unnoticed"
+        ]
       ]
     },
     {
       "title": "Reactive Anger vs. Fundamental Compassion",
       "caption": "Ricard's structural comparison showing why love and kindness lie closer to our true nature.",
-      "headers": ["Dimension", "Negative Emotions (e.g., Anger)", "Positive Core (Love & Compassion)"],
+      "headers": [
+        "Dimension",
+        "Negative Emotions (e.g., Anger)",
+        "Positive Core (Love & Compassion)"
+      ],
       "rows": [
-        ["Duration", "Episodic and triggered by specific incidents", "Can endure as a continuous way of being"],
-        ["Role in Survival", "Short-term obstacle response; chronic hostility is dysfunctional", "Essential to newborns, elders, and social survival"],
-        ["Self-Experience", "Often recalled as \"I wasn't myself\"", "Feels harmonious with our genuine, intrinsic nature"]
+        [
+          "Duration",
+          "Episodic and triggered by specific incidents",
+          "Can endure as a continuous way of being"
+        ],
+        [
+          "Role in Survival",
+          "Short-term obstacle response; chronic hostility is dysfunctional",
+          "Essential to newborns, elders, and social survival"
+        ],
+        [
+          "Self-Experience",
+          "Often recalled as \"I wasn't myself\"",
+          "Feels harmonious with our genuine, intrinsic nature"
+        ]
       ]
     }
   ]

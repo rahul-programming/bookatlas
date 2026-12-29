@@ -76,30 +76,6 @@
           "value": 2
         }
       ]
-    },
-    {
-      "type": "bar",
-      "title": "Condensing Human History in the Persian King Fable",
-      "caption": "The progressive abridgment requested by the king over twelve years before hearing the final three-word summary: 'They suffer, Majesty.'",
-      "unit": "Volumes",
-      "data": [
-        {
-          "label": "Year 5 Draft",
-          "value": 36
-        },
-        {
-          "label": "Year 7 Draft",
-          "value": 10
-        },
-        {
-          "label": "Year 10 Draft",
-          "value": 1
-        },
-        {
-          "label": "Final Request (1/10th)",
-          "value": 0.1
-        }
-      ]
     }
   ],
   "tables": [
@@ -132,6 +108,12 @@
           "Mental confusion, ignorance, ego-clinging, self-centeredness attracting pain"
         ]
       ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "How to begin to meditate",
+      "fullText": "No matter what your outer circumstances might be, there is always, deep within you, a potential for flourishing. This is a potential for loving-kindness, compassion, and inner peace. Try to get in touch with and experience this potential that is always present, like a nugget of gold, in your heart and mind. This potential needs to be developed and matured in order to achieve a more stable sense of well-being. However, this will not happen by itself. You need to develop it as a skill. For that, begin by becoming more familiar with your own mind. This is the beginning of meditation. Sit quietly, in a comfortable but balanced posture. Whether you sit cross-legged on a cushion or more conventionally on a chair, try to keep your back straight, yet without being tense. Rest your hands on your knees or thighs or in your lap, keep your eyes lightly gazing in the space in front of you, and breathe naturally. Watch your mind, the coming and going of thoughts. At first it might seem that instead of diminishing, thoughts rush through your mind like a waterfall. Just watch them arising and let them come and go, without trying to stop them but without fueling them either. Take a moment at the end of the practice to savor the warmth and joy that result from a calmer mind."
     }
   ]
 }

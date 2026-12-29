@@ -55,28 +55,7 @@
       "Mindful Path: Recognize & Apply Antidote or Liberation → Dissolves Without Trace"
     ]
   },
-  "charts": [
-    {
-      "type": "bar",
-      "title": "Symbolic Buddhist Taxonomy of Mental States",
-      "caption": "Numeric scale used in traditional texts to convey the structure and vast variety of negative emotions.",
-      "unit": "states (log-conceptual)",
-      "data": [
-        {
-          "label": "Root Poisons",
-          "value": 3
-        },
-        {
-          "label": "Major Poisons",
-          "value": 5
-        },
-        {
-          "label": "Negative Mental States",
-          "value": 60
-        }
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Incompatible Mental Pairs and Antidotes",
@@ -118,6 +97,12 @@
           "Restless proliferation dissolves when the mind settles"
         ]
       ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Calming the mind and looking within",
+      "fullText": "Sit in a comfortable position. Your body remains in an erect but not tense posture with eyes gently open. For five minutes, breathe calmly, noticing the in-and-out flow of your breath. Experience the gradual calming of chaotic thoughts. When thoughts arise, neither attempt to block them nor let them multiply. Simply continue to watch your breath. Next, instead of paying attention to outer sights, sounds, and events, turn your \"gaze\" inward and \"look\" at the mind itself. \"Looking\" here means observing your awareness itself, not the content of your thoughts. Let the mind gently come to rest, as a tired traveler finds a pleasant meadow in which to sit for a while. Then, with a deep feeling of appreciation, think of the value of human existence and of its extraordinary potential for flourishing. Be aware, too, that this precious life will not last forever and that it is essential to make the best possible use of it. Sincerely examine"
     }
   ]
 }

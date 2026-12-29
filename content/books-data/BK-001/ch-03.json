@@ -71,31 +71,47 @@
       }
     }
   },
-  "charts": [
-    {
-      "type": "donut",
-      "title": "Core Dimensions of Sukha as Defined in Chapter 1",
-      "caption": "Qualitative conceptual balance of the three inseparable elements Ricard identifies in sukha (equal illustrative weighting).",
-      "unit": "equal parts",
-      "data": [
-        { "label": "Freedom from mental toxins & blindness", "value": 34 },
-        { "label": "Wisdom seeing reality without veils", "value": 33 },
-        { "label": "Inner freedom & radiating loving-kindness", "value": 33 }
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Key Analogies in Chapter 1 & Chapter 2 Opening",
       "caption": "Vivid metaphors Ricard uses to make abstract mental states concrete.",
-      "headers": ["Analogy / Image", "What It Represents", "Source / Context"],
+      "headers": [
+        "Analogy / Image",
+        "What It Represents",
+        "Source / Context"
+      ],
       "rows": [
-        ["Sky through needle's eye vs. outer space", "Passing magic moments vs. sage's enduring peace", "Ch. 1: A Foretaste of Happiness"],
-        ["Repainting a wall in ruins", "Repeating 'I'm happy!' without clearing mental confusion", "Ch. 1: A Way of Being"],
-        ["Rainbow in sun and rain", "Interdependent phenomena lacking autonomous essence", "Ch. 1: Reality and Insight"],
-        ["Sesame seed oil / treasure under shack", "Latent human potential hidden by ignorance", "Ch. 1: Reality and Insight"],
-        ["Calm water beneath a storm", "Deep sukha undisturbed by passing emotions", "Georges Bernanos quote"],
-        ["Hitting head with a hammer to stop", "Seeking suffering simply for the relief when it ends", "Ch. 2: A Taste for Suffering?"]
+        [
+          "Sky through needle's eye vs. outer space",
+          "Passing magic moments vs. sage's enduring peace",
+          "Ch. 1: A Foretaste of Happiness"
+        ],
+        [
+          "Repainting a wall in ruins",
+          "Repeating 'I'm happy!' without clearing mental confusion",
+          "Ch. 1: A Way of Being"
+        ],
+        [
+          "Rainbow in sun and rain",
+          "Interdependent phenomena lacking autonomous essence",
+          "Ch. 1: Reality and Insight"
+        ],
+        [
+          "Sesame seed oil / treasure under shack",
+          "Latent human potential hidden by ignorance",
+          "Ch. 1: Reality and Insight"
+        ],
+        [
+          "Calm water beneath a storm",
+          "Deep sukha undisturbed by passing emotions",
+          "Georges Bernanos quote"
+        ],
+        [
+          "Hitting head with a hammer to stop",
+          "Seeking suffering simply for the relief when it ends",
+          "Ch. 2: A Taste for Suffering?"
+        ]
       ]
     }
   ]

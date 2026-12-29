@@ -49,10 +49,26 @@
     "title": "Widening the Circle of Belonging & Altruism",
     "caption": "From narrow tribal sympathy observed at Manchester University to the Buddhist ideal of universal responsibility.",
     "nodes": [
-      { "id": "n1", "label": "Narrow In-Group", "description": "85% help a fellow soccer fan vs. only 15% for an unconnected stranger" },
-      { "id": "n2", "label": "Shared Humanity", "description": "Recognizing all beings wish to avoid suffering and find well-being" },
-      { "id": "n3", "label": "Compassion Training", "description": "Cultivating unconditional benevolence as a trainable mental skill" },
-      { "id": "n4", "label": "Universal Responsibility", "description": "Extending belonging to all beings; generating lasting gratification (sukha)" }
+      {
+        "id": "n1",
+        "label": "Narrow In-Group",
+        "description": "85% help a fellow soccer fan vs. only 15% for an unconnected stranger"
+      },
+      {
+        "id": "n2",
+        "label": "Shared Humanity",
+        "description": "Recognizing all beings wish to avoid suffering and find well-being"
+      },
+      {
+        "id": "n3",
+        "label": "Compassion Training",
+        "description": "Cultivating unconditional benevolence as a trainable mental skill"
+      },
+      {
+        "id": "n4",
+        "label": "Universal Responsibility",
+        "description": "Extending belonging to all beings; generating lasting gratification (sukha)"
+      }
     ]
   },
   "charts": [
@@ -62,8 +78,14 @@
       "caption": "Percentage of passersby stopping to help a man appearing sick on the lawn based on jersey affiliation.",
       "unit": "%",
       "data": [
-        { "label": "Unidentified Stranger", "value": 15 },
-        { "label": "Fellow Liverpool Fan", "value": 85 }
+        {
+          "label": "Unidentified Stranger",
+          "value": 15
+        },
+        {
+          "label": "Fellow Liverpool Fan",
+          "value": 85
+        }
       ]
     },
     {
@@ -72,8 +94,14 @@
       "caption": "Flu vaccine antibody effectiveness boost among biotech employees completing a three-month meditation program vs. controls.",
       "unit": "%",
       "data": [
-        { "label": "Control Group Baseline", "value": 100 },
-        { "label": "Meditation Group (Vaccine Effectiveness)", "value": 120 }
+        {
+          "label": "Control Group Baseline",
+          "value": 100
+        },
+        {
+          "label": "Meditation Group (Vaccine Effectiveness)",
+          "value": 120
+        }
       ]
     }
   ],
@@ -81,20 +109,52 @@
     {
       "title": "Paul Ekman's Laboratory Tests with Meditators",
       "caption": "Summary of novel empirical results achieved by long-term Buddhist practitioners.",
-      "headers": ["Experiment", "Measurement", "Ordinary / Expert Baseline", "Meditator Result"],
+      "headers": [
+        "Experiment",
+        "Measurement",
+        "Ordinary / Expert Baseline",
+        "Meditator Result"
+      ],
       "rows": [
-        ["Microexpressions", "6 universal emotions flashed for 1/30 sec", "5,000 subjects; Secret Service ranked top", "Two Western meditators outperformed all groups"],
-        ["Startle Reflex", "5 facial muscles, 1/3 sec, gunshot-level blast", "Elite police sharpshooters still flinch", "Zero facial muscle movement in open presence; body reacted, mind stayed calm"],
-        ["Prefrontal Asymmetry", "Left vs. right frontal cortex activation", "175 ordinary subjects baseline", "Off-curve leftward spike; left swamped right during compassion"]
+        [
+          "Microexpressions",
+          "6 universal emotions flashed for 1/30 sec",
+          "5,000 subjects; Secret Service ranked top",
+          "Two Western meditators outperformed all groups"
+        ],
+        [
+          "Startle Reflex",
+          "5 facial muscles, 1/3 sec, gunshot-level blast",
+          "Elite police sharpshooters still flinch",
+          "Zero facial muscle movement in open presence; body reacted, mind stayed calm"
+        ],
+        [
+          "Prefrontal Asymmetry",
+          "Left vs. right frontal cortex activation",
+          "175 ordinary subjects baseline",
+          "Off-curve leftward spike; left swamped right during compassion"
+        ]
       ]
     },
     {
       "title": "Upcoming Longitudinal Meditation Studies",
       "caption": "Research programs initiated after the Dharamsala Mind and Life dialogue.",
-      "headers": ["Program / Leader", "Participants & Duration", "Institutional Partners"],
+      "headers": [
+        "Program / Leader",
+        "Participants & Duration",
+        "Institutional Partners"
+      ],
       "rows": [
-        ["Santa Barbara Retreat (B. Alan Wallace)", "Novice meditators, 8 months (8 hrs/day)", "Santa Barbara Inst. for Consciousness Studies & UC–Davis"],
-        ["Cultivating Emotional Balance (Paul Ekman / Margaret Kemeny)", "150 women teachers, 3-month course", "Mind and Life Institute & UC–San Francisco"]
+        [
+          "Santa Barbara Retreat (B. Alan Wallace)",
+          "Novice meditators, 8 months (8 hrs/day)",
+          "Santa Barbara Inst. for Consciousness Studies & UC–Davis"
+        ],
+        [
+          "Cultivating Emotional Balance (Paul Ekman / Margaret Kemeny)",
+          "150 women teachers, 3-month course",
+          "Mind and Life Institute & UC–San Francisco"
+        ]
       ]
     }
   ]

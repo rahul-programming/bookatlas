@@ -70,9 +70,18 @@
       "caption": "Empirical percentages reported in the text contrasting outer life satisfaction with latent psychological vulnerability.",
       "unit": "%",
       "data": [
-        { "label": "Developed-country residents satisfied w/ life", "value": 75 },
-        { "label": "North Americans w/ major depression by age 35", "value": 15 },
-        { "label": "Quadriplegics rating life miserable at 1 yr", "value": 10 }
+        {
+          "label": "Developed-country residents satisfied w/ life",
+          "value": 75
+        },
+        {
+          "label": "North Americans w/ major depression by age 35",
+          "value": 15
+        },
+        {
+          "label": "Quadriplegics rating life miserable at 1 yr",
+          "value": 10
+        }
       ]
     }
   ],
@@ -80,13 +89,39 @@
     {
       "title": "Distinguishing Authentic Well-Being from Its 'False Friends'",
       "caption": "Summary of the core contrasts established across Chapters 4 and 5.",
-      "headers": ["Contrast Pair", "False Friend / External Event", "Authentic State / Inner Response"],
+      "headers": [
+        "Contrast Pair",
+        "False Friend / External Event",
+        "Authentic State / Inner Response"
+      ],
       "rows": [
-        ["Pleasure vs. Sukha", "Stimulus-bound, fades like poppies or melting snow; can coexist with cruelty.", "State of being in harmony with inner nature; deepens and radiates selflessness."],
-        ["Euphoria vs. True Joy", "Passing excitement, schadenfreude, or unhealthy vengeance.", "Luminous appreciation of the present free of anger, envy, and pride."],
-        ["Suffering vs. Unhappiness", "Physical pain, disability, loss, or disaster incurred externally.", "How the mind interprets and translates pain into despair or resilience."],
-        ["Respite vs. Innate Serenity", "Temporary relief when pain pauses (Schopenhauer / Freud).", "Deep freedom felt even amid hardship (e.g., Ricard's Bihar train journey)."]
+        [
+          "Pleasure vs. Sukha",
+          "Stimulus-bound, fades like poppies or melting snow; can coexist with cruelty.",
+          "State of being in harmony with inner nature; deepens and radiates selflessness."
+        ],
+        [
+          "Euphoria vs. True Joy",
+          "Passing excitement, schadenfreude, or unhealthy vengeance.",
+          "Luminous appreciation of the present free of anger, envy, and pride."
+        ],
+        [
+          "Suffering vs. Unhappiness",
+          "Physical pain, disability, loss, or disaster incurred externally.",
+          "How the mind interprets and translates pain into despair or resilience."
+        ],
+        [
+          "Respite vs. Innate Serenity",
+          "Temporary relief when pain pauses (Schopenhauer / Freud).",
+          "Deep freedom felt even amid hardship (e.g., Ricard's Bihar train journey)."
+        ]
       ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Distinguishing happiness from pleasure",
+      "fullText": "Bring to your mind a past experience of physical pleasure, with all its intensity. Remember how you enjoyed it at first and then how it gradually changed into a neutral feeling and maybe even waned into lassitude and lack of interest. Did it bring you a sense of inner or lasting fulfillment? Then remember an occasion of inner joy and happiness. Recall how you felt, for example, when you made someone else really happy, or when you peacefully enjoyed the company of a loved one or the sight of beautiful natural scenery. Consider the lasting effect this experience had on your mind and how it still nourishes a sense of fulfillment. Compare the quality of such a state of being with that of a fleeting sensation of pleasure. Learn to value these moments of deep well-being and aspire to find ways to develop them further."
     }
   ]
 }

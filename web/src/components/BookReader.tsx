@@ -813,6 +813,36 @@ export function BookReader({
                 </div>
               )}
 
+              {activeChapter.exercises && activeChapter.exercises.length > 0 && (
+                <div style={{ marginTop: 18, display: "flex", flexDirection: "column", gap: 12 }}>
+                  {activeChapter.exercises.map((ex, i) => (
+                    <section
+                      key={`ch-ex-${i}`}
+                      className="card-alt"
+                      style={{
+                        borderLeft: "4px solid var(--ok)",
+                        background: "var(--surface)",
+                      }}
+                    >
+                      <div
+                        className="mono"
+                        style={{ fontSize: "0.72rem", color: "var(--ok)", fontWeight: 700, marginBottom: 4 }}
+                      >
+                        FULL TECHNIQUE / PRACTICE EXERCISE{activeChapter.exercises!.length > 1 ? ` ${i + 1}` : ""}
+                      </div>
+                      <h3 style={{ margin: "0 0 10px", fontSize: "1.02rem" }}>{ex.title}</h3>
+                      <div className="reader-prose" style={{ fontSize: "0.95rem" }}>
+                        {ex.fullText.split(/\n{2,}/).map((para, pi) => (
+                          <p key={pi} style={{ margin: pi === 0 ? "0 0 10px" : "10px 0" }}>
+                            {para}
+                          </p>
+                        ))}
+                      </div>
+                    </section>
+                  ))}
+                </div>
+              )}
+
               <DiagramRenderer diagram={activeChapter.diagram} />
 
               {activeChapter.charts?.map((chart, i) => (
@@ -1304,7 +1334,7 @@ export function BookReader({
                   className={`nav-item ${idx === safeIdx && tab === "chapters" ? "active" : ""}`}
                   onClick={() => jumpToChapter(idx)}
                 >
-                  <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                  <span style={{ lineHeight: 1.35, textAlign: "left", whiteSpace: "normal" }}>
                     <span className="mono" style={{ fontSize: "0.75rem", marginRight: 6 }}>
                       {c.order}.
                     </span>

@@ -54,28 +54,7 @@
       "Stage 3 — At Emergence: Recognize thought's empty nature directly so it dissolves harmlessly"
     ]
   },
-  "charts": [
-    {
-      "type": "horizontal_bar",
-      "title": "Spectrum of Mental Health Targets",
-      "caption": "Conceptual continuum illustrating Seligman's observation that psychoanalysis aims at 'zero' while positive psychology and Buddhism aim beyond.",
-      "unit": "scale (-10 to +10)",
-      "data": [
-        {
-          "label": "Pathology Starting Point",
-          "value": -10
-        },
-        {
-          "label": "Traditional Clinical Goal (Normal)",
-          "value": 0
-        },
-        {
-          "label": "Optimal Flourishing (Sukha)",
-          "value": 10
-        }
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Three Levels of Desire",
@@ -102,6 +81,12 @@
           "Long-term quality depends on deepest values: altruism vs. status/possession"
         ]
       ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Freeing Emotions Directly",
+      "fullText": "Bring to mind a situation in which you felt very angry and try to relive this experience. When anger arises, focus your attention on the anger itself instead of on its object. Don't unite with the anger but look at it as a separate phenomenon. As you keep on just observing the anger, it will gradually evaporate under your gaze. It may keep on surging in your mind and you may feel unable to pacify it. It remains so vivid because your mind is drawn helplessly and repeatedly"
     }
   ]
 }

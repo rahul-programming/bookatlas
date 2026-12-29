@@ -49,37 +49,60 @@
     "title": "Evidence Architecture Documented in the Notes",
     "caption": "How the bibliographic sources across Chapters 9–24 reinforce the book's interdisciplinary argument.",
     "nodes": [
-      {"label": "Contemplative Texts", "description": "Nagarjuna, Shantideva, Shabkar, Dalai Lama, Dilgo Khyentse, Sogyal Rinpoche, Thich Nhat Hanh"},
-      {"label": "Neuroscience & Biology", "description": "Adult neurogenesis, PNAS gamma synchrony, Davidson/Kabat-Zinn immunity, Greene moral fMRI"},
-      {"label": "Psychology & Sociology", "description": "2,475 Veenhoven studies, Seligman optimism, Csikszentmihalyi flow, 95,647-person widowhood study"},
-      {"label": "Philosophy & Ethics", "description": "Seneca, Epicurus, Kant, Bentham, Rawls, Charles Taylor, Varela, Wittgenstein, Comte-Sponville"}
+      {
+        "label": "Contemplative Texts",
+        "description": "Nagarjuna, Shantideva, Shabkar, Dalai Lama, Dilgo Khyentse, Sogyal Rinpoche, Thich Nhat Hanh"
+      },
+      {
+        "label": "Neuroscience & Biology",
+        "description": "Adult neurogenesis, PNAS gamma synchrony, Davidson/Kabat-Zinn immunity, Greene moral fMRI"
+      },
+      {
+        "label": "Psychology & Sociology",
+        "description": "2,475 Veenhoven studies, Seligman optimism, Csikszentmihalyi flow, 95,647-person widowhood study"
+      },
+      {
+        "label": "Philosophy & Ethics",
+        "description": "Seneca, Epicurus, Kant, Bentham, Rawls, Charles Taylor, Varela, Wittgenstein, Comte-Sponville"
+      }
     ]
   },
-  "charts": [
-    {
-      "type": "horizontal_bar",
-      "title": "Scale Indicators Cited in the Notes (Ch. 15–24)",
-      "caption": "Notable quantitative figures appearing directly in the bibliographic citations of this section.",
-      "unit": "count / years",
-      "data": [
-        {"label": "Veenhoven happiness publications", "value": 2475},
-        {"label": "Widowed persons study (Kaprio et al.)", "value": 95647},
-        {"label": "Mayo Clinic optimism follow-up (yrs)", "value": 30},
-        {"label": "Ricard Himalayan study (yrs)", "value": 35}
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Major Empirical Research Strands Referenced (Ch. 9–24)",
       "caption": "Summary of core scientific papers and research programs documented in the concluding Notes.",
-      "headers": ["Chapter(s)", "Research Focus", "Key Authors Cited"],
+      "headers": [
+        "Chapter(s)",
+        "Research Focus",
+        "Key Authors Cited"
+      ],
       "rows": [
-        ["Ch. 9–11", "Emotion, hostility, anger, desire & empathy", "Davidson, Ekman, Barefoot, Fredrickson, Zillmann, Hokanson, Batson, Berridge"],
-        ["Ch. 15", "Sociology, income, genetics, longevity & health", "Veenhoven, Diener, Kahneman, Layard, Seligman, Tellegen, Meaney, Danner, Kaprio"],
-        ["Ch. 16", "Neuroplasticity, gamma synchrony & immunity", "Gage, Eriksson, Lutz, Ricard, Davidson, Kabat-Zinn, Goleman, Wallace"],
-        ["Ch. 17–19", "Altruism, humility, optimism & hope", "Diener, Seligman, Sober, Batson, Eisenberg, Tangney, Aspinwall, Maruta, Snyder, Carver"],
-        ["Ch. 21–22", "Flow in daily life & moral neuroscience", "Csikszentmihalyi, Nakamura, Whalen, Varela, Joshua Greene"]
+        [
+          "Ch. 9–11",
+          "Emotion, hostility, anger, desire & empathy",
+          "Davidson, Ekman, Barefoot, Fredrickson, Zillmann, Hokanson, Batson, Berridge"
+        ],
+        [
+          "Ch. 15",
+          "Sociology, income, genetics, longevity & health",
+          "Veenhoven, Diener, Kahneman, Layard, Seligman, Tellegen, Meaney, Danner, Kaprio"
+        ],
+        [
+          "Ch. 16",
+          "Neuroplasticity, gamma synchrony & immunity",
+          "Gage, Eriksson, Lutz, Ricard, Davidson, Kabat-Zinn, Goleman, Wallace"
+        ],
+        [
+          "Ch. 17–19",
+          "Altruism, humility, optimism & hope",
+          "Diener, Seligman, Sober, Batson, Eisenberg, Tangney, Aspinwall, Maruta, Snyder, Carver"
+        ],
+        [
+          "Ch. 21–22",
+          "Flow in daily life & moral neuroscience",
+          "Csikszentmihalyi, Nakamura, Whalen, Varela, Joshua Greene"
+        ]
       ]
     }
   ]

@@ -67,34 +67,52 @@
       }
     ]
   },
-  "charts": [
-    {
-      "type": "bar",
-      "title": "Key Quantified Milestones in Ricard's Introduction",
-      "caption": "Concrete figures cited by Ricard regarding his monastic life, humanitarian foundation, and publishing reach.",
-      "unit": "count / years",
-      "data": [
-        { "label": "Years with Kangyur Rinpoche (Darjeeling)", "value": 7 },
-        { "label": "Years with Dilgo Khyentse Rinpoche", "value": 13 },
-        { "label": "Languages of Monk & Philosopher", "value": 21 },
-        { "label": "Clinics & schools built (Asia)", "value": 30 },
-        { "label": "Monthly living cost in India ($)", "value": 50 }
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Competing Definitions of Happiness Surveyed in Chapter 1",
       "caption": "How philosophers and social scientists frame happiness—and the gap Ricard identifies.",
-      "headers": ["Thinker / Field", "Definition of Happiness", "Key Limitation or Nuance"],
+      "headers": [
+        "Thinker / Field",
+        "Definition of Happiness",
+        "Key Limitation or Nuance"
+      ],
       "rows": [
-        ["Sociologists", "Positive evaluation of present life-as-a-whole", "Does not distinguish deep satisfaction from favorable outer conditions."],
-        ["Fleeting-resource view", "Momentary impression varying with resources", "Elusive and dependent on uncontrollable external circumstances."],
-        ["Robert Misrahi", "Radiation of joy over one's entire existence", "Points toward an enduring quality across past, present, and future."],
-        ["Andre Comte-Sponville", "Any span of time when joy seems immediately possible", "Emphasizes accessibility rather than constant euphoria."],
-        ["Saint Augustine", "A rejoicing in the truth", "Anchors happiness in reality rather than illusion."],
-        ["Immanuel Kant", "Rational and devoid of personal taint", "Abstract ideal disconnected from everyday emotional training."],
-        ["Karl Marx", "Growth through work", "Focuses on external productive activity."]
+        [
+          "Sociologists",
+          "Positive evaluation of present life-as-a-whole",
+          "Does not distinguish deep satisfaction from favorable outer conditions."
+        ],
+        [
+          "Fleeting-resource view",
+          "Momentary impression varying with resources",
+          "Elusive and dependent on uncontrollable external circumstances."
+        ],
+        [
+          "Robert Misrahi",
+          "Radiation of joy over one's entire existence",
+          "Points toward an enduring quality across past, present, and future."
+        ],
+        [
+          "Andre Comte-Sponville",
+          "Any span of time when joy seems immediately possible",
+          "Emphasizes accessibility rather than constant euphoria."
+        ],
+        [
+          "Saint Augustine",
+          "A rejoicing in the truth",
+          "Anchors happiness in reality rather than illusion."
+        ],
+        [
+          "Immanuel Kant",
+          "Rational and devoid of personal taint",
+          "Abstract ideal disconnected from everyday emotional training."
+        ],
+        [
+          "Karl Marx",
+          "Growth through work",
+          "Focuses on external productive activity."
+        ]
       ]
     }
   ]

@@ -73,36 +73,7 @@
       }
     }
   },
-  "charts": [
-    {
-      "type": "bar",
-      "title": "Concentric Levels of Egocentric Framing (Dalai Lama in Mexico)",
-      "caption": "The five nested steps illustrating how placing any point at the 'center' collapses inward to pure self-centeredness.",
-      "unit": "Scale Rank",
-      "data": [
-        {
-          "label": "1. Country (Mexico)",
-          "value": 5
-        },
-        {
-          "label": "2. City (Mexico City)",
-          "value": 4
-        },
-        {
-          "label": "3. My House",
-          "value": 3
-        },
-        {
-          "label": "4. My Family",
-          "value": 2
-        },
-        {
-          "label": "5. 'I' (Center of World)",
-          "value": 1
-        }
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "The Three Aspects of Personal Identity",

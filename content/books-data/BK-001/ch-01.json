@@ -67,31 +67,42 @@
       }
     ]
   },
-  "charts": [
-    {
-      "type": "horizontal_bar",
-      "title": "Architecture of Happiness (24 Chapters by Thematic Part)",
-      "caption": "Count of numbered chapters mapped to the book's major thematic progression in the Table of Contents.",
-      "unit": "chapters",
-      "data": [
-        { "label": "Foundations & Definitions (Ch. 1–5)", "value": 5 },
-        { "label": "Suffering, Ego & Emotions (Ch. 6–14)", "value": 9 },
-        { "label": "Society & Neuroscience (Ch. 15–16)", "value": 2 },
-        { "label": "Virtues, Time, Ethics & Death (Ch. 17–24)", "value": 8 }
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Notable Voices Framing Happiness in the Front Matter",
       "caption": "Selected endorsements highlighting the book's convergence of science, philosophy, and contemplation.",
-      "headers": ["Contributor", "Field / Role", "Core Emphasis"],
+      "headers": [
+        "Contributor",
+        "Field / Role",
+        "Core Emphasis"
+      ],
       "rows": [
-        ["Daniel Kahneman", "Nobel Laureate, Economics", "Happiness comes from controlling the mind, not circumstances."],
-        ["Aaron Beck, MD", "Cognitive Therapy Pioneer", "Self-preoccupation breeds urges and feelings that block liberation."],
-        ["Richard Layard", "Economist, LSE", "Combines Buddhist wisdom with modern psychology into a practical philosophy."],
-        ["Paul Ekman, PhD", "Emotion Researcher", "Offers practical tools to understand ourselves and relate to the world."],
-        ["Daniel Goleman", "Psychologist (Foreword)", "Documents Ricard's 3+ hour MRI session as proof of trained equanimity."]
+        [
+          "Daniel Kahneman",
+          "Nobel Laureate, Economics",
+          "Happiness comes from controlling the mind, not circumstances."
+        ],
+        [
+          "Aaron Beck, MD",
+          "Cognitive Therapy Pioneer",
+          "Self-preoccupation breeds urges and feelings that block liberation."
+        ],
+        [
+          "Richard Layard",
+          "Economist, LSE",
+          "Combines Buddhist wisdom with modern psychology into a practical philosophy."
+        ],
+        [
+          "Paul Ekman, PhD",
+          "Emotion Researcher",
+          "Offers practical tools to understand ourselves and relate to the world."
+        ],
+        [
+          "Daniel Goleman",
+          "Psychologist (Foreword)",
+          "Documents Ricard's 3+ hour MRI session as proof of trained equanimity."
+        ]
       ]
     }
   ]

@@ -49,10 +49,22 @@
     "title": "Four Meditative Protocols Studied in the Lab",
     "caption": "The four Tibetan Buddhist mental trainings alternated with 30-second neutral baselines in the UW–Madison study.",
     "quadrants": [
-      { "label": "Altruistic Love & Compassion", "description": "Generating all-pervading, unconditional benevolence free of exclusion or narrow focus" },
-      { "label": "Focused Attention", "description": "Sustaining clear, calm, one-pointed concentration on a single chosen object" },
-      { "label": "Open Presence", "description": "Resting in vast, alert pure awareness while letting thoughts vanish naturally" },
-      { "label": "Visualization", "description": "Reconstructing and stabilizing intricate details of a Buddhist deity in the mind's eye" }
+      {
+        "label": "Altruistic Love & Compassion",
+        "description": "Generating all-pervading, unconditional benevolence free of exclusion or narrow focus"
+      },
+      {
+        "label": "Focused Attention",
+        "description": "Sustaining clear, calm, one-pointed concentration on a single chosen object"
+      },
+      {
+        "label": "Open Presence",
+        "description": "Resting in vast, alert pure awareness while letting thoughts vanish naturally"
+      },
+      {
+        "label": "Visualization",
+        "description": "Reconstructing and stabilizing intricate details of a Buddhist deity in the mind's eye"
+      }
     ]
   },
   "charts": [
@@ -62,19 +74,18 @@
       "caption": "Over thirty years cited in Chapter 15, US buying power rose while the percentage calling themselves \"very happy\" fell.",
       "unit": "%",
       "data": [
-        { "label": "Buying Power Change (+%)", "value": 16 },
-        { "label": "\"Very Happy\" Earlier Baseline", "value": 36 },
-        { "label": "\"Very Happy\" Later Share", "value": 29 }
-      ]
-    },
-    {
-      "type": "horizontal_bar",
-      "title": "Key Lab & Policy Metrics Cited in Section 18",
-      "caption": "Bhutan's forested-land mandate and Fred Gage's rat hippocampal neuron growth in an enriched environment.",
-      "unit": "%",
-      "data": [
-        { "label": "Bhutan Legal Minimum Forest Cover", "value": 60 },
-        { "label": "Older Rat Hippocampal Neuron Growth (45 days)", "value": 15 }
+        {
+          "label": "Buying Power Change (+%)",
+          "value": 16
+        },
+        {
+          "label": "\"Very Happy\" Earlier Baseline",
+          "value": 36
+        },
+        {
+          "label": "\"Very Happy\" Later Share",
+          "value": 29
+        }
       ]
     }
   ],
@@ -82,21 +93,53 @@
     {
       "title": "Madison Meditation Study Design",
       "caption": "Core parameters of the landmark 2004 PNAS study led by Richard Davidson and Antoine Lutz.",
-      "headers": ["Parameter", "Veteran Meditators", "Control Group"],
+      "headers": [
+        "Parameter",
+        "Veteran Meditators",
+        "Control Group"
+      ],
       "rows": [
-        ["Sample Size", "12 (8 Asian, 4 European; monks & lay)", "12 age-matched volunteers"],
-        ["Training Duration", "10,000–40,000 hours over 15–40 years", "1 week after receiving instructions"],
-        ["Protocol Cycle", "30 sec neutral / 90 sec meditation (repeated)", "30 sec neutral / 90 sec meditation (repeated)"],
-        ["Gamma Wave Result", "Dramatic, synchronized surge & higher resting baseline", "Slight increase only during practice"]
+        [
+          "Sample Size",
+          "12 (8 Asian, 4 European; monks & lay)",
+          "12 age-matched volunteers"
+        ],
+        [
+          "Training Duration",
+          "10,000–40,000 hours over 15–40 years",
+          "1 week after receiving instructions"
+        ],
+        [
+          "Protocol Cycle",
+          "30 sec neutral / 90 sec meditation (repeated)",
+          "30 sec neutral / 90 sec meditation (repeated)"
+        ],
+        [
+          "Gamma Wave Result",
+          "Dramatic, synchronized surge & higher resting baseline",
+          "Slight increase only during practice"
+        ]
       ]
     },
     {
       "title": "Prefrontal Cortex Asymmetry and Mood",
       "caption": "Summary of resting and active prefrontal activation patterns identified by Richard Davidson.",
-      "headers": ["Dominant Region", "Associated Emotional States", "Observed Toddler Behavior"],
+      "headers": [
+        "Dominant Region",
+        "Associated Emotional States",
+        "Observed Toddler Behavior"
+      ],
       "rows": [
-        ["Left Prefrontal Cortex", "Joy, altruism, enthusiasm, high energy, vivacity", "Secure, fearless, played and spoke freely"],
-        ["Right Prefrontal Cortex", "Anxiety, depression, pessimism, withdrawal", "Clung anxiously to mothers, reluctant to speak"]
+        [
+          "Left Prefrontal Cortex",
+          "Joy, altruism, enthusiasm, high energy, vivacity",
+          "Secure, fearless, played and spoke freely"
+        ],
+        [
+          "Right Prefrontal Cortex",
+          "Anxiety, depression, pessimism, withdrawal",
+          "Clung anxiously to mothers, reluctant to speak"
+        ]
       ]
     }
   ]

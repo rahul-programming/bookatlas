@@ -49,33 +49,46 @@
     "title": "Gampopa's Three Attitudes Toward Death",
     "caption": "Twelfth-century Tibetan sage Gampopa's progression for meeting mortality without dread or regret (Chapter 23).",
     "nodes": [
-      {"label": "At the Start", "description": "Fear death like a stag fleeing a trap—generating urgency not to waste time"},
-      {"label": "At Midway", "description": "Have nothing to regret like a farmer who carefully tended his field"},
-      {"label": "At the End", "description": "Die happy like someone who has accomplished a great and meaningful task"}
+      {
+        "label": "At the Start",
+        "description": "Fear death like a stag fleeing a trap—generating urgency not to waste time"
+      },
+      {
+        "label": "At Midway",
+        "description": "Have nothing to regret like a farmer who carefully tended his field"
+      },
+      {
+        "label": "At the End",
+        "description": "Die happy like someone who has accomplished a great and meaningful task"
+      }
     ]
   },
-  "charts": [
-    {
-      "type": "horizontal_bar",
-      "title": "Three Stages of the Apprenticeship Path",
-      "caption": "Conceptual progression described in Chapter 24 from receiving instruction to embodied transformation.",
-      "unit": "depth score",
-      "data": [
-        {"label": "1. Listening (receiving teachings)", "value": 33},
-        {"label": "2. Thinking (testing like gold)", "value": 66},
-        {"label": "3. Meditating (familiarization)", "value": 100}
-      ]
-    }
-  ],
+  "charts": [],
   "tables": [
     {
       "title": "Attitudes Toward Death Across Traditions",
       "caption": "Contrast drawn in Chapter 23 between modern avoidance and contemplative acceptance.",
-      "headers": ["Approach", "How Death Is Treated", "Psychological Effect"],
+      "headers": [
+        "Approach",
+        "How Death Is Treated",
+        "Psychological Effect"
+      ],
       "rows": [
-        ["Modern Western avoidance", "Sanitized, disguised, hidden from view", "Shock and unpreparedness when loss arrives; wasted days"],
-        ["Traditional / Tibetan presence", "Faced among family, friends, and children", "Natural acceptance, serenity, and even uplifting farewells"],
-        ["Contemplative readiness", "Meditating daily on impermanence", "Urgent appreciation of each moment; dying without fear or regret"]
+        [
+          "Modern Western avoidance",
+          "Sanitized, disguised, hidden from view",
+          "Shock and unpreparedness when loss arrives; wasted days"
+        ],
+        [
+          "Traditional / Tibetan presence",
+          "Faced among family, friends, and children",
+          "Natural acceptance, serenity, and even uplifting farewells"
+        ],
+        [
+          "Contemplative readiness",
+          "Meditating daily on impermanence",
+          "Urgent appreciation of each moment; dying without fear or regret"
+        ]
       ]
     }
   ]
