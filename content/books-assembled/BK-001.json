@@ -19,7 +19,7 @@
   "estimatedOrigChars": 489624,
   "minTargetChars": 146888,
   "contentChars": 182069,
-  "actualChars": 288606,
+  "actualChars": 335687,
   "pctOfOriginal": 37.2,
   "onePageSummary": {
     "elevatorPitch": "Blending Tibetan Buddhist contemplative wisdom with modern cognitive science and Western philosophy, Matthieu Ricard argues that genuine happiness (sukha) is not a fleeting pleasure or stroke of luck, but an optimal way of being that anyone can cultivate as a skill through sustained mental training.",
@@ -3822,184 +3822,1095 @@
   ],
   "mindMap": {
     "label": "Happiness: A Guide to Developing Life's Most Important Skill",
-    "description": "Matthieu Ricard's synthesis of Tibetan Buddhist contemplative practice, Western philosophy, psychology, and neuroscience.",
+    "description": "Complete concept map spanning all 26 sections (Ch. 1–24, introduction, and scholarly notes): core ideas, key terms, contemplative practices, and empirical models.",
     "children": [
       {
-        "label": "Foundations of Well-Being (Ch. 1–6)",
+        "label": "1. Foundations & Defining Happiness (Sec. 01–05)",
+        "description": "From Ricard’s scientific journey to distinguishing durable sukha from fleeting pleasure and external comfort.",
         "children": [
           {
-            "label": "Defining Happiness vs. Pleasure (Ch. 1–4)"
+            "label": "Sec. 01: Bridging Pasteur and the Himalayas: How a Biologist Found a Science of Happiness",
+            "description": "Front Matter, Table of Contents, Epigraph, Foreword by Daniel Goleman (pp. xiii–xvi), and Introduction Part 1 (pp. 3–6)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "True happiness is neither an accident of circumstance nor a denial of worldly beauty; like a scientist entering a new field, Ricard approached Tibetan contemplative masters as living examples of an inner skill that can be observed, tested, and cultivated."
+              },
+              {
+                "label": "Renunciation (Buddhist sense)",
+                "description": "Not giving up what is good and beautiful, but disentangling oneself from the unsatisfactory and moving deliberately toward freedom from mental confusion and meaningful insight and loving-kindness."
+              },
+              {
+                "label": "Mind and Life Institute",
+                "description": "An organization bringing top modern scientists together with Buddhist scholars and the Dalai Lama to explore how contemplative practice reshapes the mind and brain."
+              },
+              {
+                "label": "Gnostic intermediary",
+                "description": "C. G. Jung's term, applied by Daniel Goleman to Ricard, describing someone who plunges into spiritual depths and returns to share that vision of inner possibility with others."
+              },
+              {
+                "label": "Happiness (preliminary definition)",
+                "description": "A deep sense of flourishing that arises from an exceptionally healthy mind, constructed gradually through sustained mental training rather than luck."
+              },
+              {
+                "label": "Model: Ricard's Path from Parisian Science to Himalayan Contemplation",
+                "description": "Key biographical milestones introduced in the Foreword and Introduction Part 1."
+              }
+            ]
           },
           {
-            "label": "Is Happiness Possible? (Ch. 5)"
+            "label": "Sec. 02: From Exile to Dialogue: Humanitarian Work, Quantum Physics, and Defining Happiness",
+            "description": "Introduction Part 2 (pp. 7–15) and Chapter 1: Talking About Happiness, opening (pp. 17–18)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Because both science and everyday philosophy leave 'happiness' vague or confused with external comfort, transforming oneself begins with refusing blind faith and defining enduring well-being clearly."
+              },
+              {
+                "label": "Secular spirituality",
+                "description": "A theme emphasized by the Dalai Lama and adopted by Ricard: a contemplative approach grounded in wisdom, compassion, and inner transformation that does not require religious dogma or blind faith."
+              },
+              {
+                "label": "The 'French exception'",
+                "description": "Ricard's phrase for the vocal disdain certain French intellectuals express toward happiness, dismissing it as superficial or uncultivable."
+              },
+              {
+                "label": "Interdependent events",
+                "description": "In Ricard's dialogue with astrophysicist Trinh Xuan Thuan, the view shared by quantum physics' Copenhagen interpretation and Buddhism that phenomena lack solid, autonomous existence."
+              },
+              {
+                "label": "Durable happiness as a skill",
+                "description": "Unlike naturally cheerful temperaments that remain vulnerable to change, enduring well-being is built through sustained effort in mindfulness, inner peace, and altruistic love."
+              },
+              {
+                "label": "Model: Ricard's Return to Science and Public Dialogue",
+                "description": "How contemplative life in Nepal led back into physics, cognitive neuroscience, and humanitarian action."
+              }
+            ]
           },
           {
-            "label": "The Alchemy of Suffering (Ch. 6)"
+            "label": "Sec. 03: Sukha, Reality, and Insight: Why Happiness Is a Way of Being and Life's True Goal",
+            "description": "Chapter 1: Talking About Happiness, remainder (pp. 19–25) and Chapter 2: Is Happiness the Purpose of Life?, opening (pp. 26–29)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "External flashes of 'bliss' only hint at genuine happiness; lasting sukha is an interior way of being rooted in accurate perception of interdependent reality, honest introspection, and refusing to mistake mental projections for truth."
+              },
+              {
+                "label": "Sukha",
+                "description": "Sanskrit for the deep, lasting state of well-being that arises when the mind is free of mental blindness and afflictive emotions—combining clear insight into reality, inner freedom, and radiating loving-kindness."
+              },
+              {
+                "label": "Samsara",
+                "description": "Not merely an external realm, but a mental universe of ignorance and suffering produced by our mistaken perception of ephemeral, interdependent phenomena as solid and permanent."
+              },
+              {
+                "label": "Ignorance (Buddhist lexicon)",
+                "description": "Not stupidity, but reacting to our own mental projections instead of seeing reality as it is—failing to grasp the law of cause and effect governing happiness and suffering."
+              },
+              {
+                "label": "Insight",
+                "description": "Direct, internalized understanding that phenomena exist interdependently like a rainbow, dismantling attachment, aversion, and the principal causes of suffering."
+              },
+              {
+                "label": "Analysis vs. Contemplation",
+                "description": "Two complementary tools of introspection: analysis evaluates which thoughts and actions cause pain or well-being; contemplation rises above churning thoughts to contact our deepest aspiration."
+              },
+              {
+                "label": "Model: Fleeting Glimpse vs. Enduring Sukha",
+                "description": "How passing 'magic moments' differ from the lasting flourishing described in Chapter 1."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 04: Looking Within and Unmasking Pleasure: Why External Control Cannot Secure Well-Being",
+            "description": "Chapter 2: Is Happiness the Purpose of Life?, conclusion (pp. 30–32), Chapter 3: A Two-Way Mirror (pp. 33–39), and Chapter 4: False Friends, opening (pp. 40–41)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "External comforts are helpful yet fragile; genuine well-being fails when we confuse means with ends, resign ourselves to 'being ourselves,' or mistake self-consuming pleasure for lasting inner fulfillment."
+              },
+              {
+                "label": "Substitution of means for ends",
+                "description": "The trap of pursuing wealth, rank, comfort, or power originally for happiness, then becoming absorbed in accumulating the means while losing sight of fulfillment itself."
+              },
+              {
+                "label": "Loving oneself (Ricard's sense)",
+                "description": "Not vanity over appearance or personality, but recognizing and honoring one's legitimate desire to live each moment with meaning and fulfillment—a prerequisite for loving others."
+              },
+              {
+                "label": "Attention / Mindfulness exercise",
+                "description": "Gently returning a wandering mind to a chosen anchor (object, breath, or mind itself) like a butterfly returning to a flower, adjusting posture and gaze for sleepiness or agitation."
+              },
+              {
+                "label": "Pleasure (vs. happiness)",
+                "description": "A fleeting, stimulus-dependent sensation that consumes itself like a candle, turns neutral or unpleasant with repetition, and can coexist with selfishness or even cruelty."
+              },
+              {
+                "label": "Model: The Two-Way Mirror: Source vs. Stability of Well-Being",
+                "description": "Four orientations contrasted across Chapters 2–4."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 05: Distinguishing Sukha from Euphoria, Pain from Unhappiness, and Respite from Peace",
+            "description": "Chapter 4: False Friends, remainder (pp. 42–48) and Chapter 5: Is Happiness Possible?, opening (pp. 49–52)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "External windfalls fade, forced busyness masks inner unease, and suffering turns into unhappiness only through the mind's response—showing that true happiness is not a fleeting respite from pain but a trainable inner serenity."
+              },
+              {
+                "label": "Dukkha",
+                "description": "The Sanskrit counterpart to sukha: not merely physical pain, but a fundamental vulnerability to suffering that can deepen into existential world-weariness and loss of meaning."
+              },
+              {
+                "label": "Suffering vs. Unhappiness",
+                "description": "Suffering is often incurred through external events beyond our control (illness, loss, disaster); unhappiness is created by the mind's interpretation and reaction to that suffering."
+              },
+              {
+                "label": "Euphoria vs. True Joy",
+                "description": "Euphoria is passing elation driven by external stimulants or excitement (often followed by disappointment); true joy radiates naturally from enduring well-being and remains free of anger, envy, or egoism."
+              },
+              {
+                "label": "Omnipresence of suffering",
+                "description": "In Buddhism, not a claim that everyone hurts continuously, but that people remain vulnerable to latent suffering as long as mental toxins go unaddressed."
+              },
+              {
+                "label": "Model: The Consumer Hyperactivity & Artificial High Loop",
+                "description": "How chasing external stimulants perpetuates inner dissatisfaction in Chapter 4."
+              }
+            ]
           }
         ]
       },
       {
-        "label": "Anatomy of Mind & Emotions (Ch. 7–14)",
+        "label": "2. Suffering, Ego & Liberation from Thoughts (Sec. 06–10)",
+        "description": "The three modalities of suffering, attachment styles, deconstructing the ego, and stepping past disturbing thoughts.",
         "children": [
           {
-            "label": "The Veils of the Ego & Thoughts (Ch. 7–8)"
+            "label": "Sec. 06: From Living Examples of Serenity to the Three Modalities of Suffering",
+            "description": "Chapter 5 (conclusion: From Theory to Daily Practice & Meditation Exercise) and Chapter 6 (opening: The Alchemy of Suffering, Modalities & Causes)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Happiness is demonstrably possible—proven by living sages and accessible through brief daily contemplation—yet achieving it requires courageously confronting visible, hidden, and invisible suffering rather than retreating into cynicism."
+              },
+              {
+                "label": "Wicked World Syndrome",
+                "description": "A pessimistic worldview reinforced by media saturation with bad news and violence, leading people to assume human nature is fundamentally corrupt and true happiness is impossible."
+              },
+              {
+                "label": "Polishing a Gold Nugget",
+                "description": "Ricard's metaphor for inner transformation: developing an innate human potential for flourishing, rather than trying to bleach a fundamentally flawed nature like a lump of coal."
+              },
+              {
+                "label": "Pervasive Suffering",
+                "description": "The subtle, underlying vulnerability to suffering present throughout ordinary existence, likened to a green fruit on the verge of ripening."
+              },
+              {
+                "label": "Suffering of Change",
+                "description": "Hidden suffering concealed within pleasure and impermanent joys that inevitably turn to pain, likened to a delicious meal laced with poison."
+              },
+              {
+                "label": "Multiplicity of Suffering",
+                "description": "Visible, compounding pain where distress piles upon distress, likened to an abscess erupting on a tumor."
+              },
+              {
+                "label": "Invisible Suffering",
+                "description": "Suffering rooted in mental confusion, ignorance, and ego-clinging—self-centeredness acting as a magnet that continually draws pain."
+              },
+              {
+                "label": "Model: From Daily Contemplation to Facing Suffering",
+                "description": "How Ricard bridges the practice of meditation (Chapter 5) with honest recognition of the three modalities of suffering (Chapter 6)."
+              }
+            ]
           },
           {
-            "label": "River of Emotion & Disturbing Emotions (Ch. 9–10)"
+            "label": "Sec. 07: The Causes of Suffering, Attachment Styles, and the Separation of Pain from Anguish",
+            "description": "Chapter 6 (continued: Causes of Suffering, Four Noble Truths, Waves vs. Depths, Wounded Beings, Making the Best of Suffering, Managing Pain)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Because unhappiness arises from impermanent causes rather than immutable fate, we can transform suffering by practicing the Four Noble Truths, healing insecure attachment patterns through affection and training, and separating raw pain from anxious mental resistance."
+              },
+              {
+                "label": "Four Noble Truths",
+                "description": "The Buddha's first teaching in Deer Park: recognize suffering, identify its root causes (ignorance and mental poisons), realize cessation is possible, and practice the path to end it."
+              },
+              {
+                "label": "Waves vs. Depths of the Ocean",
+                "description": "An analogy separating transient physical or emotional distress (surface waves) from enduring inner fulfillment and calm (ocean depths)."
+              },
+              {
+                "label": "Secure Attachment",
+                "description": "An emotional style marked by trust, openness to memories and feelings, high coherence of mind, nonhostile disagreement, and effective stress coping."
+              },
+              {
+                "label": "Anxious-Insecure Attachment",
+                "description": "An emotional style combining deep longing for affection with distrust, possessiveness, jealousy, rumination, and vulnerability to depression."
+              },
+              {
+                "label": "Insecure-Avoidant Attachment",
+                "description": "An emotional style that wards off intimacy and silences emotion behind brittle, defensive self-esteem and compulsive self-reliance."
+              },
+              {
+                "label": "Mental Imagery",
+                "description": "A Buddhist and psychological technique using vivid visualization (e.g., soothing luminous nectar) to alter the perception and intensity of pain."
+              },
+              {
+                "label": "Model: The Four Noble Truths as a Practical Healing Process",
+                "description": "Ricard's concise four-step sequence drawn from the Buddha's first teaching in the Deer Park outside Varanasi."
+              }
+            ]
           },
           {
-            "label": "Desire, Hatred, Envy & Freedom (Ch. 11–14)"
+            "label": "Sec. 08: Resilience Under Extreme Suffering and the Crystallization of the Ego",
+            "description": "Chapter 6 (conclusion: Power of Images, Compassion, Inner Strength & Tonglen Exercise) and Chapter 7 (opening: The Veils of the Ego & Crystallization)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Extreme adversity proves inner well-being is possible through imagery, compassion, and direct awareness—while everyday stories reveal that most lasting hurt comes not from external events, but from defending the fragile labels of 'I' and 'mine.'"
+              },
+              {
+                "label": "Sukha Under Torture",
+                "description": "Deep inner well-being sustained despite extreme physical hardship, exemplified by Tenzin Choedrak and Ani Pachen."
+              },
+              {
+                "label": "Exchange of Happiness and Suffering",
+                "description": "A visualization practice radiating happiness outward as luminous nectar on the exhale and dissolving others' suffering into heart-light on the inhale."
+              },
+              {
+                "label": "Instinctive 'I' vs. Conceptual 'Self'",
+                "description": "Buddhism separates functional self-reference ('I am cold') from the habitual belief in a permanent, autonomous ego requiring constant defense."
+              },
+              {
+                "label": "Han de Wit's View of Ego",
+                "description": "Describes the ego not as a solid thing, but as a fear-based affective withdrawal from our field of experience."
+              },
+              {
+                "label": "One Minute vs. Fifty-Nine Minutes",
+                "description": "Ricard's vivid illustration distinguishing brief physical pain (1 minute) from prolonged suffering fabricated by a wounded ego (59 minutes)."
+              },
+              {
+                "label": "Model: How the Ego Crystallizes and Perpetuates Suffering",
+                "description": "The feedback loop outlined in Chapter 7 from instinctive awareness to defensive duality and emotional turmoil."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 09: Deconstructing the Ego: Distinguishing Genuine Confidence from Self-Centeredness",
+            "description": "Chapter 7 (continued: Egocentricity, What to Do with the Ego, The Deceptive Ego, Deconstruction of the Self, In Search of the Lost Self, Fragile Faces of Identity)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "The self is not a permanent inner owner but a convenient label for a flowing, interdependent continuum—seeing through this mask replaces fragile, defensive ego-pride with calm, unshakeable confidence."
+              },
+              {
+                "label": "Ego vs. Self-Confidence",
+                "description": "Ego builds fragile confidence on external status, looks, and approval; genuine self-confidence arises naturally from egolessness and buddha nature."
+              },
+              {
+                "label": "The 'I'",
+                "description": "The immediate locus of present-moment awareness, thought, judgment, and will."
+              },
+              {
+                "label": "The 'Person'",
+                "description": "A broader, dynamic continuum of body, mind, memory, and social relationships—healthy when seen as interdependent rather than autonomous."
+              },
+              {
+                "label": "The 'Self'",
+                "description": "The illusory notion of a permanent, indivisible inner owner presiding over body, consciousness, and possessions."
+              },
+              {
+                "label": "Persona",
+                "description": "The Latin root of 'personality,' referring to an actor's mask through which voice resounds—illustrating how social roles are mistaken for essence."
+              },
+              {
+                "label": "Reification",
+                "description": "The mental habit of simplifying dynamic, changing groupings into fixed, enduring entities, turning the conceptual self into a mirage."
+              },
+              {
+                "label": "Model: Constructed Ego vs. Egoless Confidence",
+                "description": "Contrasting two models of personal strength described in Chapter 7."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 10: Stepping Through the Invisible Wall and Taming Disturbing Thoughts",
+            "description": "Chapter 7 (conclusion: Through the Invisible Wall) and Chapter 8 (When Our Thoughts Become Our Worst Enemies)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Rather than fighting or fleeing painful thoughts, look straight at them to discover their empty, transient nature, rest in the vast sky of pure awareness, and take ownership of our inner reactions instead of blaming the outside world."
+              },
+              {
+                "label": "Glass of Water vs. Vast Lake",
+                "description": "A metaphor for how a handful of salt (setbacks) ruins a cramped, ego-bound mind yet leaves an expansive, egoless mind unaffected."
+              },
+              {
+                "label": "Parable of the Arrow",
+                "description": "The Buddha's teaching to address acute emotional suffering directly rather than endlessly analyzing its distant origins before pulling the arrow out."
+              },
+              {
+                "label": "Pure Consciousness",
+                "description": "The primary, open, luminous awareness underlying all passing thoughts—capable of knowing even in the absence of mental constructs."
+              },
+              {
+                "label": "Emptiness of Thought",
+                "description": "The direct experiential insight that thoughts have no fixed color, shape, or physical location, dissolving like waves back into the ocean."
+              },
+              {
+                "label": "High-Flying Plane Perspective",
+                "description": "A visualization shifting from feeling engulfed by stormy waves in a boat to calmly viewing the sea as a calm mosaic from high above."
+              },
+              {
+                "label": "Model: Transforming Destructive Thoughts into Open Awareness",
+                "description": "The practical sequence from Chapter 8 for disarming acute emotional storms instead of fueling them."
+              }
+            ]
           }
         ]
       },
       {
-        "label": "Empirical & Social Dimensions (Ch. 15–18)",
+        "label": "3. Anatomy of Emotions & Inner Freedom (Sec. 11–15)",
+        "description": "Constructive vs. afflictive emotions, antidotes/liberation/catalyst methods, desire, hatred, forgiveness, and envy.",
         "children": [
           {
-            "label": "A Sociology of Happiness (Ch. 15)"
+            "label": "Sec. 11: The River of Emotion: Constructive vs. Afflictive States",
+            "description": "Closing of Chapter 8 (Cultivating Serenity; The Power of Experience) and Chapter 9 (The River of Emotion, through What We Mean by 'Negative' Emotions).",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Emotions cannot be separated from cognition and are best judged by their motivation and long-term outcomes; cultivating present-moment awareness and positive emotions moves us beyond merely removing pathology toward authentic flourishing."
+              },
+              {
+                "label": "Eudaimonia",
+                "description": "Greek concept translated as happiness, implying flourishing, fulfillment, and accomplishment."
+              },
+              {
+                "label": "Emovere",
+                "description": "Latin root of 'emotion' meaning 'to move'—any feeling that moves the mind toward a particular perspective or thought."
+              },
+              {
+                "label": "Nyon-mong / Klesha",
+                "description": "Tibetan and Sanskrit terms for afflictive mental states that disturb, torment, and confuse the mind from within."
+              },
+              {
+                "label": "Positive Psychology",
+                "description": "Field formalized by Martin Seligman in 1998 to study and strengthen positive emotions rather than solely curing pathology."
+              },
+              {
+                "label": "Thought-Action Repertoire",
+                "description": "Barbara Fredrickson's concept that positive emotions widen the range of thoughts and actions available to us, building resilience."
+              },
+              {
+                "label": "Model: Afflictive vs. Constructive Emotions",
+                "description": "Buddhist evaluation of emotions by their inner impact, perception of reality, and outward consequences."
+              }
+            ]
           },
           {
-            "label": "Happiness in the Lab & Neuroplasticity (Ch. 16)"
+            "label": "Sec. 12: Disturbing Emotions: Antidotes and Direct Liberation",
+            "description": "Closing of Chapter 9 (introspection, poisons, exercise) and Chapter 10 (Disturbing Emotions: The Remedies, through Freeing the Emotions).",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Neither repressing nor indulging disturbing emotions brings peace; instead, we train the mind through familiarization—applying specific positive antidotes or looking straight into the empty nature of emotions so they dissolve harmlessly."
+              },
+              {
+                "label": "Three / Five Poisons",
+                "description": "Core afflictive mental factors: desire (craving), hatred, and delusion—expanded to five with pride and envy."
+              },
+              {
+                "label": "Gom / Bhavana",
+                "description": "Tibetan ('familiarization') and Sanskrit ('cultivation') terms translated as 'meditation,' emphasizing active mental training."
+              },
+              {
+                "label": "Luminous Quality of Mind",
+                "description": "The pure, fundamental faculty of knowing, likened to a mirror that reflects emotions without intrinsically possessing them."
+              },
+              {
+                "label": "Antidote Method",
+                "description": "Neutralizing a negative emotion by cultivating its diametric opposite (e.g., loving-kindness for hatred, patience for anger)."
+              },
+              {
+                "label": "Liberation of Emotions",
+                "description": "Recognizing the empty, transitory nature of an afflictive thought at the moment it arises so it dissolves without leaving a trace."
+              },
+              {
+                "label": "Model: Three Responses to a Disturbing Emotion",
+                "description": "Contrasting unhealthy venting and unhealthy repression against mindful familiarization."
+              }
+            ]
           },
           {
-            "label": "Altruism & Humility (Ch. 17–18)"
+            "label": "Sec. 13: Catalysts, Time Horizons, Long-Term Training, and the Roots of Desire",
+            "description": "Closing of Chapter 10 (Using the Emotions as Catalysts, Three Techniques, Emotions in Time, Exercise, A Long-Term Endeavor) and opening of Chapter 11 (Desire).",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Whether using antidotes, liberation, or catalyst techniques, lasting emotional freedom demands dismantling ego-attachment through persistent, long-term practice and redirecting blind craving toward selfless aspiration."
+              },
+              {
+                "label": "Utilization / Catalyst Method",
+                "description": "Advanced technique separating the constructive 'harmonics' of an emotion (e.g., anger's clarity) from destructive fixation and clinging."
+              },
+              {
+                "label": "Refractory Period",
+                "description": "Paul Ekman's term for the window during strong emotion when we perceive only facts that justify our state and resist contradicting evidence."
+              },
+              {
+                "label": "Fixation",
+                "description": "Identifying with a mental event and solidifying the qualities of both its object and the experiencing self, turning neutral sparks into afflictions."
+              },
+              {
+                "label": "Aspiration vs. Craving",
+                "description": "Aspiration is guided by vast, selfless motivation that nourishes growth; craving is blind, egocentric obsession misaligned with reality."
+              },
+              {
+                "label": "Inner Inertia",
+                "description": "Habitual resistance to deep inner transformation, often masked by chasing superficial novelties or dismissing negative moods as 'normal.'"
+              },
+              {
+                "label": "Model: Intervening in Emotions Across Time",
+                "description": "Progression of contemplative skill from post-episode reflection to preventive awareness."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 14: The Mechanism of Desire, Altruistic Love, and the Faces of Hatred",
+            "description": "Remainder of Chapter 11 (Mechanism of Desire, From Desire to Obsession, Desire/Love/Attachment) and opening of Chapter 12 (Hatred, Ugly Faces of Hatred, start of Desire for Vengeance).",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Obsessive desire traps us by feeding mental images like drinking salt water, and hatred poisons our own peace while creating endless enemies; freeing ourselves requires distinguishing selfless love from attachment and harmful acts from the suffering people who commit them."
+              },
+              {
+                "label": "Mental Representation",
+                "description": "An internal image or daydream that precedes every passionate desire, exaggerating desirable traits and hiding flaws."
+              },
+              {
+                "label": "Wanting vs. Liking",
+                "description": "Distinct brain circuits showing that obsessive craving ('wanting') can persist and intensify even after genuine pleasure ('liking') fades."
+              },
+              {
+                "label": "Altruistic Love vs. Attachment",
+                "description": "Like a ringing crystal glass versus a finger muting its rim; love wishes the other's happiness, whereas attachment demands possession."
+              },
+              {
+                "label": "Mental Vise",
+                "description": "Aaron Beck's metaphor for the rigid, biased perception under threat that freezes people or groups into permanent 'enemy' stereotypes."
+              },
+              {
+                "label": "Patient vs. Disease",
+                "description": "Ethical stance separating repulsion for harmful acts from irrevocable hatred of the person committing them."
+              },
+              {
+                "label": "Model: The Salt-Water Cycle of Obsessive Desire",
+                "description": "How feeding mental representations deepens dependency rather than resolving craving."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 15: Forgiveness Over Vengeance, Envy, and the Meaning of Inner Freedom",
+            "description": "Remainder of Chapter 12 (Desire for Vengeance, Hating Hatred, Exercise), all of Chapter 13 (Envy), and opening of Chapter 14 (The Great Leap to Freedom).",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "True strength lies in hating hatred rather than people—breaking cycles of vengeance through forgiveness, replacing envy with rejoicing, and claiming inner freedom by steering the mind with clear direction rather than drifting on impulse."
+              },
+              {
+                "label": "Forgiveness",
+                "description": "Renouncing hatred and vengeance—not excusing wrongdoing, but breaking the cycle of violence and restoring inner peace."
+              },
+              {
+                "label": "Inner Disarmament",
+                "description": "Personal eradication of hatred and ignorance as the necessary precondition for outer disarmament and humane laws."
+              },
+              {
+                "label": "Enthusiastic Joy",
+                "description": "Rejoicing in others' happiness and good qualities; acts as the direct antidote to both depression and envy."
+              },
+              {
+                "label": "Envy / Jealousy",
+                "description": "Pain felt at another's good fortune or happiness, rooted in wounded self-importance and ego-centeredness."
+              },
+              {
+                "label": "Inner Freedom",
+                "description": "Self-mastery free from the dictatorship of 'me' and 'mine,' contrasted with drifting passively on every impulse."
+              },
+              {
+                "label": "Model: Freedom vs. Drift: Two Views of Agency",
+                "description": "Ricard contrasts external, impulse-driven freedom with disciplined inner mastery."
+              }
+            ]
           }
         ]
       },
       {
-        "label": "Outlook, Time & Flow (Ch. 19–21)",
+        "label": "4. Society, Lab Science, Altruism & Humility (Sec. 16–20)",
+        "description": "Renunciation, sociology & wealth, Gross National Happiness, neuroplasticity/fMRI studies, true altruism, and humility.",
         "children": [
           {
-            "label": "Optimism vs. Pessimism & Hope (Ch. 19)"
+            "label": "Sec. 16: The Paradox of Renunciation and the Sociology of Happiness",
+            "description": "Chapter 14 (conclusion: pp. 162–168) — Renunciation, simplicity, Patrul Rinpoche, and inner freedom; Chapter 15 (opening: pp. 169–172) — Three conclusions of social psychology and the general conditions of happiness",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Renunciation is freedom from what causes suffering rather than deprivation of joy; simplifying acts, speech, and thought opens the inner stability that social psychology confirms matters far more than outward circumstances, which explain only 10 to 15 percent of happiness."
+              },
+              {
+                "label": "Renunciation",
+                "description": "Not grim self-deprivation, but the courageous, pragmatic decision to release the root causes of suffering and unnecessary encumbrances in order to attain inner freedom."
+              },
+              {
+                "label": "Echoes of echoes",
+                "description": "Patrul Rinpoche's description of ordinary chatter—repetitive, pointless conversation that fuels vanity, hostility, and distraction rather than clarity."
+              },
+              {
+                "label": "Appropriate speech",
+                "description": "Words adapted to circumstance—gentle or firm as needed—that avoid lies, cruelty, and gossip and arise from an altruistic, self-controlled mind."
+              },
+              {
+                "label": "Simplicity of mind",
+                "description": "Clarity of thought behind the veil of restless mental chatter, likened to still, clear water that reveals the bottom of a lake."
+              },
+              {
+                "label": "Variable satisfaction quotient",
+                "description": "The measurable variation in subjective life satisfaction studied by social psychologists; outward conditions account for only 10 to 15 percent of it."
+              },
+              {
+                "label": "Real-time monitoring",
+                "description": "Experience-sampling methods championed by Daniel Kahneman to measure feelings as they occur in daily life, avoiding distortions from biased memory."
+              },
+              {
+                "label": "Model: Two Views of Renunciation & Two Trajectories of Effort",
+                "description": "Contrasting the popular misconception of renunciation with Ricard's Buddhist understanding of inner freedom."
+              }
+            ]
           },
           {
-            "label": "Golden, Leaden & Wasted Time (Ch. 20)"
+            "label": "Sec. 17: Wealth, Genetics, Personality, and the Longevity of Happy Minds",
+            "description": "Chapter 15 (continued: pp. 173–182) — The hedonic treadmill, social comparison, rising depression and eroding trust, heritability and epigenetics, emotional intelligence, and the nun longevity study",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Rising wealth, status comparison, and individualism fail to raise lasting happiness—and eroding trust accompanies surging depression—yet epigenetic care, emotional intelligence, and positive inner dispositions dramatically improve both quality of life and longevity."
+              },
+              {
+                "label": "Hedonic treadmill",
+                "description": "Concept by P. Brinkman and D. T. Campbell describing how rapid adaptation forces people to keep acquiring more things and novelty just to stay at the same level of satisfaction."
+              },
+              {
+                "label": "Happy poor",
+                "description": "Economically impoverished individuals—such as Calcutta slum dwellers studied by Biswas-Diener—who maintain cheerful satisfaction through strong social ties and limited status anxiety."
+              },
+              {
+                "label": "Methylation",
+                "description": "An epigenetic mechanism demonstrated in Michael Meaney's rat studies whereby attentive maternal care blocks the expression of genes regulating stress responses."
+              },
+              {
+                "label": "Emotional intelligence",
+                "description": "Coined by Peter Salowey and popularized by Daniel Goleman: the capacity to quickly recognize one's own emotions and accurately perceive the feelings of others."
+              },
+              {
+                "label": "Social trust",
+                "description": "The belief that most people can be relied upon; surveyed trust in both the US and UK plunged from 58 percent in 1960 to 30 percent by 1998."
+              },
+              {
+                "label": "Model: The Hedonic Treadmill & Social Comparison Loop",
+                "description": "How acquiring goods and comparing with peers creates chronic discontent rather than lasting fulfillment."
+              }
+            ]
           },
           {
-            "label": "Flow & Contemplative Open Presence (Ch. 21)"
+            "label": "Sec. 18: Gross National Happiness and Bringing Meditation into the Lab",
+            "description": "Chapter 15 (conclusion: pp. 183–185) — Limits of sociological studies and Bhutan's Gross National Happiness; Chapter 16 (opening: pp. 186–193) — Neuroplasticity, Mind and Life dialogue, four meditation protocols, gamma waves, and prefrontal asymmetry",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "External indicators like GNP miss the inner dimension of well-being; landmark EEG and fMRI studies reveal that long-term meditation—like physical or musical training—can sculpt brain activity, boosting synchronized gamma waves and illuminating the plasticity of our emotional set point."
+              },
+              {
+                "label": "Gross National Happiness (GNH)",
+                "description": "Development policy inaugurated by Bhutan's King Jigme Singye Wangchuck in the 1980s measuring collective well-being, cultural preservation, and ecology rather than GNP alone."
+              },
+              {
+                "label": "Neuroplasticity",
+                "description": "The brain's lifelong capacity to reorganize in response to experience by strengthening connections, creating new synapses, and generating new neurons."
+              },
+              {
+                "label": "Gamma waves",
+                "description": "High-frequency synchronized electrical brain waves that spiked to unprecedented levels in expert meditators practicing compassion at Madison."
+              },
+              {
+                "label": "Open presence",
+                "description": "A clear, vast, alert meditative state free from mental constructs or focused objects, allowing intruding thoughts to dissolve naturally."
+              },
+              {
+                "label": "Emotional set point",
+                "description": "An individual's baseline ratio of left-to-right prefrontal cortex activation at rest, serving as a barometer of day-to-day mood tendencies."
+              },
+              {
+                "label": "Model: Four Meditative Protocols Studied in the Lab",
+                "description": "The four Tibetan Buddhist mental trainings alternated with 30-second neutral baselines in the UW–Madison study."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 19: Reading Microexpressions, Taming the Startle Reflex, and the Joys of Altruism",
+            "description": "Chapter 16 (conclusion: pp. 194–201) — Extreme leftward prefrontal shift, Ekman's microexpression and startle studies, and short-term meditation benefits; Chapter 17 (opening: pp. 202–204) — Group belonging, interdependence, and Seligman's distinction between pleasure and gratification",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Mental training physically reshapes emotional perception, suppresses involuntary startle reactivity via open presence, and strengthens immunity even in three months—while real-world experiments prove that extending belonging through disinterested kindness delivers deeper gratification than fleeting pleasure."
+              },
+              {
+                "label": "Left middle frontal gyrus",
+                "description": "A region of the left prefrontal cortex identified by Davidson as a focal point of positive emotions, which showed an unprecedented gamma-wave spike during compassion meditation."
+              },
+              {
+                "label": "Microexpressions",
+                "description": "Universal, biologically hardwired facial expressions of six core emotions lasting roughly 1/30th of a second, revealing genuine feeling before conscious masking can intervene."
+              },
+              {
+                "label": "Startle response",
+                "description": "A primitive brainstem-driven contraction of five facial muscles lasting 1/3rd of a second in reaction to sudden danger or loud noise, typically uncontrollable."
+              },
+              {
+                "label": "Universal responsibility",
+                "description": "The Dalai Lama's ideal of extending our natural sense of belonging beyond tribe or team until it encompasses all living beings who wish to avoid suffering."
+              },
+              {
+                "label": "Gratification vs. pleasure",
+                "description": "Martin Seligman's distinction between fleeting sensory amusement and the lasting, harmonious satisfaction generated by disinterested acts of kindness."
+              },
+              {
+                "label": "Model: Widening the Circle of Belonging & Altruism",
+                "description": "From narrow tribal sympathy observed at Manchester University to the Buddhist ideal of universal responsibility."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 20: True Altruism, Our Intrinsic Goodness, and the Strength of Humility",
+            "description": "Chapter 17 (conclusion: pp. 205–210) — Selfishness vs. empathy-altruism, Batson's experiments, heroic altruism, and \"gold is gold\"; Chapter 18 (complete: pp. 211–214) — Pride vs. humility, collective arrogance, resilience under criticism, and sages' modesty",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Genuine altruism is empirically real—rooted in our intrinsic goodness, which remains like gold beneath temporary negative veils—while humility frees us from brittle pride, opening the mind to learning, forgiveness, and serene strength."
+              },
+              {
+                "label": "Empathy-altruism hypothesis",
+                "description": "Daniel Batson's thesis, supported by over 25 experiments, that genuine altruism aimed purely at another's welfare exists independently of egoistic rewards."
+              },
+              {
+                "label": "False vs. true altruists",
+                "description": "False altruists help to ease their own discomfort, gain praise, or avoid guilt; true altruists (~15% of Western populations) help even when they can easily turn away unnoticed."
+              },
+              {
+                "label": "Gold is gold",
+                "description": "Ricard's metaphor for intrinsic human goodness: destructive emotions are merely surface veils, unable to corrupt the luminous core of awareness."
+              },
+              {
+                "label": "Humility",
+                "description": "Freedom from self-consciousness—not self-contempt—allowing one to learn openly, welcome criticism, forgive readily, and stand firm on principled goals."
+              },
+              {
+                "label": "Collective pride",
+                "description": "Cultural or national superiority complex used to justify subjugation and the destruction of other civilizations' heritage, such as Mayan, Aztec, and Tibetan libraries."
+              },
+              {
+                "label": "Model: Pride vs. Humility: Inner Attitude and Social Impact",
+                "description": "Contrasting ego-inflated pride with the grounded strength of genuine humility described in Chapter 18."
+              }
+            ]
           }
         ]
       },
       {
-        "label": "Ethics, Mortality & The Path (Ch. 22–24)",
+        "label": "5. Optimism, Time, Flow, Ethics & The Path (Sec. 21–26)",
+        "description": "Realistic optimism, golden/leaden/wasted time, contemplative flow, ethics of motivation, death, solitude, and scholarly notes.",
         "children": [
           {
-            "label": "Ethics as the Science of Happiness (Ch. 22)"
+            "label": "Sec. 21: Optimism, Pessimism, and the Pragmatism of Hope",
+            "description": "Chapter 19: Optimism, Pessimism, and Naivete (opening through Serenity)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Optimism is not naive denial; it is a realistic, trainable way of interpreting the world that sharpens attention to real risks, fuels hope and resilient action, overcomes laziness, and preserves inner serenity in the face of setbacks."
+              },
+              {
+                "label": "Depressive Realism (Myth)",
+                "description": "The older psychological assumption that mildly depressed people assess reality more accurately than optimists, later overturned by studies showing optimists attend more effectively to real risks."
+              },
+              {
+                "label": "Explanatory Style",
+                "description": "The habitual way a person explains setbacks: optimists view them as temporary, controllable, and specific, whereas pessimists view them as permanent, pervasive, uncontrollable, and internal."
+              },
+              {
+                "label": "Learned Helplessness",
+                "description": "A state of passive resignation and vulnerability to depression engendered by a pessimistic explanatory style."
+              },
+              {
+                "label": "Hope (Psychological Definition)",
+                "description": "The conviction that one can find practical means to attain goals and generate the motivation needed to pursue them."
+              },
+              {
+                "label": "Three Types of Laziness",
+                "description": "Comfort-seeking inactivity, abandoning efforts before starting due to self-doubt, and perpetually postponing essential priorities for minor tasks."
+              },
+              {
+                "label": "Appreciative Inquiry",
+                "description": "Malcolm McOdell's development approach in Nepal that mobilizes communities by identifying existing assets, talents, and shared responsibilities rather than listing problems."
+              },
+              {
+                "label": "Model: Optimistic vs. Pessimistic Explanatory Styles",
+                "description": "How the same setback is interpreted and acted upon across the two mindsets described in Chapter 19."
+              }
+            ]
           },
           {
-            "label": "Happiness in the Presence of Death (Ch. 23)"
+            "label": "Sec. 22: Meaning, Three Kinds of Time, and Entering Flow",
+            "description": "End of Chapter 19 (Meaning & Exercise), Chapter 20 (Golden Time, Leaden Time, Wasted Time), and Chapter 21 (One with the Flow of Time, opening)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Time becomes golden rather than leaden or wasted when we meet impermanence with mindfulness, proper motivation, diligence, and inner freedom—and when we bring full, unselfconscious attention into both daily activities and contemplation."
+              },
+              {
+                "label": "Golden Time",
+                "description": "Time imbued with purpose—creating, serving others, or looking inward to appreciate the present and cultivate inner qualities."
+              },
+              {
+                "label": "Leaden Time",
+                "description": "Heavy, dreary time endured by those who try to \"kill time\" and cannot tolerate waiting, solitude, boredom, or setbacks."
+              },
+              {
+                "label": "Wasted Time",
+                "description": "Time lost to pointless activity, saturation of distraction, and endless mental chatter—existing long without truly living."
+              },
+              {
+                "label": "Flow",
+                "description": "Csikszentmihalyi's state of complete absorption in an intrinsically rewarding activity where challenge matches skill, time flies, and reflective self-consciousness fades."
+              },
+              {
+                "label": "Attentive Walking",
+                "description": "Thich Nhat Hanh's practice of walking freely and slowly for its own sake, fully present in every step and attentive to surroundings and companions."
+              },
+              {
+                "label": "Model: Four Qualities That Restore Golden Time",
+                "description": "Practical qualities identified in Chapter 20 for transforming our daily relationship with time."
+              }
+            ]
           },
           {
-            "label": "Listening, Thinking, Meditating & Solitude (Ch. 24)"
+            "label": "Sec. 23: Contemplative Flow and Ethics as the Science of Happiness",
+            "description": "Chapter 21 conclusion (Giving Flow Its Full Value & Exercise) and Chapter 22 (Ethics as the Science of Happiness, through Rehabilitation)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Neither flow nor ethics is guaranteed by outward form alone: flow is noble only when guided by altruism and wisdom, and ethics becomes a true science of happiness when it springs from embodied compassion and clear discernment of suffering and well-being."
+              },
+              {
+                "label": "Contemplative Flow (Open Presence)",
+                "description": "An internalized form of flow combining inner calm and effortless, lucid awareness without needing external activity."
+              },
+              {
+                "label": "Ethical Know-How",
+                "description": "Francisco Varela's term for embodied virtue, where ethical actions flow spontaneously from a cultivated disposition rather than abstract rule-following."
+              },
+              {
+                "label": "Karma",
+                "description": "The laws of cause and effect linking our motivated thoughts, words, and deeds to resulting happiness or suffering for others and ourselves."
+              },
+              {
+                "label": "Compassionate Wisdom",
+                "description": "Altruistic motivation paired with direct discernment to distinguish authentic well-being from counterfeit pleasure and identify rare exceptions to general rules."
+              },
+              {
+                "label": "Restorative / Medical Ethics",
+                "description": "Viewing harmful behavior like an illness requiring protective containment and potential rehabilitation rather than vengeance or the death penalty."
+              },
+              {
+                "label": "Model: Motivation vs. Outward Form in Ethics",
+                "description": "Why Buddhist ethics evaluates the mind behind an act rather than outward appearance alone (Chapter 22)."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 24: Limits of Theory, Facing Death, and Beginning the Path",
+            "description": "Chapter 22 conclusion (Limits of Utilitarianism, Neuroscience, Crisis), Chapter 23 (Happiness in the Presence of Death), and Chapter 24 opening (A Path)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "Theory divorced from inner transformation breeds ethical crisis; contemplating death frees us from procrastination and grasping; and walking the path of listening, thinking, and meditating turns wisdom into lived mastery of the mind."
+              },
+              {
+                "label": "Moral Defeatism",
+                "description": "Han de Wit's term for the disillusionment in modern Western culture born from conflicting moral theories and rigid dogmas."
+              },
+              {
+                "label": "Cognitive Control in Moral Dilemmas",
+                "description": "Joshua Greene's finding that impartial utilitarian judgments activate frontal-lobe control regions competing with primal emotional responses."
+              },
+              {
+                "label": "Gampopa's Three Stages",
+                "description": "Relating to death first with urgency (like a stag), midway without regret (like a diligent farmer), and finally with joy (like a task accomplished)."
+              },
+              {
+                "label": "Asceticism (Original Sense)",
+                "description": "Mental exercise aimed at mastering the mind rather than punishing the body."
+              },
+              {
+                "label": "Listening, Thinking, Meditating",
+                "description": "The three-stage apprenticeship of receiving teachings, critically examining them like a goldsmith tests gold, and integrating them through familiarization."
+              },
+              {
+                "label": "Model: Gampopa's Three Attitudes Toward Death",
+                "description": "Twelfth-century Tibetan sage Gampopa's progression for meeting mortality without dread or regret (Chapter 23)."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 25: Solitude, Enlightenment, Final Testimony, and Foundations",
+            "description": "Chapter 24 conclusion (Like a Wounded Stag through A Final Testimony), Acknowledgments, and Notes (Epigraph through Chapter 9)",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "The spiritual path culminates not in abstract detachment but in embodied freedom: testing quiet insight against both adversity and success, churning innate potential into wisdom, and dedicating the joy of a flourishing life to relieving the suffering of all beings."
+              },
+              {
+                "label": "Wounded Stag Analogy",
+                "description": "Withdrawing temporarily into quiet solitude like an injured stag in the forest to heal mental wounds of ignorance, animosity, and envy."
+              },
+              {
+                "label": "Rolls of Paper Analogy",
+                "description": "Illustrates how stubborn mental habits curl right back the moment we relax our meditative discipline."
+              },
+              {
+                "label": "Enlightenment (Non-Duality)",
+                "description": "Ultimate freedom from delusion and mental toxins, where the subject-object divide dissolves in the direct realization of interdependence and innate basic goodness."
+              },
+              {
+                "label": "Churning Milk into Butter",
+                "description": "Buddhist metaphor explaining that although all beings are born with complete awakened potential, it must be actively cultivated to manifest."
+              },
+              {
+                "label": "Island of Pure Gold",
+                "description": "Metaphor for absolute truth: one who perceives the true nature of phenomena cannot find ordinary pebbles of relative happiness or suffering."
+              },
+              {
+                "label": "Model: From Solitude to Compassionate Service",
+                "description": "The recurring rhythm of practice described in Chapter 24: healing inward, testing in daily life, and serving others."
+              }
+            ]
+          },
+          {
+            "label": "Sec. 26: Scholarly Notes, Empirical Bibliography, and Author Profile",
+            "description": "Notes (Chapter 9 end through Chapter 24), Copyright Acknowledgments, About the Author, and About the Translator",
+            "children": [
+              {
+                "label": "Core Idea",
+                "description": "The book's scholarly apparatus confirms its central premise: Happiness is supported by a vast convergence of scientific studies, longitudinal surveys, neuroscience experiments, Western philosophy, and centuries of contemplative wisdom."
+              },
+              {
+                "label": "PNAS Gamma Synchrony Study (2004)",
+                "description": "Landmark study by Lutz, Greischar, Rawlings, Ricard, and Davidson showing long-term meditators self-induce high-amplitude gamma synchrony during mental practice."
+              },
+              {
+                "label": "Adult Neurogenesis",
+                "description": "Evidence cited from Kemperman, Gage, and Eriksson (1997–1998) that adult mammalian and human brains generate new hippocampal neurons."
+              },
+              {
+                "label": "Veenhoven's Bibliography of Happiness",
+                "description": "Comprehensive inventory of 2,475 scientific publications on happiness compiled by sociologist Ruut Veenhoven (1993)."
+              },
+              {
+                "label": "Joshua Greene et al. (Neuron, 2004)",
+                "description": "Neuroimaging research on the neural basis of cognitive conflict and control in moral judgment."
+              },
+              {
+                "label": "Cellular Genetics to Himalayan Monasticism",
+                "description": "Matthieu Ricard's biographical bridge linking scientific training in France with thirty-five years of Tibetan Buddhist study and humanitarian service."
+              },
+              {
+                "label": "Model: Evidence Architecture Documented in the Notes",
+                "description": "How the bibliographic sources across Chapters 9–24 reinforce the book's interdisciplinary argument."
+              }
+            ]
           }
         ]
       }
     ]
   },
-  "bookCharts": [
-    {
-      "type": "bar",
-      "title": "Structure of Happiness: Chapters Across Major Thematic Arcs",
-      "caption": "Distribution of the book's 24 numbered chapters across five overarching thematic movements reflected in the Notes.",
-      "unit": "chapters",
-      "data": [
-        {
-          "label": "Foundations (Ch. 1–6)",
-          "value": 6
-        },
-        {
-          "label": "Mind & Emotions (Ch. 7–14)",
-          "value": 8
-        },
-        {
-          "label": "Science & Society (Ch. 15–18)",
-          "value": 4
-        },
-        {
-          "label": "Outlook, Time & Flow (Ch. 19–21)",
-          "value": 3
-        },
-        {
-          "label": "Ethics, Death & Path (Ch. 22–24)",
-          "value": 3
-        }
-      ]
-    },
-    {
-      "type": "horizontal_bar",
-      "title": "Empirical Indicators Cited Across Ch. 19–24 & Notes",
-      "caption": "Selected percentages and multipliers reported in the final third of the book.",
-      "unit": "value",
-      "data": [
-        {
-          "label": "Optimist longevity advantage (%)",
-          "value": 19
-        },
-        {
-          "label": "Added years for octogenarian",
-          "value": 16
-        },
-        {
-          "label": "Americans lonely weekly (%)",
-          "value": 15
-        },
-        {
-          "label": "Pessimist depression risk (x)",
-          "value": 8
-        },
-        {
-          "label": "Cold-pain tolerance with hope (x)",
-          "value": 2
-        }
-      ]
-    }
-  ],
+  "bookCharts": [],
   "bookTables": [
     {
-      "title": "Key Frameworks Synthesized in Chapters 19–24",
-      "caption": "Major themes, diagnostic contrasts, and practical disciplines closing the book.",
+      "title": "Complete Book Synthesis: Sections 01–26 (Full Arc)",
+      "caption": "End-to-end overview of every section across Happiness, from Pasteur/Himalayan origins through contemplative practice, ethics, mortality, and scholarly notes.",
       "headers": [
-        "Chapter",
-        "Central Question",
-        "Key Contrast",
-        "Practical Cultivation"
+        "Section",
+        "Headline & Focus",
+        "Key Concepts & Terms",
+        "Core Takeaway"
       ],
       "rows": [
         [
-          "19. Optimism, Pessimism, and Naivete",
-          "Is optimism realistic?",
-          "Temporary/controllable vs. permanent/flawed",
-          "Hope, resolve, appreciative inquiry, airplane perspective exercise"
+          "Sec. 01",
+          "Bridging Pasteur and the Himalayas: How a Biologist Found a Science of Happiness",
+          "Renunciation (Buddhist sense), Mind and Life Institute, Gnostic intermediary, Happiness (preliminary definition)",
+          "True happiness is neither an accident of circumstance nor a denial of worldly beauty; like a scientist entering a new field, Ricard approached Tibetan contemplative masters as living examples of an inner skill that can be observed, tested, and cultivated."
         ],
         [
-          "20. Golden, Leaden, Wasted Time",
-          "How do we value our limited hours?",
-          "Golden vs. leaden and wasted time",
-          "Mindfulness, proper motivation, diligence, inner freedom"
+          "Sec. 02",
+          "From Exile to Dialogue: Humanitarian Work, Quantum Physics, and Defining Happiness",
+          "Secular spirituality, The 'French exception', Interdependent events, Durable happiness as a skill",
+          "Because both science and everyday philosophy leave 'happiness' vague or confused with external comfort, transforming oneself begins with refusing blind faith and defining enduring well-being clearly."
         ],
         [
-          "21. One with the Flow of Time",
-          "When does activity feel effortless?",
-          "Altruistic flow vs. addictive or neutral flow",
-          "Challenge-skill balance, attentive walking, open presence"
+          "Sec. 03",
+          "Sukha, Reality, and Insight: Why Happiness Is a Way of Being and Life's True Goal",
+          "Sukha, Samsara, Ignorance (Buddhist lexicon), Insight",
+          "External flashes of 'bliss' only hint at genuine happiness; lasting sukha is an interior way of being rooted in accurate perception of interdependent reality, honest introspection, and refusing to mistake mental projections for truth."
         ],
         [
-          "22. Ethics as the Science of Happiness",
-          "What makes an act truly ethical?",
-          "Altruistic motivation + wisdom vs. dogma/pleasure",
-          "Repeatedly inspecting intention; embodied ethical know-how"
+          "Sec. 04",
+          "Looking Within and Unmasking Pleasure: Why External Control Cannot Secure Well-Being",
+          "Substitution of means for ends, Loving oneself (Ricard's sense), Attention / Mindfulness exercise, Pleasure (vs. happiness)",
+          "External comforts are helpful yet fragile; genuine well-being fails when we confuse means with ends, resign ourselves to 'being ourselves,' or mistake self-consuming pleasure for lasting inner fulfillment."
         ],
         [
-          "23. Happiness in the Presence of Death",
-          "How do we face mortality without dread?",
-          "Welcoming impermanence vs. sanitizing/avoidance",
-          "Gampopa's three stages; living each day as one's only day"
+          "Sec. 05",
+          "Distinguishing Sukha from Euphoria, Pain from Unhappiness, and Respite from Peace",
+          "Dukkha, Suffering vs. Unhappiness, Euphoria vs. True Joy, Omnipresence of suffering",
+          "External windfalls fade, forced busyness masks inner unease, and suffering turns into unhappiness only through the mind's response—showing that true happiness is not a fleeting respite from pain but a trainable inner serenity."
         ],
         [
-          "24. A Path",
-          "How does insight become lasting freedom?",
-          "Embodied transformation vs. mere theory",
-          "Listening, thinking, meditating, solitude, daily compassionate action"
+          "Sec. 06",
+          "From Living Examples of Serenity to the Three Modalities of Suffering",
+          "Wicked World Syndrome, Polishing a Gold Nugget, Pervasive Suffering, Suffering of Change",
+          "Happiness is demonstrably possible—proven by living sages and accessible through brief daily contemplation—yet achieving it requires courageously confronting visible, hidden, and invisible suffering rather than retreating into cynicism."
+        ],
+        [
+          "Sec. 07",
+          "The Causes of Suffering, Attachment Styles, and the Separation of Pain from Anguish",
+          "Four Noble Truths, Waves vs. Depths of the Ocean, Secure Attachment, Anxious-Insecure Attachment",
+          "Because unhappiness arises from impermanent causes rather than immutable fate, we can transform suffering by practicing the Four Noble Truths, healing insecure attachment patterns through affection and training, and separating raw pain from anxious mental resistance."
+        ],
+        [
+          "Sec. 08",
+          "Resilience Under Extreme Suffering and the Crystallization of the Ego",
+          "Sukha Under Torture, Exchange of Happiness and Suffering, Instinctive 'I' vs. Conceptual 'Self', Han de Wit's View of Ego",
+          "Extreme adversity proves inner well-being is possible through imagery, compassion, and direct awareness—while everyday stories reveal that most lasting hurt comes not from external events, but from defending the fragile labels of 'I' and 'mine.'"
+        ],
+        [
+          "Sec. 09",
+          "Deconstructing the Ego: Distinguishing Genuine Confidence from Self-Centeredness",
+          "Ego vs. Self-Confidence, The 'I', The 'Person', The 'Self'",
+          "The self is not a permanent inner owner but a convenient label for a flowing, interdependent continuum—seeing through this mask replaces fragile, defensive ego-pride with calm, unshakeable confidence."
+        ],
+        [
+          "Sec. 10",
+          "Stepping Through the Invisible Wall and Taming Disturbing Thoughts",
+          "Glass of Water vs. Vast Lake, Parable of the Arrow, Pure Consciousness, Emptiness of Thought",
+          "Rather than fighting or fleeing painful thoughts, look straight at them to discover their empty, transient nature, rest in the vast sky of pure awareness, and take ownership of our inner reactions instead of blaming the outside world."
+        ],
+        [
+          "Sec. 11",
+          "The River of Emotion: Constructive vs. Afflictive States",
+          "Eudaimonia, Emovere, Nyon-mong / Klesha, Positive Psychology",
+          "Emotions cannot be separated from cognition and are best judged by their motivation and long-term outcomes; cultivating present-moment awareness and positive emotions moves us beyond merely removing pathology toward authentic flourishing."
+        ],
+        [
+          "Sec. 12",
+          "Disturbing Emotions: Antidotes and Direct Liberation",
+          "Three / Five Poisons, Gom / Bhavana, Luminous Quality of Mind, Antidote Method",
+          "Neither repressing nor indulging disturbing emotions brings peace; instead, we train the mind through familiarization—applying specific positive antidotes or looking straight into the empty nature of emotions so they dissolve harmlessly."
+        ],
+        [
+          "Sec. 13",
+          "Catalysts, Time Horizons, Long-Term Training, and the Roots of Desire",
+          "Utilization / Catalyst Method, Refractory Period, Fixation, Aspiration vs. Craving",
+          "Whether using antidotes, liberation, or catalyst techniques, lasting emotional freedom demands dismantling ego-attachment through persistent, long-term practice and redirecting blind craving toward selfless aspiration."
+        ],
+        [
+          "Sec. 14",
+          "The Mechanism of Desire, Altruistic Love, and the Faces of Hatred",
+          "Mental Representation, Wanting vs. Liking, Altruistic Love vs. Attachment, Mental Vise",
+          "Obsessive desire traps us by feeding mental images like drinking salt water, and hatred poisons our own peace while creating endless enemies; freeing ourselves requires distinguishing selfless love from attachment and harmful acts from the suffering people who commit them."
+        ],
+        [
+          "Sec. 15",
+          "Forgiveness Over Vengeance, Envy, and the Meaning of Inner Freedom",
+          "Forgiveness, Inner Disarmament, Enthusiastic Joy, Envy / Jealousy",
+          "True strength lies in hating hatred rather than people—breaking cycles of vengeance through forgiveness, replacing envy with rejoicing, and claiming inner freedom by steering the mind with clear direction rather than drifting on impulse."
+        ],
+        [
+          "Sec. 16",
+          "The Paradox of Renunciation and the Sociology of Happiness",
+          "Renunciation, Echoes of echoes, Appropriate speech, Simplicity of mind",
+          "Renunciation is freedom from what causes suffering rather than deprivation of joy; simplifying acts, speech, and thought opens the inner stability that social psychology confirms matters far more than outward circumstances, which explain only 10 to 15 percent of happiness."
+        ],
+        [
+          "Sec. 17",
+          "Wealth, Genetics, Personality, and the Longevity of Happy Minds",
+          "Hedonic treadmill, Happy poor, Methylation, Emotional intelligence",
+          "Rising wealth, status comparison, and individualism fail to raise lasting happiness—and eroding trust accompanies surging depression—yet epigenetic care, emotional intelligence, and positive inner dispositions dramatically improve both quality of life and longevity."
+        ],
+        [
+          "Sec. 18",
+          "Gross National Happiness and Bringing Meditation into the Lab",
+          "Gross National Happiness (GNH), Neuroplasticity, Gamma waves, Open presence",
+          "External indicators like GNP miss the inner dimension of well-being; landmark EEG and fMRI studies reveal that long-term meditation—like physical or musical training—can sculpt brain activity, boosting synchronized gamma waves and illuminating the plasticity of our emotional set point."
+        ],
+        [
+          "Sec. 19",
+          "Reading Microexpressions, Taming the Startle Reflex, and the Joys of Altruism",
+          "Left middle frontal gyrus, Microexpressions, Startle response, Universal responsibility",
+          "Mental training physically reshapes emotional perception, suppresses involuntary startle reactivity via open presence, and strengthens immunity even in three months—while real-world experiments prove that extending belonging through disinterested kindness delivers deeper gratification than fleeting pleasure."
+        ],
+        [
+          "Sec. 20",
+          "True Altruism, Our Intrinsic Goodness, and the Strength of Humility",
+          "Empathy-altruism hypothesis, False vs. true altruists, Gold is gold, Humility",
+          "Genuine altruism is empirically real—rooted in our intrinsic goodness, which remains like gold beneath temporary negative veils—while humility frees us from brittle pride, opening the mind to learning, forgiveness, and serene strength."
+        ],
+        [
+          "Sec. 21",
+          "Optimism, Pessimism, and the Pragmatism of Hope",
+          "Depressive Realism (Myth), Explanatory Style, Learned Helplessness, Hope (Psychological Definition)",
+          "Optimism is not naive denial; it is a realistic, trainable way of interpreting the world that sharpens attention to real risks, fuels hope and resilient action, overcomes laziness, and preserves inner serenity in the face of setbacks."
+        ],
+        [
+          "Sec. 22",
+          "Meaning, Three Kinds of Time, and Entering Flow",
+          "Golden Time, Leaden Time, Wasted Time, Flow",
+          "Time becomes golden rather than leaden or wasted when we meet impermanence with mindfulness, proper motivation, diligence, and inner freedom—and when we bring full, unselfconscious attention into both daily activities and contemplation."
+        ],
+        [
+          "Sec. 23",
+          "Contemplative Flow and Ethics as the Science of Happiness",
+          "Contemplative Flow (Open Presence), Ethical Know-How, Karma, Compassionate Wisdom",
+          "Neither flow nor ethics is guaranteed by outward form alone: flow is noble only when guided by altruism and wisdom, and ethics becomes a true science of happiness when it springs from embodied compassion and clear discernment of suffering and well-being."
+        ],
+        [
+          "Sec. 24",
+          "Limits of Theory, Facing Death, and Beginning the Path",
+          "Moral Defeatism, Cognitive Control in Moral Dilemmas, Gampopa's Three Stages, Asceticism (Original Sense)",
+          "Theory divorced from inner transformation breeds ethical crisis; contemplating death frees us from procrastination and grasping; and walking the path of listening, thinking, and meditating turns wisdom into lived mastery of the mind."
+        ],
+        [
+          "Sec. 25",
+          "Solitude, Enlightenment, Final Testimony, and Foundations",
+          "Wounded Stag Analogy, Rolls of Paper Analogy, Enlightenment (Non-Duality), Churning Milk into Butter",
+          "The spiritual path culminates not in abstract detachment but in embodied freedom: testing quiet insight against both adversity and success, churning innate potential into wisdom, and dedicating the joy of a flourishing life to relieving the suffering of all beings."
+        ],
+        [
+          "Sec. 26",
+          "Scholarly Notes, Empirical Bibliography, and Author Profile",
+          "PNAS Gamma Synchrony Study (2004), Adult Neurogenesis, Veenhoven's Bibliography of Happiness, Joshua Greene et al. (Neuron, 2004)",
+          "The book's scholarly apparatus confirms its central premise: Happiness is supported by a vast convergence of scientific studies, longitudinal surveys, neuroscience experiments, Western philosophy, and centuries of contemplative wisdom."
         ]
       ]
     },
@@ -4035,5 +4946,5 @@
       ]
     }
   ],
-  "verifiedAt": "2026-12-29T11:56:47.891367+00:00"
+  "verifiedAt": "2026-12-29T12:09:10.858887+00:00"
 }

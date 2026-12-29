@@ -1027,10 +1027,6 @@ export function BookReader({
                 </div>
               )}
 
-              {book.bookCharts?.map((chart, i) => (
-                <ChartRenderer key={`bk-chart-${i}`} chart={chart} />
-              ))}
-
               {book.bookTables?.map((table, i) => (
                 <TableRenderer key={`bk-table-${i}`} table={table} />
               ))}
