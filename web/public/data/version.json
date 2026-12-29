@@ -1,14 +1,16 @@
 {
-  "buildVersion": "20261229173704",
-  "generatedAt": "2026-12-29T17:37:04.008599+00:00",
-  "verifiedBooks": 3,
+  "buildVersion": "20261229173824",
+  "generatedAt": "2026-12-29T17:38:24.419484+00:00",
+  "verifiedBooks": 5,
   "totalBooks": 10,
   "files": {
-    "books/BK-001.json": "5bed8503a0d5b74a",
-    "books/BK-005.json": "0daac89a513c53dc",
-    "books/BK-010.json": "772c6e25dd6c8d16",
-    "catalog.json": "fa913300d199773e",
-    "taxonomy.json": "e892cce673bf4d9f",
-    "pipeline.json": "b2b43bb601b9e910"
+    "books/BK-001.json": "1552bac8171d96be",
+    "books/BK-003.json": "612c68ceb370a82e",
+    "books/BK-005.json": "a96fea9bfb732b24",
+    "books/BK-009.json": "4174395b99bc58d4",
+    "books/BK-010.json": "cdc07fd446f1b718",
+    "catalog.json": "6434c0bbfc5ff688",
+    "taxonomy.json": "2401d31d39c56375",
+    "pipeline.json": "f3d5437cde9f8175"
   }
 }

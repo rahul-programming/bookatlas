@@ -1,6 +1,6 @@
 {
   "totalBooks": 10,
-  "verifiedBooks": 3,
+  "verifiedBooks": 5,
   "sourceFolder": "/home/antigravity/bookatlas/local-books",
   "books": [
     {
@@ -31,7 +31,7 @@
       "pctOfOriginal": 37.2,
       "targetChapters": 26,
       "chaptersDone": 26,
-      "contentHash": "5bed8503a0d5b74a"
+      "contentHash": "1552bac8171d96be"
     },
     {
       "id": "BK-002",
@@ -81,17 +81,17 @@
       "author": "Jack Kornfield",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local EPUB (17 chapters).",
       "bookClass": "local_book",
-      "status": "in_progress",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/home/antigravity/bookatlas/local-books/Ajahn Chah - A Still Forest Pool.epub",
       "estimatedOrigChars": 246740,
       "minTargetChars": 74022,
-      "contentChars": 80951,
-      "actualChars": 158688,
-      "pctOfOriginal": 32.8,
+      "contentChars": 89210,
+      "actualChars": 196321,
+      "pctOfOriginal": 36.2,
       "targetChapters": 17,
       "chaptersDone": 17,
-      "contentHash": ""
+      "contentHash": "612c68ceb370a82e"
     },
     {
       "id": "BK-004",
@@ -151,7 +151,7 @@
       "pctOfOriginal": 38.2,
       "targetChapters": 10,
       "chaptersDone": 10,
-      "contentHash": "0daac89a513c53dc"
+      "contentHash": "a96fea9bfb732b24"
     },
     {
       "id": "BK-006",
@@ -261,17 +261,17 @@
       "author": "Nyanaponika Thera",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (15 chapters).",
       "bookClass": "local_book",
-      "status": "in_progress",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/home/antigravity/bookatlas/local-books/Nyanaponika Thera - Abhidhamma Studies.pdf",
       "estimatedOrigChars": 277637,
       "minTargetChars": 83292,
-      "contentChars": 98212,
-      "actualChars": 186322,
-      "pctOfOriginal": 35.4,
+      "contentChars": 102255,
+      "actualChars": 228693,
+      "pctOfOriginal": 36.8,
       "targetChapters": 15,
       "chaptersDone": 15,
-      "contentHash": ""
+      "contentHash": "4174395b99bc58d4"
     },
     {
       "id": "BK-010",
@@ -301,7 +301,7 @@
       "pctOfOriginal": 38.6,
       "targetChapters": 8,
       "chaptersDone": 8,
-      "contentHash": "772c6e25dd6c8d16"
+      "contentHash": "cdc07fd446f1b718"
     }
   ]
 }

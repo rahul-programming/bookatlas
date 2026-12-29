@@ -136,26 +136,743 @@
     }
   ],
   "bookCharts": [],
-  "bookTables": [],
+  "bookTables": [
+    {
+      "title": "Complete Book Synthesis: Sections 01–17 (Full Arc)",
+      "caption": "End-to-end overview of every section in A Still Forest Pool.",
+      "headers": [
+        "Section",
+        "Headline & Focus",
+        "Key Concepts & Terms",
+        "Core Takeaway"
+      ],
+      "rows": [
+        [
+          "Sec. 01",
+          "Publication Details & Edition Record: A Still Forest Pool",
+          "Quest Books, Bhikkhu Sunno, BQ5650.C45",
+          "First published in 1985 by Quest Books and still in print through its 2012 tenth printing and e-book edition, A Still Forest Pool is formally preserved by compilers Jack Kornfield and Paul Breiter as a classic text of Buddhist spiritual life."
+        ],
+        [
+          "Sec. 02",
+          "Honoring the Forest Lineage: Dedication",
+          "Achaan Chah Subato, Achaan Sumedho, Achaan Tong Rath & Achaan Mun",
+          "The book is offered in gratitude to both a centuries-old forest lineage of teachers and students—from Ajahn Mun through Ajahn Chah and Ajahn Sumedho—and the ordinary care of the compilers' parents."
+        ],
+        [
+          "Sec. 03",
+          "The Central Metaphor: Mind Like a Still Forest Pool",
+          "Natural Course, Clear Forest Pool, Happiness of the Buddha",
+          "Stillness is not the absence of activity; when mindfulness allows experience to unfold naturally, the mind becomes a clear pool capable of seeing all things come and go without being swept away."
+        ],
+        [
+          "Sec. 04",
+          "Architecture of the Book: Table of Contents",
+          "Part I–II (Understanding & Views), Part III–V (Life, Meditation & Forest), Part VI–VII (Questions & Realization)",
+          "The book is structured as a complete practice arc—from framing and right view, through daily life and formal meditation in the forest, to candid questions, realization, and a reference glossary."
+        ],
+        [
+          "Sec. 05",
+          "Stewards & Sources: Acknowledgments",
+          "Wat Ba Na Na Chat, Chithurst, The Mindful Way",
+          "A Still Forest Pool emerged from a collaborative network spanning Thai and English forest monasteries, the Zen Center of Los Angeles, Quest Books editors, prior print anthologies, and BBC documentary footage."
+        ],
+        [
+          "Sec. 06",
+          "Lay It All Down: Zen Master Seung Sahn's Foreword",
+          "Yin and Yang Changing Quickly, Laying Down Opinions, Buffalo Metaphor, Flag in the Wind (Zen Koan)",
+          "Across both Theravada and Zen, freedom begins when we drop fixed opinions and notice the mind's own movement; when there is no owner claiming the burden, ordinary life itself is the True Way."
+        ],
+        [
+          "Sec. 07",
+          "Into the Northeast Forest: Meeting Achaan Chah and the Living Dhudanga Tradition",
+          "Dhudanga, Dharma, Wat Ba Pong, Daring (in practice)",
+          "The heart of Buddhist practice is neither urban ritual nor textual scholarship but a living, daring inquiry into impermanence, attachment, and mortality—accessible right now through simplicity, patience, and direct awareness."
+        ],
+        [
+          "Sec. 08",
+          "The Eight Doors Within: Walking the Middle Way Beyond Books, Views, and the Five Thieves",
+          "The Eight Doors, The One Who Knows, Normal State of Mind, Red-Hot Iron Ball",
+          "Books and psychology frameworks are only maps—or chicken droppings—until you turn inward through the eight sensory doors, drop clinging to both agitation and calm, and clear away attachment without destroying the five aggregates."
+        ],
+        [
+          "Sec. 09",
+          "Just That Much: Starving Defilements, Watching the Buffalo, and Correcting Our Views",
+          "Just That Much, Two Kinds of Suffering, Bamboo Shoots!, Three Pigeonholes",
+          "Right understanding means facing the discomfort that ends suffering, starving habitual defilements through patient mindfulness, seeing every worldly extreme as 'just that much,' and tending the tree of practice without forcing its fruit."
+        ],
+        [
+          "Sec. 10",
+          "Don't Imitate the Limp: Virtue, Moderation, and Turning Everyday Life into Practice",
+          "Grasping the Snake's Tail, Three Levels of Precepts, Spiral of Virtue, Concentration & Wisdom, Sense Restraint",
+          "Spiritual life is not escaping the world into books or imitating a teacher's outer form; it is opposing defilement through virtue, moderation, quiet chores, and non-grasping mindfulness until letting go brings complete peace."
+        ],
+        [
+          "Sec. 11",
+          "Sit, Watch the Visitors, and Sweep the Falling Leaves: Formal Practice and Insight",
+          "Mindfulness & Clear Comprehension, The Guest-House (One Chair), First Three Fetters, Switch & Light / Bowl & Food",
+          "Formal sitting, walking, body contemplation, and unwanted chores all train one skill: keeping the single seat of awareness unmoved by visitors, calm or painful—dropping clocks, mantras, and even the craving for enlightenment until sweeping falling leaves brings joy."
+        ],
+        [
+          "Sec. 12",
+          "Go Left, Go Right: Daily Life, Humorous Stories, and Dharma Inside the Forest Monastery",
+          "Go Left, Go Right, Rules Are Tools (227 Precepts), Dog Droppings in the Bag / Turtle with a Mustache, Heavy Flywheel of Possessiveness",
+          "Whether in a forest hut sweeping leaves or at home raising a family, real Dharma is not psychic powers, exotic chants, or spotless surroundings—it is dropping inner attachment in the midst of everyday chores, precepts, humor, and responsibility."
+        ],
+        [
+          "Sec. 13",
+          "Questions for the Teacher: Nongrasping, Self-Examination, and Everyday Dharma",
+          "Nongrasping Mind, Silent Inner Listening, Chrisbuddhamas / Language of Experience, Self-Interviewing",
+          "The Dharma lives not in books, marathon sitting, or rigid outward forms, but in patient, natural, moment-to-moment self-examination—emptying opinions, balancing daily limits, refusing to judge others, and relinquishing even peace itself."
+        ],
+        [
+          "Sec. 14",
+          "Realization: Not-Self, the Timeless Buddha, and Achaan Chah's Breakthrough",
+          "Conventional vs. Ultimate Truth, Eight Worldly Winds, Timeless Buddha, The Unstruck Gong",
+          "Realization is not owning an enlightened self or chasing distant truths; it is laying down every burden until only empty, changing elements remain—timeless peace realized right here, beyond duality, doubt, and striving."
+        ],
+        [
+          "Sec. 15",
+          "Glossary: Essential Theravada Terms in Achaan Chah's Teachings",
+          "Abhidharma, Dependent Origination, Four Foundations of Mindfulness, Insight Meditation (Vipassana)",
+          "Every technical term in the Glossary serves one practical purpose: helping the meditator clearly recognize conditioned processes, uproot greed, hatred, and delusion, and realize the coolness of Nirvana."
+        ],
+        [
+          "Sec. 16",
+          "About the Translators: Jack Kornfield and Paul Breiter",
+          "Insight Meditation Society (IMS), Vinayamukka",
+          "A Still Forest Pool emerges from direct, multi-year monastic apprenticeship under Achaan Chah by translators fluent in both Theravada forest practice and Western contemplative culture."
+        ],
+        [
+          "Sec. 17",
+          "Quest Books: Publisher Note and Related Contemplative Titles",
+          "Quest Books, The Kern Foundation",
+          "Quest Books situates Achaan Chah's forest teachings within a broader library dedicated to meditation, comparative religion, and the unity of life."
+        ]
+      ]
+    }
+  ],
   "mindMap": {
-    "label": "A Still Forest Pool (Ajahn Chah)",
-    "description": "Core structure placeholder covering Achaan Chah's teachings on forest practice, questioning, realization, and foundational Theravada vocabulary.",
+    "label": "A Still Forest Pool",
+    "description": "Complete concept map covering all 17 sections, key terms, practices, and structural models.",
     "children": [
       {
-        "label": "Part VI: Questions for the Teacher",
-        "description": "Practical Q&A on starting practice, nongrasping, concentration vs. wisdom, self-interviewing, daily balance, bowing, opinions, karma, and letting go even of peace."
+        "label": "Sec. 01: Publication Details & Edition Record: A Still Forest Pool",
+        "description": "Title/Copyright Page & Library of Congress Cataloging Data",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "First published in 1985 by Quest Books and still in print through its 2012 tenth printing and e-book edition, A Still Forest Pool is formally preserved by compilers Jack Kornfield and Paul Breiter as a classic text of Buddhist spiritual life."
+          },
+          {
+            "label": "Quest Books",
+            "description": "Imprint of the Theosophical Publishing House in Wheaton, Illinois, publisher of A Still Forest Pool since 1985."
+          },
+          {
+            "label": "Bhikkhu Sunno",
+            "description": "Monastic name listed in the Library of Congress cataloging record (born 1945) associated with Jack Kornfield."
+          },
+          {
+            "label": "BQ5650.C45",
+            "description": "Library of Congress call number placing the book under Buddhist spiritual life and meditation teachings."
+          },
+          {
+            "label": "Model: Publication Milestones of A Still Forest Pool",
+            "description": "Key bibliographic dates recorded on the copyright and cataloging page."
+          }
+        ]
       },
       {
-        "label": "Part VII: Realization",
-        "description": "Direct pointers on not-self, underground water, the eight worldly winds, the timeless Buddha, Zen resonance, Chah's three-stage samadhi breakthrough, and 'From now on it's up to you.'"
+        "label": "Sec. 02: Honoring the Forest Lineage: Dedication",
+        "description": "Dedication Page",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The book is offered in gratitude to both a centuries-old forest lineage of teachers and students—from Ajahn Mun through Ajahn Chah and Ajahn Sumedho—and the ordinary care of the compilers' parents."
+          },
+          {
+            "label": "Achaan Chah Subato",
+            "description": "The revered Thai forest meditation master honored as teacher, guide, and friend."
+          },
+          {
+            "label": "Achaan Sumedho",
+            "description": "Senior Western disciple of Ajahn Chah, singled out among his devoted students."
+          },
+          {
+            "label": "Achaan Tong Rath & Achaan Mun",
+            "description": "Direct predecessors in the Thai forest lineage whose simplicity and genuine practice shaped Ajahn Chah."
+          },
+          {
+            "label": "Model: Lineage Honored in the Dedication",
+            "description": "Transmission of the forest tradition from ancestral masters to disciples."
+          }
+        ]
       },
       {
-        "label": "Glossary",
-        "description": "39 foundational Theravada terms from Abhidharma and the five aggregates to the four foundations of mindfulness and Nirvana."
+        "label": "Sec. 03: The Central Metaphor: Mind Like a Still Forest Pool",
+        "description": "Opening Epigraph by Achaan Chah",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Stillness is not the absence of activity; when mindfulness allows experience to unfold naturally, the mind becomes a clear pool capable of seeing all things come and go without being swept away."
+          },
+          {
+            "label": "Natural Course",
+            "description": "Allowing thoughts, feelings, and circumstances to unfold without forcing or clinging to them."
+          },
+          {
+            "label": "Clear Forest Pool",
+            "description": "Metaphor for a settled, observant mind that reflects passing experiences clearly while remaining undisturbed."
+          },
+          {
+            "label": "Happiness of the Buddha",
+            "description": "Unshakeable stillness that clearly witnesses strange and wonderful phenomena come and go."
+          },
+          {
+            "label": "Practice: Practicing Mindfulness Like a Still Forest Pool",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: From Mindfulness to the Happiness of the Buddha",
+            "description": "Progression captured in the opening epigraph."
+          }
+        ]
       },
       {
-        "label": "About the Translators & Quest Books",
-        "description": "Biographical notes on Jack Kornfield and Paul Breiter and the Quest Books contemplative publishing context."
+        "label": "Sec. 04: Architecture of the Book: Table of Contents",
+        "description": "Contents Page",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The book is structured as a complete practice arc—from framing and right view, through daily life and formal meditation in the forest, to candid questions, realization, and a reference glossary."
+          },
+          {
+            "label": "Part I–II (Understanding & Views)",
+            "description": "Foundational chapters establishing the Buddha's teachings and correcting distorted views."
+          },
+          {
+            "label": "Part III–V (Life, Meditation & Forest)",
+            "description": "Core practice sections blending everyday life, formal meditation, and forest lessons."
+          },
+          {
+            "label": "Part VI–VII (Questions & Realization)",
+            "description": "Direct teacher-student dialogue followed by teachings on awakening and freedom."
+          },
+          {
+            "label": "Model: Seven-Part Structure of A Still Forest Pool",
+            "description": "Sequence of sections listed on the Contents page."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 05: Stewards & Sources: Acknowledgments",
+        "description": "Acknowledgments Page",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "A Still Forest Pool emerged from a collaborative network spanning Thai and English forest monasteries, the Zen Center of Los Angeles, Quest Books editors, prior print anthologies, and BBC documentary footage."
+          },
+          {
+            "label": "Wat Ba Na Na Chat",
+            "description": "International forest monastery near Ubol, Thailand, whose bhikkhu sangha reviewed the manuscript."
+          },
+          {
+            "label": "Chithurst",
+            "description": "Forest monastery in England led by Venerable Achaan Sumedho."
+          },
+          {
+            "label": "The Mindful Way",
+            "description": "BBC film source providing the pieces 'A Monk's Life' and 'Not Self.'"
+          },
+          {
+            "label": "Model: Collaborative Sources & Reviewers",
+            "description": "Communities, editors, and source works credited in the Acknowledgments."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 06: Lay It All Down: Zen Master Seung Sahn's Foreword",
+        "description": "Foreword by Zen Master Seung Sahn, Providence Zen Center",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Across both Theravada and Zen, freedom begins when we drop fixed opinions and notice the mind's own movement; when there is no owner claiming the burden, ordinary life itself is the True Way."
+          },
+          {
+            "label": "Yin and Yang Changing Quickly",
+            "description": "Seung Sahn's phrase describing the cultural crossover where West studies East and East studies West."
+          },
+          {
+            "label": "Laying Down Opinions",
+            "description": "Dropping rigid ideas of how things are or ought to be so immediate reality can be perceived directly."
+          },
+          {
+            "label": "Buffalo Metaphor",
+            "description": "Ajahn Chah's comparison showing that most people resist Dharma medicine until bound fast by suffering."
+          },
+          {
+            "label": "Flag in the Wind (Zen Koan)",
+            "description": "Classic story where disputants argue over wind vs. flag; Ajahn Chah notes it is the mind that moves."
+          },
+          {
+            "label": "Practice: Inquiry: Where Does Mind Come From?",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Holding Opinions vs. Laying It All Down",
+            "description": "Contrast drawn by Zen Master Seung Sahn in the Foreword."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 07: Into the Northeast Forest: Meeting Achaan Chah and the Living Dhudanga Tradition",
+        "description": "Introduction: Journey to rural Thailand's forest monasteries, Wat Ba Pong, the dhudanga ascetic tradition, Achaan Chah's lineage and early practice, and the book's spirit of direct inquiry.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The heart of Buddhist practice is neither urban ritual nor textual scholarship but a living, daring inquiry into impermanence, attachment, and mortality—accessible right now through simplicity, patience, and direct awareness."
+          },
+          {
+            "label": "Dhudanga",
+            "description": "The voluntary, austere forest-monk lifestyle tracing back to the Buddha's thirteen supplementary precepts limiting robes, food, and dwelling, centered on few possessions, intensive meditation, and once-daily alms-food."
+          },
+          {
+            "label": "Dharma",
+            "description": "The Buddha's teachings about universal law, its workings, and how truth relates directly to our own lived experience."
+          },
+          {
+            "label": "Wat Ba Pong",
+            "description": "The hundred-acre forest monastery in northeast Thailand founded by Achaan Chah in a grove reputedly filled with cobras, tigers, and ghosts, which grew to oversee over fifty branch monasteries including Chithurst in England."
+          },
+          {
+            "label": "Daring (in practice)",
+            "description": "Achaan Chah's attitude of holding nothing back when facing doubt, fear, illness, and sorrow—staying in the forest to sit and watch until wisdom and joy emerge."
+          },
+          {
+            "label": "Four Noble Truths",
+            "description": "The Buddha's first teaching describing suffering, its cause (attachment/greed/hatred/delusion), its end, and the path leading to liberation."
+          },
+          {
+            "label": "Model: Journey from Urban Thailand to the Living Forest Lineage",
+            "description": "Geographic and historical movement framing Achaan Chah's Wat Ba Pong tradition in the Introduction."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 08: The Eight Doors Within: Walking the Middle Way Beyond Books, Views, and the Five Thieves",
+        "description": "PART I: Understanding the Buddha's Teachings — The Simple Path, The Middle Way, Ending Doubt, Go Beyond Words: See for Yourself, Buddhist Psychology, Study and Experiencing, The Chicken or the Egg?, and Thieves in Your Heart.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Books and psychology frameworks are only maps—or chicken droppings—until you turn inward through the eight sensory doors, drop clinging to both agitation and calm, and clear away attachment without destroying the five aggregates."
+          },
+          {
+            "label": "The Eight Doors",
+            "description": "Achaan Chah's embodied reading of the Eightfold Path: two eyes, two ears, two nostrils, a tongue, and a body, with the mind walking through them."
+          },
+          {
+            "label": "The One Who Knows",
+            "description": "Innate, direct awareness or wisdom—like a lamp whose right understanding illuminates thought, speech, and action without clinging to sensory objects."
+          },
+          {
+            "label": "Normal State of Mind",
+            "description": "The unattached, tranquil condition of the heart before thoughts and feelings stir it away into proliferation and the extremes of indulgence or aversion."
+          },
+          {
+            "label": "Red-Hot Iron Ball",
+            "description": "Achaan Chah's image for the five aggregates when grasped: hot all over, offering no cool spot to hold—even tranquillity becomes painful if clung to as 'mine.'"
+          },
+          {
+            "label": "Bhikkhu (two meanings)",
+            "description": "Both 'one who begs' and 'one who sees danger in the round of samsara,' motivating investigation of the inner dangers of wind, fire, water, and thieves."
+          },
+          {
+            "label": "Five Aggregates (inner thieves)",
+            "description": "Body, feelings, memories/perceptions, volitions/mental elements, and consciousness—harmless when known as empty, yet robbing us of peace whenever grasped as self."
+          },
+          {
+            "label": "Practice: Observing the One Who Knows (Probing Love, Hate, and Rest)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: From Normal Mind to Liberation: Watching the Stirring and Letting Go",
+            "description": "How Part I maps the cycle between attachment and the Middle Path of the one who knows."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 09: Just That Much: Starving Defilements, Watching the Buffalo, and Correcting Our Views",
+        "description": "PART II: Correcting Our Views — The Wrong Road, Right Understanding, Starving Defilements, Happiness and Suffering, The Discriminating Mind, Sense Objects and the Mind, Problems of the World, Just That Much, Follow Your Teacher, Trust Your Heart, Why Do You Practice?, Let the Tree Grow, and Too Much of a Good Thing.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Right understanding means facing the discomfort that ends suffering, starving habitual defilements through patient mindfulness, seeing every worldly extreme as 'just that much,' and tending the tree of practice without forcing its fruit."
+          },
+          {
+            "label": "Just That Much",
+            "description": "Achaan Chah's refrain exposing the inherent limit of all conditioned pleasures, pains, and status—everything ruled by birth, aging, sickness, and death is only 'that much.'"
+          },
+          {
+            "label": "Two Kinds of Suffering",
+            "description": "The suffering that leads to more suffering (reactive clinging) versus the suffering that leads to the end of suffering (enduring discomfort while opposing defilements)."
+          },
+          {
+            "label": "Bamboo Shoots!",
+            "description": "Mnemonic for seeing impermanence and limits in attractive objects—like eating your favorite curry daily for five years until infatuation naturally fades."
+          },
+          {
+            "label": "Three Pigeonholes",
+            "description": "Filing every sense contact and thought under three universal categories: impermanent (anicca), unsatisfactory (dukkha), and not self (anatta)."
+          },
+          {
+            "label": "Starving the Tiger / Cat",
+            "description": "Containing defilements within mindfulness, energy, patience, and endurance rather than violently suppressing or feeding them."
+          },
+          {
+            "label": "Your Work vs. the Tree's Work",
+            "description": "Maintaining steady effort (digging, watering, weeding) while leaving the pace of fruition to karma and nature instead of forcing quick results."
+          },
+          {
+            "label": "Practice: The Three-Pigeonhole Sense Contact Practice & Buffalo Supervision",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Four Lotus Stages & Key Metaphors of Training the Mind",
+            "description": "How Part II contrasts reactive conditioning with disciplined, nondiscriminating awareness."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 10: Don't Imitate the Limp: Virtue, Moderation, and Turning Everyday Life into Practice",
+        "description": "PART III: Our Life Is Our Practice — Meditation in Action, To Grasp a Snake, Virtue, The Spiral of Virtue, Concentration and Wisdom, What Is Natural?, Moderation, Rely on Yourself, Don't Imitate, Know Yourself—Know Others, Let Others Be, Real Love, Learning Through Life, Oppose Your Mind, and Just Let Go.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Spiritual life is not escaping the world into books or imitating a teacher's outer form; it is opposing defilement through virtue, moderation, quiet chores, and non-grasping mindfulness until letting go brings complete peace."
+          },
+          {
+            "label": "Grasping the Snake's Tail",
+            "description": "Achaan Chah's warning about clinging to pleasant experiences—pain bites immediately (the head), while pleasure eventually whips around and bites just as hard."
+          },
+          {
+            "label": "Three Levels of Precepts",
+            "description": "(1) Rules received from teachers, (2) kept voluntarily on one's own, and (3) effortless virtue flowing naturally from Noble Ones' direct insight."
+          },
+          {
+            "label": "Spiral of Virtue, Concentration & Wisdom",
+            "description": "Interlocking development where wisdom guides virtue, virtue steadies concentration, and concentration deepens continuous wisdom—functioning as the road to peace."
+          },
+          {
+            "label": "Sense Restraint",
+            "description": "Called 'the highest kind of virtue'—vigilant care around sensory triggers, like protecting an open wound from flies or walking carefully through a thorny jungle."
+          },
+          {
+            "label": "Sāriputta's Three Seclusions",
+            "description": "Causal progression from physical seclusion → mental seclusion → seclusion from defilement and temptation."
+          },
+          {
+            "label": "Don't Imitate the Limp",
+            "description": "Parable warning students not to copy a teacher's outer mannerisms or quirks, but to cultivate the inner wisdom the teacher points toward."
+          },
+          {
+            "label": "Practice: Physical Solitude & Daily Moderation Practice (Sāriputta's Chain)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: The Revolving Spiral of Virtue, Concentration, and Wisdom",
+            "description": "How the three trainings continuously reinforce one another against greed, hatred, and delusion."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 11: Sit, Watch the Visitors, and Sweep the Falling Leaves: Formal Practice and Insight",
+        "description": "PART IV: Meditation and Formal Practice — Opening instructions (sitting, breathing, walking), Mindfulness, The Essence of Vipassana: Observing Your Mind, Walking Meditation, Who Is Sick?, Learning Concentration, Stick To It, Seven Days to Enlightenment, Learning to Chant, Forget About Time, Some Hints on Practicing, Contemplate Everything, and The Leaves Will Always Fall.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Formal sitting, walking, body contemplation, and unwanted chores all train one skill: keeping the single seat of awareness unmoved by visitors, calm or painful—dropping clocks, mantras, and even the craving for enlightenment until sweeping falling leaves brings joy."
+          },
+          {
+            "label": "Mindfulness & Clear Comprehension",
+            "description": "Paired faculties: mindfulness notices what is present right now; clear comprehension understands its context. Together they evoke wisdom."
+          },
+          {
+            "label": "The Guest-House (One Chair)",
+            "description": "Achaan Chah's image of the mind as a single central seat; mental states are visiting guests. Keep the seat as 'the one who knows' and the visitors eventually depart."
+          },
+          {
+            "label": "First Three Fetters",
+            "description": "Own-body view (self-illusion), skeptical doubt, and attachment to rites and rituals—severed by clearly seeing the impermanent, unclean, empty nature of the body."
+          },
+          {
+            "label": "Switch & Light / Bowl & Food",
+            "description": "Analogies showing concentration enables wisdom: concentration turns on the switch (wisdom is the light) and forms the empty bowl (wisdom is the nourishing food)."
+          },
+          {
+            "label": "Die Now",
+            "description": "Seeing death with every breath—dropping all doubts, future expectations, and questions to rest completely in present reality."
+          },
+          {
+            "label": "Falling Leaves",
+            "description": "Closing monastery metaphor for impermanence: sweeping paths joyfully while fresh leaves keep falling mirrors living happily amid constant change."
+          },
+          {
+            "label": "Practice: Sitting Breath Meditation & Handling Visions (The Essence of Vipassana)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Daily Walking Meditation Protocol",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Body Contemplation & Thirty-Two Parts (Cutting the First Three Fetters)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Endurance Sitting & Thrice-Daily Existential Inquiry",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Progression of Formal Practice at Wat Ba Pong",
+            "description": "How breath concentration, guest-house awareness, and continuous contemplation unfold into stream-entry and joy."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 12: Go Left, Go Right: Daily Life, Humorous Stories, and Dharma Inside the Forest Monastery",
+        "description": "PART V: Lessons in the Forest — Daily schedule overview, A Monk's Life, Restraint, Rules Are Tools, Go Left, Go Right, Cures for Restlessness, The 'Deeper Meaning' of a Chant, The Dharma of Menial Tasks, Harmony With Others, Monks Don't Chatter, Opposing Lust, Scenes Change, Where Can You Run To?, Looking for the Buddha, Rely on Oneself, Keep the Teaching Simple, Learning to Teach, What Is the Best Kind of Meditation?, A Wonderful Meal, Achaan Chah's Cottage, Holy Ceremonies, The Real Magic, and Practice for the Householder.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Whether in a forest hut sweeping leaves or at home raising a family, real Dharma is not psychic powers, exotic chants, or spotless surroundings—it is dropping inner attachment in the midst of everyday chores, precepts, humor, and responsibility."
+          },
+          {
+            "label": "Go Left, Go Right",
+            "description": "Achaan Chah's situational pedagogy: steering students away from whichever ditch—laxity or rigidity, craving or aversion—they are drifting toward, back to the center."
+          },
+          {
+            "label": "Rules Are Tools (227 Precepts)",
+            "description": "Monastic precepts feel heavy at first (like a freshwater fish in salt water) yet serve as conventions—cutting one clear row through the forest rather than every tree."
+          },
+          {
+            "label": "Dog Droppings in the Bag / Turtle with a Mustache",
+            "description": "Achaan Chah's humorous diagnoses for monks who blame external places for inner misery or endlessly chase an imaginary, perfect situation."
+          },
+          {
+            "label": "Heavy Flywheel of Possessiveness",
+            "description": "Momentum of attachment that persists even after renunciation—reappearing as obsession over robes, steel bowls, or monastic conformity."
+          },
+          {
+            "label": "The Real Magic",
+            "description": "Liberation from suffering via the six senses—contrasted with clairvoyance, charms, or psychic samadhi, which Achaan Chah dismisses as intoxicating card tricks."
+          },
+          {
+            "label": "Red-Hot Coal & Hatching Eggs",
+            "description": "Householder metaphors: drop attachment in the heart while still responsibly tending family duties like a bird sitting patiently on its eggs."
+          },
+          {
+            "label": "Practice: Achaan Chah's Direct Cure for Acute Restlessness",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Reverent Bowing & Concise Speech Discipline",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Sāriputta's Counter-Habit Alms Practice & Householder Discipline",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Monastic Forest Container vs. Householder Path",
+            "description": "How Part V applies the exact same principle—dropping inner attachment while meeting outer duties—in two settings."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 13: Questions for the Teacher: Nongrasping, Self-Examination, and Everyday Dharma",
+        "description": "PART VI — Questions for the Teacher (Q&A with Western and Thai monks and visiting lay disciples at Wat Ba Pong, including excerpts from the 1970 rains retreat and Living Buddhist Masters)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Dharma lives not in books, marathon sitting, or rigid outward forms, but in patient, natural, moment-to-moment self-examination—emptying opinions, balancing daily limits, refusing to judge others, and relinquishing even peace itself."
+          },
+          {
+            "label": "Nongrasping Mind",
+            "description": "The balanced Middle Path attitude of opening to pleasant and unpleasant experience without grabbing, pushing away, or claiming ownership."
+          },
+          {
+            "label": "Silent Inner Listening",
+            "description": "Direct, concentrated, non-discursive examination of mind and body that allows nascent wisdom to arise naturally without being trampled by thought."
+          },
+          {
+            "label": "Chrisbuddhamas / Language of Experience",
+            "description": "Chah's playful teaching illustrating that authentic practice points to universal direct experience beyond cultural labels, religious boundaries, or languages."
+          },
+          {
+            "label": "Self-Interviewing",
+            "description": "Investigating doubts directly within one's own mind rather than relying on constant teacher reassurance—asking 'Who is it that doubts?'"
+          },
+          {
+            "label": "Liberation through Wisdom vs. Concentration",
+            "description": "Two complementary styles taught by the Buddha: direct letting go through insight, or building strong samadhi first as a foundation for insight."
+          },
+          {
+            "label": "Loathsomeness Contemplation",
+            "description": "Counter-balancing sensual lust by reflecting on the body's decay and internal parts (lungs, spleen, fat, feces) rather than its attractive surface."
+          },
+          {
+            "label": "Anatta (Non-Self)",
+            "description": "The insight that what appears as 'I' or 'mine' is merely a changing combination of elements and aggregates; ultimately beyond both atta and anatta."
+          },
+          {
+            "label": "Karma as Clinging Action",
+            "description": "Volitional habits formed through body, speech, and mind when we cling, conditioning happiness and suffering both long-term and moment-to-moment."
+          },
+          {
+            "label": "Practice: Antidotes for Sleepiness in Practice",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Mindful Bowing Practice",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Balanced Eating Rule",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Two Approaches to Practice in Achaan Chah's Q&A",
+            "description": "Core contrast woven through Part VI between striving/conceptual practice and natural, nongrasping awareness."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 14: Realization: Not-Self, the Timeless Buddha, and Achaan Chah's Breakthrough",
+        "description": "PART VII — Realization (Not-Self, Short and Straight, Underground Water, The Joy of the Buddha, Picking Up Mangoes, The Timeless Buddha, Yes I Speak Zen, The Unstruck Gong, Nothing Special, Inside You is Nothing, In Ending)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Realization is not owning an enlightened self or chasing distant truths; it is laying down every burden until only empty, changing elements remain—timeless peace realized right here, beyond duality, doubt, and striving."
+          },
+          {
+            "label": "Conventional vs. Ultimate Truth",
+            "description": "Social labels (Thai, American, teacher, 'self') versus ultimate reality (earth, fire, water, air—changing, empty elements with no enduring owner)."
+          },
+          {
+            "label": "Eight Worldly Winds",
+            "description": "The four pairs of changing conditions—gain/loss, fame/disrepute, praise/blame, pain/pleasure—which wisdom sorts like falling mangoes."
+          },
+          {
+            "label": "Timeless Buddha",
+            "description": "Not merely the historical person born in India, but the unborn, undying ground of being and unmoving mind beyond all duality."
+          },
+          {
+            "label": "The Unstruck Gong",
+            "description": "Image for the silent meditator who appears inactive or useless to worldly eyes while embodying inner truth beyond superficial noise."
+          },
+          {
+            "label": "Bowl and Kettle Awareness",
+            "description": "Chah's realization in deep samadhi that the knowing mind and sense objects (like village festival sounds) stand completely separate, breaking subject-object clinging."
+          },
+          {
+            "label": "Five Aggregates as Murderers",
+            "description": "Chah's stark warning against identifying with body and mind, reminding practitioners to stop blindly believing every thought."
+          },
+          {
+            "label": "Practice: Renting the House (Body Ownership Contemplation)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Collecting Mangoes from the Eight Worldly Winds",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Achaan Chah's Three-Stage Deep Concentration Breakthrough",
+            "description": "Sequence described in 'Inside You is Nothing, Nothing at All' when Chah's mind turned inward spontaneously after 11 P.M."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 15: Glossary: Essential Theravada Terms in Achaan Chah's Teachings",
+        "description": "Glossary (pp. back matter — 39 foundational terms from Abhidharma through Virtue)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Every technical term in the Glossary serves one practical purpose: helping the meditator clearly recognize conditioned processes, uproot greed, hatred, and delusion, and realize the coolness of Nirvana."
+          },
+          {
+            "label": "Abhidharma",
+            "description": "Buddhist psychology offering a detailed analysis of the components and processes of mind and body."
+          },
+          {
+            "label": "Dependent Origination",
+            "description": "The twelve-link chain of becoming driving birth and death, from ignorance through craving and clinging to old age, sorrow, and death."
+          },
+          {
+            "label": "Four Foundations of Mindfulness",
+            "description": "The four fields of awareness encompassing all experience: body/elements, feelings, consciousness, and mental factors/mind-objects."
+          },
+          {
+            "label": "Insight Meditation (Vipassana)",
+            "description": "Seeing clearly—focusing on the mind-body process to understand impermanence, suffering, and emptiness."
+          },
+          {
+            "label": "Nirvana",
+            "description": "Total coolness beyond the movement of the mind-body process and liberation from all greed, hatred, and delusion."
+          },
+          {
+            "label": "Noble Ones",
+            "description": "Practitioners who have attained at least the first stage or glimpse of enlightenment with unshakable faith and understanding."
+          },
+          {
+            "label": "Model: Conceptual Map of the Glossary's Core Categories",
+            "description": "How the 39 Glossary entries group from raw phenomena to liberation."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 16: About the Translators: Jack Kornfield and Paul Breiter",
+        "description": "About the Translators (biographical notes on Jack Kornfield and Paul Breiter)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "A Still Forest Pool emerges from direct, multi-year monastic apprenticeship under Achaan Chah by translators fluent in both Theravada forest practice and Western contemplative culture."
+          },
+          {
+            "label": "Insight Meditation Society (IMS)",
+            "description": "Major Western center for Vipassana meditation located in Barre, Massachusetts, co-founded by Jack Kornfield."
+          },
+          {
+            "label": "Vinayamukka",
+            "description": "An important text on Theravada monastic life, a volume of which Paul Breiter translated into English."
+          },
+          {
+            "label": "Model: From Wat Ba Pong to Western Readers",
+            "description": "Translators' path bringing Achaan Chah's oral Thai/Lao forest teachings into English."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 17: Quest Books: Publisher Note and Related Contemplative Titles",
+        "description": "Quest Books publisher colophon and related reading list",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Quest Books situates Achaan Chah's forest teachings within a broader library dedicated to meditation, comparative religion, and the unity of life."
+          },
+          {
+            "label": "Quest Books",
+            "description": "Imprint of The Theosophical Publishing House integrating world religions, philosophy, science, and the arts."
+          },
+          {
+            "label": "The Kern Foundation",
+            "description": "Trust committed to Theosophical education that generously supports Quest Books publications."
+          },
+          {
+            "label": "Model: Quest Books Publishing Ecosystem",
+            "description": "Institutional support and recommended follow-on study pathway."
+          }
+        ]
       }
     ]
   }

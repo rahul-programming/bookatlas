@@ -110,18 +110,787 @@
     }
   ],
   "bookCharts": [],
-  "bookTables": [],
+  "bookTables": [
+    {
+      "title": "Complete Book Synthesis: Sections 01–15 (Full Arc)",
+      "caption": "End-to-end overview of every section in Abhidhamma Studies.",
+      "headers": [
+        "Section",
+        "Headline & Focus",
+        "Key Concepts & Terms",
+        "Core Takeaway"
+      ],
+      "rows": [
+        [
+          "Sec. 01",
+          "The House of Gems: Abhidhamma as Living System, Method, and Precision Language",
+          "Dhammasaṅgaṇī, Aṭṭhasālinī, Paṭṭhāna, Ratanaghara-sattāha",
+          "The Abhidhamma is not a dead museum of dry scholastic labels but a dynamic, precision-tooled system and method—exemplified by the Dhammasaṅgaṇī and Paṭṭhāna—that translates Sutta wisdom into functional paramattha language for both conceptual defense and liberating insight."
+        ],
+        [
+          "Sec. 02",
+          "Mental Microscopy, Anattā, and the Guardrails of Meditative Insight",
+          "Samaya, Upekkhā-sati-pārisuddhi, Mātikā, Paccavekkhaṇa",
+          "By applying sober meditative microscopy to both ordinary mind and exalted jhāna states, the Abhidhamma trains habitual anattā thinking, protects contemplatives from mistaking trance for God or Self, and equips Dhamma teachers with unshakable precision."
+        ],
+        [
+          "Sec. 03",
+          "Authenticity, the Middle Path of Study, and the Twofold Method of Phenomenology",
+          "Indriya-samatā, Asaṅkhatā dhātu, Lokuttara / Apariyāpanna, Idappaccayatā",
+          "Steered between blind veneration and dismissive neglect, the Abhidhamma is a descriptive phenomenology combining Dhammasaṅgaṇī analysis and Paṭṭhāna conditionality—resting on three stark axioms that dismantle isolated causes, autonomous self-power, and solitary phenomena."
+        ],
+        [
+          "Sec. 04",
+          "Internal Relations, Satipaṭṭhāna Synthesis, and the Third Dimension of Time",
+          "Cittakkhaṇa, Ekacittakkhaṇika-paṭiccasamuppāda, Ajjhatta / Bahiddhā, Santati-paccuppanna vs. Khaṇa-paccuppanna",
+          "Two-dimensional spatial analysis (breadth of co-existence, length of immediate sequence) reduces flux to a static cinema reel; only by uniting internal and external relations with the 'third dimension' of kammic time depth does Abhidhamma restore living significance to the present moment."
+        ],
+        [
+          "Sec. 05",
+          "Mapping the First Wholesome State: 65 Factors and Functional Overlapping Groups",
+          "Cittuppāda-kaṇḍa, Ye-vā-panaka, Appanā vs. Upacāra-samādhi, Attano sabhāvaṃ dhārenti",
+          "The Dhammasaṅgaṇī's 65-factor list is not sloppy repetition but a dynamic map of overlapping functional 'guilds': a single mental quality plays different roles across groups, shifting intensity and direction according to conditions—refuting all static psychic-atom theories."
+        ],
+        [
+          "Sec. 06",
+          "Relations Over Entities: Avoiding Pluralism, Rethinking Change, and Opening the Pentad of Sense Impression",
+          "Vaibhāṣika / Sarvāstivāda, Na ca so na c'añño, Ghaṇavinibbhoga, Phassa-pañcaka",
+          "The Abhidhamma avoids turning analytical parts into miniature substances by uniting analysis with relational synthesis—dissolving identity and diversity into dynamic processes and anchoring the four inseparable mental aggregates in the Pentad of Sense Impression."
+        ],
+        [
+          "Sec. 07",
+          "From Sāriputta's Fortnight to the Factors of Absorption: Origins of Abhidhamma and the Intensifying Group",
+          "Mātikā, Phassa-pañcamaka, Jhānaṅga, Jhāna-paccaya",
+          "The Abhidhamma grew organically from Sutta seeds—exemplified by Sāriputta's analysis in the authentic Anupada Sutta—and its second group, the Factors of Absorption, reveals how rational thought, interest, feeling, and concentration intensify both everyday and meditative consciousness."
+        ],
+        [
+          "Sec. 08",
+          "Upward or Downward: How Intensifying Factors Feed the Eight Controlling Faculties (Indriya)",
+          "Indriya, Paṭipakkhābhibhavana, Sobhana-citta, Manindriya",
+          "Average human consciousness contains the seeds of both degeneration and higher jhānic realms; when strengthened by the intensifying Factors of Absorption, the eight Controlling Faculties—including 'mere consciousness' (manindriya) and psychic vitality—become the engine of deliberate inner transformation."
+        ],
+        [
+          "Sec. 09",
+          "Balancing the Faculties, Unpacking Memory as Perception (Saññā), and Introducing the Seven Powers (Bala)",
+          "Indriya-samatta, Paṭu-saññā-sampayutta, Nimitta-karaṇa, Atīta-ggahaṇa",
+          "Spiritual growth demands balancing the five Controlling Faculties under mindfulness's supervision, understanding ordinary memory not as an isolated factor but as perception's mark-making continuity (saññā), and strengthening momentary control into unshakable Powers (bala)."
+        ],
+        [
+          "Sec. 10",
+          "From Powers to the Path, Roots, Guardians of the World, and the Opening Pairs of Good Consciousness",
+          "Hiri / Ottappa, Maggaṅga, Kusala-mūla, Kammapatha",
+          "By linking individual Faculties and Powers to the liberating Path Factors, Wholesome Roots, mental Ways of Action, Guardians of the World, and Qualitative Pairs (Tranquillity and Agility), the Abhidhamma reveals wholesome consciousness as a cohesive moral, social, and meditative architecture."
+        ],
+        [
+          "Sec. 11",
+          "Pliancy, Workableness, Proficiency, and Uprightness: The Six Pairs and the Purification of Mind",
+          "Mudutā (Pliancy), Kammaññatā (Workableness), Pāguññatā (Proficiency), Ujukatā (Uprightness)",
+          "The Six Pairs of qualitative factors function only as an interdependent, balanced whole—refining consciousness like tempered gold—so that ethical uprightness never hardens into rigidity and mental pliancy never dissolves into shapelessness."
+        ],
+        [
+          "Sec. 12",
+          "Helpers, Pairwise Combination, Supplementary Factors, and Gradations of Intensity",
+          "Upakāraka (The Helpers), Yuganaddha (Pairwise Combination), Piṭṭhi-dukā (The Last Dyad), Ye-vā-panakā (Supplementary Factors)",
+          "The Dhammasaṅgaṇī's parallel factors and open-ended groupings are not careless redundancies: they encode gradations of intensity (such as three tiers of concentration), highlight internal and external relations, and preserve the dynamic potentialities embedded in every moment of wholesome consciousness."
+        ],
+        [
+          "Sec. 13",
+          "The Problem of Time: Synthesis, Fluid Simultaneity, and the Mutual Definition of Mind and Time",
+          "Samaya (Five Meanings), Paccaya-satti, Sandahana (Connecting), Uppāda, Ṭhiti, Bhaṅga",
+          "In the Abhidhamma, time is not an empty container outside experience: mind and time define each other reciprocally through fluid, overlapping constellations of factors passing through arising, stability, and dissolution across past, present, and future."
+        ],
+        [
+          "Sec. 14",
+          "Planes of Time and the Concept of the Present: Matter, Cessation, and the Threefold Now",
+          "1:16 Ratio (Matter vs. Mind), Nirodha-samāpatti, Nevasaññā-nāsaññāyatana, Differently Real (Nipphanna)",
+          "Abhidhamma relativity spans multiple planes of time—from slow inorganic matter (1:16) to the Attainment of Cessation outside normal calendar succession—while its layered concepts of paccuppanna and uppanna show how past kammic evaluations actively live inside the present."
+        ],
+        [
+          "Sec. 15",
+          "Actuality, Potentiality, and the Dynamic Matrix of Time: Completing the Four Categories of Uppanna",
+          "Okāsakat-uppanna, Bhūmiladdh-uppanna, Anusaya / Anuseti, Kammavega",
+          "The Abhidhamma's dynamic concept of actuality integrates factual present moments, active past evaluations, destined future results, and latent defilements rooted in the khandhas—demonstrating that spiritual freedom hinges on transforming the internal 'soil' of potentiality before defilements sprout."
+        ]
+      ]
+    }
+  ],
   "mindMap": {
     "label": "Abhidhamma Studies",
-    "description": "Placeholder mind map for BK-009 (Nyanaponika Thera), rebuilt automatically from all chapters.",
+    "description": "Complete concept map covering all 15 sections, key terms, practices, and structural models.",
     "children": [
       {
-        "label": "Ch. 11–12: Six Pairs, Meditative Groups & Intensity Gradations",
-        "description": "Pliancy, Workableness, Proficiency, Uprightness; Helpers, Pairwise Combination, Last Dyad, Supplementary Factors; and 3 gradations of concentration."
+        "label": "Sec. 01: The House of Gems: Abhidhamma as Living System, Method, and Precision Language",
+        "description": "Front Matter, Introduction (pp. iii–v), Preface (p. vi), Table of Contents (pp. 7–9), and Chapter I Part 1: High Esteem in Tradition, System and Method, and Clarification of Terms (pp. 10–16)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Abhidhamma is not a dead museum of dry scholastic labels but a dynamic, precision-tooled system and method—exemplified by the Dhammasaṅgaṇī and Paṭṭhāna—that translates Sutta wisdom into functional paramattha language for both conceptual defense and liberating insight."
+          },
+          {
+            "label": "Dhammasaṅgaṇī",
+            "description": "The first book of the Abhidhamma Piṭaka ('Compendium' or 'Enumeration of Phenomena'), cataloging mental and material phenomena alongside their definitions."
+          },
+          {
+            "label": "Aṭṭhasālinī",
+            "description": "The classical Theravāda commentary on the Dhammasaṅgaṇī, serving as a major source for Nyanaponika's studies and sub-commentarial reflections."
+          },
+          {
+            "label": "Paṭṭhāna",
+            "description": "The seventh and culminating book of the Abhidhamma Piṭaka ('Book of Origination'), detailing the twenty-four modes of conditionality and relational interdependence."
+          },
+          {
+            "label": "Ratanaghara-sattāha",
+            "description": "The 'Week of the House of Gems', the fourth week after the Buddha's Enlightenment when, according to the Aṭṭhasālinī, he mentally conceived the Abhidhamma."
+          },
+          {
+            "label": "Paramattha",
+            "description": "Strictly philosophical, ultimate, or truly realistic (yathā-bhūta) language describing actuality in terms of impersonal functions and processes."
+          },
+          {
+            "label": "Vohāra-vacana",
+            "description": "Conventional everyday language referring to persons, agents, qualities, and possessions, commonly used in the Sutta Piṭaka for practical guidance."
+          },
+          {
+            "label": "Papañca",
+            "description": "Conceptual proliferation or the vast world of distracting plurality produced by the ceaseless influx of inner and outer impressions."
+          },
+          {
+            "label": "Yamaka",
+            "description": "The sixth book of the Abhidhamma Piṭaka, devoted to extraordinarily rigorous and cautious logical delimitation of technical terms."
+          },
+          {
+            "label": "Model: From Conventional Sutta Guidance to Living Abhidhamma Inquiry",
+            "description": "How Nyanaponika frames the Abhidhamma's purpose: moving from raw experience and conventional terms to precise, liberating inquiry."
+          }
+        ]
       },
       {
-        "label": "Ch. 13–15: The Problem of Time",
-        "description": "Mutual definition of Mind and Time, five meanings of samaya, Planes of Time (1:16 matter & Cessation), paccuppanna, four categories of uppanna, and Mātikā potentialities."
+        "label": "Sec. 02: Mental Microscopy, Anattā, and the Guardrails of Meditative Insight",
+        "description": "Chapter I Part 2: Analysis of Consciousness, The Anattā-Doctrine, Abhidhamma and Meditation, Requirement for Preacher/Teacher, and Evaluation & Authenticity (pp. 17–29)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "By applying sober meditative microscopy to both ordinary mind and exalted jhāna states, the Abhidhamma trains habitual anattā thinking, protects contemplatives from mistaking trance for God or Self, and equips Dhamma teachers with unshakable precision."
+          },
+          {
+            "label": "Samaya",
+            "description": "Time, occasion, or conjunction of circumstances; the starting point of analysis in every main paragraph of the Dhammasaṅgaṇī, comparable to Whitehead's 'immediate occasion'."
+          },
+          {
+            "label": "Upekkhā-sati-pārisuddhi",
+            "description": "Mindfulness purified by equanimity/equipoise; the refined meditative attention necessary to observe fleeting single moments of consciousness."
+          },
+          {
+            "label": "Mātikā",
+            "description": "The 'Schedule' of Triads and Dyads introducing the Abhidhamma Piṭaka, used both for 'fluency exercises' in impersonal thinking and for universalizing Insight objects."
+          },
+          {
+            "label": "Paccavekkhaṇa",
+            "description": "Analytical retrospection following meditative absorption (jhāna) to verify its impermanent, impersonal nature and prevent attachment."
+          },
+          {
+            "label": "Jhāna-nikanti",
+            "description": "Indulgence in or craving for meditative absorption for its own sake—one of three defilements countered by Abhidhammic analysis of jhāna."
+          },
+          {
+            "label": "Saṃvega",
+            "description": "Deep religious urgency or commotion sparked by vivid encounter with impermanence and suffering, broadened through Abhidhammic categories."
+          },
+          {
+            "label": "Dhammakathika",
+            "description": "Authentic preacher or teacher of Dhamma; according to the Aṭṭhasālinī, only those proficient in Abhidhamma reliably avoid doctrinal confusion."
+          },
+          {
+            "label": "Sautrāntika",
+            "description": "Early Buddhist school that accepted only the Sutta and Vinaya Piṭakas as canonical word of the Buddha, rejecting the Abhidhamma Piṭaka."
+          },
+          {
+            "label": "Practice: Abhidhammic 'Fluency Exercises' in Non-Self (Anattā) Thinking",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Safeguarding Meditative Practice with Abhidhammic Retrospection",
+            "description": "How samatha absorption, paccavekkhaṇa analysis, and vipassanā insight reinforce one another to prevent kilesas from distorting contemplative experience."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 03: Authenticity, the Middle Path of Study, and the Twofold Method of Phenomenology",
+        "description": "Chapter I Part 3: Authenticity Arguments, Concluding Remarks and a Warning (pp. 30–35), and Chapter II Part 1: The Twofold Method of Abhidhamma Philosophy (pp. 36–42)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Steered between blind veneration and dismissive neglect, the Abhidhamma is a descriptive phenomenology combining Dhammasaṅgaṇī analysis and Paṭṭhāna conditionality—resting on three stark axioms that dismantle isolated causes, autonomous self-power, and solitary phenomena."
+          },
+          {
+            "label": "Indriya-samatā",
+            "description": "Balance of the Five Spiritual Faculties; essential to keep Abhidhamma study from degenerating into one-sided intellectualism."
+          },
+          {
+            "label": "Asaṅkhatā dhātu",
+            "description": "The Unconditioned Element (Nibbāna); included as a dhamma in the Dhammasaṅgaṇī without positive definition, signaling realization beyond speculation."
+          },
+          {
+            "label": "Lokuttara / Apariyāpanna",
+            "description": "Supramundane and 'not included' in the three worlds of conditioned existence; technical Abhidhammic labels for Nibbāna."
+          },
+          {
+            "label": "Idappaccayatā",
+            "description": "Conditionality or specific relatedness between phenomena—the relational principle complementing bare analysis."
+          },
+          {
+            "label": "Samūha",
+            "description": "Aggregation or constellation; one of the Aṭṭhasālinī's meanings of samaya, rejecting the view that any single phenomenon arises in isolation."
+          },
+          {
+            "label": "Abhimāna",
+            "description": "'The great conceit' or delusion—the Aṭṭhasālinī's term for believing that phenomena exist or move by their own autonomous power."
+          },
+          {
+            "label": "Model: Abhidhamma's Twofold Method: Analysis vs. Relations",
+            "description": "How the Dhammasaṅgaṇī and Paṭṭhāna form two indispensable halves of a complete descriptive philosophy (pp. 39–42)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 04: Internal Relations, Satipaṭṭhāna Synthesis, and the Third Dimension of Time",
+        "description": "Chapter II Part 2: Internal vs. External Relations, Ekacittakkhaṇika-Paṭiccasamuppāda, Satipaṭṭhāna & Vipassanā Integration, Bare vs. Qualified Analysis, Bergson's Cinema Simile, and the Dimension of Depth (pp. 43–55)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Two-dimensional spatial analysis (breadth of co-existence, length of immediate sequence) reduces flux to a static cinema reel; only by uniting internal and external relations with the 'third dimension' of kammic time depth does Abhidhamma restore living significance to the present moment."
+          },
+          {
+            "label": "Cittakkhaṇa",
+            "description": "A single moment of consciousness; like the modern physical atom, it is not indivisible or static, but a correlational system of dynamic dhammas."
+          },
+          {
+            "label": "Ekacittakkhaṇika-paṭiccasamuppāda",
+            "description": "'Dependent Origination within a single moment of consciousness', expounded in the Paccayākāra-Vibhaṅga to harmonize analytical and relational methods."
+          },
+          {
+            "label": "Ajjhatta / Bahiddhā",
+            "description": "Internal (in oneself) and external (in others) contemplation in the Satipaṭṭhāna Sutta—Phase I's synthetical breaking of ego vs. non-ego divisions."
+          },
+          {
+            "label": "Santati-paccuppanna vs. Khaṇa-paccuppanna",
+            "description": "The perceptible 'serial present' (sequence of several thought-moments) contrasted with the practically imperceptible 'momentary present' (single thought-moment)."
+          },
+          {
+            "label": "Sahajāta-paccaya / Anantara-paccaya",
+            "description": "Two of the twenty-four Paṭṭhāna conditions corresponding to 'breadth' (conascence/co-existence) and 'length' (contiguity/linear sequence) in qualified analysis."
+          },
+          {
+            "label": "Suññatā",
+            "description": "Voidness or unsubstantiality, vividly realized when contemplating the elusive, slipping character of the present moment under bare analysis."
+          },
+          {
+            "label": "Model: Four Modes of Describing Reality in Abhidhamma Analysis & Synthesis",
+            "description": "How Nyanaponika progresses from bare analysis to two-dimensional spatialization and finally full three-dimensional relational depth (pp. 43–55)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 05: Mapping the First Wholesome State: 65 Factors and Functional Overlapping Groups",
+        "description": "Chapter III: The Schema of Classification in the Dhammasaṅgaṇī — The First Type of Wholesome Consciousness (pp. 56–62), and Chapter IV Section 1: General Remarks on the List of Mental Constituents (pp. 63–70)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Dhammasaṅgaṇī's 65-factor list is not sloppy repetition but a dynamic map of overlapping functional 'guilds': a single mental quality plays different roles across groups, shifting intensity and direction according to conditions—refuting all static psychic-atom theories."
+          },
+          {
+            "label": "Cittuppāda-kaṇḍa",
+            "description": "The 'Book of Consciousness', first part of the Dhammasaṅgaṇī, giving both the classification and factor-by-factor analysis of all types of consciousness."
+          },
+          {
+            "label": "Ye-vā-panaka",
+            "description": "Supplementary ('or-whatever-other') mental factors added by the Aṭṭhasālinī (F57–F65), including intention, decision, attention, equipoise, compassion, sympathetic joy, and three abstinences."
+          },
+          {
+            "label": "Appanā vs. Upacāra-samādhi",
+            "description": "Complete meditative absorption (jhāna) contrasted with Access Concentration—two different functional directions of the same factor, one-pointedness (cittass' ekaggatā)."
+          },
+          {
+            "label": "Attano sabhāvaṃ dhārenti",
+            "description": "Classical grammarian definition of dhammā misread by Sarvāstivādins as implying substantial 'bearers'; corrected by Mūla-ṭīkā and Aṭṭhasālinī ('borne by conditions', paccayehi dhariyanti)."
+          },
+          {
+            "label": "Āsevanā-paccaya",
+            "description": "Condition of repetition; explains why even consecutive moments of the exact same type of consciousness are never strictly identical."
+          },
+          {
+            "label": "Spontaneity (Asaṅkhārika) vs. Non-Spontaneity",
+            "description": "Unprompted reaction born of past habit/inclination versus prompted reaction preceded by premeditation or external instigation."
+          },
+          {
+            "label": "Model: Structure of a Classification Sentence in the Dhammasaṅgaṇī",
+            "description": "How the First Type of Wholesome Consciousness is classified by five subjective coordinates before unfolding into 65 dynamic mental factors (pp. 56–62)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 06: Relations Over Entities: Avoiding Pluralism, Rethinking Change, and Opening the Pentad of Sense Impression",
+        "description": "Chapter II (cont.): General Remarks on the List of Dhammas (pp. 71–80) and Section 2: The Pentad of Sense Impression (phassa-pañcaka, F1–5), Suttanta Verification (pp. 80–83)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Abhidhamma avoids turning analytical parts into miniature substances by uniting analysis with relational synthesis—dissolving identity and diversity into dynamic processes and anchoring the four inseparable mental aggregates in the Pentad of Sense Impression."
+          },
+          {
+            "label": "Vaibhāṣika / Sarvāstivāda",
+            "description": "An early Buddhist school criticized for reifying dhammas into 'substantial bearers' with permanent existence across past, present, and future, inviting the charge of pluralism."
+          },
+          {
+            "label": "Na ca so na c'añño",
+            "description": "'Neither the same nor another'—the Buddhist formula expressing continuity without ego-identity across rebirth and between consecutive moments of consciousness."
+          },
+          {
+            "label": "Ghaṇavinibbhoga",
+            "description": "The dissecting of an apparently compact mass; the initial analytical task of insight meditation (vipassanā) and the reason Dhammasaṅgaṇī precedes Paṭṭhāna."
+          },
+          {
+            "label": "Phassa-pañcaka",
+            "description": "The Pentad of Sense Impression (F1–5): sense impression (phassa), feeling (vedanā), perception (saññā), volition (cetanā), and consciousness (citta)."
+          },
+          {
+            "label": "Sabbacittasādhāraṇa",
+            "description": "Later Abhidhamma term for the seven mental concomitants common to every moment of consciousness, including phassa and cetanā."
+          },
+          {
+            "label": "Anupada-dhamma-vipassanā",
+            "description": "'Insight into things taken one after the other'—the retrospective factor-by-factor analysis of jhānic consciousness practiced by Sāriputta in MN 111."
+          },
+          {
+            "label": "Saṅgaha-vāra",
+            "description": "The Chapter of Summaries in the Dhammasaṅgaṇī confirming which relational groups and how many group members occur in a given state of consciousness."
+          },
+          {
+            "label": "Practice: Contemplating 'Neither the Same nor Another' in Daily Continuity",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Locating the Pentad of Sense Impression (Phassa-pañcaka) in One Moment",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Reified Pluralism vs. Theravāda's Twofold Method",
+            "description": "How relational grouping protects the Abhidhamma from the philosophical extremes of both Sarvāstivāda and extreme Mādhyamika."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 07: From Sāriputta's Fortnight to the Factors of Absorption: Origins of Abhidhamma and the Intensifying Group",
+        "description": "Chapter II, Section 2 (cont.): Anupada Sutta & Genesis of Abhidhamma (pp. 84–87), The Pentad in Post-Canonical Literature (pp. 87–89), Appendix: Authenticity of the Anupada Sutta (pp. 90–93), and Section 3: Factors of Absorption (jhānaṅga, F6–10) (pp. 93–96)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Abhidhamma grew organically from Sutta seeds—exemplified by Sāriputta's analysis in the authentic Anupada Sutta—and its second group, the Factors of Absorption, reveals how rational thought, interest, feeling, and concentration intensify both everyday and meditative consciousness."
+          },
+          {
+            "label": "Mātikā",
+            "description": "The 'Schedule' or matrix of headings transmitted, according to tradition, by the Buddha to Sāriputta—marking the Buddha as 'auctor' (originator of ideas) rather than literary author of the Abhidhamma books."
+          },
+          {
+            "label": "Phassa-pañcamaka",
+            "description": "Variant spelling of the Pentad occurring in the Nettippakaraṇa (and sometimes Buddhaghosa), literally 'having sense impression as the fifth,' though phassa-pañcaka is preferred because phassa comes first."
+          },
+          {
+            "label": "Jhānaṅga",
+            "description": "The five Factors of Absorption (F6–10): vitakka (thought-conception), vicāra (discursive thinking), pīti (interest/rapture), sukha (pleasure/happiness), and cittass' ekaggatā (mental one-pointedness)."
+          },
+          {
+            "label": "Jhāna-paccaya",
+            "description": "'Condition by way of absorption,' one of the 24 Modes of Conditionality, applying not only to meditative jhāna but to any intensive focus in everyday sense-sphere consciousness."
+          },
+          {
+            "label": "Bala-dāyaka",
+            "description": "'Strength-givers'—the Mūla-ṭīkā's descriptive term highlighting the general intensifying function of the Factors of Absorption."
+          },
+          {
+            "label": "Rūpa-samuṭṭhāpaka-citta",
+            "description": "Consciousness capable of originating corporeal phenomena (such as bodily and vocal intimation, kāya-/vacī-viññatti), enabled by the presence of the jhāna factors."
+          },
+          {
+            "label": "Bhavaṅga",
+            "description": "The passive stream of subconsciousness, which requires at least a minimal degree of mental one-pointedness (cittass' ekaggatā) to be interrupted by active cognition."
+          },
+          {
+            "label": "Practice: Identifying the Five 'Strength-Givers' (Jhānaṅga) in Everyday Focus",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Retrospective Factor-by-Factor Analysis (Inspired by MN 111)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Historical & Textual Evolution of the Pentad and Abhidhamma Method",
+            "description": "From Sutta Piṭaka precursors and Sāriputta's analysis to post-canonical systematizations."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 08: Upward or Downward: How Intensifying Factors Feed the Eight Controlling Faculties (Indriya)",
+        "description": "Chapter II, Section 3 (cont.): Two Opposite Directions from Average Consciousness (pp. 97–100) and Section 4: The Faculties (indriya, F11–18), Spiritual Faculties, Mind, Joy, Vitality & Inner Relations (pp. 101–108)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Average human consciousness contains the seeds of both degeneration and higher jhānic realms; when strengthened by the intensifying Factors of Absorption, the eight Controlling Faculties—including 'mere consciousness' (manindriya) and psychic vitality—become the engine of deliberate inner transformation."
+          },
+          {
+            "label": "Indriya",
+            "description": "Controlling Factor or Faculty (F11–18), derived from inda ('lord'); exercises predominance over associated mental factors and simultaneous bodily processes, and masters its opposite."
+          },
+          {
+            "label": "Paṭipakkhābhibhavana",
+            "description": "'Mastering their opposites'—the commentarial mark of the Five Spiritual Faculties: faith vs. faithlessness, energy vs. indolence, mindfulness vs. heedlessness, concentration vs. agitation, wisdom vs. ignorance."
+          },
+          {
+            "label": "Sobhana-citta",
+            "description": "'Good consciousness'—later Abhidhamma term encompassing kammically wholesome (kusala), wholesome-resultant (kusala-vipāka), and the Arahat's functional (kriya-javana) consciousness."
+          },
+          {
+            "label": "Manindriya",
+            "description": "The Faculty of Mind (F16), identical with citta (F5); highlights consciousness's active, mobilizing control over associated cetasikas and purposeful bodily/vocal activity."
+          },
+          {
+            "label": "Iddhipāda / Adhipati",
+            "description": "The four Roads to Power / Dominant Factors (intention, energy, investigation, consciousness) developed after the fourth jhāna to achieve extraordinary control over mind and matter."
+          },
+          {
+            "label": "Somanassindriya",
+            "description": "The Faculty of Joy (F17), overlapping with sukha (F9) and vedanā (F2); governs the tone of associated mental and bodily activity."
+          },
+          {
+            "label": "Jīvitindriya (Psychic)",
+            "description": "The Faculty of Psychic Vitality (F18), maintaining and guarding the continuity of mental life—distinct from physical vitality in the corporeality aggregate (rūpa-kkhandha)."
+          },
+          {
+            "label": "Practice: Observing the Five Spiritual Faculties Mastering Their Opposites",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Testing Conscious Control (Manindriya) in Ordinary Movement",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Trajectories & Controlling Functions in Human Consciousness",
+            "description": "How intensifying jhāna factors and controlling indriyas map onto different developmental paths and domains of influence."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 09: Balancing the Faculties, Unpacking Memory as Perception (Saññā), and Introducing the Seven Powers (Bala)",
+        "description": "Chapter II, Section 4 (cont.): Mental Agility, Rigidity & Harmony of the Five Spiritual Faculties (pp. 109–110), Appendix: The Omission of Memory in the List — On the Nature of saññā (pp. 111–118), and Section 5: The Powers (bala, F24–30) (pp. 118–120)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Spiritual growth demands balancing the five Controlling Faculties under mindfulness's supervision, understanding ordinary memory not as an isolated factor but as perception's mark-making continuity (saññā), and strengthening momentary control into unshakable Powers (bala)."
+          },
+          {
+            "label": "Indriya-samatta",
+            "description": "Harmony or balance of the Five Spiritual Faculties (faith with wisdom, energy with concentration), supervised by mindfulness (satindriya), as illustrated in AN VI.55's Simile of the Lute."
+          },
+          {
+            "label": "Paṭu-saññā-sampayutta",
+            "description": "'Associated with keen perception'—the Mūla-ṭīkā's clue explaining how unwholesome minds remember past acts without possessing wholesome mindfulness (sati)."
+          },
+          {
+            "label": "Nimitta-karaṇa",
+            "description": "'Making marks'—the universal function of perception (saññā) by tagging selected distinctive features as a condition for future recognition and memory."
+          },
+          {
+            "label": "Atīta-ggahaṇa",
+            "description": "'Grasping the past'—the rudimentary connecting memory operating between infinitesimally brief phases of a perceptual process (citta-vīthi) and sequential steps of reasoning."
+          },
+          {
+            "label": "Atītārammaṇa-tika",
+            "description": "The Triad of Things with Past (etc.) Objects in the Dhammasaṅgaṇī, where temporal relation of objects is classified separately from mental components."
+          },
+          {
+            "label": "Bala / Akampiya",
+            "description": "The seven Powers (F24–30): the five Spiritual Faculties plus Moral Shame (hiri) and Moral Dread (ottappa). Akampiya ('unshakable' by opposites) is softened by Nyanaponika to 'firm' for single-moment analysis."
+          },
+          {
+            "label": "Mahābhūmika",
+            "description": "The Sarvāstivādin/Vijñānavādin equivalent of Theravāda's sabbacittasādhāraṇa, which erroneously added smṛti (memory) as a universal neutral factor."
+          },
+          {
+            "label": "Practice: Checking the Harmony of the Faculties (Indriya-samatta)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Observing 'Grasping the Past' (Atīta-ggahaṇa) in Thinking",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: From Perceptual Mark-Making to Unshakable Spiritual Powers",
+            "description": "How universal saññā enables continuity of thought while balanced faculties mature into firm Powers (bala)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 10: From Powers to the Path, Roots, Guardians of the World, and the Opening Pairs of Good Consciousness",
+        "description": "Chapter II, Section 5 (cont.): Powers & Protective Powers (pp. 121–122); Section 6: Path Factors (maggaṅga, F19–23) (pp. 122–127); Section 7: Wholesome Roots (kusala-mūla, F31–33) (pp. 127–128); Section 8: Ways of Action (kammapatha, F34–36) (pp. 128–129); Section 9: Guardians of the World (lokapāla, F37–38) (pp. 129–130); and Section 10: Six Pairs (yugalakāni, F39–50) — Tranquillity & Agility (pp. 130–133)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "By linking individual Faculties and Powers to the liberating Path Factors, Wholesome Roots, mental Ways of Action, Guardians of the World, and Qualitative Pairs (Tranquillity and Agility), the Abhidhamma reveals wholesome consciousness as a cohesive moral, social, and meditative architecture."
+          },
+          {
+            "label": "Hiri / Ottappa",
+            "description": "Moral Shame and Moral Dread. As Powers (F29–30) they guard individual ethics ('protective powers'); as Lokapāla (F37–38) they serve as 'Guardians of the World' safeguarding social ethics."
+          },
+          {
+            "label": "Maggaṅga",
+            "description": "The five Path Factors (F19–23) present in wholesome consciousness: Right Understanding, Right Thought, Right Effort, Right Mindfulness, and Right Concentration ('Factors of Deliverance,' niyyān'aṭṭhena)."
+          },
+          {
+            "label": "Kusala-mūla",
+            "description": "The three Wholesome Roots (F31–33): non-greed (alobha), non-hate (adosa), and non-delusion (amoha)—the 'motive powers' whose root sap gives neutral factors wholesome color."
+          },
+          {
+            "label": "Kammapatha",
+            "description": "The three mental Wholesome Ways of Action (F34–36): Non-Covetousness (anabhijjhā), Non-Illwill (avyāpāda), and Right Understanding (sammā-diṭṭhi), serving as formative powers (abhisaṅkhāra) for happy rebirth."
+          },
+          {
+            "label": "Yugalakāni (Cha Yugalakāni)",
+            "description": "The Six Pairs of Qualitative Factors (F39–50) common to all good consciousness (sobhana-sādhāraṇa), each pair applying to mental concomitants (kāya-) and consciousness itself (citta-)."
+          },
+          {
+            "label": "Passaddhi",
+            "description": "Tranquillity (F39–40), the first of the Six Pairs; counters anxiety (daratha), agitation (uddhacca), and worry (kukkucca), turning joy into tranquil happiness and energy into quiet strength."
+          },
+          {
+            "label": "Lahutā",
+            "description": "Agility or lightness (F41–42), the second of the Six Pairs; opposes rigidity and sloth (thīna-middha) and conditions swift emergence from subconsciousness (bhavaṅga-vuṭṭhāna)."
+          },
+          {
+            "label": "Practice: Distinguishing Tranquillity (Passaddhi) from Restless Energy or Joy",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Tracing Wholesome Motives as Roots vs. Ways of Action",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Architecture of Wholesome Direction, Ethics, and Quality (F19–42)",
+            "description": "How protective powers, Path Factors, Wholesome Roots, and Qualitative Pairs turn momentary good states into liberating momentum."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 11: Pliancy, Workableness, Proficiency, and Uprightness: The Six Pairs and the Purification of Mind",
+        "description": "Chapter IV continued (pp. 134–146): Factors 3–6 of the Six Pairs (Pliancy, Workableness, Proficiency, Uprightness), Interrelation between the Six Pairs, Verification of the Six Pairs in the Suttanta, and The Purification of the Mind",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Six Pairs of qualitative factors function only as an interdependent, balanced whole—refining consciousness like tempered gold—so that ethical uprightness never hardens into rigidity and mental pliancy never dissolves into shapelessness."
+          },
+          {
+            "label": "Mudutā (Pliancy)",
+            "description": "Elasticity, resilience, and adaptability of consciousness (citta-mudutā) and mental factors (kāya-mudutā), countering dogmatism (diṭṭhi), conceit (māna), and obstruction (khila)."
+          },
+          {
+            "label": "Kammaññatā (Workableness)",
+            "description": "The tempered medium state between excessive rigidity and excessive softness that makes the mind fit for spiritual transformation (bhāvanā), likened to properly tempered gold."
+          },
+          {
+            "label": "Pāguññatā (Proficiency)",
+            "description": "Fitness, competence, and assurance of mind and mental factors, opposed to 'sickliness' (gelaññabhāva) and strongest in spontaneous wholesome consciousness (asaṅkhārena)."
+          },
+          {
+            "label": "Ujukatā (Uprightness)",
+            "description": "Ethical straightforwardness opposed to insincerity and hypocrisy, underscoring that kammic quality depends solely on unambiguous intention (cetanā)."
+          },
+          {
+            "label": "Ārogya / Kusala",
+            "description": "Commentarial connotation of kusala ('wholesome') as mental and moral health, framing defilements as 'sickliness' and intrusive impurities."
+          },
+          {
+            "label": "Ajjava-maddava",
+            "description": "Canonical pairing of 'straightness and gentleness'—the ethical counterpart to Uprightness and Pliancy—harmonizing firmness of character with humane softness."
+          },
+          {
+            "label": "Pabhassaram cittaṃ (Luminous Mind)",
+            "description": "The Aṅguttara Nikāya teaching (commented on as bhavaṅga) that mind is naturally pure/luminous yet temporarily clouded by intrusive (āgantuka) defilements."
+          },
+          {
+            "label": "Sobhana-sādhāraṇa",
+            "description": "Factors common to all beautiful/wholesome consciousness; all Six Pairs must coexist in harmonious completeness (sāmaggī) to impart their purifying structure."
+          },
+          {
+            "label": "Practice: Introspective Audit of Mixed Motives (Uprightness)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Balancing Forces of the Final Four Qualitative Pairs",
+            "description": "How each pair prevents its neighboring virtues from collapsing into an extreme during mind-purification."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 12: Helpers, Pairwise Combination, Supplementary Factors, and Gradations of Intensity",
+        "description": "Chapter IV Sections 11–16 (pp. 147–160): The Helpers (F51–52), Pairwise Combination (F53–54), The Last Dyad (F55–56), Supplementary Factors (ye-vā-panakā, F57–65), Gradations of Intensity among Parallel Factors, and Concluding Remarks (Part 1)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Dhammasaṅgaṇī's parallel factors and open-ended groupings are not careless redundancies: they encode gradations of intensity (such as three tiers of concentration), highlight internal and external relations, and preserve the dynamic potentialities embedded in every moment of wholesome consciousness."
+          },
+          {
+            "label": "Upakāraka (The Helpers)",
+            "description": "Mindfulness (sati) and Mental Clarity (sampajañña, F51–52), the core pair of Satipaṭṭhāna that assists any meditator on any subject at any time."
+          },
+          {
+            "label": "Yuganaddha (Pairwise Combination)",
+            "description": "Calm (samatha) and Insight (vipassanā, F53–54) practiced in alternating phases—e.g., entering a jhāna and then dissecting it as impermanent, unsatisfactory, and impersonal."
+          },
+          {
+            "label": "Piṭṭhi-dukā (The Last Dyad)",
+            "description": "Exertion (paggāha) and Undistractedness (avikkhepa, F55–56), re-emphasized at the end to stress balancing energy and concentration (viriya-samādhi-yojanatthāya)."
+          },
+          {
+            "label": "Ye-vā-panakā (Supplementary Factors)",
+            "description": "'Or-whatsoever' factors added by commentaries via the Dhammasaṅgaṇī's open-ended clause—9 wholesome (incl. chanda, adhimokkha, manasikāra) and 7 unwholesome-only."
+          },
+          {
+            "label": "Sabba-citta-sādhāraṇa",
+            "description": "The seven mental factors common to all consciousness in Theravāda Abhidhamma; Theravādins and Vijñānavādins include manasikāra (attention) here, unlike Sarvāstivādins who add chanda and adhimokkha."
+          },
+          {
+            "label": "Ṭhiti (Stability)",
+            "description": "The sole defining term for Mental One-pointedness in 17 weak consciousness types, marking the lowest of three gradations of concentration intensity."
+          },
+          {
+            "label": "Individual vs. Relational Significance",
+            "description": "Nyanaponika's twofold thesis for why parallel factors are listed: individually they show distinct functions and intensity; relationally they expose internal links, external conditionality, and latent potentialities."
+          },
+          {
+            "label": "Model: Original Dhammasaṅgaṇī List vs. Condensed Later Lists",
+            "description": "Why Nyanaponika insists both versions complement each other (pp. 158–160)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 13: The Problem of Time: Synthesis, Fluid Simultaneity, and the Mutual Definition of Mind and Time",
+        "description": "Chapter IV Concluding Remarks continued (pp. 161–163) & Chapter V: The Problem of Time — Section 1: Time and Consciousness (pp. 164–173) and opening of Section 2: Planes of Time (p. 173)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "In the Abhidhamma, time is not an empty container outside experience: mind and time define each other reciprocally through fluid, overlapping constellations of factors passing through arising, stability, and dissolution across past, present, and future."
+          },
+          {
+            "label": "Samaya (Five Meanings)",
+            "description": "Atthasālinī's five senses of 'time' in the Dhammasaṅgaṇī formula: chronological duration (kālo), concurrence (samavāya), condition (hetu), right moment (khaṇa), and aggregation (samūha)."
+          },
+          {
+            "label": "Paccaya-satti",
+            "description": "The energy inherent in conditions that creates mental continuity (the continuum) without collapsing into rigid determinism or disconnected randomness."
+          },
+          {
+            "label": "Sandahana (Connecting)",
+            "description": "The commentarial 'manifestation' (paccupaṭṭhāna) of consciousness—each succeeding mental state immediately links onto the preceding state."
+          },
+          {
+            "label": "Uppāda, Ṭhiti, Bhaṅga",
+            "description": "The three dynamic sub-phases within every single moment of consciousness: Arising (nascent), relative Stability (culmination), and Dissolution."
+          },
+          {
+            "label": "Bhavaṅga",
+            "description": "Subconscious life-continuum bridging gaps in waking awareness; Nyanaponika proposes aṅga may mean 'link' ('link of existence') in addition to 'cause' (kāraṇa)."
+          },
+          {
+            "label": "Khaṇa (Right Moment)",
+            "description": "The fourth meaning of samaya—unique to wholesome consciousness—signifying the live opportunity for further wholesome development."
+          },
+          {
+            "label": "Unity of Experience / Flux",
+            "description": "The two synthetical unities balancing analytical dissection: internal relations in one moment ('unity of experience') and external relations across moments ('unity of the continuous flux')."
+          },
+          {
+            "label": "Model: The Micro-Rhythm of a Moment of Consciousness",
+            "description": "Fluid continuity through the three phases of a single moment and the connecting function (sandahana) (pp. 169–171)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 14: Planes of Time and the Concept of the Present: Matter, Cessation, and the Threefold Now",
+        "description": "Chapter V continued (pp. 174–186): Section 2 — Planes of Time (Matter's 1:16 ratio, Attainment of Cessation / nirodha-samāpatti) and Section 3 — The Concept of the Present in the Abhidhamma (Triad of Arisen, critique of Sarvāstivādins, three divisions of paccuppanna, and first two categories of uppanna)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Abhidhamma relativity spans multiple planes of time—from slow inorganic matter (1:16) to the Attainment of Cessation outside normal calendar succession—while its layered concepts of paccuppanna and uppanna show how past kammic evaluations actively live inside the present."
+          },
+          {
+            "label": "1:16 Ratio (Matter vs. Mind)",
+            "description": "Post-canonical comparative ratio expressing that one material phenomenon lasts roughly as long as 16 thought-moments (one complete five-sense perceptual process, pañcadvāra-vīthi)."
+          },
+          {
+            "label": "Nirodha-samāpatti",
+            "description": "The Attainment of Cessation (saññā-vedayita-nirodha), temporarily halting perception and feeling; excluded from normal chronological contiguity (skipping up to 7 human days) and from sabhāva-dhammas."
+          },
+          {
+            "label": "Nevasaññā-nāsaññāyatana",
+            "description": "Realm of Neither-Perception-nor-Non-Perception—the fourth incorporeal absorption and gateway to Cessation where subject-object tension and time-experience nearly vanish."
+          },
+          {
+            "label": "Differently Real (Nipphanna)",
+            "description": "Nyanaponika's term guarding against misreading the exclusion of Cessation (or Nibbāna) from sabhāva-dhammas as illusion or annihilationism (uccheda-diṭṭhi)."
+          },
+          {
+            "label": "Paccuppanna (Three Divisions)",
+            "description": "Three scales of 'present': momentary (khaṇa-paccuppanna, 1 thought-moment), serial (santati-paccuppanna, continuum/'Now'), and lifetime (addhā-paccuppanna)."
+          },
+          {
+            "label": "Vattamān-uppanna",
+            "description": "First category of uppanna: presently or actually arisen, coinciding with the momentary present (khaṇa-paccuppanna)."
+          },
+          {
+            "label": "Bhūtāpagat-uppanna",
+            "description": "Second category of uppanna: 'gone after having been/experienced'—emphasizing past kammic evaluation at javana transmitting kammavega into present perceptual processes."
+          },
+          {
+            "label": "Model: Spectrum of Time-Planes in Buddhist Psychology",
+            "description": "From slower material rhythms ('infra-red') through human consciousness to the Attainment of Cessation ('ultra-violet') (pp. 174–182)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 15: Actuality, Potentiality, and the Dynamic Matrix of Time: Completing the Four Categories of Uppanna",
+        "description": "Chapter V continued to end of book (pp. 187–197): Categories 2–4 of uppanna (bhūtāpagata, okāsakata, bhūmiladdha), critique of Sarvāstivādins, relation to the canonical Triad, Concluding Remarks, and the nine Mātikā terms for potential defilements",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Abhidhamma's dynamic concept of actuality integrates factual present moments, active past evaluations, destined future results, and latent defilements rooted in the khandhas—demonstrating that spiritual freedom hinges on transforming the internal 'soil' of potentiality before defilements sprout."
+          },
+          {
+            "label": "Okāsakat-uppanna",
+            "description": "Third category of uppanna ('opportunity made'): past Kamma selectively conditioning its own result and the future vipāka ('bound to arise') for which that opportunity exists."
+          },
+          {
+            "label": "Bhūmiladdh-uppanna",
+            "description": "Fourth category of uppanna ('having obtained a soil'): latent defilements (kilesa) rooted in the individual's own Five Groups (khandhā), the only category that can be prevented from arising."
+          },
+          {
+            "label": "Anusaya / Anuseti",
+            "description": "Dormant proclivity, tendency, or bias lying beneath the khandhas like 'sub-soil' or latent microbes until triggered by a matching object or memory."
+          },
+          {
+            "label": "Kammavega",
+            "description": "Past kammic energy transmitted via javana evaluation directly into present perception—distinct from future maturing into kammic result (vipāka)."
+          },
+          {
+            "label": "Mātikā",
+            "description": "The oldest canonical 'Schedule' or 'Table of Contents' underlying the Dhammasaṅgaṇī, Yamaka, and Paṭṭhāna, containing terms for phenomena favourable to latent defilements."
+          },
+          {
+            "label": "Asaṅkhārena vs. Sasaṅkhārena",
+            "description": "Spontaneous vs. non-spontaneous actions, linked here to conscious awareness of competing potentialities and excluded alternatives in a given situation."
+          },
+          {
+            "label": "Model: The Four Categories of Uppanna ('Arisen') by Proximity to Fact",
+            "description": "From immediate present reality to latent defilements—the only category open to prevention (pp. 186–192)."
+          }
+        ]
       }
     ]
   }
