@@ -15,6 +15,8 @@ import {
   Maximize2,
   Minimize2,
   NotebookPen,
+  PanelRightClose,
+  PanelRightOpen,
   Trash2,
   X,
 } from "lucide-react";
@@ -152,6 +154,25 @@ export function BookReader({
   const [mobileChaptersOpen, setMobileChaptersOpen] = useState(false);
   const [railMode, setRailMode] = useState<"toc" | "study">("toc");
   const [fullScreen, setFullScreen] = useState(false);
+  const [tocHidden, setTocHidden] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem("ba_toc_hidden") === "true";
+    } catch {
+      return false;
+    }
+  });
+
+  const toggleTocHidden = () => {
+    setTocHidden((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem("ba_toc_hidden", String(next));
+      } catch {
+        // ignore quota
+      }
+      return next;
+    });
+  };
 
   // Dictionary, Highlights, Notes state
   const [study, setStudy] = useState<BookStudyData>(() => loadBookStudy(catalogBook.id));
@@ -608,7 +629,7 @@ export function BookReader({
   return (
     <>
       <div className="book-layout">
-        <div className="reader-measure" style={{ flex: "1 1 680px", margin: 0 }}>
+        <div className="reader-measure">
           <div
             style={{
               display: "flex",
@@ -646,6 +667,14 @@ export function BookReader({
               >
                 <CheckCircle2 size={14} />
                 {inCompleted ? "Completed" : "Complete"}
+              </button>
+              <button
+                className={`icon-btn ${tocHidden ? "active" : ""}`}
+                onClick={toggleTocHidden}
+                title={tocHidden ? "Show Table of Contents sidebar" : "Hide Table of Contents sidebar"}
+              >
+                {tocHidden ? <PanelRightOpen size={14} /> : <PanelRightClose size={14} />}
+                {tocHidden ? "Show TOC" : "Hide TOC"}
               </button>
               {tab === "chapters" && activeChapter && (
                 <button
@@ -1365,6 +1394,7 @@ export function BookReader({
         </div>
 
         {/* Right Context Rail: Chapters TOC + Dictionary/Notes toggle */}
+        {!tocHidden && (
         <aside className="right-rail" aria-label="Chapter Table of Contents and Study Tools">
           <div className="pill-tabs" style={{ marginBottom: 10 }}>
             <button
@@ -1413,6 +1443,7 @@ export function BookReader({
             </div>
           )}
         </aside>
+        )}
       </div>
 
       {/* Mobile Thumb-Zone Bottom Bar — shown only for Chapters or Idea Cards Deck */}
