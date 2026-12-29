@@ -1,0 +1,124 @@
+{
+  "id": "BK-007-ch-43",
+  "order": 43,
+  "headline": "Chronology, Bhikkhu Ñāṇamoli’s Life, and the Legacy of Translation",
+  "sectionScope": "Back Matter: Principal Dates, About the Author, Bibliography, and BPS Publisher Note",
+  "content": "Section 43 closes the book with its concise historical timeline, a poignant biographical portrait of the translator Bhikkhu Ñāṇamoli, a bibliography of his landmark renderings from Pāli, and a closing note from the Buddhist Publication Society (BPS) in Kandy, Sri Lanka.\n\nThe “Principal Dates” table (referencing E. J. Thomas and the *Cambridge History of India*, Vol. I) anchors early Buddhist history across roughly one millennium—noting that European scholarly dates for the Buddha’s early milestones sit about sixty-one years earlier than the traditional Sinhalese reckoning. The timeline begins with the Buddha’s birth (563 BCE), Renunciation (534 BCE), Enlightenment (528 BCE), and Parinibbāna alongside the First Council (483 BCE). A century later follows the Second Council (383 BCE), leading into the Mauryan era: Chandragupta (313 BCE), Asoka’s accession (274 BCE), the Third Council at Patna (253 BCE), the Arahant Mahinda’s arrival in Ceylon (243 BCE), and Asoka’s death (237 BCE). Key textual preservation milestones conclude the chart: committing the Tipiṭaka to writing in Ceylon (80 BCE), the close of the Sinhalese chronicles *Dīpavaṃsa* and *Mahāvaṃsa* (330 CE), and the commentarial zenith of Ācariya Buddhaghosa (430 CE).\n\nThe biographical sketch introduces Osbert Moore (born 25 June 1905 in England), an Exeter College, Oxford graduate who served as an army staff-officer in Italy during World War II. Reading Julius Evola’s *The Doctrine of Awakening* ignited his interest in Buddhism; his friend and fellow-officer Harold Musson later translated that work and accompanied him to Ceylon in 1948. Both received novice ordination at the Island Hermitage, Dodanduwa (1949), and higher ordination as bhikkhus at Vajirarama Monastery, Colombo (1950)—Moore becoming **Ñāṇamoli** and Musson becoming **Ñāṇavīra**. Ñāṇamoli spent nearly his entire eleven-year monastic life in quiet seclusion at the Island Hermitage in a lagoon. On a rare walking tour with the senior monk, he died suddenly of heart failure on 8 March 1960, at Veheragama near Maho, before turning fifty-five.\n\nDespite that brief decade, his scholarly output stands among the most remarkable achievements in twentieth-century Buddhist studies. The bibliography highlights his landmark translations: *The Path of Purification* (*Visuddhimagga*, 1956), *The Practice of Loving-kindness* (1958), *Three Cardinal Discourses* (1960), *Pathways of Buddhist Thought* (1963), *Mindfulness of Breathing* (1964), *A Thinker’s Notebook* (1972), and for the Pali Text Society, *Minor Readings and The Illustrator* (1960), *The Guide* (*Nettippakaraṇa*, 1962), *The Piṭaka Disclosure* (*Peṭakopadesa*, 1964), *The Path of Discrimination* (*Paṭisambhidāmagga*, 1982), and *The Dispeller of Delusion* (*Sammohavinodanī*, 1987/1991)—plus *The Middle Length Discourses of the Buddha* (*Majjhima Nikāya*, 1995, edited and revised by Bhikkhu Bodhi). The volume concludes with BPS companion-title notes (*Great Disciples of the Buddha*, *Middle Land Middle Way*, *A Treasury of Buddhist Stories*, and *The Questions of King Milinda*) and publisher details for the Kandy-based charity founded in 1958.",
+  "keyTerms": [
+    {
+      "term": "Principal Dates (European vs. Sinhalese)",
+      "meaning": "Chronology from 563 BCE (birth) to 430 CE (Buddhaghosa), noting European dates place early milestones ~61 years earlier than Sinhalese reckoning."
+    },
+    {
+      "term": "Bhikkhu Ñāṇamoli (Osbert Moore, 1905–1960)",
+      "meaning": "Oxford-educated English army officer who ordained in Sri Lanka (1949–1950) and translated foundational Pāli texts in just eleven monastic years."
+    },
+    {
+      "term": "Island Hermitage (Dodanduwa)",
+      "meaning": "The secluded island monastery in a Sri Lankan lagoon where Ñāṇamoli and Ñāṇavīra lived and completed major translations."
+    },
+    {
+      "term": "Visuddhimagga (1956)",
+      "meaning": "Ācariya Buddhaghosa's encyclopedic fifth-century manual, translated by Ñāṇamoli as The Path of Purification—his best-known masterpiece."
+    },
+    {
+      "term": "Buddhist Publication Society (BPS)",
+      "meaning": "Charitable publisher founded in 1958 in Kandy, Sri Lanka, dedicated to disseminating accurate, accessible translations of Buddhist texts."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "History of Scholarship",
+      "concept": "Solitary scholar-monk translation movement",
+      "relation": "From a quiet lagoon hermitage, Ñāṇamoli reshaped modern English access to Pāli philosophy much as monastic scriptoria preserved classical texts across centuries."
+    },
+    {
+      "stream": "Chronology & Historiography",
+      "concept": "Competing dating traditions",
+      "relation": "The 61-year offset between European and Sinhalese reckonings illustrates why historians flag chronological anchors explicitly rather than presenting one seamless date."
+    },
+    {
+      "stream": "Intellectual Biography",
+      "concept": "Post-war existential turn to contemplative rigor",
+      "relation": "Two WWII officers trading European staff duties for austere monastic translation exemplifies mid-twentieth-century cross-cultural exchange."
+    }
+  ],
+  "keyTakeaway": "Across just eleven quiet years at Sri Lanka’s Island Hermitage, Bhikkhu Ñāṇamoli distilled millennia of Pāli scholarship—from the Buddha’s lifetime (563–483 BCE) through Buddhaghosa (430 CE)—into enduring English translations marked by rare philosophical precision.",
+  "diagram": {
+    "type": "timeline",
+    "title": "A Millennium of Early Buddhism & Ñāṇamoli’s Modern Transmission",
+    "caption": "Selected anchors from the Principal Dates table and translator biography.",
+    "nodes": [
+      {
+        "label": "563–483 BCE",
+        "description": "Birth, Renunciation (534), Enlightenment (528), Parinibbāna & First Council (483 BCE)."
+      },
+      {
+        "label": "383–237 BCE",
+        "description": "Second Council, Chandragupta, Asoka, Third Council (253), and Mahinda's mission to Ceylon (243)."
+      },
+      {
+        "label": "80 BCE – 430 CE",
+        "description": "Tipiṭaka written down in Ceylon, chronicles completed (330 CE), Buddhaghosa's commentaries (430 CE)."
+      },
+      {
+        "label": "1949–1960 CE",
+        "description": "Ñāṇamoli ordains at Island Hermitage and produces landmark English translations in eleven years."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Principal Dates in Early Buddhist History (Back Matter)",
+      "caption": "Dates marked (*) follow European scholarly reckoning; Sinhalese tradition places them ~61 years later.",
+      "headers": [
+        "Event",
+        "Approximate Date",
+        "Significance"
+      ],
+      "rows": [
+        [
+          "Birth of the Buddha",
+          "563 BCE",
+          "Beginning of the historical narrative"
+        ],
+        [
+          "Renunciation / Enlightenment",
+          "534* / 528* BCE",
+          "Going forth and awakening at Uruvelā"
+        ],
+        [
+          "Parinibbāna & First Council",
+          "483* BCE",
+          "Final passing at Kusinārā; rehearsal at Rājagaha"
+        ],
+        [
+          "Second Council",
+          "383* BCE",
+          "Century-later Vinaya recitation"
+        ],
+        [
+          "Asoka & Third Council (Patna)",
+          "274 / 253 BCE",
+          "Tipiṭaka virtually closed; Abhidhamma completed"
+        ],
+        [
+          "Mahinda arrives in Ceylon",
+          "243 BCE",
+          "Theravāda Canon established in Sri Lanka"
+        ],
+        [
+          "Tipiṭaka committed to writing",
+          "80 BCE",
+          "Oral tradition preserved in manuscript form"
+        ],
+        [
+          "Dīpavaṃsa, Mahāvaṃsa / Buddhaghosa",
+          "330 / 430 CE",
+          "Chronicles and classical commentarial synthesis"
+        ]
+      ]
+    }
+  ]
+}

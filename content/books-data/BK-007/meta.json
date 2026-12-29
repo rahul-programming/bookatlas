@@ -1,0 +1,99 @@
+{
+  "title": "The Life of the Buddha",
+  "author": "Bhikkhu Ñāṇamoli",
+  "onePageSummary": {
+    "elevatorPitch": "Compiled from the oldest strata of the Pāli Tipiṭaka by the English scholar-monk Bhikkhu Ñāṇamoli and published by the Buddhist Publication Society, The Life of the Buddha weaves canonical discourses, monastic discipline, and verse into a lean, dramatic chronicle of Gotama Buddha's life, awakening, and teaching—presented as a choral 'broadcast' of ancient Council voices.",
+    "executiveSummary": "First published posthumously in 1972 (edited by Nyanaponika Thera; third and fourth editions revised by Bhikkhu Bodhi, ISBN 955-24-0063-52), The Life of the Buddha according to the Pali Canon reconstructs the entire forty-five-year career of Gotama Buddha strictly from the Vinaya Piṭaka and Sutta Piṭaka—with minimal framing from the fifth-century Commentaries of Ācariya Buddhaghosa and the Burmese Mālālaṅkāravatthu where chronology requires it. Unlike ornate later biographies such as the Sanskrit Lalita Vistara or the Jātaka Nidāna, Ñāṇamoli's compilation presents a narrative 'as lean and polished as a rapier, a candle flame or an uncarved ivory tusk.' Structured across sixteen chapters—from Birth and Early Years, the Struggle for Enlightenment, After the Enlightenment, and the Spreading of the Dhamma through the Chief Disciples, Anāthapiṇḍika, the Order of Nuns, the Doctrine, Devadatta, Old Age, the Last Year, and the First Council—the book introduces six distinct 'Voices': Narrator One (modern dispassionate observer), Narrator Two (commentarial chronicler), First Voice (Ānanda reciting the Suttas), Second Voice (Upāli reciting the Vinaya), Third Voice (Second Council reciter), and Chanter (canonical epic hymns). The opening seven sections (covering front matter, Introduction, Voices, and Chapters 1–4 up to Uruvelā Kassapa's fire chamber) carry the reader from the First Council's origins through the Bodhisatta's miraculous birth, Asita's prophecy, the three considerations, the Great Renunciation, the teachings of Āḷāra Kālāma and Uddaka Rāmaputta, six years of severe asceticism, the night of awakening under the Bodhi Tree, the five weeks of reflection and Brahmā Sahampati's entreaty, the first two sermons at Benares (Dhammacakkappavattana and Anattalakkhaṇa), the ordination of Yasa and his circle, the sending forth of the sixty Arahants, and the first encounters with the matted-hair Kassapa ascetics.",
+    "coreThesis": "The oldest Indian historical documents—the Pāli Tipiṭaka—preserve a coherent, stripped-down portrait of the historical Buddha whose life and teaching are inseparable: by abandoning both sensual indulgence and self-mortification for the Noble Eightfold Path, Gotama directly penetrated dependent arising, the five aggregates, and the Four Noble Truths, and established a monastic and lay community grounded in verifiable direct knowledge rather than blind dogma or myth.",
+    "keyPillars": [
+      {
+        "title": "Canonical Priority Over Later Legend",
+        "description": "Ñāṇamoli privileges the Vinaya and Sutta Piṭakas as the primary chronological and doctrinal record, keeping later commentarial and Burmese additions clearly separated via Narrator Two and backnotes."
+      },
+      {
+        "title": "The Choral 'Voices' of the Oral Councils",
+        "description": "Rather than flattening oral scriptures into modern prose, the book stages them as a 'broadcast' of six distinct voices—mirroring how Ānanda ('Thus I heard') and Upāli ('The occasion was this') recited the Tipiṭaka at Rājagaha."
+      },
+      {
+        "title": "The Middle Way & Direct Knowledge",
+        "description": "From the Bodhisatta's rejection of Āḷāra Kālāma's nothingness, Uddaka Rāmaputta's neither-perception-nor-non-perception, and extreme starvation, awakening comes only through the balanced Noble Eightfold Path and personal penetration of truth."
+      },
+      {
+        "title": "Conditionality, Aggregates, and Not-Self",
+        "description": "Enlightenment is presented from multiple angles—the three true knowledges, twelvefold dependent arising (paṭicca-samuppāda), and the gratification, danger, and escape of the five aggregates—culminating in the Not-Self characteristic."
+      },
+      {
+        "title": "Consistent Literal-Idiomatic Translation",
+        "description": "Technical Pāli terms are rendered consistently without 'elegant variation' to preserve the discourses' internal architecture, ontology, and theory of perception, while selective repetitions retain the oral power of 'discovery of the familiar.'"
+      }
+    ],
+    "frameworkName": "The Three-Angle Canonical Portrait of Awakening & Mission",
+    "frameworkSummary": "Through the voices of Ānanda and Upāli, Ñāṇamoli presents the Buddha's early career as a progression from existential disillusionment through failed extremes to multi-angle insight and the systematic founding of the Sangha.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Disenchantment & Renunciation",
+        "summary": "Confronting ageing, sickness, and death in the three considerations, the Bodhisatta leaves palace luxury to seek the unborn, deathless supreme surcease of bondage, Nibbāna."
+      },
+      {
+        "step": 2,
+        "name": "Testing Teachers & Extremes",
+        "summary": "He masters the formless attainments under Āḷāra Kālāma and Uddaka Rāmaputta, subdues forest fear and dread, and endures near-fatal breath-stopping and starvation before recognizing penance as futile."
+      },
+      {
+        "step": 3,
+        "name": "Awakening Under the Bodhi Tree",
+        "summary": "Remembering the cool rose-apple tree jhāna, he eats solid food, passes through the four jhānas, and realizes the three true knowledges, dependent arising, and the gratification/danger/escape of the five aggregates."
+      },
+      {
+        "step": 4,
+        "name": "Contemplation & Compassion",
+        "summary": "After five weeks under the trees around Uruvelā and Brahmā Sahampati's entreaty citing beings with 'little dust on their eyes,' the Buddha resolves to proclaim the profound Dhamma."
+      },
+      {
+        "step": 5,
+        "name": "Turning the Wheel & Establishing Not-Self",
+        "summary": "At the Deer Park in Isipatana, he teaches the Middle Way, Four Noble Truths (in twelve aspects), and Not-Self Characteristic to the five ascetics, producing the world's first six Arahants."
+      },
+      {
+        "step": 6,
+        "name": "Mission & Expansion of the Sangha",
+        "summary": "With Yasa's circle bringing the Arahants to sixty-one, the Buddha authorizes Triple-Refuge ordination, sends the monks out for the welfare of many, converts the thirty youths, and visits Uruvelā Kassapa's hermitage."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Readers seeking context on Pāli sources, translation choices, and the book's structure",
+        "recommendedChapters": "Section 1 (Front Matter, Introduction, Voices)",
+        "rationale": "Explains why the Tipiṭaka contrasts with later legends, how to pronounce Pāli, and how the six 'Voices' organize canonical vs. commentarial material."
+      },
+      {
+        "goalOrAudience": "Readers exploring the Buddha's birth, youth, and early awakening narrative",
+        "recommendedChapters": "Sections 2–4 (Chapters 1–2: Birth, Early Years & Struggle for Enlightenment)",
+        "rationale": "Covers the marvellous birth qualities (MN 123), Asita's prophecy (Sn 3:11), the three considerations (AN 3:38), renunciation, teachers, austerities, Māra, five dreams, and enlightenment."
+      },
+      {
+        "goalOrAudience": "Students of core Theravāda doctrine in its earliest canonical phrasing",
+        "recommendedChapters": "Sections 5–6 (Chapter 3: After the Enlightenment)",
+        "rationale": "Presents dependent arising in forward/reverse order, the Four Foundations of Mindfulness, Brahmā Sahampati's entreaty, Dhammacakkappavattana Sutta, and Anattalakkhaṇa Sutta."
+      },
+      {
+        "goalOrAudience": "Readers interested in the earliest Sangha, lay followers, and missionary spread",
+        "recommendedChapters": "Section 7 (Chapter 4: The Spreading of the Dhamma)",
+        "rationale": "Relates Yasa's conversion, the first male and female Triple-Refuge lay adherents, the 61 Arahants' mission, Triple-Refuge ordination, and the fire-chamber encounter with Uruvelā Kassapa."
+      }
+    ],
+    "strengths": [
+      "Strips away centuries of ornate hagiography to let the crisp, direct voices of the Pāli Tipiṭaka speak for themselves.",
+      "Integrates narrative history and foundational doctrine seamlessly, allowing readers to see every key teaching emerge in its living context.",
+      "Maintains exemplary scholarly transparency through exact canonical references (MN, DN, SN, AN, Mv, Sn, Ud, Dhp) and clear separation of canonical vs. commentarial layers.",
+      "Balances literal fidelity to Pāli terminology with idiomatic English cadence, retaining selective oral repetitions and poetic verse translations."
+    ],
+    "internalTensionsAndDebates": [
+      "Oral anthology vs. chronological biography: the Tipiṭaka groups rules and discourses topically rather than historically, forcing compilers to piece together sequences and lean on later commentaries for dates.",
+      "Canonical simplicity vs. miraculous elements: even the oldest Pāli texts combine stark psychological realism (fear, starvation, doubt) with cosmological wonders (measureless light, trembling world-systems, divine kings, and nāgas).",
+      "Literalism vs. idiom in translation: Ñāṇamoli notes that 'any translation distorts,' and later editors (Nyanaponika Thera and Bhikkhu Bodhi) occasionally reverted his experimental renderings ('Law,' 'Community,' 'extinction') back to standard Pāli terms (Dhamma, Sangha, Nibbāna).",
+      "Diverse Western scholarly readings: despite a century of historical agreement, Stcherbatsky's warning remains that European interpreters still disagree sharply on whether Buddhism is philosophical, religious, humanist, eternalist, or nihilist."
+    ]
+  }
+}
