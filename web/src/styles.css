@@ -641,6 +641,10 @@ th {
   background: var(--bg);
   color: var(--text);
   overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-x: contain;
+  width: 100vw;
+  max-width: 100vw;
   -webkit-overflow-scrolling: touch;
   display: flex;
   flex-direction: column;
@@ -677,16 +681,27 @@ th {
 
 .fullscreen-reader-body {
   width: 100%;
-  max-width: none;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
   margin: 0;
-  padding: clamp(16px, 2.5vw, 32px) clamp(14px, 3vw, 44px) 64px;
+  padding: clamp(16px, 2.5vw, 32px) clamp(14px, 3vw, 44px) 96px;
   font-family: var(--reader-font);
   line-height: var(--reader-lh);
   box-sizing: border-box;
 }
 
+.fullscreen-reader-body .table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.fullscreen-reader-overlay .mobile-bottom-bar {
+  z-index: 135;
+}
+
 @media (max-width: 640px) {
   .fullscreen-reader-body {
-    padding: 14px 12px 48px;
+    padding: 14px 12px 92px;
   }
 }

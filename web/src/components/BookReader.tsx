@@ -190,6 +190,7 @@ export function BookReader({
   const articleRef = useRef<HTMLElement | null>(null);
   const fsOverlayRef = useRef<HTMLDivElement | null>(null);
   const fsLastScrollRef = useRef(0);
+  const fsIgnoreScrollUntilRef = useRef(0);
   const [fsBarHidden, setFsBarHidden] = useState(false);
 
   useEffect(() => {
@@ -223,7 +224,9 @@ export function BookReader({
     if (fullScreen && fsOverlayRef.current) {
       fsOverlayRef.current.scrollTop = 0;
       fsLastScrollRef.current = 0;
-      setFsBarHidden(false);
+      if (Date.now() >= fsIgnoreScrollUntilRef.current) {
+        setFsBarHidden(false);
+      }
     }
   }, [chIndex, fullScreen]);
 
@@ -1543,13 +1546,14 @@ export function BookReader({
           aria-modal="true"
           aria-label="Full screen chapter reader"
           onScroll={(e) => {
+            if (Date.now() < fsIgnoreScrollUntilRef.current) return;
             const top = e.currentTarget.scrollTop;
             const delta = top - fsLastScrollRef.current;
-            if (top <= 24) {
+            if (top <= 16) {
               setFsBarHidden(false);
-            } else if (delta > 8 && top > 60) {
+            } else if (delta > 8 && top > 48) {
               setFsBarHidden(true);
-            } else if (delta < -8) {
+            } else if (delta < -14) {
               setFsBarHidden(false);
             }
             fsLastScrollRef.current = top;
@@ -1563,13 +1567,6 @@ export function BookReader({
                 title="Exit Full Screen (Esc)"
               >
                 <Minimize2 size={14} /> Exit Full Screen
-              </button>
-              <button
-                className="icon-btn"
-                onClick={() => setMobileChaptersOpen(true)}
-                title="Open Table of Contents"
-              >
-                <Layers size={14} /> TOC
               </button>
               <span className="mono" style={{ fontSize: "0.78rem", color: "var(--muted)" }}>
                 Ch.{safeIdx + 1}/{chapters.length} · {book.title}
@@ -1597,7 +1594,23 @@ export function BookReader({
             className="fullscreen-reader-body"
             onMouseUp={handleTextSelection}
             onTouchStart={handleTouchStart}
-            onTouchEnd={handleArticleTouchEnd}
+            onTouchEnd={(e) => {
+              const start = touchStartRef.current;
+              touchStartRef.current = null;
+              if (!start) return;
+              const t = e.changedTouches[0];
+              if (!t) return;
+              const dx = t.clientX - start.x;
+              const dy = t.clientY - start.y;
+              if (Math.abs(dx) >= 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+                fsIgnoreScrollUntilRef.current = Date.now() + 450;
+                if (dx < 0 && safeIdx < chapters.length - 1) {
+                  jumpToChapter(safeIdx + 1);
+                } else if (dx > 0 && safeIdx > 0) {
+                  jumpToChapter(safeIdx - 1);
+                }
+              }
+            }}
           >
             <div className="mono" style={{ fontSize: "0.76rem", color: "var(--muted)", marginBottom: 4 }}>
               Section {activeChapter.order} of {chapters.length}
@@ -1690,6 +1703,29 @@ export function BookReader({
                 Next Chapter <ChevronRight size={15} />
               </button>
             </div>
+          </div>
+
+          <div className="mobile-bottom-bar">
+            <button
+              className="icon-btn"
+              disabled={safeIdx === 0}
+              onClick={() => jumpToChapter(Math.max(0, safeIdx - 1))}
+            >
+              <ChevronLeft size={15} />
+            </button>
+            <button className="icon-btn active" onClick={() => setMobileChaptersOpen(true)}>
+              <Layers size={14} /> Ch {safeIdx + 1}/{chapters.length}
+            </button>
+            <button className="icon-btn" onClick={() => setFullScreen(false)} title="Exit Full Screen">
+              <Minimize2 size={14} />
+            </button>
+            <button
+              className="icon-btn"
+              disabled={safeIdx >= chapters.length - 1}
+              onClick={() => jumpToChapter(Math.min(chapters.length - 1, safeIdx + 1))}
+            >
+              <ChevronRight size={15} />
+            </button>
           </div>
         </div>
       )}
