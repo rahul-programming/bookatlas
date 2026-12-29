@@ -1,0 +1,547 @@
+{
+  "ideaCards": [
+    {
+      "id": "IC-01",
+      "type": "Principle",
+      "title": "Dependent Origination (Paṭicca-samuppāda)",
+      "content": "Physical and mental phenomena are not blind chance, but outcomes of causes and conditions. Across twelve links (nidānas) and three lifetimes, five karmic causes in the past yield five fruits in the present, and five causes produced now yield five fruits in the future."
+    },
+    {
+      "id": "IC-02",
+      "type": "Contrast",
+      "title": "Mundane vs. Supramundane Path Factors",
+      "content": "Each factor of the Noble Eightfold Path has a mundane form (lokiya) that yields worldly fruits and good results, and a supramundane form (lokuttara) where the mind is turned away from the world and conjoined directly with the holy path."
+    },
+    {
+      "id": "IC-03",
+      "type": "Principle",
+      "title": "Three Constant Companion Factors",
+      "content": "Right Thought, Right Speech, Right Action, and Right Livelihood never stand alone (MN 117): Right Understanding discerns wrong from right, Right Effort strives to overcome wrong and establish right, and Right Mindfulness sustains attentive awareness."
+    },
+    {
+      "id": "IC-04",
+      "type": "Practice",
+      "title": "The Four Great Efforts (Sammā-vāyāma)",
+      "content": "Right Effort works on four fronts: avoid unarisen evil through sense-guarding, overcome arisen evil thoughts using five progressive strategies (MN 20), develop unarisen wholesome states (the seven enlightenment factors), and maintain arisen wholesome states to full maturity."
+    },
+    {
+      "id": "IC-05",
+      "type": "Practice",
+      "title": "Five Progressive Ways to Overcome Unwholesome Thoughts",
+      "content": "When thoughts of greed, hatred, or delusion arise (MN 20): (1) shift attention to a wholesome object; (2) reflect on their misery and painful result; (3) pay no attention to them; (4) examine their compound nature; or (5) forcibly restrain and suppress them with the mind."
+    },
+    {
+      "id": "IC-06",
+      "type": "Principle",
+      "title": "Conventional vs. Absolute Truth (Vohāra vs. Paramattha)",
+      "content": "Saying \"I go,\" \"I stand,\" or \"I feel\" is valid only as conventional speech (vohāra-vacana). In the absolute sense (paramattha), there are only bodily positions, feelings, and moments of consciousness—no enduring self or experiencer behind them."
+    },
+    {
+      "id": "IC-07",
+      "type": "Practice",
+      "title": "Four Foundations Mapped to Five Aggregates",
+      "content": "Satipaṭṭhāna encompasses the entire person: Body contemplation maps to corporeality (rūpa), Feelings to feeling (vedanā), Mind to consciousness (viññāṇa), and Mind-Objects to perception (saññā) and mental formations (saṅkhārā)."
+    },
+    {
+      "id": "IC-08",
+      "type": "Warning",
+      "title": "Five Hindrances Paralyze Wisdom",
+      "content": "Sensual lust, anger, torpor and sloth, restlessness and mental worry, and doubt obstruct clarity and absorption. Recognizing their presence, absence, arising, overcoming, and non-recurrence is central to Mind-Objects contemplation (DN 22)."
+    },
+    {
+      "id": "IC-09",
+      "type": "Contrast",
+      "title": "Dry Insight vs. Tranquillity Vehicle",
+      "content": "The four jhānas are not mandatory for liberation. A sukkha-vipassaka reaches a supramundane path solely through bare insight (vipassanā) during neighbourhood concentration; a samathayānika cultivates jhāna tranquillity first before turning to insight."
+    },
+    {
+      "id": "IC-10",
+      "type": "Principle",
+      "title": "Two Degrees of Concentration",
+      "content": "Neighbourhood concentration (upacāra-samādhi) approaches the first jhāna and is where liberating insight (vipassanā) occurs. Attainment concentration (appanā-samādhi) suspends all five outer senses inside the four absorptions while leaving the mind fully alert."
+    },
+    {
+      "id": "IC-11",
+      "type": "Principle",
+      "title": "Annihilation of Greed, Hatred, and Delusion",
+      "content": "When asked if he teaches annihilation (AN 8:12), the Buddha replies affirmatively—not of a soul, but the annihilation of greed, hatred, delusion, and unwholesome states, uprooted so they cannot spring up again."
+    },
+    {
+      "id": "IC-12",
+      "type": "Principle",
+      "title": "The True Goal and Lasting Refuge",
+      "content": "The purpose of the holy life is not wealth, honor, fame, or even morality and concentration as ends in themselves—it is unshakable deliverance of the heart (MN 29). After the Buddha's passing, the Dhamma and Vinaya remain the disciples' sole island and refuge (DN 16)."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Uprooted Palm-Tree (AN 3:33)",
+      "explanation": "Actions free from greed, hatred, and delusion are abandoned and destroyed \"like a palm-tree torn out of the soil\"—incapable of ever springing up again in future rebirth."
+    },
+    {
+      "title": "Robbers Sawing Through Your Limbs (MN 21)",
+      "explanation": "To illustrate the extreme limit of Right Speech and non-anger, the Buddha declares that even if robbers and murderers saw through a disciple's limbs and joints, giving way to anger fails his teaching."
+    },
+    {
+      "title": "The Double-Ended Sack of Grain (DN 22)",
+      "explanation": "Contemplating the 32 anatomical parts of the body is likened to a sighted person opening a sack open at both ends and plainly sorting paddy, beans, sesamum, and husked rice."
+    },
+    {
+      "title": "The Skilled Butcher Dividing a Cow (DN 22 / Vism XI.30)",
+      "explanation": "Once a butcher cuts up a cow into portions to sell, the concept \"cow\" vanishes and only \"meat\" remains. Similarly, analyzing the body into four elements dissolves the illusion of \"being\" or \"personality.\""
+    },
+    {
+      "title": "The Wild Elephant Chained to a Stake (MN 125)",
+      "explanation": "Just as an elephant hunter chains a wild elephant to a huge stake to break its forest unruliness and obstinacy, the disciple fixes the mind to the four foundations of mindfulness to tame worldly habits."
+    },
+    {
+      "title": "Taking Hold of a Pot and Wiping It (Visuddhimagga)",
+      "explanation": "In explaining the first absorption's verbal factors, thought-conception (vitakka) is likened to taking hold of a pot, and discursive/exploring thinking (vicāra) to wiping it clean."
+    },
+    {
+      "title": "A Winged Bird Carrying Its Wings (MN 38)",
+      "explanation": "A monk content with only his robe and alms-bowl travels unburdened wherever he goes, carrying only those two essentials just as a bird carries its wings in flight."
+    }
+  ],
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "Complete Book Synthesis: Sections 01–08 (Full Arc)",
+      "caption": "End-to-end overview of every section in The Word of the Buddha.",
+      "headers": [
+        "Section",
+        "Headline & Focus",
+        "Key Concepts & Terms",
+        "Core Takeaway"
+      ],
+      "rows": [
+        [
+          "Sec. 01",
+          "From the Three Jewels to the First Noble Truth: Mapping Suffering and the Material World",
+          "Tipiṭaka, Tiratana / Tisaraṇa, Pañca-sīla, Dukkha",
+          "Buddhism is not a revealed religion demanding blind belief, but a human-discovered, canonically preserved diagnostic system (the Four Noble Truths) grounded in the Three Refuges, Five Precepts, and a non-substantial analysis of bodily and mental phenomena."
+        ],
+        [
+          "Sec. 02",
+          "The Five Aggregates, Not-Self (Anattā), Saṃsāra, and the Threefold Craving",
+          "Cetanā, Tilakkhaṇa, Anattā, Saṃsāra",
+          "Suffering appears inescapable because we misidentify a conditioned, beginningless flow of five aggregates as a permanent 'I' and fuel it with threefold craving—yet seeing the elements and aggregates as empty, transient, and not-self loosens that grip at its root."
+        ],
+        [
+          "Sec. 03",
+          "Karma, Nibbāna, the Eightfold Path, and the Roots of Wholesome Action",
+          "Kamma-bhava / Upapatti-bhava, Vipāka, Sa-upādisesa / An-upādisesa Nibbāna, Ariya-aṭṭhaṅgikamagga",
+          "Karma is strictly volition (cetanā) operating without an unchanging soul, and its reversal through the Middle Path—progressing through sīla, samādhi, and paññā—culminates in Nibbāna, the immediate extinction of greed, hatred, and delusion."
+        ],
+        [
+          "Sec. 04",
+          "Right Understanding Deepened: Unprofitable Questions, the Ten Fetters, and Dependent Origination",
+          "Sakkāya-diṭṭhi, Saṃyojana, Ariya-puggala, Lokiya vs. Lokuttara",
+          "Right Understanding replaces both metaphysical dogma and the thicket of self-views with direct perception of the Four Noble Truths and the twelve-link chain of dependent origination—progressing from mundane faith in karma to the supramundane wisdom that breaks all ten fetters."
+        ],
+        [
+          "Sec. 05",
+          "From Dependent Origination to Ethical Discipline and Right Effort",
+          "Paṭicca-samuppāda (Dependent Origination), Kamma-bhava & Uppatti-bhava, Lokiya vs. Lokuttara, Sammā-saṅkappa (Right Thought)",
+          "Conditioned karma drives rebirth across past, present, and future, yet the Noble Eightfold Path replaces blind habit with deliberate ethical restraint, sense-guarding, and fourfold mental effort—always unified by Right Understanding, Right Effort, and Right Mindfulness."
+        ],
+        [
+          "Sec. 06",
+          "The Four Foundations of Mindfulness: From Breathing to Insight",
+          "Satipaṭṭhāna (Four Foundations of Mindfulness), Ānāpāna-sati (Mindfulness of Breathing), Sati-sampajañña (Mindfulness & Clear Comprehension), Paṭikkūla-saññā (Contemplation of Loathsomeness)",
+          "By systematically observing body, feelings, mind, and mind-objects—from the breath and four elements to the hindrances and Noble Truths—Right Mindfulness replaces the illusion of a solid self with direct awareness of conditioned, impermanent processes."
+        ],
+        [
+          "Sec. 07",
+          "Right Concentration, the Four Absorptions, and the Disciple's Gradual Progress",
+          "Upacāra-samādhi vs. Appanā-samādhi, Sukkha-vipassaka vs. Samathayānika, Jhānaṅga (Factors of Absorption), Kammaṭṭhāna (40 Meditation Subjects)",
+          "Concentration unifies the mind in progressive jhānas, yet Nyanatiloka emphasizes that liberation comes only when tranquillity supports direct insight (vipassanā) into impermanence, suffering, and non-self—the culmination of the disciple's gradual training."
+        ],
+        [
+          "Sec. 08",
+          "Insight, Nibbāna, the Silent Thinker, and the True Goal of the Holy Life",
+          "Āsavakkhaya (Cessation of Passions), The Silent Thinker (MN 140), Unshakable Deliverance of the Heart, Dhamma & Vinaya as Refuge",
+          "The Eightfold Path culminates where it began—in Right Understanding transformed into direct insight—dissolving self-conceit and the three taints to reach unshakable deliverance of the heart, with the Dhamma and Vinaya left as humanity's lasting refuge."
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "label": "The Word of the Buddha",
+    "description": "Complete concept map covering all 8 sections, key Pāli terms, practices, and structural models.",
+    "children": [
+      {
+        "label": "Sec. 01: From the Three Jewels to the First Noble Truth: Mapping Suffering and the Material World",
+        "description": "Front Matter, Preface to the Eleventh Edition, Abbreviations & Pāli Pronunciation, Introduction (pp. 1–4), The Four Noble Truths overview (pp. 5–6), and First Noble Truth Part 1: Suffering & the Group of Corporeality (pp. 7–9)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Buddhism is not a revealed religion demanding blind belief, but a human-discovered, canonically preserved diagnostic system (the Four Noble Truths) grounded in the Three Refuges, Five Precepts, and a non-substantial analysis of bodily and mental phenomena."
+          },
+          {
+            "label": "Tipiṭaka",
+            "description": "The 'Three Baskets' of the Pāli Canon: Vinaya Piṭaka (monastic discipline), Sutta Piṭaka (discourses), and Abhidhamma Piṭaka (philosophical systematization)."
+          },
+          {
+            "label": "Tiratana / Tisaraṇa",
+            "description": "The Three Jewels and Threefold Refuge: Buddha (Awakened One), Dhamma (Teaching of Deliverance), and Sangha (Order of Mendicant Monks)."
+          },
+          {
+            "label": "Pañca-sīla",
+            "description": "The Five Moral Precepts forming the minimum ethical baseline: abstaining from killing, stealing, sexual misconduct, false speech, and intoxicants causing heedlessness."
+          },
+          {
+            "label": "Dukkha",
+            "description": "Suffering or unsatisfactoriness encompassing birth, decay, death, sorrow, lamentation, pain, grief, despair, not getting what one desires, and the five groups of existence."
+          },
+          {
+            "label": "Pañcupādānakkhandhā",
+            "description": "The five groups of existence (corporeality, feeling, perception, mental formations, consciousness) that sum up all physical and mental phenomena mistaken for a self."
+          },
+          {
+            "label": "Mahā-bhūta / Dhātu",
+            "description": "The four primary elements of matter present in varying degrees in all material objects: paṭhavī (inertia/solid), āpo (cohesion/fluid), tejo (radiation/heating), and vāyo (vibration/windy)."
+          },
+          {
+            "label": "Upādāya rūpa",
+            "description": "Corporeality derived from the four primary elements—twenty-four Abhidhamma phenomena including sense organs, sense objects (excluding the tactile), vitality, space, and nutriment."
+          },
+          {
+            "label": "Practice: The Threefold Refuge (Tisaraṇa)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: The Five Moral Precepts (Pañca-sīla)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Architecture of the Tipiṭaka and the Four Noble Truths",
+            "description": "How Nyanatiloka organizes the Buddhist canon and introductory practices into the overarching diagnostic sequence."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 02: The Five Aggregates, Not-Self (Anattā), Saṃsāra, and the Threefold Craving",
+        "description": "First Noble Truth Part 2: Four Elements analysis, Remaining Four Khandhas, Three Characteristics, Anattā Doctrine, Three Warnings, Saṃsāra (pp. 10–19), and Second Noble Truth Part 1: Threefold Craving & Dependent Origination intro (pp. 20–21)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Suffering appears inescapable because we misidentify a conditioned, beginningless flow of five aggregates as a permanent 'I' and fuel it with threefold craving—yet seeing the elements and aggregates as empty, transient, and not-self loosens that grip at its root."
+          },
+          {
+            "label": "Cetanā",
+            "description": "Volition—the principal formative factor of the mental-formations group (saṅkhāra-khandha), classified into six domains corresponding to the six sense objects."
+          },
+          {
+            "label": "Tilakkhaṇa",
+            "description": "The Three Characteristics of Existence: impermanence (anicca), suffering/unsatisfactoriness (dukkha), and not-self (anattā)."
+          },
+          {
+            "label": "Anattā",
+            "description": "Not-self or voidness (suñña) of any permanent ego, soul, or substance—either inside or outside the five khandhas."
+          },
+          {
+            "label": "Saṃsāra",
+            "description": "Literally 'perpetual wandering': the unbroken, beginningless sequence of fivefold khandha-combinations cycling through rebirth, aging, and death."
+          },
+          {
+            "label": "Kāma-taṇhā / Bhava-taṇhā / Vibhava-taṇhā",
+            "description": "Threefold craving: for sensual pleasures, for eternal existence (tied to sassata-diṭṭhi), and for self-annihilation (tied to uccheda-diṭṭhi)."
+          },
+          {
+            "label": "Upādāna",
+            "description": "Clinging or grasping—specifically lust for feeling, which fuels the karmic process of becoming (kamma-bhava)."
+          },
+          {
+            "label": "Practice: Contemplation of the Four Primary Elements (MN 28)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: The Three Warnings Reflection (AN 3:35)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: How Feeling Ignites the Cycle of Suffering (MN 38)",
+            "description": "The abbreviated dependent origination link introduced under the Second Noble Truth (p. 21)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 03: Karma, Nibbāna, the Eightfold Path, and the Roots of Wholesome Action",
+        "description": "Second Noble Truth Part 2: Karma & Rebirth (pp. 22–25), Third Noble Truth: Extinction of Suffering & Nibbāna (pp. 26–29), Fourth Noble Truth: The Noble Eightfold Path (pp. 30–32), and Right Understanding Part 1: Four Truths & Ten Courses of Action (pp. 33–35)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Karma is strictly volition (cetanā) operating without an unchanging soul, and its reversal through the Middle Path—progressing through sīla, samādhi, and paññā—culminates in Nibbāna, the immediate extinction of greed, hatred, and delusion."
+          },
+          {
+            "label": "Kamma-bhava / Upapatti-bhava",
+            "description": "The two sides of becoming (bhava): the active volitional karma process (kamma-bhava) and its resultant rebirth process (upapatti-bhava)."
+          },
+          {
+            "label": "Vipāka",
+            "description": "The result or fruit of karma (ripening in the present life, next life, or future lives)—distinct from karma itself, which is strictly volition."
+          },
+          {
+            "label": "Sa-upādisesa / An-upādisesa Nibbāna",
+            "description": "Two aspects of Nibbāna: extinction of impurities during the arahant's life (groups remaining) vs. final extinction of the five khandhas at death (no groups remaining)."
+          },
+          {
+            "label": "Ariya-aṭṭhaṅgikamagga",
+            "description": "The Noble Eightfold Path, the Middle Way between sensual indulgence and self-mortification, grouped under sīla, samādhi, and paññā."
+          },
+          {
+            "label": "Akusala / Kusala Kammapatha",
+            "description": "The ten unwholesome and ten wholesome courses of action spanning bodily, verbal, and mental deeds (MN 9)."
+          },
+          {
+            "label": "Lobha / Dosa / Moha",
+            "description": "The three unwholesome roots: greed, hatred, and delusion (opposite: alobha/unselfishness, adosa/kindness, amoha/wisdom)."
+          },
+          {
+            "label": "Practice: The Noble Eightfold Path (Ariya-aṭṭhaṅgikamagga)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Self-Audit: The Ten Unwholesome & Wholesome Courses of Action (MN 9)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: From Morality to Wisdom: Practical Sequence of the Eightfold Path",
+            "description": "Nyanatiloka's correction of the common linear misreading of the Noble Eightfold Path (pp. 31–32)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 04: Right Understanding Deepened: Unprofitable Questions, the Ten Fetters, and Dependent Origination",
+        "description": "First Factor (Right Understanding) Part 2: Unprofitable Questions, Fetters, Wise vs. Unwise Considerations, Four Stages of Holiness, Mundane vs. Supramundane Path, Three Characteristics Nuance, Self-Views Critique, and Complete 12-Link Dependent Origination (pp. 35–47)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Right Understanding replaces both metaphysical dogma and the thicket of self-views with direct perception of the Four Noble Truths and the twelve-link chain of dependent origination—progressing from mundane faith in karma to the supramundane wisdom that breaks all ten fetters."
+          },
+          {
+            "label": "Sakkāya-diṭṭhi",
+            "description": "Self-illusion, manifesting either as eternalism (sassata-diṭṭhi) or annihilationism (uccheda-diṭṭhi); the first of the ten fetters."
+          },
+          {
+            "label": "Saṃyojana",
+            "description": "The ten fetters binding beings to saṃsāra: self-illusion, scepticism, attachment to rule/ritual, sensual lust, ill-will, fine-material craving, immaterial craving, conceit, restlessness, and ignorance."
+          },
+          {
+            "label": "Ariya-puggala",
+            "description": "The four noble stages (or eight types counting magga/path and phala/fruition): sotāpanna, sakadāgāmi, anāgāmi, and arahant."
+          },
+          {
+            "label": "Lokiya vs. Lokuttara",
+            "description": "Mundane (lokiya) Right Understanding affirming karma and rebirth, vs. supramundane (lokuttara) wisdom conjoined with the four noble paths."
+          },
+          {
+            "label": "Saṅkhārā vs. Dhammā",
+            "description": "Conditioned formations (saṅkhārā: impermanent, dukkha, not-self) vs. all phenomena including unconditioned Nibbāna (dhammā: not-self, though Nibbāna is permanent)."
+          },
+          {
+            "label": "Paṭicca-samuppāda",
+            "description": "Dependent origination: the twelve-link chain showing both how suffering arises from ignorance and how it ceases entirely when ignorance ends."
+          },
+          {
+            "label": "Practice: Replacing Unwise with Wise Considerations (MN 2)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Twelve-Link Dependent Origination: Forward & Reverse Contemplation (SN 12:1)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: The Twelve Links of Dependent Origination (Paṭicca-samuppāda)",
+            "description": "SN 12:1 formula condensed into six sequential pairs showing how ignorance perpetuates the wheel of existence."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 05: From Dependent Origination to Ethical Discipline and Right Effort",
+        "description": "Word of the Buddha, pp. 48–64 (Rebirth-Producing Karma, Dependent Origination, Factors 2–6 of the Noble Eightfold Path: Right Thought, Speech, Action, Livelihood, Right Effort, and opening of Right Mindfulness)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Conditioned karma drives rebirth across past, present, and future, yet the Noble Eightfold Path replaces blind habit with deliberate ethical restraint, sense-guarding, and fourfold mental effort—always unified by Right Understanding, Right Effort, and Right Mindfulness."
+          },
+          {
+            "label": "Paṭicca-samuppāda (Dependent Origination)",
+            "description": "The doctrine of the conditionality of all physical and mental phenomena, explaining across 12 links (nidānas) and three lifetimes how suffering arises from conditions and ceases when they are removed."
+          },
+          {
+            "label": "Kamma-bhava & Uppatti-bhava",
+            "description": "The karma-process (links 1–2 and 8–10: five karmic causes of rebirth) and the rebirth-process (links 3–7 and 11–12: five karma-results)."
+          },
+          {
+            "label": "Lokiya vs. Lokuttara",
+            "description": "Mundane path factors yielding worldly fruits and good results versus supramundane path factors turned away from the world and conjoined with the holy path."
+          },
+          {
+            "label": "Sammā-saṅkappa (Right Thought)",
+            "description": "Thought free from lust (nekkhamma), free from ill-will (avyāpāda), and free from cruelty (avihiṁsā)."
+          },
+          {
+            "label": "Saṁvara / Pahāna / Bhāvanā / Anurakkhaṇa Padhāna",
+            "description": "The four great efforts of Right Effort: to avoid unarisen evil, overcome arisen evil, develop unarisen good, and maintain arisen good."
+          },
+          {
+            "label": "Satta Bojjhaṅgā (Seven Factors of Enlightenment)",
+            "description": "Mindfulness (sati), investigation of phenomena (dhamma-vicaya), energy (viriya), rapture (pīti), tranquillity (passaddhi), concentration (samādhi), and equanimity (upekkhā)."
+          },
+          {
+            "label": "Practice: The Four Great Efforts (AN 4:13, 14) & Five Methods for Overcoming Unwholesome Thoughts (MN 20)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Dependent Origination (Paṭicca-samuppāda) Across Three Lifetimes",
+            "description": "The 12 links (nidānas) divided into karma-process (causes) and rebirth-process (results) as diagrammed on p. 50."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 06: The Four Foundations of Mindfulness: From Breathing to Insight",
+        "description": "Word of the Buddha, pp. 65–76 (Seventh Factor: Right Mindfulness — Contemplations of Body, Feelings, Mind, Mind-Objects; Ten Blessings & Six Psychical Powers; opening of Ānāpāna-sati culminating in Nibbāna)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "By systematically observing body, feelings, mind, and mind-objects—from the breath and four elements to the hindrances and Noble Truths—Right Mindfulness replaces the illusion of a solid self with direct awareness of conditioned, impermanent processes."
+          },
+          {
+            "label": "Satipaṭṭhāna (Four Foundations of Mindfulness)",
+            "description": "The direct path to Nibbāna comprising contemplations of body (kāya), feelings (vedanā), mind (citta), and mind-objects (dhamma)."
+          },
+          {
+            "label": "Ānāpāna-sati (Mindfulness of Breathing)",
+            "description": "Meditation on inhalations and exhalations, usable for tranquillity (samatha), insight (vipassanā), or both combined."
+          },
+          {
+            "label": "Sati-sampajañña (Mindfulness & Clear Comprehension)",
+            "description": "Sustained awareness across daily bodily activities, guided by fourfold clear comprehension of intention, advantage, duty, and reality."
+          },
+          {
+            "label": "Paṭikkūla-saññā (Contemplation of Loathsomeness)",
+            "description": "Inspecting the 32 constituent parts of the body from soles to hair to undercut sensual attachment."
+          },
+          {
+            "label": "Abhiññā (Six Psychical Powers)",
+            "description": "Five mundane supernormal knowledges (magic, heavenly ear, mind-reading, past lives, heavenly eye) plus the supramundane cessation of passions (āsavakkhaya)."
+          },
+          {
+            "label": "Vohāra-vacana vs. Paramattha",
+            "description": "Conventional speech (\"I feel,\" \"I go\") versus absolute truth (only feelings, processes, or moments of consciousness without a self)."
+          },
+          {
+            "label": "Practice: Mindfulness of Breathing (Ānāpāna-sati, DN 22)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: The Four Postures & Clear Comprehension (Sati-sampajañña, DN 22)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Contemplation of the 32 Parts of the Body (Paṭikkūla-saññā, DN 22)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Analysis of the Four Elements (Dhātu, DN 22)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: The Nine Cemetery Meditations (DN 22)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Contemplation of Feelings, Mind, and Mind-Objects (DN 22)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: The Four Foundations of Mindfulness & Their Mapping to the Five Aggregates",
+            "description": "Structural overview of Satipaṭṭhāna (DN 22) and Nyanatiloka's aggregate correspondence (p. 76)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 07: Right Concentration, the Four Absorptions, and the Disciple's Gradual Progress",
+        "description": "Word of the Buddha, pp. 77–88 (Completion of MN 118 Ānāpāna-sati, Eighth Factor: Right Concentration, Four Fine-Material & Four Immaterial Jhānas, 40 Meditation Subjects, and Gradual Development of the Eightfold Path up to the Absorptions)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Concentration unifies the mind in progressive jhānas, yet Nyanatiloka emphasizes that liberation comes only when tranquillity supports direct insight (vipassanā) into impermanence, suffering, and non-self—the culmination of the disciple's gradual training."
+          },
+          {
+            "label": "Upacāra-samādhi vs. Appanā-samādhi",
+            "description": "Neighbourhood concentration (approaching jhāna, where vipassanā insight operates) versus attainment concentration (full absorption inside the four jhānas, senses suspended)."
+          },
+          {
+            "label": "Sukkha-vipassaka vs. Samathayānika",
+            "description": "One who realizes a supramundane path via bare insight alone versus one who cultivates the jhānas (tranquillity) before attaining insight."
+          },
+          {
+            "label": "Jhānaṅga (Factors of Absorption)",
+            "description": "The five mental constituents of the 1st jhāna—vitakka, vicāra, pīti, sukha, cittekaggatā—progressively dropped in jhānas 2–4."
+          },
+          {
+            "label": "Kammaṭṭhāna (40 Meditation Subjects)",
+            "description": "Visuddhimagga's catalog of meditation objects grouped by whether they lead to neighbourhood concentration, 1st jhāna, 1st–3rd jhāna, or all four jhānas."
+          },
+          {
+            "label": "Arūpa-jhāna (Immaterial Absorptions)",
+            "description": "Four progressive refined states based on the 4th jhāna: unbounded space, unbounded consciousness, nothingness, and neither-perception-nor-non-perception."
+          },
+          {
+            "label": "Vijjā-vimutti",
+            "description": "Wisdom and deliverance, brought to full perfection by developing the seven factors of enlightenment grounded in renunciation."
+          },
+          {
+            "label": "Practice: Ānāpāna-sati: Sixteen Steps Perfecting Mind-Objects & Seven Enlightenment Factors (MN 118)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: The Four Fine-Material Absorptions (Jhāna, DN 22 & MN 43)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Progressive Refinement of Factors Across the Four Jhānas",
+            "description": "Each absorption drops coarser factors as mental stillness deepens (DN 22, MN 43)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 08: Insight, Nibbāna, the Silent Thinker, and the True Goal of the Holy Life",
+        "description": "Word of the Buddha, pp. 89–92 (Insight [First Factor], Nibbāna, The Silent Thinker, The True Goal, and Publisher Back Matter)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Eightfold Path culminates where it began—in Right Understanding transformed into direct insight—dissolving self-conceit and the three taints to reach unshakable deliverance of the heart, with the Dhamma and Vinaya left as humanity's lasting refuge."
+          },
+          {
+            "label": "Āsavakkhaya (Cessation of Passions)",
+            "description": "Destruction of the three taints: sensual passion (kāmāsava), passion for existence (bhavāsava), and ignorance (avijjāsava)."
+          },
+          {
+            "label": "The Silent Thinker (MN 140)",
+            "description": "One who has overcome all vain self-referential thoughts (\"I am,\" \"I am this,\" \"I shall be,\" \"I shall not be\") and therefore no longer arises, ages, dies, or trembles."
+          },
+          {
+            "label": "Unshakable Deliverance of the Heart",
+            "description": "The sole essence and true goal of the holy life (MN 29)—transcending wealth, fame, and even morality, concentration, or knowledge as ends in themselves."
+          },
+          {
+            "label": "Dhamma & Vinaya as Refuge",
+            "description": "The Doctrine and Discipline appointed by the Buddha as the disciples' lasting master, island, and refuge after his passing (DN 16)."
+          },
+          {
+            "label": "Practice: Insight Contemplation on the Five Aggregates and Turning to the Deathless (AN 9:36)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Culmination of the Disciple's Path: From Insight to Refuge",
+            "description": "Final movement of Nyanatiloka's outline from AN 9:36 through DN 16 (pp. 89–90)."
+          }
+        ]
+      }
+    ]
+  }
+}

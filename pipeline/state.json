@@ -8,7 +8,132 @@
       "actual_chars": 346646,
       "pct_of_original": 37.2,
       "errors": [],
-      "updatedAt": "2026-12-29T12:24:25.219394+00:00"
+      "updatedAt": "2026-12-29T13:12:13.946379+00:00"
+    },
+    "BK-002": {
+      "status": "pending",
+      "chapters_done": 0,
+      "target_chapters": 21,
+      "content_chars": 0,
+      "actual_chars": 0,
+      "pct_of_original": 0.0,
+      "errors": [
+        "BK-002: missing meta.json",
+        "BK-002: 0/21 chapters generated",
+        "BK-002: total prose 0 < 30% floor 116,886",
+        "BK-002: missing extras.json"
+      ],
+      "updatedAt": "2026-12-29T13:12:13.947071+00:00"
+    },
+    "BK-003": {
+      "status": "pending",
+      "chapters_done": 0,
+      "target_chapters": 17,
+      "content_chars": 0,
+      "actual_chars": 0,
+      "pct_of_original": 0.0,
+      "errors": [
+        "BK-003: missing meta.json",
+        "BK-003: 0/17 chapters generated",
+        "BK-003: total prose 0 < 30% floor 74,022",
+        "BK-003: missing extras.json"
+      ],
+      "updatedAt": "2026-12-29T13:12:13.947389+00:00"
+    },
+    "BK-004": {
+      "status": "pending",
+      "chapters_done": 0,
+      "target_chapters": 18,
+      "content_chars": 0,
+      "actual_chars": 0,
+      "pct_of_original": 0.0,
+      "errors": [
+        "BK-004: missing meta.json",
+        "BK-004: 0/18 chapters generated",
+        "BK-004: total prose 0 < 30% floor 98,526",
+        "BK-004: missing extras.json"
+      ],
+      "updatedAt": "2026-12-29T13:12:13.947669+00:00"
+    },
+    "BK-005": {
+      "status": "verified",
+      "chapters_done": 10,
+      "target_chapters": 10,
+      "content_chars": 67721,
+      "actual_chars": 155379,
+      "pct_of_original": 38.2,
+      "errors": [],
+      "updatedAt": "2026-12-29T13:12:23.947830+00:00"
+    },
+    "BK-006": {
+      "status": "pending",
+      "chapters_done": 0,
+      "target_chapters": 83,
+      "content_chars": 0,
+      "actual_chars": 0,
+      "pct_of_original": 0.0,
+      "errors": [
+        "BK-006: missing meta.json",
+        "BK-006: 0/83 chapters generated",
+        "BK-006: total prose 0 < 30% floor 154,606",
+        "BK-006: missing extras.json"
+      ],
+      "updatedAt": "2026-12-29T13:12:13.951669+00:00"
+    },
+    "BK-007": {
+      "status": "pending",
+      "chapters_done": 0,
+      "target_chapters": 43,
+      "content_chars": 0,
+      "actual_chars": 0,
+      "pct_of_original": 0.0,
+      "errors": [
+        "BK-007: missing meta.json",
+        "BK-007: 0/43 chapters generated",
+        "BK-007: total prose 0 < 30% floor 240,977",
+        "BK-007: missing extras.json"
+      ],
+      "updatedAt": "2026-12-29T13:12:13.952053+00:00"
+    },
+    "BK-008": {
+      "status": "pending",
+      "chapters_done": 0,
+      "target_chapters": 48,
+      "content_chars": 0,
+      "actual_chars": 0,
+      "pct_of_original": 0.0,
+      "errors": [
+        "BK-008: missing meta.json",
+        "BK-008: 0/48 chapters generated",
+        "BK-008: total prose 0 < 30% floor 90,296",
+        "BK-008: missing extras.json"
+      ],
+      "updatedAt": "2026-12-29T13:12:13.952405+00:00"
+    },
+    "BK-009": {
+      "status": "pending",
+      "chapters_done": 0,
+      "target_chapters": 15,
+      "content_chars": 0,
+      "actual_chars": 0,
+      "pct_of_original": 0.0,
+      "errors": [
+        "BK-009: missing meta.json",
+        "BK-009: 0/15 chapters generated",
+        "BK-009: total prose 0 < 30% floor 83,292",
+        "BK-009: missing extras.json"
+      ],
+      "updatedAt": "2026-12-29T13:12:13.952668+00:00"
+    },
+    "BK-010": {
+      "status": "verified",
+      "chapters_done": 8,
+      "target_chapters": 8,
+      "content_chars": 53102,
+      "actual_chars": 130923,
+      "pct_of_original": 38.6,
+      "errors": [],
+      "updatedAt": "2026-12-29T13:12:13.959858+00:00"
     }
   }
 }

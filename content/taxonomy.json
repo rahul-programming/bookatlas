@@ -1,15 +1,90 @@
 {
-  "generatedAt": "2026-12-29T12:59:05.563871+00:00",
-  "totalBooks": 1,
+  "generatedAt": "2026-12-29T13:12:33.493988+00:00",
+  "totalBooks": 10,
   "domains": [
     {
       "slug": "philosophy-contemplative",
       "name": "Philosophy & Contemplative",
       "description": "Classical and modern philosophy, ethics, epistemology, and contemplative traditions.",
-      "bookCount": 1,
+      "bookCount": 10,
       "subtopics": [
         {
-          "name": "Eastern & Contemplative",
+          "name": "Abhidhamma & Buddhist Psychology",
+          "count": 2,
+          "books": [
+            {
+              "id": "BK-006",
+              "title": "Abhidhamma in Daily Life",
+              "author": "Ashin Janakabhivamsa"
+            },
+            {
+              "id": "BK-009",
+              "title": "Abhidhamma Studies",
+              "author": "Nyanaponika Thera"
+            }
+          ]
+        },
+        {
+          "name": "Core Doctrine & Liberation Path",
+          "count": 2,
+          "books": [
+            {
+              "id": "BK-005",
+              "title": "Road to Liberation",
+              "author": "Anson"
+            },
+            {
+              "id": "BK-010",
+              "title": "The Word of the Buddha",
+              "author": "Nyanatiloka"
+            }
+          ]
+        },
+        {
+          "name": "Mental Cultivation & Practice",
+          "count": 2,
+          "books": [
+            {
+              "id": "BK-002",
+              "title": "The Mind Overcoming Its Cankers",
+              "author": "Acharya Buddharakkhita"
+            },
+            {
+              "id": "BK-008",
+              "title": "Just Seeing",
+              "author": "Cynthia Thatcher"
+            }
+          ]
+        },
+        {
+          "name": "Thai Forest Tradition & Insight",
+          "count": 2,
+          "books": [
+            {
+              "id": "BK-003",
+              "title": "A Still Forest Pool",
+              "author": "Jack Kornfield"
+            },
+            {
+              "id": "BK-004",
+              "title": "Meditation",
+              "author": "Ajahn Chah"
+            }
+          ]
+        },
+        {
+          "name": "Life of the Buddha & Canon",
+          "count": 1,
+          "books": [
+            {
+              "id": "BK-007",
+              "title": "The Life of the Buddha",
+              "author": "Bhikkhu Nyanamoli"
+            }
+          ]
+        },
+        {
+          "name": "Tibetan Buddhism & Science of Mind",
           "count": 1,
           "books": [
             {
@@ -23,17 +98,115 @@
     }
   ],
   "tagIndex": {
-    "decision": [
+    "abhidhamma": [
+      "BK-006",
+      "BK-009"
+    ],
+    "ajahn-chah": [
+      "BK-003",
+      "BK-004"
+    ],
+    "meditation": [
+      "BK-001",
+      "BK-004"
+    ],
+    "pali-canon": [
+      "BK-007",
+      "BK-010"
+    ],
+    "vipassana": [
+      "BK-003",
+      "BK-008"
+    ],
+    "asavas": [
+      "BK-002"
+    ],
+    "bare-attention": [
+      "BK-008"
+    ],
+    "biography": [
+      "BK-007"
+    ],
+    "buddhasasana": [
+      "BK-005"
+    ],
+    "buddhist-psychology": [
+      "BK-009"
+    ],
+    "cankers": [
+      "BK-002"
+    ],
+    "cetasika": [
+      "BK-006"
+    ],
+    "citta": [
+      "BK-006"
+    ],
+    "compassion": [
       "BK-001"
     ],
-    "logic": [
+    "daily-life": [
+      "BK-006"
+    ],
+    "dhammas": [
+      "BK-009"
+    ],
+    "eightfold-path": [
+      "BK-010"
+    ],
+    "forest-tradition": [
+      "BK-003"
+    ],
+    "four-noble-truths": [
+      "BK-010"
+    ],
+    "gotama": [
+      "BK-007"
+    ],
+    "happiness": [
       "BK-001"
     ],
-    "nature": [
+    "insight": [
+      "BK-004"
+    ],
+    "letting-go": [
+      "BK-003"
+    ],
+    "liberation": [
+      "BK-005"
+    ],
+    "mind-training": [
+      "BK-002"
+    ],
+    "neuroscience": [
       "BK-001"
     ],
-    "proof": [
-      "BK-001"
+    "noble-path": [
+      "BK-005"
+    ],
+    "nyanaponika": [
+      "BK-009"
+    ],
+    "nyanatiloka": [
+      "BK-010"
+    ],
+    "perception": [
+      "BK-008"
+    ],
+    "practice": [
+      "BK-005"
+    ],
+    "samadhi": [
+      "BK-004"
+    ],
+    "seeing": [
+      "BK-008"
+    ],
+    "suttas": [
+      "BK-007"
+    ],
+    "theravada": [
+      "BK-002"
     ]
   }
 }

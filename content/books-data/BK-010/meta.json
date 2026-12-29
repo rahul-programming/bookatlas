@@ -1,0 +1,94 @@
+{
+  "title": "The Word of the Buddha",
+  "author": "Nyanatiloka Mahathera",
+  "onePageSummary": {
+    "elevatorPitch": "The first strictly systematic anthology of the Buddha's core teachings in the Master's own words from the Pāli Sutta Piṭaka, organized entirely within the liberating architecture of the Four Noble Truths and the Noble Eightfold Path.",
+    "executiveSummary": "Originally published in German in 1906 and in English in 1907, Nyanatiloka Mahāthera's The Word of the Buddha distills the vast five collections of the Sutta Piṭaka (Dīgha, Majjhima, Aṅguttara, Saṃyutta, and Khuddaka Nikāyas) into a single, connected manual. Its guiding purpose—echoed in the epigraph from the Aṅguttara Nikāya, 'Not only the fact of suffering do I teach, but also deliverance from it'—is to show that every Buddhist analysis of mind, matter, karma, and rebirth converges upon liberation from dukkha. Beginning with the Three Jewels (Buddha, Dhamma, Sangha) and Five Precepts, the book systematically unfolds the Four Noble Truths: (1) Suffering (the five aggregates, the three characteristics, anattā, and saṃsāra); (2) the Origin of Suffering (threefold craving, dependent origination, and karma as volition); (3) the Extinction of Suffering (Nibbāna, the arahant, and the Unborn); and (4) the Path leading to Extinction (the Noble Eightfold Path). Each path factor is then unpacked through canonical suttas, culminating in Right Mindfulness (satipaṭṭhāna), Right Concentration (jhāna), and the gradual training of the disciple.",
+    "coreThesis": "All authentic teachings of the Buddha form one coherent, verifiable system centered on the Four Noble Truths: existence is conditioned, impermanent, unsatisfactory, and devoid of a permanent self (anattā); craving rooted in ignorance drives the karmic cycle of suffering (saṃsāra); yet because suffering arises dependently, its complete extinction (Nibbāna) is attainable in this life through ethical conduct (sīla), mental cultivation (samādhi), and liberating wisdom (paññā).",
+    "keyPillars": [
+      {
+        "title": "Direct Canonical Grounding",
+        "description": "Every doctrinal claim is delivered through direct translations from the Sutta Piṭaka, accompanied by precise Pāli terminology and Nyanatiloka's concise explanatory notes, relieving students from having to navigate the voluminous canon unaided."
+      },
+      {
+        "title": "Non-Self (Anattā) and the Five Aggregates",
+        "description": "What appears to be a permanent ego or soul is analyzed into five ever-changing, conditioned groups (khandhas)—corporeality, feeling, perception, mental formations, and consciousness—all marked by impermanence (anicca), suffering (dukkha), and not-self (anattā)."
+      },
+      {
+        "title": "Conditionality and Impersonal Karma",
+        "description": "Through dependent origination (paṭicca-samuppāda) and karma defined strictly as volition (cetanā), the Buddha explains continuity across lifetimes without invoking a creator god or a transmigrating soul."
+      },
+      {
+        "title": "Nibbāna as Realizable Extinction",
+        "description": "Freedom is not speculative metaphysics but the verifiable fading away of greed, hatred, and delusion (sa-upādisesa-nibbāna), culminating at the arahant's death in the final cessation of the five-khandha process (an-upādisesa-nibbāna)."
+      },
+      {
+        "title": "The Eightfold Path as Integrated Training",
+        "description": "Though numbered starting with Right Understanding to highlight its guiding role, actual practice progresses through Morality (sīla), Concentration (samādhi), and Wisdom (paññā), uniting ethical restraint, mental steadiness, and direct insight."
+      }
+    ],
+    "frameworkName": "The Four Noble Truths & Eightfold Path Architecture",
+    "frameworkSummary": "Nyanatiloka arranges the entire Sutta Piṭaka as a medical-diagnostic sequence culminating in a threefold practical discipline.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Diagnose the Condition (Dukkha)",
+        "summary": "Recognize suffering in all forms—birth, decay, death, grief, and the unsatisfactory five aggregates—across the vast sweep of saṃsāra."
+      },
+      {
+        "step": 2,
+        "name": "Identify the Cause (Dukkha-Samudaya)",
+        "summary": "Trace suffering to threefold craving (kāma-, bhava-, and vibhava-taṇhā), volitional action (karma), and the twelve-link chain of dependent origination rooted in ignorance."
+      },
+      {
+        "step": 3,
+        "name": "Verify the Cure (Dukkha-Nirodha)",
+        "summary": "Understand that because suffering is dependently arisen, the extinction of craving, clinging, greed, hatred, and delusion yields Nibbāna—the unconditioned peace."
+      },
+      {
+        "step": 4,
+        "name": "Establish Ethical Foundation (Sīla)",
+        "summary": "Cultivate Right Speech, Right Action, and Right Livelihood—resting on the Five Precepts and the ten wholesome courses of action—as the indispensable base of training."
+      },
+      {
+        "step": 5,
+        "name": "Train the Mind (Samādhi)",
+        "summary": "Develop Right Effort, Right Mindfulness, and Right Concentration to subdue hindrances and stabilize attention for clear observation."
+      },
+      {
+        "step": 6,
+        "name": "Perfect Liberating Wisdom (Paññā)",
+        "summary": "Deepen initial Right Understanding and Right Thought into supramundane insight (vipassanā) that breaks the ten fetters across the four stages of holiness: sotāpanna, sakadāgāmi, anāgāmi, and arahant."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Beginners Seeking an Authentic Overview",
+        "recommendedChapters": "Ch. 1, Ch. 3",
+        "rationale": "Start with the Introduction (Three Jewels and Five Precepts) and the overview of the Four Noble Truths and Eightfold Path structure to orient yourself in core Buddhist concepts."
+      },
+      {
+        "goalOrAudience": "Philosophical Readers & Comparativists",
+        "recommendedChapters": "Ch. 2, Ch. 4",
+        "rationale": "Dive into the analysis of the five aggregates, anattā, saṃsāra, karma, dependent origination, the unanswered metaphysical questions, and the critique of eternalism and annihilationism."
+      },
+      {
+        "goalOrAudience": "Practitioners Focusing on Ethics and Mind Training",
+        "recommendedChapters": "Ch. 3–Ch. 8",
+        "rationale": "Follow the ten wholesome courses of action, the transition from mundane to supramundane Right Understanding, and the subsequent chapters on Right Thought through Right Concentration and the gradual path."
+      }
+    ],
+    "strengths": [
+      "Strict fidelity to the Pāli Canon: lets the Buddha's discourses speak directly rather than filtering them through modern speculation.",
+      "Unmatched structural clarity: compresses five vast nikāyas into one logical, cross-referenced outline with consistent Pāli terminology.",
+      "Clear distinction between conventional speech and ultimate reality, preventing common misunderstandings of karma, rebirth, and anattā.",
+      "Explicitly corrects the widespread error of treating the Eightfold Path as strictly linear from step 1 to step 8."
+    ],
+    "internalTensionsAndDebates": [
+      "Scope of 'all dhammas are not-self': Nyanatiloka carefully notes that while all conditioned formations (saṅkhārā) are impermanent and dukkha, the unconditioned Nibbāna-dhamma is permanent yet still devoid of self (anattā).",
+      "Karma vs. fatalism and selfhood: karma explains destiny without an unchanging soul passing from life to life—requiring the wave metaphor to bridge moral accountability and impersonality.",
+      "Unanswered questions vs. practical urgency: the Buddha refuses to commit to speculative cosmologies (eternal vs. temporal world, fate of the Tathāgata), insisting on pulling out the poisoned arrow of suffering first.",
+      "Sequence vs. simultaneity in the Eightfold Path: Right Understanding is placed first even though its full perfection follows sīla and samādhi, requiring a dual framing (mundane beginning vs. supramundane culmination)."
+    ]
+  }
+}

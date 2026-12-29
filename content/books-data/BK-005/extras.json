@@ -1,0 +1,579 @@
+{
+  "ideaCards": [
+    {
+      "id": "IC-01",
+      "type": "Core Doctrine",
+      "title": "Dependent Origination Is Conditionality, Not Fatalism",
+      "content": "The essence of the Dhamma is summarized by Arahat Assaji's stanza: whatever arises from a cause, the Buddha has explained both its cause and its cessation. Conditionality operates continuously without any external controlling agency—meaning suffering is neither accidental nor unchangeable."
+    },
+    {
+      "id": "IC-02",
+      "type": "Framework",
+      "title": "The Four Noble Truths as Medical Architecture",
+      "content": "Suffering (dukkha), its origin in craving rooted in ignorance (taṇhā/avijjā), its cessation (Nibbāna), and the Noble Eightfold Path map directly onto the twelve links of paṭiccasamuppāda: arising order shows the first two truths; ceasing order reveals the third and fourth."
+    },
+    {
+      "id": "IC-03",
+      "type": "Principle",
+      "title": "Three-Legged Stool of the Eightfold Path",
+      "content": "Morality (sīla), concentration (samādhi), and wisdom (paññā) depend on one another like the legs of a three-legged stool. Remove any single leg and the entire practice collapses."
+    },
+    {
+      "id": "IC-04",
+      "type": "Ontology",
+      "title": "This Fathom-Long Body Is the 'World'",
+      "content": "In Buddhist discourse, 'loka' (world) disintegrates (lujjati) moment by moment. The eye, ear, nose, tongue, body, and mind—not merely the external cosmos—constitute the conditioned world where suffering arises and liberation is realized."
+    },
+    {
+      "id": "IC-05",
+      "type": "Insight",
+      "title": "Rebirth Without a Migrating Soul",
+      "content": "As the Buddha corrected the monk Sāti, consciousness is dependently arisen—never a permanent entity passing between lives. Like one candle lighting another, conditionality and kammic energy carry forward at conception (cuti-citta → paṭisandhi-citta / gandhabba) with none of the five aggregates migrating."
+    },
+    {
+      "id": "IC-06",
+      "type": "Mechanism",
+      "title": "Linear and Synchronic Causation Intersect",
+      "content": "Following Thanissaro Bhikkhu's analysis of the four-line formula ('When this is, that is / From the arising of this, that arises'), every present event is shaped jointly by conditions flowing from the past (linear) and conditions operating simultaneously in the present (synchronic)."
+    },
+    {
+      "id": "IC-07",
+      "type": "Strategy",
+      "title": "Two Breakpoints in the Chain of Saṃsāra",
+      "content": "The twelve-linked cycle can be severed at two strategic points: craving (stopped by observing every sensation with equanimity, free from greed, hatred, and delusion) and ignorance (eradicated by vipassanā wisdom)."
+    },
+    {
+      "id": "IC-08",
+      "type": "Core Doctrine",
+      "title": "The Upanisā Sutta Pivot to Transcendence",
+      "content": "By replacing 'ageing and death' with 'suffering' (dukkha) at link twelve, the Upanisā Sutta turns mundane dependent origination into an eleven-step supramundane spiral: suffering → confidence → gladness → rapture → tranquillity → happiness → concentration → seeing reality → disenchantment → dispassion → liberation → destruction of taints."
+    },
+    {
+      "id": "IC-09",
+      "type": "Framework",
+      "title": "Three Progressive Levels of Wisdom",
+      "content": "Realizing the Dhamma unfolds from sutamaya-paññā (reading or hearing the teaching), through cintāmaya-paññā (reflection and contemplation), to bhāvanāmaya-paññā (direct experiential insight developed via vipassanā meditation)."
+    },
+    {
+      "id": "IC-10",
+      "type": "Practice",
+      "title": "The Six Ps of Daily Meditation",
+      "content": "After choosing a daily time and quiet place, consistent practice depends on posture, practice, patience, perseverance, and still more practice—preceded by checking ethical integrity (sīla) and radiating goodwill (brahmavihāra)."
+    },
+    {
+      "id": "IC-11",
+      "type": "Pitfall",
+      "title": "Corruptions of Insight (Vipassanā Upakkilesa)",
+      "content": "Bright lights, perceived auras, intense rapture, sudden clarity, or surges of energy signal real meditative momentum—but become obstacles (kilesa) the moment a practitioner clings to them or mistakes them for enlightenment. View them equanimously as impermanent, unsatisfactory, and non-self."
+    },
+    {
+      "id": "IC-12",
+      "type": "Principle",
+      "title": "Equanimity Beats Anxious Striving",
+      "content": "Dedicated effort must never turn into tense over-straining. When balanced by equanimity and proper reflection (yoniso-manasikāra), living the Dhamma becomes 'second nature' like breathing—explaining why the Ariya Sangha are depicted with smiling faces."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Tangled Ball of String",
+      "explanation": "Quoted from Majjhima Nikāya ii.55 (introduced in Section 1 and recalled in Chapter 7), the Buddha warns that failing to understand and penetrate dependent origination leaves humanity 'entangled like a tangled ball of string,' unable to pass beyond the round of saṃsāra."
+    },
+    {
+      "title": "The Three-Legged Stool",
+      "explanation": "In Chapter 1 (Section 2), morality (sīla), concentration (samādhi), and wisdom (paññā) are compared to a three-legged stool: take away any single leg and the whole structure collapses."
+    },
+    {
+      "title": "The City of Iron Walls and Mustard Seeds",
+      "explanation": "In Chapter 2 (Section 2), to illustrate the unimaginable length of an aeon (kappa), a text pictures an iron-walled city one yojana cube filled with mustard seeds; removing one seed every hundred years would empty the city sooner than an aeon passes."
+    },
+    {
+      "title": "One Lighted Candle Lighting Another",
+      "explanation": "In Chapter 4 (Section 6), ancient commentaries compare rebirth-consciousness and kammic transfer to lighting one candle from another: nothing substantial moves across, yet the light continues—showing rebirth without a migrating soul."
+    },
+    {
+      "title": "The Felled Tree With Roots Untouched",
+      "explanation": "Quoting Dhammapada 338 in Chapter 5 (Section 7), Anson warns that just as a felled tree with intact roots sends up fresh shoots, craving and aversion will generate suffering again and again until uprooted at the source."
+    },
+    {
+      "title": "The Attention-Deficit Monkey Mind",
+      "explanation": "In Chapter 6 (Section 8), the untrained mind during breath meditation is likened to a restless monkey leaping from branch to branch in search of greener pastures despite sitting amid tender leaves and ripe fruit."
+    },
+    {
+      "title": "The Clear Pond and the Rare Gem",
+      "explanation": "In Chapter 6 (Section 8), a sutta simile portrays wisdom as a rare gem at the bottom of a clear pond obscured by the five hindrances: sensual desire (bright dyes), anger (boiling water), sloth/torpor (dense algae), restlessness (wind-swept surface), and doubt (muddied water)."
+    },
+    {
+      "title": "Serving Rice With the Same Spoon",
+      "explanation": "In Chapter 6 (Section 9), Anson quotes a Sinhala saying to capture impartial loving-kindness (mettā): extending goodwill equally from loved ones to disagreeable people is like serving rice to everyone with the very same spoon."
+    },
+    {
+      "title": "The Zen Master's 'Ten, Twenty, Thirty Years'",
+      "explanation": "In Chapter 7 (Section 10, citing Steve Hagen's Buddhism Plain and Simple), each time an impatient student insists he will work even harder for enlightenment, the master doubles or lengthens the estimate—illustrating how anxious striving pushes liberation further away."
+    }
+  ],
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "Complete Book Synthesis: Sections 01–10 (Full Arc)",
+      "caption": "End-to-end overview of every section in Road to Liberation.",
+      "headers": [
+        "Section",
+        "Headline & Focus",
+        "Key Concepts & Terms",
+        "Core Takeaway"
+      ],
+      "rows": [
+        [
+          "Sec. 01",
+          "From Palace to Bodhi Tree: Framing Dependent Origination and the First Noble Truth",
+          "Paṭiccasamuppāda, Anicca, Dukkha, Anatta, Vipassanā, Nibbāna",
+          "Dependent origination (paṭiccasamuppāda) and the Four Noble Truths are not academic doctrines to be memorized; they form a practical, middle-way guide—modeled on the Buddha's own night of awakening—for directly observing unsatisfactoriness inside this fathom-long body and attaining freedom from rebirth."
+        ],
+        [
+          "Sec. 02",
+          "Untangling the Tangle: The Four Noble Truths, the Eightfold Path, and Beginningless Saṃsāra",
+          "Taṇhā & Upādāna, Sīla, Samādhi, Paññā, Anusaya / Kilesa, Sutamaya / Cintāmaya / Bhāvanāmaya-paññā",
+          "Freedom from beginningless saṃsāra requires all three overlapping pillars of the Eightfold Path—ethical restraint anchored in pure intention, present-moment mental mastery, and a three-legged wisdom that moves beyond blind faith and theory into direct meditative eradication of latent defilements."
+        ],
+        [
+          "Sec. 03",
+          "Anatomy of Mind and Matter: The Five Aggregates, Mind-Moments, Elements, and Volitional Kamma",
+          "Five Aggregates (Khandha), Bhavaṅga & Javana, Papañca, Citta",
+          "What feels like a solid, permanent person is a rapidly flickering stream of mind-moments (cittas) and four dynamic material elements, where ethically decisive volitions (javana / cetanā) continuously plant kammic seeds that keep the cycle turning until greed, hatred, and delusion cease."
+        ],
+        [
+          "Sec. 04",
+          "Re-Becoming, the Three Universal Marks, and the Three Doors to Liberation",
+          "Na ca so, na ca añño, Bhava (Re-Becoming), Three Universal Characteristics, Conditionality",
+          "Life persists through causal continuity ('neither the same nor another') rather than an abiding soul; deeply contemplating impermanence, unsatisfactoriness, and non-self turns the very fabric of conditioned existence into three liberating doorways to the unconditioned."
+        ],
+        [
+          "Sec. 05",
+          "The Ten Fetters and the Twelve-Link Architecture of Paṭiccasamuppāda",
+          "Four Supramundane Paths, Avijjā (Ignorance), Anuloma & Patiloma, Four-Fold Clinging (Upādāna)",
+          "Paṭiccasamuppāda explains both the origin (anuloma) and cessation (patiloma) of suffering through twelve specifically conditioned links—not as a rigid linear chain, but as a deep, symbiotic network anchored by ignorance and self-view whose unraveling frees beings across the four supramundane paths."
+        ],
+        [
+          "Sec. 06",
+          "From Rebirth-Consciousness to Embryology: How Conditionality Sustains and Breaks the Cycle",
+          "Cuti-citta / Paṭisandhi-citta / Bhavaṅga, Gandhabba, Vipākavaṭṭa (Round of Results), Uppāda, ṭhiti, bhaṅga",
+          "Rebirth and lived experience operate through impersonal conditionality—like one candle lighting another—with no permanent soul migrating; breaking the chain requires interrupting craving and ignorance through insight meditation."
+        ],
+        [
+          "Sec. 07",
+          "The Upanisā Sutta: Turning Mundane Conditionality into the Supramundane Road to Liberation",
+          "Āsavas (Taints / Cankers), Transcendental Dependent Origination, Three Levels of Wisdom, Pāramis",
+          "The same causal law that traps beings in suffering also frees them: when suffering triggers confidence rather than craving, the Upanisā Sutta carries the practitioner step by step through joy, concentration, and vipassanā insight to liberation."
+        ],
+        [
+          "Sec. 08",
+          "Preparing the Ground: The Six Ps, Breath Concentration, Five Hindrances, and Walking Meditation",
+          "The Six Ps, Brahma-vihāra (Four Sublime States), Five Nīvaraṇas (Hindrances), Sati-sampajañña",
+          "Meditation progresses reliably when grounded in ethics (sīla) and goodwill (brahmavihāra), stabilized by non-controlling breath awareness, defended against the five hindrances through bare recognition, and extended into embodied walking mindfulness."
+        ],
+        [
+          "Sec. 09",
+          "Deepening Vipassanā: The Five-Stage Step, Four Elements, Paṭiccasamuppāda Contemplation, and Stream-Entry",
+          "Nāma-rūpa-pariccheda-ñāṇa, Vipassanā Upakkilesa (Corruptions of Insight), Four Primary Elements (Rūpa), Sotāpatti-magga-ñāṇa & Phala-ñāṇa",
+          "Slowing attention reveals mind, intention, and the four physical elements arising together; applying that clarity to the twelve links—and letting go of alluring 'corruptions of insight'—opens the door to bare observation and stream-entry."
+        ],
+        [
+          "Sec. 10",
+          "Equanimity Over Striving, Study Pathways, and Glossary Notes for Continued Practice",
+          "Yoniso-manasikāra, Ariya Sangha, Tipiṭaka ('Three Baskets'), Lokuttara vs. Lokiya",
+          "Liberation is not forced by anxious striving; cultivate equanimous, continuous mindfulness (yoniso-manasikāra) in daily life, study directly from canonical sources, and seek a qualified teacher for intensive retreat practice."
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "label": "Road to Liberation",
+    "description": "Complete concept map covering all 10 sections, key Pāli terms, practices, and structural models.",
+    "children": [
+      {
+        "label": "Sec. 01: From Palace to Bodhi Tree: Framing Dependent Origination and the First Noble Truth",
+        "description": "Front matter (Dedication, Acknowledgements, Author's Preface, Abbreviations), Chapter 1 intro, The Buddha, and opening of the Four Noble Truths (Dukkha).",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Dependent origination (paṭiccasamuppāda) and the Four Noble Truths are not academic doctrines to be memorized; they form a practical, middle-way guide—modeled on the Buddha's own night of awakening—for directly observing unsatisfactoriness inside this fathom-long body and attaining freedom from rebirth."
+          },
+          {
+            "label": "Paṭiccasamuppāda",
+            "description": "Dependent origination or causal genesis; the central doctrine showing how conditioned existence and suffering arise and cease, complementing the Four Noble Truths."
+          },
+          {
+            "label": "Anicca, Dukkha, Anatta",
+            "description": "The three universal characteristics of conditioned phenomena: impermanence/inconstancy, unsatisfactoriness/distress, and non-self/no-soul."
+          },
+          {
+            "label": "Vipassanā",
+            "description": "Insight meditation used to penetrate the truth of dependent origination and the three characteristics directly at the experiential level."
+          },
+          {
+            "label": "Nibbāna",
+            "description": "The unageing, unailing, deathless, sorrowless, undefiled, and unconditioned state of liberation—supreme security from bondage."
+          },
+          {
+            "label": "Bodhisatta",
+            "description": "The term for an aspirant to enlightenment prior to attaining Buddhahood."
+          },
+          {
+            "label": "Loka (World)",
+            "description": "In the context of the First Noble Truth, not merely the external cosmos but this 'fathom-long body'—the living sentient being."
+          },
+          {
+            "label": "Model: The Future Buddha's Path from Kapilavastu to Awakening",
+            "description": "Biographical sequence recounted in Chapter 1 leading to the discovery of paṭiccasamuppāda and the Four Noble Truths."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 02: Untangling the Tangle: The Four Noble Truths, the Eightfold Path, and Beginningless Saṃsāra",
+        "description": "Completion of Chapter 1 (Loka, Origin & Cessation, Noble Eightfold Path: Sīla, Samādhi, Paññā) and start of Chapter 2 (Prerequisites & Saṃsāra).",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Freedom from beginningless saṃsāra requires all three overlapping pillars of the Eightfold Path—ethical restraint anchored in pure intention, present-moment mental mastery, and a three-legged wisdom that moves beyond blind faith and theory into direct meditative eradication of latent defilements."
+          },
+          {
+            "label": "Taṇhā & Upādāna",
+            "description": "Craving (sensual/kāma, for existence/bhava, and for non-existence/vibhava) rooted in ignorance; when intensified, it hardens into clinging (upādāna)."
+          },
+          {
+            "label": "Sīla, Samādhi, Paññā",
+            "description": "The three interdependent divisions of the Noble Eightfold Path: virtue/morality, concentration/mental mastery, and liberating wisdom."
+          },
+          {
+            "label": "Anusaya / Kilesa",
+            "description": "Dormant, unconscious defilements likened to volcanoes ready to erupt; surface calm suppresses them, but only insight wisdom eradicates them."
+          },
+          {
+            "label": "Sutamaya / Cintāmaya / Bhāvanāmaya-paññā",
+            "description": "The three progressive types of wisdom: received through listening/reading, gained by critical reflection, and realized experientially through meditation."
+          },
+          {
+            "label": "Yoniso manasikāra",
+            "description": "Proper, clear-sighted attention that replaces distorted thinking (ayoniso manasikāra) and prepares the mind for skilful understanding."
+          },
+          {
+            "label": "Saṃsāra & Kappa",
+            "description": "The beginningless round of rebirth across manifold worlds, measured in vast cosmic aeons (kappa) illustrated by the mustard-seed city simile."
+          },
+          {
+            "label": "Practice: The Buddha's Six-Fold Meditation Advice to Novice Rāhula (M.61)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: The Noble Eightfold Path Grouped into Three Training Pillars",
+            "description": "Interdependent progression from morality (sīla) through concentration (samādhi) to liberating wisdom (paññā)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 03: Anatomy of Mind and Matter: The Five Aggregates, Mind-Moments, Elements, and Volitional Kamma",
+        "description": "Chapter 2 continuation: Nibbāna, Five Aggregates (khandha), One Mind-Moment, Abhidhamma & Consciousness (bhavanga/javana), Saṅkhāra, Matter (dhātu), and opening of Kamma and Rebirth.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "What feels like a solid, permanent person is a rapidly flickering stream of mind-moments (cittas) and four dynamic material elements, where ethically decisive volitions (javana / cetanā) continuously plant kammic seeds that keep the cycle turning until greed, hatred, and delusion cease."
+          },
+          {
+            "label": "Five Aggregates (Khandha)",
+            "description": "The five interacting processes composing a sentient being: form/matter (rūpa) and four mental aggregates (nāma)—feeling (vedanā), perception (saññā), mental formations/reactions (saṅkhāra), and consciousness (viññāṇa)."
+          },
+          {
+            "label": "Bhavaṅga & Javana",
+            "description": "Abhidhamma terms: bhavaṅga is the continuously flowing passive life-continuum consciousness; javana is the active, ethically decisive stage where kammic volitions (cetanā) occur."
+          },
+          {
+            "label": "Papañca",
+            "description": "Mental proliferation or differentiation (from the Madhupiṇḍika Sutta, M.18) that follows feeling, perception, and conceiving, besetting the mind with past, future, and present concepts."
+          },
+          {
+            "label": "Citta",
+            "description": "A single act of consciousness together with its accompanying mental factors (emotions shaped by greed, hatred, delusion, or their wholesome opposites)."
+          },
+          {
+            "label": "Four Primary Elements (Dhātu)",
+            "description": "The dynamic fundamental qualities of materiality (rūpa): solid (pathavī), liquid/cohesion (āpo), heat/caloricity (tejo), and air/movement (vāyo)."
+          },
+          {
+            "label": "Kamma & Kamma-vipāka",
+            "description": "Volitional intention (cetanā) through body, speech, or mind (kamma), which leaves an imprint that ripens under suitable conditions into corresponding results (kamma-vipāka)."
+          },
+          {
+            "label": "Model: From Sensory Contact to Volitional Reaction in One Thought-Process",
+            "description": "Based on the Madhupiṇḍika Sutta (M.18) and Abhidhamma framework detailed in Chapter 2."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 04: Re-Becoming, the Three Universal Marks, and the Three Doors to Liberation",
+        "description": "Chapter 2 completion: Kamma's ethical side, Re-Becoming (Rebirth), Three Universal Characteristics (anicca, dukkha, anatta), Cause & Effect, Conditionality, and The Path to Liberation (vimokkha-mukha).",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Life persists through causal continuity ('neither the same nor another') rather than an abiding soul; deeply contemplating impermanence, unsatisfactoriness, and non-self turns the very fabric of conditioned existence into three liberating doorways to the unconditioned."
+          },
+          {
+            "label": "Na ca so, na ca añño",
+            "description": "'Neither the same nor another'—the precise Buddhist description of continuity across moments and lifetimes without an unchanging soul."
+          },
+          {
+            "label": "Bhava (Re-Becoming)",
+            "description": "The ongoing causal evolution from existence to existence propelled by craving and unused kammic energy until arahatship."
+          },
+          {
+            "label": "Three Universal Characteristics",
+            "description": "Anicca (impermanence), dukkha (unsatisfactoriness), and anatta (non-self)—marks shared by all conditioned phenomena, whose realization breeds detachment."
+          },
+          {
+            "label": "Conditionality",
+            "description": "The universal law that every phenomenon (like a constructed house) arises from supporting conditions, dissolves into its parts, and lacks independent essence."
+          },
+          {
+            "label": "Vimokkha-mukha (Three Doors to Liberation)",
+            "description": "The three contemplations unlocking Nibbāna: signless (animitta) via impermanence, wishless (appaṇihita) via suffering, and emptiness (suññatā) via non-self."
+          },
+          {
+            "label": "Ten Fetters (Saṃyojana)",
+            "description": "Ten inner shackles binding beings to saṃsāra; progressively eradicated across the four supramundane paths."
+          },
+          {
+            "label": "Practice: Candle Flame Contemplation on Impermanence (Anicca)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: The Three Universal Marks & Three Doors to Liberation (Vimokkha-mukha)",
+            "description": "How penetrating each mark of conditioned existence locks directly onto a liberating realization of Nibbāna."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 05: The Ten Fetters and the Twelve-Link Architecture of Paṭiccasamuppāda",
+        "description": "End of Chapter 2 (The Ten Fetters & four supramundane paths) and Chapter 3 (Paṭiccasamuppāda — The Doctrine: Riddle of Birth, Life & Death; Origination/anuloma; Cessation/patiloma; mutual nutriment & 24 paccayas).",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Paṭiccasamuppāda explains both the origin (anuloma) and cessation (patiloma) of suffering through twelve specifically conditioned links—not as a rigid linear chain, but as a deep, symbiotic network anchored by ignorance and self-view whose unraveling frees beings across the four supramundane paths."
+          },
+          {
+            "label": "Four Supramundane Paths",
+            "description": "Sotāpanna (stream-winner, cuts fetters 1–3), sakadāgāmī (once-returner, attenuates 4–5), anāgāmī (non-returner, cuts 4–5), and arahat (cuts final 5 fetters)."
+          },
+          {
+            "label": "Avijjā (Ignorance)",
+            "description": "The first link in the twelve-fold formula: not knowing the Four Noble Truths, cause and effect, kammic consequences, or the absence of a permanent self."
+          },
+          {
+            "label": "Anuloma & Patiloma",
+            "description": "Direct order (origination of suffering from ignorance to ageing-and-death) and reverse order (cessation of suffering through the fading away of ignorance)."
+          },
+          {
+            "label": "Four-Fold Clinging (Upādāna)",
+            "description": "Intense grasping at (1) sense-desires, (2) wrong/negative views, (3) rites and rituals, and (4) the belief in an abiding self/ego (the most pernicious)."
+          },
+          {
+            "label": "Mutual Nutriment (Viññāṇa ↔ Nāma-rūpa)",
+            "description": "From the Mahā Nidāna Sutta: consciousness and mind-and-matter mutually condition and sustain each other, analogous to fungi and algae forming lichens."
+          },
+          {
+            "label": "Twenty-Four Paccayas",
+            "description": "Twenty-four modes of conditionality (taught alongside the simplified 12-link chain) capturing feedback loops and multi-causal interdependence."
+          },
+          {
+            "label": "Model: The Twelve Links of Paṭiccasamuppāda (With Symbiotic Loop)",
+            "description": "Forward origination (anuloma) from ignorance to ageing-and-death; reversing ignorance triggers cessation (patiloma)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 06: From Rebirth-Consciousness to Embryology: How Conditionality Sustains and Breaks the Cycle",
+        "description": "Chapter 3 conclusion (Assaji's stanza), Chapter 4: Understanding the Paṭiccasamuppāda (including Dependent Origination and the Four Noble Truths), and opening of Chapter 5: Paṭiccasamuppāda and the Upanisā Sutta",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Rebirth and lived experience operate through impersonal conditionality—like one candle lighting another—with no permanent soul migrating; breaking the chain requires interrupting craving and ignorance through insight meditation."
+          },
+          {
+            "label": "Cuti-citta / Paṭisandhi-citta / Bhavaṅga",
+            "description": "The three passive, process-freed states of consciousness in Abhidhamma: death-consciousness exiting the previous life, rebirth-linking consciousness initiating the new life once, and moment-to-moment life-continuum consciousness active outside sense-door cognition."
+          },
+          {
+            "label": "Gandhabba",
+            "description": "The 'person-to-be-born' required alongside a viable spermatozoon and ovum for conception (Mahātaṇhāsaṅkhaya Sutta); commentators frequently equate it with rebirth-consciousness (paṭisandhi-viññāṇa) carrying kammic energy."
+          },
+          {
+            "label": "Vipākavaṭṭa (Round of Results)",
+            "description": "The arising of the primordial mind-body combination and six sense-bases during embryonic development, foetal growth, and ongoing life as the outcome of past volitions (kamma)."
+          },
+          {
+            "label": "Uppāda, ṭhiti, bhaṅga",
+            "description": "The three phases of all conditioned or compounded phenomena: arising (coming into being), present existence (enduring momentarily), and cessation (passing away)."
+          },
+          {
+            "label": "Linear vs. Synchronic Conditionality",
+            "description": "Thanissaro Bhikkhu's analysis of the four-line causal formula: conditions operating across time (linear: 'when this is, that is') intersecting with conditions operating simultaneously in the present (synchronic: 'from the arising of this, that arises')."
+          },
+          {
+            "label": "Model: The Twelve Links Across Three Lives & Two Breakpoints",
+            "description": "Past-life causes, present-life becoming, and future-life results as charted in Chapter 4, highlighting where craving and ignorance can be severed."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 07: The Upanisā Sutta: Turning Mundane Conditionality into the Supramundane Road to Liberation",
+        "description": "Chapter 5 continuation (kamma-vipāka, Upanisā Sutta, four āsavas, mundane vs. supramundane dependent origination, vipassanā masters Mahasi Sayadaw and Ñāṇārāma Mahāthera, Voyage of Discovery) and opening of Chapter 6",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The same causal law that traps beings in suffering also frees them: when suffering triggers confidence rather than craving, the Upanisā Sutta carries the practitioner step by step through joy, concentration, and vipassanā insight to liberation."
+          },
+          {
+            "label": "Āsavas (Taints / Cankers)",
+            "description": "Four deeply rooted mental defilements: sense-desire (kāma-āsava), desire for existence (bhava-āsava), wrong/narrow views (diṭṭhi-āsava), and ignorance (avijjā-āsava). Eliminated progressively across stream-entry, non-returning, and arahatship."
+          },
+          {
+            "label": "Transcendental Dependent Origination",
+            "description": "The second half of the Upanisā Sutta, beginning where mundane suffering (dukkha) conditions confidence (saddhā) and culminating via concentration and insight in liberation (vimutti) and āsavakkhaya-ñāṇa."
+          },
+          {
+            "label": "Three Levels of Wisdom",
+            "description": "Sutamaya-paññā (learning from reading/listening), cintāmaya-paññā (reflection and contemplation), and bhāvanāmaya-paññā (direct experiential insight from vipassanā meditation)."
+          },
+          {
+            "label": "Pāramis",
+            "description": "Spiritual perfections cultivated over previous births that create the inclination and opportunity to encounter and study the Buddha's Dhamma in the present life."
+          },
+          {
+            "label": "Model: Transcendental Dependent Origination (Upanisā Sutta Pivot)",
+            "description": "How replacing 'ageing and death' with 'suffering' turns the mundane cycle into the eleven-step supramundane spiral toward liberation."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 08: Preparing the Ground: The Six Ps, Breath Concentration, Five Hindrances, and Walking Meditation",
+        "description": "Chapter 6: Finding a teacher, Preliminary Steps in Meditation, A Wish For Happiness, Sublime States, Concentration on the Breath, Five Nīvaraṇas, and Step 1 — Walking Meditation",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Meditation progresses reliably when grounded in ethics (sīla) and goodwill (brahmavihāra), stabilized by non-controlling breath awareness, defended against the five hindrances through bare recognition, and extended into embodied walking mindfulness."
+          },
+          {
+            "label": "The Six Ps",
+            "description": "Anson's practical checklist after setting daily time and place: posture, practice, patience, perseverance, and still more practice."
+          },
+          {
+            "label": "Brahma-vihāra (Four Sublime States)",
+            "description": "Universal kindness (mettā), compassion (karuṇā), participating joy (muditā), and equanimity (upekkhā)—emotions that counter ill-will, cruelty, envy, and intolerance while calming the mind for meditation."
+          },
+          {
+            "label": "Five Nīvaraṇas (Hindrances)",
+            "description": "Sensual desire, aversion/ill-will, sloth and torpor, restlessness/agitation, and doubt. Impersonal, impermanent mental factors overcome through non-reactive mindful recognition."
+          },
+          {
+            "label": "Sati-sampajañña",
+            "description": "Mindfulness (sati) combined with clear comprehension (sampajañña); paradoxically, hindrances often surface in reaction to early success in this quality."
+          },
+          {
+            "label": "Practice: A Wish For Happiness (Metta Invocation)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Concentration on the Breath (Step-by-Step Instructions)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Step 1 — Walking Meditation (Physical Directions)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: The Five Hindrances (Nīvaraṇa) — The Pond and the Gem Simile",
+            "description": "How each hindrance obscures the rare gem of wisdom at the bottom of the mind's pond, paired with its mindful antidote."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 09: Deepening Vipassanā: The Five-Stage Step, Four Elements, Paṭiccasamuppāda Contemplation, and Stream-Entry",
+        "description": "Chapter 6 continuation (five-stage walking meditation, four primary elements, nāma-rūpa-pariccheda-ñāṇa, breath vipassanā, Taking Stock & four brahmavihāras, jhānas, Step 2: Meditating on the Paṭiccasamuppāda, corruptions of insight, Step 3: Bāhiya instruction & stream-entry) and opening of Chapter 7: Concluding Remarks",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Slowing attention reveals mind, intention, and the four physical elements arising together; applying that clarity to the twelve links—and letting go of alluring 'corruptions of insight'—opens the door to bare observation and stream-entry."
+          },
+          {
+            "label": "Nāma-rūpa-pariccheda-ñāṇa",
+            "description": "The first formal vipassanā insight knowledge: seeing experientially how mentality (nāma, including intention and awareness) and materiality (rūpa, physical movement and the four primary elements) operate together moment by moment."
+          },
+          {
+            "label": "Vipassanā Upakkilesa (Corruptions of Insight)",
+            "description": "Extraordinary meditative experiences (bright lights, auras, rapture, sharp understanding, energy surges) that confirm progress yet become kilesa/obstacles if the practitioner clings to them or mistakes them for enlightenment."
+          },
+          {
+            "label": "Four Primary Elements (Rūpa)",
+            "description": "Solidity (hardness/softness when pressing down), liquid (heaviness when lowering), heat/caloricity (lightness/energy when lifting), and air (motion when carrying forward)—perceived directly in slow walking meditation."
+          },
+          {
+            "label": "Sotāpatti-magga-ñāṇa & Phala-ñāṇa",
+            "description": "Path knowledge and fruition knowledge of stream-entry: the first supramundane breakthrough into Nibbāna, permanently eliminating false personality view, doubt, and attachment to rites and rituals."
+          },
+          {
+            "label": "Bāhiya Dārucīriya Instruction",
+            "description": "The Buddha's concise teaching in Udāna 1:10: 'In the seen there will be only the seen; in the heard there will be only the heard; in the sensed there will be only the sensed; in the cognized there will be only the cognized.'"
+          },
+          {
+            "label": "Practice: Five-Stage Walking Meditation & Four Elements Observation",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Pervading the Directions with the Four Sublime States (Brahmavihāra Practice)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Step 2 — Meditating on the Paṭiccasamuppāda (Forward and Reverse Contemplation)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Step 3 — Bare Observation of Phenomena (Bāhiya Dārucīriya Instruction)",
+            "description": "Full technique / exercise included in chapter."
+          },
+          {
+            "label": "Model: Three Progressive Steps of Vipassanā Insight",
+            "description": "From five-stage walking meditation and brahmavihāra stabilization through paṭiccasamuppāda contemplation to bare observation and stream-entry."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 10: Equanimity Over Striving, Study Pathways, and Glossary Notes for Continued Practice",
+        "description": "Chapter 7 conclusion (Longfellow credit, smiling Ariya Sangha, yoniso-manasikāra, Zen master anecdote), Bibliography, Recommended Reading, Vipassanā Centers, Primary Paṭiccasamuppāda Texts, Chapters 1–6 Footnotes, and Buddhist Publication Society note",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Liberation is not forced by anxious striving; cultivate equanimous, continuous mindfulness (yoniso-manasikāra) in daily life, study directly from canonical sources, and seek a qualified teacher for intensive retreat practice."
+          },
+          {
+            "label": "Yoniso-manasikāra",
+            "description": "Proper or wise reflection; living the Dhamma continuously in waking hours so mindfulness and contemplation become second nature like breathing."
+          },
+          {
+            "label": "Ariya Sangha",
+            "description": "The community of Noble Ones who have realized supramundane paths and fruits; cited by Anson for their equanimous, smiling composure."
+          },
+          {
+            "label": "Tipiṭaka ('Three Baskets')",
+            "description": "The canonical Pali scriptures comprising Sutta Piṭaka (discourses), Vinaya Piṭaka (monastic discipline), and Abhidhamma Piṭaka (higher philosophical/psychological exegesis)."
+          },
+          {
+            "label": "Lokuttara vs. Lokiya",
+            "description": "Supramundane/transcendental states (the four paths and fruits from sotāpanna to arahat) contrasted with mundane states arising in the ordinary 'worldling' (Footnote 4, Ch. 2)."
+          },
+          {
+            "label": "Model: Two Approaches to the Path of Practice",
+            "description": "Contrasting tense, outcome-driven striving with the equanimous, lived practice advocated in Chapter 7."
+          }
+        ]
+      }
+    ]
+  }
+}

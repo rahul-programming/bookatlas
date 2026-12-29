@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:59:05.567254+00:00",
+  "generatedAt": "2026-12-29T13:12:33.501123+00:00",
   "sourceFolder": "/home/antigravity/bookatlas/local-books",
   "quota": {
     "mode": "active",
@@ -23,13 +23,77 @@
     ]
   },
   "summary": {
-    "totalBooks": 1,
-    "verified": 1,
+    "totalBooks": 10,
+    "verified": 3,
     "inProgress": 0,
     "paused": 0,
-    "pending": 0,
-    "chaptersDone": 26,
-    "chaptersTotal": 26
+    "pending": 7,
+    "chaptersDone": 44,
+    "chaptersTotal": 289
   },
-  "queue": []
+  "queue": [
+    {
+      "id": "BK-002",
+      "title": "The Mind Overcoming Its Cankers",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 21,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-003",
+      "title": "A Still Forest Pool",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 17,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-004",
+      "title": "Meditation",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 18,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-006",
+      "title": "Abhidhamma in Daily Life",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 83,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-007",
+      "title": "The Life of the Buddha",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 43,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-008",
+      "title": "Just Seeing",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 48,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-009",
+      "title": "Abhidhamma Studies",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 15,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    }
+  ]
 }

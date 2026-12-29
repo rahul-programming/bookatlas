@@ -1,0 +1,62 @@
+{
+  "BK-001": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Tibetan Buddhism & Science of Mind",
+    "tags": ["happiness", "compassion", "neuroscience", "meditation"]
+  },
+  "BK-002": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Mental Cultivation & Practice",
+    "tags": ["asavas", "cankers", "mind-training", "theravada"]
+  },
+  "BK-003": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Thai Forest Tradition & Insight",
+    "tags": ["ajahn-chah", "vipassana", "letting-go", "forest-tradition"]
+  },
+  "BK-004": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Thai Forest Tradition & Insight",
+    "tags": ["ajahn-chah", "meditation", "samadhi", "insight"]
+  },
+  "BK-005": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Core Doctrine & Liberation Path",
+    "tags": ["liberation", "buddhasasana", "noble-path", "practice"]
+  },
+  "BK-006": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Abhidhamma & Buddhist Psychology",
+    "tags": ["abhidhamma", "citta", "cetasika", "daily-life"]
+  },
+  "BK-007": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Life of the Buddha & Canon",
+    "tags": ["gotama", "pali-canon", "biography", "suttas"]
+  },
+  "BK-008": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Mental Cultivation & Practice",
+    "tags": ["bare-attention", "seeing", "perception", "vipassana"]
+  },
+  "BK-009": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Abhidhamma & Buddhist Psychology",
+    "tags": ["abhidhamma", "dhammas", "nyanaponika", "buddhist-psychology"]
+  },
+  "BK-010": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Core Doctrine & Liberation Path",
+    "tags": ["nyanatiloka", "four-noble-truths", "eightfold-path", "pali-canon"]
+  }
+}

@@ -6,12 +6,12 @@
       "slug": "happiness-a-guide-to-developing-lifes-most-important-skill",
       "stream": "philosophy-contemplative",
       "stream_name": "Philosophy & Contemplative",
-      "subtheme": "Eastern & Contemplative",
+      "subtheme": "Tibetan Buddhism & Science of Mind",
       "tags": [
-        "nature",
-        "logic",
-        "proof",
-        "decision"
+        "happiness",
+        "compassion",
+        "neuroscience",
+        "meditation"
       ],
       "cross_links": [
         {
@@ -37,6 +37,292 @@
       "estimated_orig_chars": 489624,
       "min_target_chars": 146888,
       "target_chapters": 26
+    },
+    {
+      "id": "BK-002",
+      "slug": "the-mind-overcoming-its-cankers",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Mental Cultivation & Practice",
+      "tags": [
+        "asavas",
+        "cankers",
+        "mind-training",
+        "theravada"
+      ],
+      "cross_links": [
+        {
+          "slug": "history-society",
+          "name": "History & Society",
+          "score": 5
+        }
+      ],
+      "tier": 1,
+      "priority_rank": 2,
+      "title": "The Mind Overcoming Its Cankers",
+      "author": "Acharya Buddharakkhita",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (21 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Acharya Buddharakkhita - The Mind Overcoming Its Cankers.pdf",
+      "source_sha256": "5b9eea2af275a429e4f66f686269fc5de69c7a718b1fd626b2f08c6cc6fb2bc7",
+      "estimated_orig_chars": 389618,
+      "min_target_chars": 116886,
+      "target_chapters": 21
+    },
+    {
+      "id": "BK-003",
+      "slug": "a-still-forest-pool",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Thai Forest Tradition & Insight",
+      "tags": [
+        "ajahn-chah",
+        "vipassana",
+        "letting-go",
+        "forest-tradition"
+      ],
+      "cross_links": [
+        {
+          "slug": "philosophy-contemplative",
+          "name": "Philosophy & Contemplative",
+          "score": 2
+        }
+      ],
+      "tier": 1,
+      "priority_rank": 3,
+      "title": "A Still Forest Pool",
+      "author": "Jack Kornfield",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local EPUB (17 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Ajahn Chah - A Still Forest Pool.epub",
+      "source_sha256": "35e58f3196df6250b522b4aa3db76df024fdd30e96c9bd2791222159550c8d39",
+      "estimated_orig_chars": 246740,
+      "min_target_chars": 74022,
+      "target_chapters": 17
+    },
+    {
+      "id": "BK-004",
+      "slug": "meditation",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Thai Forest Tradition & Insight",
+      "tags": [
+        "ajahn-chah",
+        "meditation",
+        "samadhi",
+        "insight"
+      ],
+      "cross_links": [
+        {
+          "slug": "history-society",
+          "name": "History & Society",
+          "score": 9
+        },
+        {
+          "slug": "psychology-behavior",
+          "name": "Psychology & Behavior",
+          "score": 7
+        }
+      ],
+      "tier": 1,
+      "priority_rank": 4,
+      "title": "Meditation",
+      "author": "Ajahn Chah",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (18 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Ajahn Chah - Meditation.pdf",
+      "source_sha256": "623bc30864662c019948cb81494933884d29798358d874db7a2f958d658f010f",
+      "estimated_orig_chars": 328418,
+      "min_target_chars": 98526,
+      "target_chapters": 18
+    },
+    {
+      "id": "BK-005",
+      "slug": "road-to-liberation",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Core Doctrine & Liberation Path",
+      "tags": [
+        "liberation",
+        "buddhasasana",
+        "noble-path",
+        "practice"
+      ],
+      "cross_links": [
+        {
+          "slug": "history-society",
+          "name": "History & Society",
+          "score": 15
+        }
+      ],
+      "tier": 1,
+      "priority_rank": 5,
+      "title": "Road to Liberation",
+      "author": "Anson",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local MHT (10 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Anson - Road to Liberation.mht",
+      "source_sha256": "4e966ce43abe17b246e817a2be3141eea2590990f69ff083cdd3cf6c9fe7e79f",
+      "estimated_orig_chars": 177194,
+      "min_target_chars": 53159,
+      "target_chapters": 10
+    },
+    {
+      "id": "BK-006",
+      "slug": "abhidhamma-in-daily-life",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Abhidhamma & Buddhist Psychology",
+      "tags": [
+        "abhidhamma",
+        "citta",
+        "cetasika",
+        "daily-life"
+      ],
+      "cross_links": [
+        {
+          "slug": "philosophy-contemplative",
+          "name": "Philosophy & Contemplative",
+          "score": 4
+        }
+      ],
+      "tier": 1,
+      "priority_rank": 6,
+      "title": "Abhidhamma in Daily Life",
+      "author": "Ashin Janakabhivamsa",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (83 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Ashin Janakabhivamsa - Abhidhamma in Daily Life.pdf",
+      "source_sha256": "eeb30b86954e0686fe2bc64a5c66f6097891cad0793824b030240ed71b9748cd",
+      "estimated_orig_chars": 515351,
+      "min_target_chars": 154606,
+      "target_chapters": 83
+    },
+    {
+      "id": "BK-007",
+      "slug": "the-life-of-the-buddha",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Life of the Buddha & Canon",
+      "tags": [
+        "gotama",
+        "pali-canon",
+        "biography",
+        "suttas"
+      ],
+      "cross_links": [],
+      "tier": 1,
+      "priority_rank": 7,
+      "title": "The Life of the Buddha",
+      "author": "Bhikkhu Nyanamoli",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (43 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Bhikkhu Nyanamoli - The Life of the Buddha.pdf",
+      "source_sha256": "1d65232e6b350b68c0b924940887ce89a2ec653dec221cf00f1eea430b48bc99",
+      "estimated_orig_chars": 803256,
+      "min_target_chars": 240977,
+      "target_chapters": 43
+    },
+    {
+      "id": "BK-008",
+      "slug": "just-seeing",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Mental Cultivation & Practice",
+      "tags": [
+        "bare-attention",
+        "seeing",
+        "perception",
+        "vipassana"
+      ],
+      "cross_links": [
+        {
+          "slug": "literature-arts",
+          "name": "Literature & Arts",
+          "score": 9
+        }
+      ],
+      "tier": 1,
+      "priority_rank": 8,
+      "title": "Just Seeing",
+      "author": "Cynthia Thatcher",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (48 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Cynthia Thatcher - Just Seeing.pdf",
+      "source_sha256": "3ca3bfb391b7198ab3ed7715d1132aa875ad53a2e9d591d13babe488a4dc5661",
+      "estimated_orig_chars": 300985,
+      "min_target_chars": 90296,
+      "target_chapters": 48
+    },
+    {
+      "id": "BK-009",
+      "slug": "abhidhamma-studies",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Abhidhamma & Buddhist Psychology",
+      "tags": [
+        "abhidhamma",
+        "dhammas",
+        "nyanaponika",
+        "buddhist-psychology"
+      ],
+      "cross_links": [
+        {
+          "slug": "history-society",
+          "name": "History & Society",
+          "score": 6
+        },
+        {
+          "slug": "psychology-behavior",
+          "name": "Psychology & Behavior",
+          "score": 5
+        }
+      ],
+      "tier": 1,
+      "priority_rank": 9,
+      "title": "Abhidhamma Studies",
+      "author": "Nyanaponika Thera",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (15 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Nyanaponika Thera - Abhidhamma Studies.pdf",
+      "source_sha256": "64d6947187cba63e5dbdddc51e1dc34bc3f0b346b0cdf47e208425c9a0096cf2",
+      "estimated_orig_chars": 277637,
+      "min_target_chars": 83292,
+      "target_chapters": 15
+    },
+    {
+      "id": "BK-010",
+      "slug": "the-word-of-the-buddha",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Core Doctrine & Liberation Path",
+      "tags": [
+        "nyanatiloka",
+        "four-noble-truths",
+        "eightfold-path",
+        "pali-canon"
+      ],
+      "cross_links": [],
+      "tier": 1,
+      "priority_rank": 10,
+      "title": "The Word of the Buddha",
+      "author": "Nyanatiloka",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (8 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Nyanatiloka - The Word of the Buddha.pdf",
+      "source_sha256": "8f4dbbad96ac509216dc376e3855a7d74f2b8dc9f295b1cdcba06317c98b4e51",
+      "estimated_orig_chars": 137567,
+      "min_target_chars": 41271,
+      "target_chapters": 8
     }
   ]
 }

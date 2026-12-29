@@ -11,6 +11,8 @@ Strictly local-only:
 from __future__ import annotations
 
 import argparse
+import email
+from email import policy
 import hashlib
 import html
 import json
@@ -33,7 +35,7 @@ MANIFEST_PATH = ROOT / "pipeline" / "manifest.json"
 STATE_PATH = ROOT / "pipeline" / "state.json"
 EXCLUSIONS_PATH = ROOT / "pipeline" / "getenlightened_exclusions.json"
 
-SUPPORTED_EXTS = {".epub", ".pdf", ".txt", ".md"}
+SUPPORTED_EXTS = {".epub", ".pdf", ".txt", ".md", ".mht", ".mhtml"}
 CHAPTER_SPLIT_RE = re.compile(
     r"(?im)^(?:#{1,2}\s+.+|(?:chapter|part)\s+(?:\d+|[ivxlcdm]+)\s*(?:[:.\-—\n]|$).*)$"
 )
@@ -277,6 +279,19 @@ def ingest_folder(folder: Path, force: bool = False) -> dict:
                     print(f"[SKIP:GETENLIGHTENED] {fpath.name} matches {match_early['id']}: {match_early['title']}")
                     continue
                 raw = extract_pdf_text(fpath)
+                chapters = split_plain_text_into_chapters(raw)
+            elif ext in (".mht", ".mhtml"):
+                title, author = infer_title_author(fpath)
+                msg = email.message_from_bytes(fpath.read_bytes(), policy=policy.default)
+                html_parts: list[str] = []
+                for part in msg.walk():
+                    if part.get_content_type() == "text/html":
+                        payload = part.get_content()
+                        if isinstance(payload, str):
+                            html_parts.append(payload)
+                if not html_parts:
+                    raise ValueError("MHT file contained no text/html parts")
+                raw = "\n\n".join(strip_html(hp) for hp in html_parts)
                 chapters = split_plain_text_into_chapters(raw)
             else:
                 title, author = infer_title_author(fpath)
