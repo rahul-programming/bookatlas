@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:38:24.419123+00:00",
+  "generatedAt": "2026-12-29T17:43:01.289729+00:00",
   "sourceFolder": "/home/antigravity/bookatlas/local-books",
   "quota": {
     "mode": "active",
@@ -24,32 +24,14 @@
   },
   "summary": {
     "totalBooks": 10,
-    "verified": 5,
+    "verified": 7,
     "inProgress": 0,
     "paused": 0,
-    "pending": 5,
-    "chaptersDone": 76,
+    "pending": 3,
+    "chaptersDone": 115,
     "chaptersTotal": 289
   },
   "queue": [
-    {
-      "id": "BK-002",
-      "title": "The Mind Overcoming Its Cankers",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 21,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
-    {
-      "id": "BK-004",
-      "title": "Meditation",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 18,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-006",
       "title": "Abhidhamma in Daily Life",

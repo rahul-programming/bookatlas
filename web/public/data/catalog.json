@@ -1,6 +1,6 @@
 {
   "totalBooks": 10,
-  "verifiedBooks": 5,
+  "verifiedBooks": 7,
   "sourceFolder": "/home/antigravity/bookatlas/local-books",
   "books": [
     {
@@ -31,7 +31,7 @@
       "pctOfOriginal": 37.2,
       "targetChapters": 26,
       "chaptersDone": 26,
-      "contentHash": "1552bac8171d96be"
+      "contentHash": "0191a9eafaafb0e9"
     },
     {
       "id": "BK-002",
@@ -51,17 +51,17 @@
       "author": "Acharya Buddharakkhita",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (21 chapters).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/home/antigravity/bookatlas/local-books/Acharya Buddharakkhita - The Mind Overcoming Its Cankers.pdf",
       "estimatedOrigChars": 389618,
       "minTargetChars": 116886,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 140205,
+      "actualChars": 280061,
+      "pctOfOriginal": 36.0,
       "targetChapters": 21,
-      "chaptersDone": 0,
-      "contentHash": ""
+      "chaptersDone": 21,
+      "contentHash": "697769387c15b417"
     },
     {
       "id": "BK-003",
@@ -91,7 +91,7 @@
       "pctOfOriginal": 36.2,
       "targetChapters": 17,
       "chaptersDone": 17,
-      "contentHash": "612c68ceb370a82e"
+      "contentHash": "41434c1db6864260"
     },
     {
       "id": "BK-004",
@@ -111,17 +111,17 @@
       "author": "Ajahn Chah",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (18 chapters).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/home/antigravity/bookatlas/local-books/Ajahn Chah - Meditation.pdf",
       "estimatedOrigChars": 328418,
       "minTargetChars": 98526,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 118617,
+      "actualChars": 272077,
+      "pctOfOriginal": 36.1,
       "targetChapters": 18,
-      "chaptersDone": 0,
-      "contentHash": ""
+      "chaptersDone": 18,
+      "contentHash": "b120b940916d1c81"
     },
     {
       "id": "BK-005",
@@ -151,7 +151,7 @@
       "pctOfOriginal": 38.2,
       "targetChapters": 10,
       "chaptersDone": 10,
-      "contentHash": "a96fea9bfb732b24"
+      "contentHash": "c4b2bb4867636640"
     },
     {
       "id": "BK-006",
@@ -271,7 +271,7 @@
       "pctOfOriginal": 36.8,
       "targetChapters": 15,
       "chaptersDone": 15,
-      "contentHash": "4174395b99bc58d4"
+      "contentHash": "3df24f672b722927"
     },
     {
       "id": "BK-010",
@@ -301,7 +301,7 @@
       "pctOfOriginal": 38.6,
       "targetChapters": 8,
       "chaptersDone": 8,
-      "contentHash": "cdc07fd446f1b718"
+      "contentHash": "0f1e8c22d073aaa1"
     }
   ]
 }
