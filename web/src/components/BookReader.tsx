@@ -188,16 +188,28 @@ export function BookReader({
   const restoredScrollRef = useRef(false);
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
   const articleRef = useRef<HTMLElement | null>(null);
+  const fsOverlayRef = useRef<HTMLDivElement | null>(null);
+  const fsLastScrollRef = useRef(0);
+  const [fsBarHidden, setFsBarHidden] = useState(false);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape" && fullScreen) {
+      if (!fullScreen) return;
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA") return;
+      if (e.key === "Escape") {
         setFullScreen(false);
+      } else if (e.key === "ArrowLeft") {
+        setChIndex((prev) => Math.max(0, prev - 1));
+      } else if (e.key === "ArrowRight") {
+        setChIndex((prev) => Math.min(Math.max(0, (book?.blinks?.length || 1) - 1), prev + 1));
       }
     };
     window.addEventListener("keydown", onKey);
     if (fullScreen) {
       document.body.style.overflow = "hidden";
+      setFsBarHidden(false);
+      fsLastScrollRef.current = 0;
     } else {
       document.body.style.overflow = "";
     }
@@ -205,7 +217,15 @@ export function BookReader({
       window.removeEventListener("keydown", onKey);
       document.body.style.overflow = "";
     };
-  }, [fullScreen]);
+  }, [fullScreen, book?.blinks?.length]);
+
+  useEffect(() => {
+    if (fullScreen && fsOverlayRef.current) {
+      fsOverlayRef.current.scrollTop = 0;
+      fsLastScrollRef.current = 0;
+      setFsBarHidden(false);
+    }
+  }, [chIndex, fullScreen]);
 
   useEffect(() => {
     let active = true;
@@ -1516,8 +1536,26 @@ export function BookReader({
         </div>
       )}
       {fullScreen && tab === "chapters" && activeChapter && (
-        <div className="fullscreen-reader-overlay" role="dialog" aria-modal="true" aria-label="Full screen chapter reader">
-          <div className="fullscreen-reader-bar">
+        <div
+          ref={fsOverlayRef}
+          className="fullscreen-reader-overlay"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Full screen chapter reader"
+          onScroll={(e) => {
+            const top = e.currentTarget.scrollTop;
+            const delta = top - fsLastScrollRef.current;
+            if (top <= 24) {
+              setFsBarHidden(false);
+            } else if (delta > 8 && top > 60) {
+              setFsBarHidden(true);
+            } else if (delta < -8) {
+              setFsBarHidden(false);
+            }
+            fsLastScrollRef.current = top;
+          }}
+        >
+          <div className={`fullscreen-reader-bar ${fsBarHidden ? "hidden" : ""}`}>
             <div style={{ display: "flex", alignItems: "center", gap: 8, minWidth: 0 }}>
               <button
                 className="icon-btn active"
@@ -1525,6 +1563,13 @@ export function BookReader({
                 title="Exit Full Screen (Esc)"
               >
                 <Minimize2 size={14} /> Exit Full Screen
+              </button>
+              <button
+                className="icon-btn"
+                onClick={() => setMobileChaptersOpen(true)}
+                title="Open Table of Contents"
+              >
+                <Layers size={14} /> TOC
               </button>
               <span className="mono" style={{ fontSize: "0.78rem", color: "var(--muted)" }}>
                 Ch.{safeIdx + 1}/{chapters.length} · {book.title}
@@ -1548,7 +1593,12 @@ export function BookReader({
             </div>
           </div>
 
-          <div className="fullscreen-reader-body" onMouseUp={handleTextSelection}>
+          <div
+            className="fullscreen-reader-body"
+            onMouseUp={handleTextSelection}
+            onTouchStart={handleTouchStart}
+            onTouchEnd={handleArticleTouchEnd}
+          >
             <div className="mono" style={{ fontSize: "0.76rem", color: "var(--muted)", marginBottom: 4 }}>
               Section {activeChapter.order} of {chapters.length}
               {activeChapter.sectionScope ? ` · ${activeChapter.sectionScope}` : ""}

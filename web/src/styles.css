@@ -659,6 +659,20 @@ th {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px;
+  transform: translateY(0);
+  opacity: 1;
+  transition: transform 200ms ease, opacity 200ms ease;
+}
+
+.fullscreen-reader-bar.hidden {
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.fullscreen-reader-overlay ~ .drawer-backdrop,
+.drawer-backdrop {
+  z-index: 150;
 }
 
 .fullscreen-reader-body {

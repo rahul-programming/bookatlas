@@ -1,12 +1,12 @@
 {
-  "buildVersion": "20261229123830",
-  "generatedAt": "2026-12-29T12:38:30.959121+00:00",
+  "buildVersion": "20261229124820",
+  "generatedAt": "2026-12-29T12:48:20.701101+00:00",
   "verifiedBooks": 1,
   "totalBooks": 1,
   "files": {
     "books/BK-001.json": "7575b8567d7cd5c4",
     "catalog.json": "663248cdc87db014",
-    "taxonomy.json": "0b7fd2a9febc2b4d",
-    "pipeline.json": "87aeb7c2529cf426"
+    "taxonomy.json": "b38711028c17ab77",
+    "pipeline.json": "53be95a4a2ebd549"
   }
 }
