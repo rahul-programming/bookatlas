@@ -31,7 +31,7 @@
       "pctOfOriginal": 37.2,
       "targetChapters": 26,
       "chaptersDone": 26,
-      "contentHash": "52ed14bf19488d63"
+      "contentHash": "5bed8503a0d5b74a"
     },
     {
       "id": "BK-002",
@@ -81,16 +81,16 @@
       "author": "Jack Kornfield",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local EPUB (17 chapters).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "in_progress",
       "sourceMode": "local_file",
       "sourceFile": "/home/antigravity/bookatlas/local-books/Ajahn Chah - A Still Forest Pool.epub",
       "estimatedOrigChars": 246740,
       "minTargetChars": 74022,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 80951,
+      "actualChars": 158688,
+      "pctOfOriginal": 32.8,
       "targetChapters": 17,
-      "chaptersDone": 0,
+      "chaptersDone": 17,
       "contentHash": ""
     },
     {
@@ -151,7 +151,7 @@
       "pctOfOriginal": 38.2,
       "targetChapters": 10,
       "chaptersDone": 10,
-      "contentHash": "dfb8e54e6f0705dc"
+      "contentHash": "0daac89a513c53dc"
     },
     {
       "id": "BK-006",
@@ -261,16 +261,16 @@
       "author": "Nyanaponika Thera",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (15 chapters).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "in_progress",
       "sourceMode": "local_file",
       "sourceFile": "/home/antigravity/bookatlas/local-books/Nyanaponika Thera - Abhidhamma Studies.pdf",
       "estimatedOrigChars": 277637,
       "minTargetChars": 83292,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 98212,
+      "actualChars": 186322,
+      "pctOfOriginal": 35.4,
       "targetChapters": 15,
-      "chaptersDone": 0,
+      "chaptersDone": 15,
       "contentHash": ""
     },
     {
@@ -301,7 +301,7 @@
       "pctOfOriginal": 38.6,
       "targetChapters": 8,
       "chaptersDone": 8,
-      "contentHash": "7c9853a32accfc31"
+      "contentHash": "772c6e25dd6c8d16"
     }
   ]
 }

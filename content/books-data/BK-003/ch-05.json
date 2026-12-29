@@ -1,0 +1,82 @@
+{
+  "id": "BK-003-ch-05",
+  "order": 5,
+  "headline": "Stewards & Sources: Acknowledgments",
+  "sectionScope": "Acknowledgments Page",
+  "content": "The compilers thank Achaan Sumedho (Chithurst, England), Pabakaro Bhikkhu, and Wat Ba Na Na Chat sangha (Ubol, Thailand) for manuscript review, plus Andy Taido Cooper, Steve Ikko Bodian (Zen Center of Los Angeles), Shirley Nicholson, and Theosophical Publishing House.\n\nExcerpts are reprinted from Living Buddhist Masters (Jack Kornfield, 1977; Prajna Press) and the BBC film The Mindful Way.",
+  "keyTerms": [
+    {
+      "term": "Wat Ba Na Na Chat",
+      "meaning": "International forest monastery near Ubol, Thailand, whose bhikkhu sangha reviewed the manuscript."
+    },
+    {
+      "term": "Chithurst",
+      "meaning": "Forest monastery in England led by Venerable Achaan Sumedho."
+    },
+    {
+      "term": "The Mindful Way",
+      "meaning": "BBC film source providing the pieces 'A Monk's Life' and 'Not Self.'"
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Tradition Collaboration",
+      "concept": "Theravada–Zen editorial bridge",
+      "relation": "Reviewers from both Thai forest monasteries and the Zen Center of Los Angeles contributed to bringing the manuscript to print."
+    },
+    {
+      "stream": "Media & Oral History",
+      "concept": "Multi-source compilation",
+      "relation": "Combining monastic manuscript review, a prior anthology (Living Buddhist Masters), and BBC broadcast material preserves spoken teachings across media."
+    }
+  ],
+  "keyTakeaway": "A Still Forest Pool emerged from a collaborative network spanning Thai and English forest monasteries, the Zen Center of Los Angeles, Quest Books editors, prior print anthologies, and BBC documentary footage.",
+  "diagram": {
+    "type": "flow",
+    "title": "Collaborative Sources & Reviewers",
+    "caption": "Communities, editors, and source works credited in the Acknowledgments.",
+    "nodes": [
+      {
+        "label": "Forest Sangha Review",
+        "description": "Achaan Sumedho (Chithurst, England), Pabakaro Bhikkhu, and Wat Ba Na Na Chat (Ubol, Thailand)."
+      },
+      {
+        "label": "Zen & Editorial Support",
+        "description": "Andy Taido Cooper and Steve Ikko Bodian (ZCLA), Shirley Nicholson, and Theosophical Publishing House."
+      },
+      {
+        "label": "Print Source Excerpts",
+        "description": "Portions of 'Questions for the Teacher' and 'Glossary' from Living Buddhist Masters (1977, Prajna Press / Shambhala)."
+      },
+      {
+        "label": "Broadcast Source",
+        "description": "'A Monk's Life' and 'Not Self' drawn from the BBC film The Mindful Way."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Source Permissions & Credits",
+      "caption": "Previously published materials reprinted with permission in A Still Forest Pool.",
+      "headers": [
+        "Book Content",
+        "Original Source",
+        "Publisher / Producer"
+      ],
+      "rows": [
+        [
+          "Portions of 'Questions for the Teacher' & 'Glossary of Buddhist Terms'",
+          "Living Buddhist Masters (Jack Kornfield, © 1977)",
+          "Prajna Press (imprint of Shambhala Publications, Boston)"
+        ],
+        [
+          "'A Monk's Life' & 'Not Self'",
+          "The Mindful Way (film)",
+          "British Broadcasting Corp. (BBC), London"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

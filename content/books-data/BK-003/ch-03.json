@@ -1,0 +1,92 @@
+{
+  "id": "BK-003-ch-03",
+  "order": 3,
+  "headline": "The Central Metaphor: Mind Like a Still Forest Pool",
+  "sectionScope": "Opening Epigraph by Achaan Chah",
+  "content": "Be mindful and let things unfold naturally. Your mind becomes still like a clear forest pool, where rare things come and go while you stay calm—the Buddha's happiness.",
+  "keyTerms": [
+    {
+      "term": "Natural Course",
+      "meaning": "Allowing thoughts, feelings, and circumstances to unfold without forcing or clinging to them."
+    },
+    {
+      "term": "Clear Forest Pool",
+      "meaning": "Metaphor for a settled, observant mind that reflects passing experiences clearly while remaining undisturbed."
+    },
+    {
+      "term": "Happiness of the Buddha",
+      "meaning": "Unshakeable stillness that clearly witnesses strange and wonderful phenomena come and go."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Taoist Philosophy",
+      "concept": "Wu wei (effortless non-forcing)",
+      "relation": "Letting things take their natural course mirrors Taoism's harmony with unfolding reality rather than striving to control it."
+    },
+    {
+      "stream": "Clinical Mindfulness",
+      "concept": "Decentered observation",
+      "relation": "Watching rare animals drink without chasing or fleeing parallels observing thoughts and emotions as transient mental events."
+    }
+  ],
+  "keyTakeaway": "Stillness is not the absence of activity; when mindfulness allows experience to unfold naturally, the mind becomes a clear pool capable of seeing all things come and go without being swept away.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Mindfulness to the Happiness of the Buddha",
+    "caption": "Progression captured in the opening epigraph.",
+    "nodes": [
+      {
+        "label": "Be Mindful",
+        "description": "Cultivate steady, attentive awareness right where you are."
+      },
+      {
+        "label": "Let Things Unfold",
+        "description": "Allow conditions and inner states to take their natural course without interference."
+      },
+      {
+        "label": "Mind Grows Still",
+        "description": "In any surroundings, awareness settles like a clear forest pool."
+      },
+      {
+        "label": "See Clearly in Stillness",
+        "description": "Strange and wonderful things come and go like rare animals, while you remain still."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Elements of the Forest Pool Metaphor",
+      "caption": "Symbolic correspondence between the image and meditative experience.",
+      "headers": [
+        "Image",
+        "Contemplative Meaning"
+      ],
+      "rows": [
+        [
+          "Clear forest pool",
+          "A still, unobstructed, mindful heart in any surroundings"
+        ],
+        [
+          "Wonderful, rare animals coming to drink",
+          "Insights, moods, and unusual experiences appearing in awareness"
+        ],
+        [
+          "Things coming and going",
+          "Impermanence of all inner and outer phenomena"
+        ],
+        [
+          "Remaining still",
+          "Equanimity and the happiness of the Buddha"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Practicing Mindfulness Like a Still Forest Pool",
+      "fullText": "Try to be mindful, and let things take their natural course. Then your mind will become still in any surroundings, like a clear forest pool. All kinds of wonderful, rare animals will come to drink at the pool, and you will clearly see the nature of all things. You will see many strange and wonderful things come and go, but you will be still. This is the happiness of the Buddha."
+    }
+  ]
+}

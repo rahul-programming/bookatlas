@@ -1,0 +1,69 @@
+{
+  "id": "BK-003-ch-16",
+  "order": 16,
+  "headline": "About the Translators: Jack Kornfield and Paul Breiter",
+  "sectionScope": "About the Translators (biographical notes on Jack Kornfield and Paul Breiter)",
+  "content": "The closing biographical notes introduce the two Western disciples who compiled and translated Achaan Chah's teachings. Jack Kornfield co-founded the Insight Meditation Society in Barre, Massachusetts, a major Western center for Vipassana practice, and taught at Naropa Institute, Esalen Institute, and worldwide. Beginning Asian and Buddhist studies at Dartmouth College in 1963, he spent six years in Asia studying as both layman and monk across Theravada monasteries, with Achaan Chah as a primary teacher alongside other masters over eighteen years. After returning, he earned a Ph.D. in clinical psychology and published A Guide to Meditation Temples of Thailand, Living Buddhist Masters, and Dharma Talks (with Joseph Goldstein). Paul Breiter ordained as a Theravadin monk under Achaan Chah—one of his earliest Western disciples—living seven years in robes and becoming fluent in Thai and Lao. He translated a volume of the Vinayamukka on monastic life for Royal Monkut Dharma University, studied Zen and Vajrayana extensively, ordained as a Zen priest under Kobun Chino Sensei, and continued practicing under Venerable Lama Gonpo, Rinpoche of the Tibetan Nyingmapa lineage.",
+  "keyTerms": [
+    {
+      "term": "Insight Meditation Society (IMS)",
+      "meaning": "Major Western center for Vipassana meditation located in Barre, Massachusetts, co-founded by Jack Kornfield."
+    },
+    {
+      "term": "Vinayamukka",
+      "meaning": "An important text on Theravada monastic life, a volume of which Paul Breiter translated into English."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Western Buddhist Transmission",
+      "concept": "Cross-Lineage Translation & Practice",
+      "relation": "Both translators bridged Thai forest Theravada with Western institutions, clinical psychology, Zen, and Tibetan Vajrayana traditions."
+    }
+  ],
+  "keyTakeaway": "A Still Forest Pool emerges from direct, multi-year monastic apprenticeship under Achaan Chah by translators fluent in both Theravada forest practice and Western contemplative culture.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "From Wat Ba Pong to Western Readers",
+    "caption": "Translators' path bringing Achaan Chah's oral Thai/Lao forest teachings into English.",
+    "nodes": [
+      {
+        "label": "Forest Apprenticeship",
+        "description": "Years of Theravada monastic training directly under Achaan Chah in rural Thailand."
+      },
+      {
+        "label": "Linguistic & Scholarly Bridge",
+        "description": "Fluency in Thai/Lao, translation of Vinayamukka, and Ph.D. studies in clinical psychology."
+      },
+      {
+        "label": "Western Dharma Teaching",
+        "description": "Founding IMS, publishing Living Buddhist Masters, and cross-training in Zen and Nyingmapa lineages."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Translators at a Glance",
+      "caption": "Summary of biographical credentials in 'About the Translators'.",
+      "headers": [
+        "Translator",
+        "Key Training & Roles",
+        "Notable Publications / Translations"
+      ],
+      "rows": [
+        [
+          "Jack Kornfield",
+          "Dartmouth (1963), 6 years in Asia as monk/layman under Achaan Chah, Ph.D. clinical psychology, co-founder IMS (Barre, MA)",
+          "A Guide to Meditation Temples of Thailand; Living Buddhist Masters; Dharma Talks (with Joseph Goldstein)"
+        ],
+        [
+          "Paul Breiter",
+          "7 years ordained under Achaan Chah, fluent in Thai & Lao, Zen priest (Kobun Chino Sensei), Nyingmapa student (Lama Gonpo, Rinpoche)",
+          "English translation of a volume of the Vinayamukka (Royal Monkut Dharma University)"
+        ]
+      ]
+    }
+  ]
+}

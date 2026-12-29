@@ -1,0 +1,95 @@
+{
+  "id": "BK-003-ch-01",
+  "order": 1,
+  "headline": "Publication Details & Edition Record: A Still Forest Pool",
+  "sectionScope": "Title/Copyright Page & Library of Congress Cataloging Data",
+  "content": "A Still Forest Pool (copyright 1985 by Jack Kornfield and Paul Breiter) is published by Quest Books, Theosophical Publishing House (Wheaton, Illinois). This edition is the tenth printing (2012) of the First Quest Edition (1985), noting jackkornfield.com and questbooks.net.\n\nStandard notices prohibit unauthorized reproduction, scanning, or digital distribution and disclaim liability for external websites. Library of Congress cataloging lists Chah, Achaan (BQ5650.C45, 294.3'444, LCCN 85-40411), Bhikkhu Sunno (1945–), and Paul Breiter. Print ISBN: 978-0-8356-0597-7; e-pub: 978-0-8356-2047-5.",
+  "keyTerms": [
+    {
+      "term": "Quest Books",
+      "meaning": "Imprint of the Theosophical Publishing House in Wheaton, Illinois, publisher of A Still Forest Pool since 1985."
+    },
+    {
+      "term": "Bhikkhu Sunno",
+      "meaning": "Monastic name listed in the Library of Congress cataloging record (born 1945) associated with Jack Kornfield."
+    },
+    {
+      "term": "BQ5650.C45",
+      "meaning": "Library of Congress call number placing the book under Buddhist spiritual life and meditation teachings."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Publishing & Archival History",
+      "concept": "Long-running print lineage (1985–2012)",
+      "relation": "Ten printings over twenty-seven years plus an electronic edition indicate sustained readership in Western Buddhism."
+    },
+    {
+      "stream": "Library Science",
+      "concept": "Subject classification (294.3'444)",
+      "relation": "Dewey Decimal and LC cataloging situate Ajahn Chah's oral talks formally within comparative studies of Buddhist spiritual life."
+    }
+  ],
+  "keyTakeaway": "First published in 1985 by Quest Books and still in print through its 2012 tenth printing and e-book edition, A Still Forest Pool is formally preserved by compilers Jack Kornfield and Paul Breiter as a classic text of Buddhist spiritual life.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Publication Milestones of A Still Forest Pool",
+    "caption": "Key bibliographic dates recorded on the copyright and cataloging page.",
+    "nodes": [
+      {
+        "label": "1985 — Copyright & First Edition",
+        "description": "Copyrighted by Jack Kornfield and Paul Breiter; released as the First Quest Edition (ISBN 978-0-8356-0597-7)."
+      },
+      {
+        "label": "1985 — LC Cataloging",
+        "description": "Cataloged under Chah, Achaan (BQ5650.C45, 294.3'444, LCCN 85-40411) citing Bhikkhu Sunno and Paul Breiter."
+      },
+      {
+        "label": "2012 — Tenth Printing",
+        "description": "Quest Books / Theosophical Publishing House issues the tenth printing, reflecting enduring demand."
+      },
+      {
+        "label": "Digital Era — E-Pub Edition",
+        "description": "Electronic edition released under ISBN 978-0-8356-2047-5 with reader links to jackkornfield.com and questbooks.net."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Bibliographic Metadata Summary",
+      "caption": "Core publication and cataloging identifiers from the copyright page.",
+      "headers": [
+        "Field",
+        "Recorded Value"
+      ],
+      "rows": [
+        [
+          "Title / Author Entry",
+          "A Still Forest Pool / Chah, Achaan"
+        ],
+        [
+          "Copyright Holders",
+          "Jack Kornfield and Paul Breiter (© 1985)"
+        ],
+        [
+          "Publisher",
+          "Quest Books, Theosophical Publishing House, Wheaton, IL 60187-0270"
+        ],
+        [
+          "Edition / Printing",
+          "First Quest Edition (1985); Tenth printing (2012)"
+        ],
+        [
+          "Print / E-pub ISBN",
+          "978-0-8356-0597-7 / 978-0-8356-2047-5"
+        ],
+        [
+          "Classification",
+          "BQ5650.C45 | Dewey 294.3'444 | LCCN 85-40411"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

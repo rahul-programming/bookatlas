@@ -188,8 +188,6 @@ export function BookReader({
   const restoredScrollRef = useRef(false);
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
   const articleRef = useRef<HTMLElement | null>(null);
-  const fsOverlayRef = useRef<HTMLDivElement | null>(null);
-  const fsIgnoreScrollUntilRef = useRef(0);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -198,29 +196,19 @@ export function BookReader({
       if (tag === "INPUT" || tag === "TEXTAREA") return;
       if (e.key === "Escape") {
         setFullScreen(false);
-      } else if (e.key === "ArrowLeft") {
+      } else if (e.key === "ArrowLeft" && tab === "chapters") {
         setChIndex((prev) => Math.max(0, prev - 1));
-      } else if (e.key === "ArrowRight") {
+      } else if (e.key === "ArrowRight" && tab === "chapters") {
         setChIndex((prev) => Math.min(Math.max(0, (book?.blinks?.length || 1) - 1), prev + 1));
       }
     };
     window.addEventListener("keydown", onKey);
-    if (fullScreen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
+    document.body.classList.toggle("ba-reader-fullscreen", fullScreen);
     return () => {
       window.removeEventListener("keydown", onKey);
-      document.body.style.overflow = "";
+      document.body.classList.remove("ba-reader-fullscreen");
     };
-  }, [fullScreen, book?.blinks?.length]);
-
-  useEffect(() => {
-    if (fullScreen && fsOverlayRef.current) {
-      fsOverlayRef.current.scrollTop = 0;
-    }
-  }, [chIndex, fullScreen]);
+  }, [fullScreen, tab, book?.blinks?.length]);
 
   useEffect(() => {
     let active = true;
@@ -479,7 +467,31 @@ export function BookReader({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [tab, safeIdx, chapters.length, cardsMode, safeCardIdx, filteredCards.length]);
 
+  const isNoSwipeTarget = (target: EventTarget | null): boolean => {
+    let el = target as HTMLElement | null;
+    while (el) {
+      if (
+        el.dataset?.noSwipe === "true" ||
+        el.classList?.contains("table-wrap") ||
+        el.tagName === "TABLE" ||
+        el.tagName === "SVG"
+      ) {
+        return true;
+      }
+      if (el.scrollWidth > el.clientWidth + 4) {
+        const ox = window.getComputedStyle(el).overflowX;
+        if (ox === "auto" || ox === "scroll") return true;
+      }
+      el = el.parentElement;
+    }
+    return false;
+  };
+
   const handleTouchStart = (e: React.TouchEvent) => {
+    if (isNoSwipeTarget(e.target)) {
+      touchStartRef.current = null;
+      return;
+    }
     const t = e.touches[0];
     if (t) touchStartRef.current = { x: t.clientX, y: t.clientY };
   };
@@ -646,6 +658,7 @@ export function BookReader({
       <div className="book-layout">
         <div className="reader-measure">
           <div
+            className="ba-hide-in-fs"
             style={{
               display: "flex",
               justifyContent: "space-between",
@@ -691,22 +704,20 @@ export function BookReader({
                 {tocHidden ? <PanelRightOpen size={14} /> : <PanelRightClose size={14} />}
                 {tocHidden ? "Show TOC" : "Hide TOC"}
               </button>
-              {tab === "chapters" && activeChapter && (
-                <button
-                  className="icon-btn"
-                  onClick={() => setFullScreen(true)}
-                  title="Read chapter in full screen (press Esc to exit)"
-                >
-                  <Maximize2 size={14} /> Full Screen
-                </button>
-              )}
+              <button
+                className="icon-btn"
+                onClick={() => setFullScreen(true)}
+                title="View this tab in full screen (press Esc to exit)"
+              >
+                <Maximize2 size={14} /> Full Screen
+              </button>
               <span className="badge">
                 <Bookmark size={12} /> Ch.{safeIdx + 1}/{chapters.length}
               </span>
             </div>
           </div>
 
-          <div className="card" style={{ padding: "12px 16px" }}>
+          <div className="card ba-hide-in-fs" style={{ padding: "12px 16px" }}>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 4 }}>
               <span className={`badge stream-${book.stream}`}>{book.streamName}</span>
             </div>
@@ -716,7 +727,7 @@ export function BookReader({
             </div>
           </div>
 
-          <div className="pill-tabs">
+          <div className="pill-tabs ba-hide-in-fs">
             {tabs.map((t) => (
               <button
                 key={t.id}
@@ -1461,7 +1472,7 @@ export function BookReader({
         )}
       </div>
 
-      {/* Mobile Thumb-Zone Bottom Bar — shown only for Chapters or Idea Cards Deck */}
+      {/* Mobile & Full-Screen Thumb-Zone Bottom Bar */}
       {tab === "chapters" && (
         <div className="mobile-bottom-bar">
           <button
@@ -1474,9 +1485,15 @@ export function BookReader({
           <button className="icon-btn active" onClick={() => setMobileChaptersOpen(true)}>
             <Layers size={14} /> Ch {safeIdx + 1}/{chapters.length}
           </button>
-          <button className="icon-btn" onClick={() => setTab("notes")} title="Dictionary & Notes">
-            <NotebookPen size={14} />
-          </button>
+          {fullScreen ? (
+            <button className="icon-btn" onClick={() => setFullScreen(false)} title="Exit Full Screen (Esc)">
+              <Minimize2 size={14} />
+            </button>
+          ) : (
+            <button className="icon-btn" onClick={() => setTab("notes")} title="Dictionary & Notes">
+              <NotebookPen size={14} />
+            </button>
+          )}
           <button
             className="icon-btn"
             disabled={safeIdx >= chapters.length - 1}
@@ -1499,12 +1516,25 @@ export function BookReader({
           <span className="mono" style={{ fontSize: "0.8rem", padding: "0 6px" }}>
             Idea {safeCardIdx + 1}/{filteredCards.length}
           </span>
+          {fullScreen && (
+            <button className="icon-btn" onClick={() => setFullScreen(false)} title="Exit Full Screen (Esc)">
+              <Minimize2 size={14} />
+            </button>
+          )}
           <button
             className="icon-btn"
             disabled={safeCardIdx >= filteredCards.length - 1}
             onClick={() => setCardIndex(Math.min(filteredCards.length - 1, safeCardIdx + 1))}
           >
             <ChevronRight size={15} />
+          </button>
+        </div>
+      )}
+
+      {fullScreen && tab !== "chapters" && !(tab === "cards" && cardsMode === "deck" && filteredCards.length > 0) && (
+        <div className="mobile-bottom-bar">
+          <button className="icon-btn active" onClick={() => setFullScreen(false)} title="Exit Full Screen (Esc)">
+            <Minimize2 size={14} /> Exit Full Screen
           </button>
         </div>
       )}
@@ -1527,153 +1557,6 @@ export function BookReader({
                 </span>
               </button>
             ))}
-          </div>
-        </div>
-      )}
-      {fullScreen && tab === "chapters" && activeChapter && (
-        <div
-          ref={fsOverlayRef}
-          className="fullscreen-reader-overlay"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Full screen chapter reader"
-        >
-          <div
-            className="fullscreen-reader-body"
-            onMouseUp={handleTextSelection}
-            onTouchStart={handleTouchStart}
-            onTouchEnd={(e) => {
-              const start = touchStartRef.current;
-              touchStartRef.current = null;
-              if (!start) return;
-              const t = e.changedTouches[0];
-              if (!t) return;
-              const dx = t.clientX - start.x;
-              const dy = t.clientY - start.y;
-              if (Math.abs(dx) >= 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-                fsIgnoreScrollUntilRef.current = Date.now() + 450;
-                if (dx < 0 && safeIdx < chapters.length - 1) {
-                  jumpToChapter(safeIdx + 1);
-                } else if (dx > 0 && safeIdx > 0) {
-                  jumpToChapter(safeIdx - 1);
-                }
-              }
-            }}
-          >
-            <div className="mono" style={{ fontSize: "0.76rem", color: "var(--muted)", marginBottom: 4 }}>
-              Section {activeChapter.order} of {chapters.length}
-              {activeChapter.sectionScope ? ` · ${activeChapter.sectionScope}` : ""}
-            </div>
-            <h2 style={{ margin: "0 0 18px", fontSize: "1.6rem", lineHeight: 1.3 }}>
-              {activeChapter.headline}
-            </h2>
-
-            <div className="reader-prose">
-              {activeChapter.content
-                .split(/\n{2,}/)
-                .filter((p) => p.trim())
-                .map((para, pi) => (
-                  <p key={pi}>
-                    {renderParagraphWithHighlights(para, chapterHighlights, removeHighlight)}
-                  </p>
-                ))}
-            </div>
-
-            {activeChapter.keyTakeaway && (
-              <div className="card-alt" style={{ marginTop: 22, borderLeft: "3px solid var(--accent)" }}>
-                <strong>Core Takeaway:</strong> <em>{activeChapter.keyTakeaway}</em>
-              </div>
-            )}
-
-            {activeChapter.exercises && activeChapter.exercises.length > 0 && (
-              <div style={{ marginTop: 22, display: "flex", flexDirection: "column", gap: 12 }}>
-                {activeChapter.exercises.map((ex, i) => (
-                  <section
-                    key={`fs-ex-${i}`}
-                    className="card-alt"
-                    style={{ borderLeft: "4px solid var(--ok)", background: "var(--surface)" }}
-                  >
-                    <div
-                      className="mono"
-                      style={{ fontSize: "0.72rem", color: "var(--ok)", fontWeight: 700, marginBottom: 4 }}
-                    >
-                      FULL TECHNIQUE / PRACTICE EXERCISE{activeChapter.exercises!.length > 1 ? ` ${i + 1}` : ""}
-                    </div>
-                    <h3 style={{ margin: "0 0 10px", fontSize: "1.05rem" }}>{ex.title}</h3>
-                    <div className="reader-prose" style={{ fontSize: "0.96rem" }}>
-                      {ex.fullText.split(/\n{2,}/).map((para, pi) => (
-                        <p key={pi} style={{ margin: pi === 0 ? "0 0 10px" : "10px 0" }}>
-                          {para}
-                        </p>
-                      ))}
-                    </div>
-                  </section>
-                ))}
-              </div>
-            )}
-
-            <DiagramRenderer diagram={activeChapter.diagram} />
-
-            {activeChapter.charts?.map((chart, i) => (
-              <ChartRenderer key={`fs-chart-${i}`} chart={chart} />
-            ))}
-
-            {activeChapter.tables?.map((table, i) => (
-              <TableRenderer key={`fs-table-${i}`} table={table} />
-            ))}
-
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "center",
-                gap: 10,
-                marginTop: 28,
-                paddingTop: 16,
-                borderTop: "1px solid var(--border)",
-              }}
-            >
-              <button
-                className="icon-btn"
-                disabled={safeIdx === 0}
-                onClick={() => jumpToChapter(Math.max(0, safeIdx - 1))}
-              >
-                <ChevronLeft size={15} /> Previous Chapter
-              </button>
-              <button className="icon-btn" onClick={() => setFullScreen(false)}>
-                <Minimize2 size={14} /> Exit Full Screen
-              </button>
-              <button
-                className="icon-btn active"
-                disabled={safeIdx >= chapters.length - 1}
-                onClick={() => jumpToChapter(Math.min(chapters.length - 1, safeIdx + 1))}
-              >
-                Next Chapter <ChevronRight size={15} />
-              </button>
-            </div>
-          </div>
-
-          <div className="mobile-bottom-bar">
-            <button
-              className="icon-btn"
-              disabled={safeIdx === 0}
-              onClick={() => jumpToChapter(Math.max(0, safeIdx - 1))}
-            >
-              <ChevronLeft size={15} />
-            </button>
-            <button className="icon-btn active" onClick={() => setMobileChaptersOpen(true)}>
-              <Layers size={14} /> Ch {safeIdx + 1}/{chapters.length}
-            </button>
-            <button className="icon-btn" onClick={() => setFullScreen(false)} title="Exit Full Screen">
-              <Minimize2 size={14} />
-            </button>
-            <button
-              className="icon-btn"
-              disabled={safeIdx >= chapters.length - 1}
-              onClick={() => jumpToChapter(Math.min(chapters.length - 1, safeIdx + 1))}
-            >
-              <ChevronRight size={15} />
-            </button>
           </div>
         </div>
       )}

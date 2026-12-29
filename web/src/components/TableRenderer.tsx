@@ -32,7 +32,7 @@ export function TableRenderer({ table }: { table?: BookTable }) {
   };
 
   return (
-    <div className="card-alt" style={{ marginTop: 18 }}>
+    <div className="card-alt" data-no-swipe="true" style={{ marginTop: 18 }}>
       <div className="mono" style={{ fontSize: "0.72rem", color: "var(--muted)", marginBottom: 4 }}>
         STRUCTURED TABLE
       </div>

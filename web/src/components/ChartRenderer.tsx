@@ -41,7 +41,7 @@ export function ChartRenderer({ chart }: { chart?: BookChart }) {
   const unit = chart.unit ? ` ${chart.unit}` : "";
 
   return (
-    <div className="card-alt" style={{ marginTop: 18 }}>
+    <div className="card-alt" data-no-swipe="true" style={{ marginTop: 18 }}>
       <div className="mono" style={{ fontSize: "0.72rem", color: "var(--muted)", marginBottom: 4 }}>
         DATA CHART · {chart.type.replace("_", " ").toUpperCase()}
       </div>

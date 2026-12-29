@@ -1,0 +1,102 @@
+{
+  "id": "BK-003-ch-04",
+  "order": 4,
+  "headline": "Architecture of the Book: Table of Contents",
+  "sectionScope": "Contents Page",
+  "content": "Contents: Foreword, Introduction, seven parts (Teachings, Views, Life as Practice, Meditation, Forest Lessons, Questions, Realization), and Glossary.",
+  "keyTerms": [
+    {
+      "term": "Part I–II (Understanding & Views)",
+      "meaning": "Foundational chapters establishing the Buddha's teachings and correcting distorted views."
+    },
+    {
+      "term": "Part III–V (Life, Meditation & Forest)",
+      "meaning": "Core practice sections blending everyday life, formal meditation, and forest lessons."
+    },
+    {
+      "term": "Part VI–VII (Questions & Realization)",
+      "meaning": "Direct teacher-student dialogue followed by teachings on awakening and freedom."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Curriculum Design",
+      "concept": "View, practice, and fruition sequence",
+      "relation": "Moving from understanding and correcting views (I–II) through lived and formal practice (III–V) to Q&A and realization (VI–VII) mirrors classic contemplative training arcs."
+    }
+  ],
+  "keyTakeaway": "The book is structured as a complete practice arc—from framing and right view, through daily life and formal meditation in the forest, to candid questions, realization, and a reference glossary.",
+  "diagram": {
+    "type": "flow",
+    "title": "Seven-Part Structure of A Still Forest Pool",
+    "caption": "Sequence of sections listed on the Contents page.",
+    "nodes": [
+      {
+        "label": "Framing",
+        "description": "Foreword and Introduction orient the reader to the forest lineage."
+      },
+      {
+        "label": "I–II: Understanding & Views",
+        "description": "Understanding the Buddha's Teachings; Correcting Our Views."
+      },
+      {
+        "label": "III–V: Lived Practice",
+        "description": "Our Life is Our Practice; Meditation and Formal Practice; Lessons in the Forest."
+      },
+      {
+        "label": "VI–VII & Glossary",
+        "description": "Questions for the Teacher; Realization; Glossary of Buddhist Terms."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Complete Table of Contents",
+      "caption": "Full section sequence as listed in the book.",
+      "headers": [
+        "Section",
+        "Title"
+      ],
+      "rows": [
+        [
+          "Front Matter",
+          "Foreword; Introduction"
+        ],
+        [
+          "Part I",
+          "Understanding the Buddha's Teachings"
+        ],
+        [
+          "Part II",
+          "Correcting Our Views"
+        ],
+        [
+          "Part III",
+          "Our Life is Our Practice"
+        ],
+        [
+          "Part IV",
+          "Meditation and Formal Practice"
+        ],
+        [
+          "Part V",
+          "Lessons in the Forest"
+        ],
+        [
+          "Part VI",
+          "Questions for the Teacher"
+        ],
+        [
+          "Part VII",
+          "Realization"
+        ],
+        [
+          "Reference",
+          "Glossary of Buddhist Terms"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

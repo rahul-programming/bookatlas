@@ -1,0 +1,91 @@
+{
+  "id": "BK-003-ch-02",
+  "order": 2,
+  "headline": "Honoring the Forest Lineage: Dedication",
+  "sectionScope": "Dedication Page",
+  "content": "Dedicated to Achaan Chah Subato, his disciples (especially Achaan Sumedho), teachers Achaan Tong Rath and Achaan Mun, centuries of forest practitioners, and the compilers' parents.",
+  "keyTerms": [
+    {
+      "term": "Achaan Chah Subato",
+      "meaning": "The revered Thai forest meditation master honored as teacher, guide, and friend."
+    },
+    {
+      "term": "Achaan Sumedho",
+      "meaning": "Senior Western disciple of Ajahn Chah, singled out among his devoted students."
+    },
+    {
+      "term": "Achaan Tong Rath & Achaan Mun",
+      "meaning": "Direct predecessors in the Thai forest lineage whose simplicity and genuine practice shaped Ajahn Chah."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Contemplative Transmission",
+      "concept": "Unbroken oral and lived lineage",
+      "relation": "Across Buddhist, Hindu, and monastic Christian traditions, wisdom is explicitly passed from living teacher to student across generations."
+    },
+    {
+      "stream": "Filial Gratitude",
+      "concept": "Honoring parents alongside spiritual guides",
+      "relation": "Naming parents acknowledges the mundane care and support that make spiritual practice possible."
+    }
+  ],
+  "keyTakeaway": "The book is offered in gratitude to both a centuries-old forest lineage of teachers and students—from Ajahn Mun through Ajahn Chah and Ajahn Sumedho—and the ordinary care of the compilers' parents.",
+  "diagram": {
+    "type": "flow",
+    "title": "Lineage Honored in the Dedication",
+    "caption": "Transmission of the forest tradition from ancestral masters to disciples.",
+    "nodes": [
+      {
+        "label": "Centuries of Forest Masters",
+        "description": "Generations who realized the Buddha's freedom and joy through simplicity and genuine practice."
+      },
+      {
+        "label": "Achaan Mun & Achaan Tong Rath",
+        "description": "Direct teachers in the modern Thai forest lineage."
+      },
+      {
+        "label": "Achaan Chah Subato",
+        "description": "Teacher, guide, and friend at the heart of A Still Forest Pool."
+      },
+      {
+        "label": "Disciples & Achaan Sumedho",
+        "description": "Students carrying the teachings forward, alongside the care and support of parents."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Recipients of the Dedication",
+      "caption": "Groups and individuals honored for sustaining the teachings and the compilers' path.",
+      "headers": [
+        "Recipient",
+        "Role in Dedication"
+      ],
+      "rows": [
+        [
+          "Venerable Achaan Chah Subato",
+          "Teacher, guide, and friend"
+        ],
+        [
+          "Achaan Sumedho & Disciples",
+          "Devoted students carrying forward the practice"
+        ],
+        [
+          "Achaan Tong Rath & Achaan Mun",
+          "Ajahn Chah's teachers in the forest lineage"
+        ],
+        [
+          "Earlier Forest Lineage",
+          "Centuries of practitioners realizing freedom and joy"
+        ],
+        [
+          "Compilers' Parents",
+          "Care and support along the way"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

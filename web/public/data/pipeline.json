@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:12:33.501123+00:00",
+  "generatedAt": "2026-12-29T17:37:04.008182+00:00",
   "sourceFolder": "/home/antigravity/bookatlas/local-books",
   "quota": {
     "mode": "active",
@@ -25,10 +25,10 @@
   "summary": {
     "totalBooks": 10,
     "verified": 3,
-    "inProgress": 0,
+    "inProgress": 2,
     "paused": 0,
-    "pending": 7,
-    "chaptersDone": 44,
+    "pending": 5,
+    "chaptersDone": 76,
     "chaptersTotal": 289
   },
   "queue": [
@@ -44,10 +44,10 @@
     {
       "id": "BK-003",
       "title": "A Still Forest Pool",
-      "status": "pending",
-      "chaptersDone": 0,
+      "status": "in_progress",
+      "chaptersDone": 17,
       "targetChapters": 17,
-      "pctOfOriginal": 0.0,
+      "pctOfOriginal": 32.8,
       "pausedReason": ""
     },
     {
@@ -89,10 +89,10 @@
     {
       "id": "BK-009",
       "title": "Abhidhamma Studies",
-      "status": "pending",
-      "chaptersDone": 0,
+      "status": "in_progress",
+      "chaptersDone": 15,
       "targetChapters": 15,
-      "pctOfOriginal": 0.0,
+      "pctOfOriginal": 35.4,
       "pausedReason": ""
     }
   ]
