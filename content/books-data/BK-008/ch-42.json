@@ -3,7 +3,7 @@
   "order": 42,
   "headline": "Drop the Tangle and Turn to the Now: Thoughts as Passing Clouds and the Shredder of Mindfulness",
   "sectionScope": "Chapter 6 (pp. 79–80): Letting go of past lapses, equal value of all meditation objects, gentle persistence, and the paper-shredder simile",
-  "content": "When catching yourself thinking, do not backtrack to locate where mindfulness lapsed or reconstruct the prior chain. Those past thoughts cannot be retrieved, and dwelling on them lets present nāma-rūpas slip past. Better to drop the tangle and turn directly to the new Now.\n\nIn vipassanā, whether a thought is conventionally good or bad is irrelevant. Between a student who drops many unwholesome thoughts immediately and one who clings to wholesome Dhamma thoughts, the first practices correctly. All objects share equal value: ultimately, a thought is just a brief mental gesture. Though we cannot control which thoughts arise, we can stop clinging to them. Unpleasant thoughts distress us in daily life because they feel permanent; seen early as passing clouds, they vanish, revealing impermanence firsthand—as Mahāsi Sayādaw writes, \"not in existence before; it appeared just now and disappeared at once.\"\n\nThis resolves the apparent paradox of aiming to Just See when it cannot be forced. As a method, it means repeated, light-touched effort to note whatever sight, sound, or touch arises now. Like making an impossible catch or playing a tricky piano passage, the real thing surprises you once conditions ripen. The Satipaṭṭhāna Sutta guarantees awakening through gentle, second-by-second persistence—not gritted teeth.\n\nAs Venerable Sujīva notes, even during formal practice we cannot always take bare realities as objects. Still, nothing should be excluded: doubt, the intention to be mindful, and even ten-minute fantasies belong in awareness. Like feeding paper into a shredder—single sheets or thick stacks—we simply notice each lapse, leaving no \"paper sitting on the desk.\" Small or large, it is all food for mindfulness; Nyanaponika Thera notes that mindfulness stays continuous whenever no break goes unnoticed.",
+  "content": "When catching yourself thinking, do not backtrack to locate where mindfulness lapsed or reconstruct the prior chain. Those past thoughts cannot be retrieved, and dwelling on them lets present nāma-rūpas slip past. Better to drop the tangle and turn directly to the new Now.\n\nIn vipassanā, whether a thought is conventionally good or bad is irrelevant. Between a student who drops many unwholesome thoughts immediately and one who clings to wholesome Dhamma thoughts, the first practices correctly. All objects share equal value: in the end, a thought is just a brief mental gesture. Though we cannot control which thoughts arise, we can stop clinging to them.\n\nUnpleasant thoughts distress us in daily life because they feel permanent; seen early as passing clouds, they vanish, revealing impermanence firsthand—as Mahāsi Sayādaw writes, \"not in existence before; it appeared just now and disappeared at once.\"\n\nThis resolves the apparent paradox of aiming to Just See when it cannot be forced. As a method, it means repeated, light-touched effort to note whatever sight, sound, or touch arises now. Like making an impossible catch or playing a tricky piano passage, the real thing surprises you once conditions ripen. The Satipaṭṭhāna Sutta guarantees awakening through gentle, second-by-second persistence—not gritted teeth.\n\nAs Venerable Sujīva notes, even during formal practice we cannot always take bare realities as objects. Still, nothing should be excluded: doubt, the intention to be mindful, and even ten-minute fantasies belong in awareness. Like feeding paper into a shredder—single sheets or thick stacks—we simply notice each lapse, leaving no \"paper sitting on the desk.\" Small or large, it is all food for mindfulness; Nyanaponika Thera notes that mindfulness stays continuous whenever no break goes unnoticed.",
   "keyTerms": [
     {
       "term": "Mental Gesture",
@@ -64,12 +64,32 @@
     {
       "title": "Two Approaches to Thoughts During Vipassanā",
       "caption": "Comparing counterproductive clinging or backtracking with bare noticing (pp. 79–80).",
-      "headers": ["Situation", "Ineffective Response", "Skillful Vipassanā Response"],
+      "headers": [
+        "Situation",
+        "Ineffective Response",
+        "Skillful Vipassanā Response"
+      ],
       "rows": [
-        ["Mindfulness lapses", "Backtrack to trace the cognitive chain", "Drop the tangle and turn to the new Now"],
-        ["Wholesome Dhamma thought", "Hold on and elaborate because it feels 'good'", "Note and release immediately, equal to any object"],
-        ["Unpleasant thought", "Treat as solid, permanent threat; feel distressed", "See early as a temporary cloud; watch it vanish"],
-        ["Ten-minute fantasy", "Self-judgment; assume practice is ruined", "Note the lapse as a 'stack' fed into mindfulness"]
+        [
+          "Mindfulness lapses",
+          "Backtrack to trace the cognitive chain",
+          "Drop the tangle and turn to the new Now"
+        ],
+        [
+          "Wholesome Dhamma thought",
+          "Hold on and elaborate because it feels 'good'",
+          "Note and release immediately, equal to any object"
+        ],
+        [
+          "Unpleasant thought",
+          "Treat as solid, permanent threat; feel distressed",
+          "See early as a temporary cloud; watch it vanish"
+        ],
+        [
+          "Ten-minute fantasy",
+          "Self-judgment; assume practice is ruined",
+          "Note the lapse as a 'stack' fed into mindfulness"
+        ]
       ]
     }
   ]

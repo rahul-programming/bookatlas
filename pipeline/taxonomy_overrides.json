@@ -64,5 +64,23 @@
     "domainName": "Philosophy & Contemplative",
     "subtopic": "Core Doctrine & Liberation Path",
     "tags": ["bodhipakkhiya-dhamma", "ledi-sayadaw", "vipassana", "enlightenment-factors"]
+  },
+  "BK-012": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Abhidhamma & Buddhist Psychology",
+    "tags": ["abhidhamma", "citta", "cetasika", "rupa", "conditionality"]
+  },
+  "BK-013": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Mental Cultivation & Practice",
+    "tags": ["visuddhimagga", "sila", "samadhi", "panna", "dhammaratana"]
+  },
+  "BK-014": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Mental Cultivation & Practice",
+    "tags": ["visuddhimagga", "path-of-purification", "samadhi", "vipassana", "theravada"]
   }
 }

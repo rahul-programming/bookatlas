@@ -3,7 +3,7 @@
   "order": 27,
   "headline": "The Hidden Sequence: Receiving, Investigating, and Five-Door Adverting",
   "sectionScope": "Chapter 9: Ahetuka Cittas which are Unknown in Daily Life (pp. 59–60) — Sampaṭicchana-citta, santīraṇa-citta, complete tally of 15 ahetuka vipākacittas, and pañca-dvārāvajjana-citta",
-  "content": "Beyond the ten *dvi-pañca-viññāṇas* (the five pairs of sense-door *vipākacittas*), several other rootless (*ahetuka*) *cittas* operate automatically in daily life without being noticed. When an object impinges on a sense-door, the same *kamma* that produces a sense-cognition (such as seeing-consciousness) also produces two subsequent *ahetuka vipākacittas* in a rapid serial process sharing that very same object—possible because *rūpa* (such as visible object) does not fall away as rapidly as *nāma*.\n\nFirst, immediately after seeing-consciousness (or hearing-, smelling-, tasting-, or body-consciousness) falls away, it is succeeded by the **receiving-consciousness** (*sampaṭicchana-citta*), which receives the object. If the preceding sense-cognition was *akusala vipāka*, *sampaṭicchana-citta* is also *akusala vipāka*; if *kusala vipāka*, *sampaṭicchana-citta* is *kusala vipāka*. Both types of *sampaṭicchana-citta* are rootless (*ahetuka*) and are invariantly accompanied by indifferent feeling (*upekkhā*).\n\nSecond, *sampaṭicchana-citta* is succeeded by the **investigating-consciousness** (*santīraṇa-citta*), which investigates or considers the object received by *sampaṭicchana-citta*. It arises solely by conditions and is beyond personal control. There are *three* types of *santīraṇa-citta*, all *ahetuka vipāka*: one *akusala vipāka* accompanied by indifferent feeling (*upekkhā*) for unpleasant objects; one *kusala vipāka* accompanied by *upekkhā* for moderately pleasant objects; and one *kusala vipāka* accompanied by pleasant feeling (*somanassa*) for extraordinarily pleasant objects.\n\nTogether, these complete all **fifteen *ahetuka vipākacittas***: ten *dvi-pañca-viññāṇas*, two *sampaṭicchana-cittas*, and three *santīraṇa-cittas*. Seven are *akusala vipāka* and eight are *kusala vipāka* (the extra one being *somanassa*-accompanied *santīraṇa-citta*).\n\nThe remaining three of the eighteen *ahetuka cittas* are *kiriyacittas* (inoperative cittas)—neither cause (*kamma*) nor result (*vipāka*). The first of these introduced here is the **five-door-adverting-consciousness** (*pañca-dvārāvajjana-citta*). Whenever an object impinges on one of the five senses, this *citta* must first advert or turn toward the object through that specific sense-door (for example, *cakkhu-dvārāvajjana-citta* at the eye-door or *sota-dvārāvajjana-citta* at the ear-door) *before* seeing- or hearing-consciousness can arise. It merely turns toward the impinging object without seeing or hearing it, carries no roots, and immediately conditions the arising of the appropriate *dvi-pañca-viññāṇa*.",
+  "content": "Beyond the ten *dvi-pañca-viññāṇas* (the five pairs of sense-door *vipākacittas*), several other rootless (*ahetuka*) *cittas* operate automatically in daily life without being noticed. When an object impinges on a sense-door, the same *kamma* that produces a sense-cognition (such as seeing-consciousness) also produces two subsequent *ahetuka vipākacittas* in a rapid serial process sharing that very same object—possible because *rūpa* (such as visible object) does not fall away as rapidly as *nāma*.\n\nFirst, immediately after seeing-consciousness (or hearing-, smelling-, tasting-, or body-consciousness) falls away, it is succeeded by the receiving-consciousness (*sampaṭicchana-citta*), which receives the object. If the preceding sense-cognition was *akusala vipāka*, *sampaṭicchana-citta* is also *akusala vipāka*; if *kusala vipāka*, *sampaṭicchana-citta* is *kusala vipāka*. Both types of *sampaṭicchana-citta* are rootless (*ahetuka*) and are invariantly accompanied by indifferent feeling (*upekkhā*).\n\nSecond, *sampaṭicchana-citta* is succeeded by the investigating-consciousness (*santīraṇa-citta*), which investigates or considers the object received by *sampaṭicchana-citta*. It arises solely by conditions and is beyond personal control.\n\nThere are *three* types of *santīraṇa-citta*, all *ahetuka vipāka*: one *akusala vipāka* accompanied by indifferent feeling (*upekkhā*) for unpleasant objects; one *kusala vipāka* accompanied by *upekkhā* for moderately pleasant objects; and one *kusala vipāka* accompanied by pleasant feeling (*somanassa*) for extraordinarily pleasant objects.\n\nTogether, these complete all fifteen *ahetuka vipākacittas*: ten *dvi-pañca-viññāṇas*, two *sampaṭicchana-cittas*, and three *santīraṇa-cittas*. Seven are *akusala vipāka* and eight are *kusala vipāka* (the extra one being *somanassa*-accompanied *santīraṇa-citta*).\n\nThe remaining three of the eighteen *ahetuka cittas* are *kiriyacittas* (inoperative cittas)—neither cause (*kamma*) nor result (*vipāka*). The first of these introduced here is the five-door-adverting-consciousness (*pañca-dvārāvajjana-citta*).\n\nWhenever an object impinges on one of the five senses, this *citta* must first advert or turn toward the object through that specific sense-door (for example, *cakkhu-dvārāvajjana-citta* at the eye-door or *sota-dvārāvajjana-citta* at the ear-door) *before* seeing- or hearing-consciousness can arise. It merely turns toward the impinging object without seeing or hearing it, carries no roots, and immediately conditions the arising of the appropriate *dvi-pañca-viññāṇa*.",
   "keyTerms": [
     {
       "term": "Sampaṭicchana-citta",
@@ -63,12 +63,37 @@
     {
       "title": "Complete Breakdown of the 15 Ahetuka Vipākacittas",
       "caption": "7 akusala vipāka and 8 kusala vipāka rootless resultant consciousnesses.",
-      "headers": ["Group", "Akusala Vipāka", "Kusala Vipāka", "Total"],
+      "headers": [
+        "Group",
+        "Akusala Vipāka",
+        "Kusala Vipāka",
+        "Total"
+      ],
       "rows": [
-        ["Dvi-pañca-viññāṇa (five pairs)", "5 (4 upekkhā, 1 dukkha-vedanā)", "5 (4 upekkhā, 1 sukha-vedanā)", "10"],
-        ["Sampaṭicchana-citta (receiving)", "1 (upekkhā)", "1 (upekkhā)", "2"],
-        ["Santīraṇa-citta (investigating)", "1 (upekkhā)", "2 (1 upekkhā, 1 somanassa)", "3"],
-        ["Total ahetuka vipākacittas", "7", "8", "15"]
+        [
+          "Dvi-pañca-viññāṇa (five pairs)",
+          "5 (4 upekkhā, 1 dukkha-vedanā)",
+          "5 (4 upekkhā, 1 sukha-vedanā)",
+          "10"
+        ],
+        [
+          "Sampaṭicchana-citta (receiving)",
+          "1 (upekkhā)",
+          "1 (upekkhā)",
+          "2"
+        ],
+        [
+          "Santīraṇa-citta (investigating)",
+          "1 (upekkhā)",
+          "2 (1 upekkhā, 1 somanassa)",
+          "3"
+        ],
+        [
+          "Total ahetuka vipākacittas",
+          "7",
+          "8",
+          "15"
+        ]
       ]
     }
   ],

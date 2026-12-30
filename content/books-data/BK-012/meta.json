@@ -1,0 +1,92 @@
+{
+  "title": "A Comprehensive Manual of Abhidhamma",
+  "author": "Bhikkhu Bodhi (Ed.), Mahāthera Nārada & U Rewata Dhamma",
+  "onePageSummary": {
+    "elevatorPitch": "The authoritative English edition of Ācariya Anuruddha's Abhidhammattha Saṅgaha—the standard primer for Abhidhamma studies across the Theravada world—combining Mahāthera Nārada's translation (revised by Bhikkhu Bodhi), traditional commentarial explanations by U Rewata Dhamma and Bhikkhu Bodhi, and U Sīlānanda's schematic study tables.",
+    "executiveSummary": "Published by the Buddhist Publication Society (Kandy, Sri Lanka; 1993, 1999, 2007), A Comprehensive Manual of Abhidhamma unpacks Ācariya Anuruddha's terse 50-page medieval synopsis across nine systematic chapters. Opening with the distinction between conventional truth (sammuti) and ultimate reality (paramattha), it maps the four ultimate realities—consciousness (citta: 89/121 types), mental factors (cetasika: 52 types), matter (rūpa: 28 phenomena), and unconditioned Nibbāna. Subsequent chapters analyze the miscellaneous classifications (feeling, roots, functions, doors, objects, bases), the dynamic cognitive process (vīthi) across sense-doors and mind-door, the process-freed realm (rebirth, planes of existence, kamma, death), material origination and grouping, comprehensive doctrinal categories (defilements, mixed groups, 37 requisites of enlightenment, aggregates/bases/elements/truths), conditionality (Dependent Arising, 24 Paṭṭhāna conditions, concepts), and calm-and-insight meditation (40 kammaṭṭhānas, 7 purifications, 4 noble paths, fruition, and cessation).",
+    "coreThesis": "All lived experience can be rigorously resolved into four irreducible ultimate realities—89/121 cittas, 52 cetasikas, 28 rūpas, and unconditioned Nibbāna—whose moment-by-moment interaction follows precise cognitive laws and twenty-four conditional relations, providing an exact diagnostic map for samatha and vipassanā liberation.",
+    "keyPillars": [
+      {
+        "title": "Fourfold Ultimate Reality (Paramattha)",
+        "description": "Separates conceptual constructs (paññatti) from irreducible dhammas: citta (awareness), cetasika (mental factors), rūpa (matter), and unconditioned Nibbāna."
+      },
+      {
+        "title": "Taxonomic Precision: 89/121 Cittas & 52 Cetasikas",
+        "description": "Classifies every state of consciousness by plane, ethical quality, feeling, root, function, door, object, and physical base, paired with exact cetasika combinations."
+      },
+      {
+        "title": "Moment-to-Moment Cognitive Process (Vīthi)",
+        "description": "Tracks how bhavaṅga is disturbed across the five sense-doors and mind-door through adverting, bare cognition, receiving, investigating, determining, javana impulsion, and registration."
+      },
+      {
+        "title": "Process-Freed Existence, Kamma & Rebirth",
+        "description": "Maps 31 planes of existence, fourfold kamma classification, death-proximate signs, and rebirth-linking continuity without a permanent soul."
+      },
+      {
+        "title": "Matter (28 Rūpas) & Nibbāna",
+        "description": "Details the 4 great essentials, 24 derived material phenomena, 4 modes of origination (kamma, citta, temperature, nutriment), material clusters (kalāpa), and unconditioned Nibbāna."
+      },
+      {
+        "title": "Dual Conditionality & Practice Architecture",
+        "description": "Combines Dependent Arising (paṭiccasamuppāda) with the 24 Paṭṭhāna conditional relations, then applies the entire analytical system to the 40 meditation subjects, 7 purifications, and 4 noble paths."
+      }
+    ],
+    "frameworkName": "The Nine-Chapter Abhidhammattha Saṅgaha Architecture",
+    "frameworkSummary": "Ācariya Anuruddha builds from static ultimate components (Chs. I–II) to cross-cutting matrices (Ch. III), live mental processes (Ch. IV), cosmic/rebirth dynamics (Ch. V), materiality and Nibbāna (Ch. VI), canonical groupings (Ch. VII), causal graphs (Ch. VIII), and contemplative liberation (Ch. IX).",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Map the Mind (Chs. I–III)",
+        "summary": "Catalog 89/121 cittas, 52 cetasikas, their fixed/unfixed combinations, and 6 miscellaneous axes (feeling, roots, functions, doors, objects, bases)."
+      },
+      {
+        "step": 2,
+        "name": "Trace Live & Process-Freed Streams (Chs. IV–V)",
+        "summary": "Follow cognitive series (vīthi) across vivid/faint objects and process-freed states governing planes of existence, kamma, death, and rebirth-linking."
+      },
+      {
+        "step": 3,
+        "name": "Analyze Matter & Nibbāna (Ch. VI)",
+        "summary": "Examine 28 rūpas (18 concretely produced, 10 non-concretely produced), 4 origins, kalāpa clusters, and unconditioned Nibbāna."
+      },
+      {
+        "step": 4,
+        "name": "Organize Categories & Conditionality (Chs. VII–VIII)",
+        "summary": "Master unwholesome groups, mixed categories, 37 enlightenment requisites, Dependent Arising, 24 Paṭṭhāna conditions, and theory of concepts (paññatti)."
+      },
+      {
+        "step": 5,
+        "name": "Apply in Calm & Insight Meditation (Ch. IX)",
+        "summary": "Progress through 40 calm subjects, 7 stages of purification, 10 insight knowledges, 3 emancipations, 4 noble individuals, and nirodha-samāpatti."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Beginners Building Core Abhidhamma Literacy",
+        "recommendedChapters": "Intro + Chs. I–III",
+        "rationale": "Establishes paramattha vs. sammuti, the 89 cittas, 52 cetasikas, and the six foundational classification axes."
+      },
+      {
+        "goalOrAudience": "Students of Mind, Kamma & Rebirth Mechanics",
+        "recommendedChapters": "Chs. IV–VI",
+        "rationale": "Covers the active cognitive process, rebirth-linking, kamma, death signs, 28 material phenomena, and Nibbāna."
+      },
+      {
+        "goalOrAudience": "Advanced Practitioners & Scholars",
+        "recommendedChapters": "Chs. VII–IX",
+        "rationale": "Synthesizes canonical groupings, the 24 Paṭṭhāna conditions, paññatti concepts, 40 kammaṭṭhānas, 7 purifications, and the four supramundane paths."
+      }
+    ],
+    "strengths": [
+      "Draws strictly from traditional Theravada commentaries (Abhidhammatthavibhāvinī-Ṭīkā by Sumaṅgalasāmi and Paramatthadīpanī-Ṭīkā by Ledi Sayādaw) plus Visuddhimagga XIV–XVII.",
+      "Includes over 40 schematic Abhidhamma study tables prepared by Ven. U Sīlānanda and Mahāthera Nārada.",
+      "Consistent Pali terminology harmonized with Bhikkhu Ñāṇamoli's The Path of Purification.",
+      "Self-contained reference edition with Pali root text, revised translation, explanatory guide, appendices, bibliography, glossary, and index."
+    ],
+    "internalTensionsAndDebates": [
+      "Explicitly notes divergences between the two major commentaries—Sumaṅgalasāmi's older Vibhāvinī-Ṭīkā and Ledi Sayādaw's critical Paramatthadīpanī-Ṭīkā—focusing primarily on convergences while occasionally highlighting disagreements.",
+      "Deliberately avoids speculative comparisons with modern Western philosophy or psychology to preserve an authentic 'inside' Theravada exposition.",
+      "Balances the extreme terseness of Anuruddha's memorization manual (which hovers 'at the edge of the arcane' on its own) with exhaustive commentarial expansion."
+    ]
+  }
+}

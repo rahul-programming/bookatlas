@@ -55,12 +55,32 @@
     {
       "title": "What Fluctuates vs. What Remains Fixed After Stream-Entry",
       "caption": "Distinguishing momentary practice variation from irreversible attainment (pp. 83–84).",
-      "headers": ["Aspect", "Fluctuates?", "Explanation"],
+      "headers": [
+        "Aspect",
+        "Fluctuates?",
+        "Explanation"
+      ],
       "rows": [
-        ["Mindfulness & insight level", "Yes", "May drop back to Stage 4 (arising and passing away) when resuming practice"],
-        ["Effort for higher paths", "Yes", "Each higher path requires developing insight anew, like climbing four ladders"],
-        ["Speed of returning to equanimity", "Faster", "Can often be regained in a single day or hour compared with initial training"],
-        ["Knowledge of Nibbāna's reality", "No", "Irreversible direct certainty; guaranteed liberation within seven lifetimes"]
+        [
+          "Mindfulness & insight level",
+          "Yes",
+          "May drop back to Stage 4 (arising and passing away) when resuming practice"
+        ],
+        [
+          "Effort for higher paths",
+          "Yes",
+          "Each higher path requires developing insight anew, like climbing four ladders"
+        ],
+        [
+          "Speed of returning to equanimity",
+          "Faster",
+          "Can often be regained in a single day or hour compared with initial training"
+        ],
+        [
+          "Knowledge of Nibbāna's reality",
+          "No",
+          "Irreversible direct certainty; guaranteed liberation within seven lifetimes"
+        ]
       ]
     }
   ]

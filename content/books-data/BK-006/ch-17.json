@@ -3,7 +3,7 @@
   "order": 17,
   "headline": "The Four Stages of Enlightenment and Dwelling at Ease",
   "sectionScope": "Chapter 5: Different Degrees of Lobha (p. 35, incl. Questions)",
-  "content": "Continuing the progression of eradicating *lobha*, the chapter contrasts the remaining three stages of enlightenment beyond the *sotāpanna*. The *sakadāgāmī* (once-returner) has reduced *lobha* further than the *sotāpanna*. The *anāgāmī* (non-returner) has eliminated all clinging to five-sense objects, yet still retains conceit (*māna*) and clinging to rebirth. Only the *arahat*—the perfected one at the fourth and final stage—has completely eradicated every form of *lobha*.\n\nFreed of all defilements, the *arahat* lives completely at ease. The chapter quotes the *Kindred Sayings* (IV, *Saḷāyatanavagga*, Third Fifty, ch. IV, §136, *Not including*), spoken among the Sakkas at Devadaha: devas and humans delight in and grow excited by sounds, scents, savors, touch, and mind-states, so the instability and cessation of those objects cause them to *\"live woefully.\"* By contrast, the *Tathāgata*—the *arahat* and Fully-Enlightened One—sees as they really are the arising, destruction, satisfaction, misery, and escape from objects. Neither delighting in nor excited by them, he *\"dwells at ease\"* precisely because of their instability and ceasing. Having penetrated the impermanence of conditioned realities, the *arahat* attains the end of rebirth.",
+  "content": "Continuing the progression of eradicating *lobha*, the chapter contrasts the remaining three stages of enlightenment beyond the *sotāpanna*. The *sakadāgāmī* (once-returner) has reduced *lobha* further than the *sotāpanna*. The *anāgāmī* (non-returner) has eliminated all clinging to five-sense objects, yet still retains conceit (*māna*) and clinging to rebirth. Only the *arahat*—the perfected one at the fourth and final stage—has completely eradicated every form of *lobha*.\n\nFreed of all defilements, the *arahat* lives completely at ease. The chapter quotes the *Kindred Sayings* (IV, *Saḷāyatanavagga*, Third Fifty, ch.\n\nIV, §136, *Not including*), spoken among the Sakkas at Devadaha: devas and humans delight in and grow excited by sounds, scents, savors, touch, and mind-states, so the instability and cessation of those objects cause them to *\"live woefully.\"* By contrast, the *Tathāgata*—the *arahat* and Fully-Enlightened One—sees as they really are the arising, destruction, satisfaction, misery, and escape from objects.\n\nNeither delighting in nor excited by them, he *\"dwells at ease\"* precisely because of their instability and ceasing. Having penetrated the impermanence of conditioned realities, the *arahat* attains the end of rebirth.",
   "keyTerms": [
     {
       "term": "Sakadāgāmī (Once-returner)",
@@ -43,7 +43,7 @@
   "diagram": {
     "type": "timeline",
     "title": "Progressive Eradication of Lobha Across Four Stages",
-    "caption": "Each stage of awakening eliminates a deeper layer of attachment, culminating in arahatship.",
+    "caption": "Each stage of awakening eliminates a deeper layer of attachment, leading to arahatship.",
     "nodes": [
       {
         "label": "1. Sotāpanna",

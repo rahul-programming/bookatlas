@@ -1,5 +1,5 @@
 {
-  "sourceFolder": "/home/antigravity/bookatlas/local-books",
+  "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "books": [
     {
       "id": "BK-001",
@@ -349,6 +349,87 @@
       "estimated_orig_chars": 236377,
       "min_target_chars": 70914,
       "target_chapters": 11
+    },
+    {
+      "id": "BK-012",
+      "slug": "14-comprehensive-manual-of-abhidhamma",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Abhidhamma & Buddhist Psychology",
+      "tags": [
+        "abhidhamma",
+        "citta",
+        "cetasika",
+        "rupa",
+        "conditionality"
+      ],
+      "cross_links": [],
+      "tier": 1,
+      "priority_rank": 15,
+      "title": "14. Comprehensive Manual of Abhidhamma",
+      "author": "Unknown",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (16 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/14. Comprehensive_Manual_of_Abhidhamma.pdf",
+      "source_sha256": "386379932ae5b9053f42eb90f6fc296c141c7a16a5db1c6837b835e2c249d67f",
+      "estimated_orig_chars": 577961,
+      "min_target_chars": 173389,
+      "target_chapters": 16
+    },
+    {
+      "id": "BK-013",
+      "slug": "15-dhammaratana-guide-through-the-abhidhamma",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Mental Cultivation & Practice",
+      "tags": [
+        "visuddhimagga",
+        "sila",
+        "samadhi",
+        "panna",
+        "dhammaratana"
+      ],
+      "cross_links": [],
+      "tier": 1,
+      "priority_rank": 15,
+      "title": "15. Dhammaratana Guide-Through-The-Abhidhamma",
+      "author": "Unknown",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (13 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/15. Dhammaratana_Guide-Through-The-Abhidhamma.pdf",
+      "source_sha256": "c8a1764589820f14f3abbfdfb58bb862e242665153e009872c6b597585c0672f",
+      "estimated_orig_chars": 231899,
+      "min_target_chars": 69570,
+      "target_chapters": 13
+    },
+    {
+      "id": "BK-014",
+      "slug": "path-of-purification-2011",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Mental Cultivation & Practice",
+      "tags": [
+        "visuddhimagga",
+        "path-of-purification",
+        "samadhi",
+        "vipassana",
+        "theravada"
+      ],
+      "cross_links": [],
+      "tier": 1,
+      "priority_rank": 15,
+      "title": "Path of Purification 2011",
+      "author": "16. Visuddhimagga",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (29 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/16. Visuddhimagga - Path of Purification 2011.pdf",
+      "source_sha256": "8d9e82d3f9833e28dbe7a478c3b56b7f2c624fbd0f2215f804d1100411df5a1a",
+      "estimated_orig_chars": 2669927,
+      "min_target_chars": 800979,
+      "target_chapters": 29
     }
   ]
 }

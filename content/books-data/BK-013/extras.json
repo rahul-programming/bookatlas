@@ -1,0 +1,266 @@
+{
+  "ideaCards": [
+    {
+      "id": "IC-01",
+      "type": "Structure",
+      "title": "Two Maps, One Path",
+      "content": "Both the threefold training (sīla, samādhi, paññā) and the seven purifications (satta visuddhiyo from the Rathavinīta Sutta) describe the exact same journey: Purifications 1–2 correspond to virtue and concentration, and Purifications 3–7 correspond to wisdom."
+    },
+    {
+      "id": "IC-02",
+      "type": "History",
+      "title": "Vimuttimagga Preceded Visuddhimagga",
+      "content": "Upatissa Thera's Vimuttimagga (extant only in Chinese translation as The Path of Freedom) supplied the structural blueprint that Buddhaghosācariya expanded exhaustively for the Mahāvihāra tradition of Sri Lanka."
+    },
+    {
+      "id": "IC-03",
+      "type": "Ethics",
+      "title": "Shame & Conscience Protect the World",
+      "content": "Hiri (concern for public censure) and ottappa (inner moral dread) are the proximate causes of virtue and the two world-protecting states (loka-pālaka-dhamma) preventing personal and social chaos."
+    },
+    {
+      "id": "IC-04",
+      "type": "Psychology",
+      "title": "Guard the Javana Moment, Not the Eye",
+      "content": "Sense restraint (indriya-saṃvara-sīla) does not block sensory input; it trains mindfulness in particular at the active 7-moment javana stage of the 16-moment sense-door cognitive process where greed and hatred arise."
+    },
+    {
+      "id": "IC-05",
+      "type": "Practice",
+      "title": "Dhutaṅga Are Optional Simplicity Tools",
+      "content": "The Buddha refused Devadatta's request to make five rigorous practices compulsory. The 13 dhutaṅgas are optional vows (bhikkhus 13, novices 12, bhikkhunīs 8, lay followers 2) harmonizing with the Middle Path."
+    },
+    {
+      "id": "IC-06",
+      "type": "Meditation",
+      "title": "Temperament Dictates the Meditation Subject",
+      "content": "Using five observable cues (posture, work, eating, seeing, recurring states), teachers match the six temperaments to fitting kammaṭṭhāna subjects—while loving-kindness and mindfulness of death benefit everyone."
+    },
+    {
+      "id": "IC-07",
+      "type": "Concentration",
+      "title": "All 40 Reach Access; 30 Reach Absorption",
+      "content": "Upacāra-samādhi (access) is attainable on all 40 kammaṭṭhāna subjects, while appanā-samādhi (fixed jhāna) is attainable on 30 (excluding recollections 1–7 & 10, food repulsiveness, and four-element defining)."
+    },
+    {
+      "id": "IC-08",
+      "type": "Caution",
+      "title": "Supernormal Powers Are By-Products",
+      "content": "The five mundane abhiññās show deep mental force, yet have no intrinsic spiritual value and can obstruct vipassanā. Only āsavakkhaya-ñāṇa (destruction of defilements) liberates."
+    },
+    {
+      "id": "IC-09",
+      "type": "Epistemology",
+      "title": "Perception, Consciousness, and Wisdom",
+      "content": "Like a child seeing coin shapes (saññā), a villager knowing coin value (viññāṇa), and a money-changer spotting counterfeits (paññā), only critical intuitional wisdom penetrates ultimate reality."
+    },
+    {
+      "id": "IC-10",
+      "type": "Ontology",
+      "title": "Three Views of One Reality",
+      "content": "The 5 aggregates, 12 sense bases, and 18 elements describe the exact same mental-material dhammas; the main structural shift is splitting manāyatana's 89 cittas into 7 consciousness elements (dhātu)."
+    },
+    {
+      "id": "IC-11",
+      "type": "Pitfall",
+      "title": "Ten Defilements of Budding Insight",
+      "content": "Bright light, knowledge, rapture, serenity, bliss, resolve, exertion, assurance, equanimity, and attachment arise at Purification 5—and derail practitioners who mistake them for final awakening."
+    },
+    {
+      "id": "IC-12",
+      "type": "Liberation",
+      "title": "Path Knowledge Cuts Defilements Permanently",
+      "content": "Gotrabhū crosses from worldling to noble lineage; each of the four supramundane paths performs four functions at the same time and permanently uproots its assigned subset across all 17 defilement taxonomies."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Heap of Coins (Child, Villager, Money-Changer)",
+      "explanation": "In Chapter III (Vism XIV), saññā is like a child knowing only coin shapes/colours; viññāṇa is like a villager also knowing exchange value; paññā is like a money-changer clearly seeing genuine from counterfeit coins."
+    },
+    {
+      "title": "Two Sheaves of Reeds",
+      "explanation": "In Purification of Views (Vism XVIII), mentality (nāma) and materiality (rūpa) lean on each other like two sheaves of reeds propped together—remove either and both fall."
+    },
+    {
+      "title": "Face and Mirror Reflection",
+      "explanation": "In Chapter III (Vism XIV), active wholesome cittas are like a living face, while passive resultant (vipāka) cittas are like its reflection in a looking-glass."
+    },
+    {
+      "title": "Dry vs. Wet Fuel for a Fire",
+      "explanation": "In the ten skills of absorption (Vism IV), rousing a slack mind with calming factors is like piling wet fuel on a small fire; rousing it with investigation, energy, and rapture is like feeding dry fuel."
+    },
+    {
+      "title": "Toddler vs. Strong Man",
+      "explanation": "Access-concentration (upacāra) wobbles like a toddler learning to stand, while fixed absorption (appanā) stands firm like a strong man."
+    },
+    {
+      "title": "Bell Strike and Reverberation",
+      "explanation": "Applied thought (vitakka) strikes the meditation object like hitting a bell, while sustained thought (vicāra) stays on it like the bell's reverberation."
+    },
+    {
+      "title": "Traveller in a Desert",
+      "explanation": "Hearing water or spotting shade evokes rapture (pīti); actually drinking in the shade evokes quiet bliss (sukha)."
+    },
+    {
+      "title": "Fish in a Net / Frog in a Snake's Jaws",
+      "explanation": "At the sixth insight knowledge (muñcitukamyatā-ñāṇa), the meditator longs for release from conditioned formations like a fish trapped in a net or a frog caught by a snake."
+    }
+  ],
+  "mindMap": {
+    "label": "Guide Through the Visuddhimagga",
+    "description": "Complete structural outline of U Dhammaratana's 3-chapter companion to Buddhaghosācariya's 23-chapter manual (Vism I–XXIII).",
+    "children": [
+      {
+        "label": "Chapter I: Virtue (Sīla — Vism I–II)",
+        "description": "Purification of Virtue (fourfold pārisuddhi-sīla, 1–5 classifications) and 13 optional dhutaṅga observances."
+      },
+      {
+        "label": "Chapter II: Concentration (Samādhi — Vism III–XIII)",
+        "description": "Purification of Mind, 10 impediments, 6 temperaments, 40 kammaṭṭhāna subjects, 4 form + 4 immaterial jhānas, and 5 mundane abhiññās."
+      },
+      {
+        "label": "Chapter III: Wisdom (Paññā — Vism XIV–XXIII)",
+        "description": "6-fold soil of wisdom (aggregates, bases, elements, faculties, truths, 12-link Dependent Origination + 24 conditions), Purifications 3–7, 4 noble paths, 17 defilement taxonomies, and nirodha-samāpatti."
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "bar",
+      "title": "Distribution of the 40 Meditation Subjects (Kammaṭṭhāna)",
+      "caption": "Grouped by category as presented in Vism III & XI.",
+      "data": [
+        {
+          "label": "Kasiṇas",
+          "value": 10
+        },
+        {
+          "label": "Corpse (Asubha)",
+          "value": 10
+        },
+        {
+          "label": "Recollections",
+          "value": 10
+        },
+        {
+          "label": "Brahmavihāras",
+          "value": 4
+        },
+        {
+          "label": "Immaterial (Āruppa)",
+          "value": 4
+        },
+        {
+          "label": "Food Perception",
+          "value": 1
+        },
+        {
+          "label": "4 Elements",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "title": "The 89 Cittas by Ethical Category",
+      "caption": "Abhidhamma classification summarized in Chapter III Section I (Vism XIV).",
+      "data": [
+        {
+          "label": "Resultant (Vipāka)",
+          "value": 36
+        },
+        {
+          "label": "Wholesome (Kusala)",
+          "value": 21
+        },
+        {
+          "label": "Inoperative (Kiriya)",
+          "value": 20
+        },
+        {
+          "label": "Unwholesome (Akusala)",
+          "value": 12
+        }
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "Complete Synthesis: Sections 01–13 of Guide Through the Visuddhimagga",
+      "caption": "End-to-end roadmap across all three chapters (Vism I–XXIII).",
+      "headers": [
+        "Section",
+        "Focus & Vism Scope",
+        "Core Concepts"
+      ],
+      "rows": [
+        [
+          "Sec. 01",
+          "Intro & Vism I (i–iv)",
+          "Vimuttimagga lineage, 7 purifications, sīlana, hiri/ottappa, avippaṭisāra"
+        ],
+        [
+          "Sec. 02",
+          "Vism I (v–vii) & II intro",
+          "1–5 classifications, pārisuddhi-sīla, 16-moment cognition/javana, dhutaṅga & Middle Path"
+        ],
+        [
+          "Sec. 03",
+          "Vism II & III opening",
+          "13 dhutaṅgas, 5 matrices, eligibility, 3 grades of samādhi, 40 subjects"
+        ],
+        [
+          "Sec. 04",
+          "Vism III–IV",
+          "10 impediments, kalyāṇamitta, 6 temperaments, 18 unsuitable dwellings, 3 signs"
+        ],
+        [
+          "Sec. 05",
+          "Vism IV–VI",
+          "7 safeguards, 10 absorption skills, 4/5 jhānas, 5 masteries, 10 kasiṇas"
+        ],
+        [
+          "Sec. 06",
+          "Vism VI–X",
+          "10 asubha, 10 recollections, 4 brahmavihāras, food, 42 elements"
+        ],
+        [
+          "Sec. 07",
+          "Vism X–XIII",
+          "4 immaterial states, subject-to-jhāna matrix, 5 abhiññās, 10 iddhis"
+        ],
+        [
+          "Sec. 08",
+          "Vism XIII–XIV",
+          "Divine eye, money-changer simile, 6-fold soil of wisdom, 28 rūpas"
+        ],
+        [
+          "Sec. 09",
+          "Vism XIV–XVI",
+          "89 cittas, 14 functions, 52 cetasikas, 12 bases, 18 elements"
+        ],
+        [
+          "Sec. 10",
+          "Vism XVI–XVII",
+          "22 faculties, 4 Truths, 24 Paṭṭhāna conditions, Dependent Origination 1–6"
+        ],
+        [
+          "Sec. 11",
+          "Vism XVII–XX",
+          "Wheel of Becoming, Purifications 3–5, 40 aspects, 10 insight defilements"
+        ],
+        [
+          "Sec. 12",
+          "Vism XXI–XXIII",
+          "18 principal insights, Purifications 6–7, 4 paths, 17 defilement taxonomies"
+        ],
+        [
+          "Sec. 13",
+          "Vism XXIII & closing",
+          "4 benefits of wisdom, phala-samāpatti, nirodha-samāpatti"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "ideaCards": [
+    {
+      "id": "IC-01",
+      "type": "Core Blueprint",
+      "title": "One Verse Holds All 23 Chapters",
+      "content": "The entire Path of Purification unfolds one simple verse from the Saṃyutta Nikāya: stand firm on virtue (Ch. I–II), develop steady concentration (Ch. III–XIII), and sharpen understanding (Ch. XIV–XXIII) until the tangle of craving is cleanly cut."
+    },
+    {
+      "id": "IC-02",
+      "type": "Ethics",
+      "title": "Virtue Is Peace, Not a Cage",
+      "content": "Built on healthy self-respect (hiri) and care for others (ottappa), clean living clears away inner regret. Non-remorse naturally ripens into gladness, joy, calm, bliss, concentration, and clear seeing."
+    },
+    {
+      "id": "IC-03",
+      "type": "Effort",
+      "title": "Balance Like a Clever Sailor",
+      "content": "Meditation is never forced. Balance faith with understanding, and energy with concentration—using mindfulness like salt in every dish. Add dry grass (energy, joy, curiosity) when sleepy, and wet grass (calm, stillness, equanimity) when restless."
+    },
+    {
+      "id": "IC-04",
+      "type": "Meditation",
+      "title": "Gatekeeper at the Nose Tip",
+      "content": "In mindfulness of breathing (Ānāpānasati), sit still like a gatekeeper watching only who crosses the front gate—never chasing the breath down into the belly or out into the room. Soft counting (5 to 10) anchors a restless mind gently."
+    },
+    {
+      "id": "IC-05",
+      "type": "Heart Practice",
+      "title": "Turn On the Light With Recollections",
+      "content": "You don't always have to wrestle darkness head-on. Remembering the goodness of the Buddha, Dhamma, Saṅgha, and your own ethics, generosity, and noble qualities lifts fear and brings the mind swiftly into bright access concentration."
+    },
+    {
+      "id": "IC-06",
+      "type": "Mortality",
+      "title": "Remembering Death Makes Today Precious",
+      "content": "Wise mindfulness of death is never gloomy—it cures hoarding, petty grudges, and putting peace off until tomorrow. True diligence asks only to be awake and kind for this very next breath."
+    },
+    {
+      "id": "IC-07",
+      "type": "Wisdom Map",
+      "title": "The Money-Changer's Eye",
+      "content": "Perception recognizes basic labels (like a child seeing coins), consciousness knows basic value (like a villager), and understanding (paññā) weighs, rings, and tells genuine peace from shiny counterfeits (like a master money-changer)."
+    },
+    {
+      "id": "IC-08",
+      "type": "Self-Inquiry",
+      "title": "Five Flowing Streams, Zero Solid Owner",
+      "content": "What feels like one heavy, permanent 'me' is really five changing teammates: matter (foam), feeling (bubble), perception (mirage), formations (banana trunk), and consciousness (magic trick). Seeing the parts cleanly loosens clinging."
+    },
+    {
+      "id": "IC-09",
+      "type": "Conditionality",
+      "title": "The Golden Gap Between Feeling & Craving",
+      "content": "Dependent origination shows twelve mutually supporting links spinning across three rounds. Pausing one calm breath between bare feeling and craving's first reflex pulls a pin right out of the Wheel of Becoming."
+    },
+    {
+      "id": "IC-10",
+      "type": "Insight Safety",
+      "title": "Fireworks Are Not the Finish Line",
+      "content": "Early insight often brings dazzling light, joy, sharp clarity, calm, bliss, and confidence—the ten imperfections of insight. Never camp inside the waiting room: label even peak experiences as impermanent, conditioned, and not-self, and keep walking."
+    },
+    {
+      "id": "IC-11",
+      "type": "Abhidhamma Rhythm",
+      "title": "Mind Flickers 16× Faster Than Matter",
+      "content": "While one physical moment sits quietly in its presence phase, sixteen mind-moments rise and fall along the 17-beat cognitive series—and kamma is formed during the active javana impulsion beats."
+    },
+    {
+      "id": "IC-12",
+      "type": "Freedom",
+      "title": "Irreversible Peace Beats Psychic Powers",
+      "content": "Concentration yields dramatic powers (Ch. XII–XIII), yet cannot cut a single root of suffering. Understanding (Ch. XXIII) uproots fetters forever, tastes the noble fruit anytime, pauses perception in cessation, and blesses the world."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Untangling the Bamboo Thicket (Ch. I)",
+      "explanation": "Stand firm on the ground of virtue, sharpen the knife of insight on the whetstone of concentration, and cut through the inner and outer tangle of craving."
+    },
+    {
+      "title": "The Toddler & The Healthy Adult (Ch. IV)",
+      "explanation": "Access concentration is like a toddler taking a step and plopping down; absorption (jhāna) is like a healthy adult standing effortlessly all day."
+    },
+    {
+      "title": "The Foolish Mountain Cow (Ch. IV)",
+      "explanation": "Lifting your back hooves before planting your front ones makes you lose both ledges—master each jhāna completely before climbing higher."
+    },
+    {
+      "title": "The Wild Calf & The Stout Post (Ch. VIII)",
+      "explanation": "Tie a restless mind to the sturdy post of the in-breath and out-breath with the rope of mindfulness until it settles peacefully beside the post."
+    },
+    {
+      "title": "The Village Gatekeeper & The Sawyer (Ch. VIII)",
+      "explanation": "Watch the breath solely where air brushes the nostril tip—never chasing it inside the belly or out into the room, just as a sawyer watches only where teeth meet wood."
+    },
+    {
+      "title": "Foam, Bubble, Mirage, Banana Trunk & Magic Trick (Ch. XIV)",
+      "explanation": "Five vivid images from the Saṃyutta Nikāya revealing that the five aggregates have no solid, permanent core when squeezed or peeled."
+    },
+    {
+      "title": "The Blind Man's Journey (Ch. XVII)",
+      "explanation": "Ignorance stumbles like a blind man, falls into becoming, hits a sore, grabs the wrong remedy (clinging), and bursts into aging-and-death—until insight stops the cycle."
+    },
+    {
+      "title": "The City Oil Lamp (Ch. XX)",
+      "explanation": "The flame dies not just when the oil ends, but on every inch, thread, and strand of the wick—showing how slicing time finer sharpens insight into impermanence."
+    }
+  ],
+  "mindMap": {
+    "label": "The Path of Purification (Visuddhimagga)",
+    "description": "Bhadantācariya Buddhaghosa's 5th-century Theravāda masterpiece (trans. Bhikkhu Ñāṇamoli), weaving virtue, concentration, and understanding into one complete guide to peace.",
+    "children": [
+      {
+        "label": "Part I: Virtue (Sīla — Ch. I–II)",
+        "description": "Fourfold purified conduct (Pātimokkha, sense restraint, clean livelihood, reflective use of requisites) and 13 optional ascetic practices."
+      },
+      {
+        "label": "Part II: Concentration (Samādhi — Ch. III–XIII)",
+        "description": "40 meditation subjects (10 kasiṇas, 10 foulness, 10 recollections including 16-step breathing, 4 divine abodes, 4 immaterial, food, elements), 4/5 jhānas, and direct-knowledges."
+      },
+      {
+        "label": "Part IIIa: Soil of Understanding (Ch. XIV–XVII)",
+        "description": "The 5 aggregates (28 matter, 5 feeling, 89 perception, 50 formations, 89 consciousness), 12 bases, 18 elements, 22 faculties, 4 Noble Truths, 24 conditions & 12 links."
+      },
+      {
+        "label": "Part IIIb: Insight Practice & Fruits (Ch. XVIII–XXIII)",
+        "description": "Purifications 3–7: defining mind-body, overcoming doubt, clearing the 10 imperfections at rise & fall, 9 insight knowledges, the 4 noble paths, fruition attainment, and cessation."
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "bar",
+      "title": "Architecture of the 23 Chapters of the Visuddhimagga",
+      "caption": "How Buddhaghosa balances ethics, calm focus, theoretical mapping, and direct liberating insight.",
+      "data": [
+        {
+          "label": "Virtue (Ch. I–II)",
+          "value": 2
+        },
+        {
+          "label": "Concentration (Ch. III–XIII)",
+          "value": 11
+        },
+        {
+          "label": "Theory / Soil (Ch. XIV–XVII)",
+          "value": 4
+        },
+        {
+          "label": "Insight & Fruits (Ch. XVIII–XXIII)",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "title": "The 40 Traditional Meditation Subjects (Kammaṭṭhāna)",
+      "caption": "Distribution of the forty concentration doorways taught in Part II.",
+      "data": [
+        {
+          "label": "Kasiṇas",
+          "value": 10
+        },
+        {
+          "label": "Foulness",
+          "value": 10
+        },
+        {
+          "label": "Recollections",
+          "value": 10
+        },
+        {
+          "label": "Divine Abodes",
+          "value": 4
+        },
+        {
+          "label": "Immaterial",
+          "value": 4
+        },
+        {
+          "label": "Food & Elements",
+          "value": 2
+        }
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "The Seven Purifications & Where Each Lives",
+      "caption": "The classic seven-stage ladder underlying the Path of Purification.",
+      "headers": [
+        "#",
+        "Purification",
+        "Core Chapters",
+        "What Clears Up"
+      ],
+      "rows": [
+        [
+          "1",
+          "Purification of Virtue",
+          "Ch. I–II",
+          "Honest conduct clears regret"
+        ],
+        [
+          "2",
+          "Purification of Consciousness",
+          "Ch. III–XIII",
+          "Steady calm quiets the 5 hindrances"
+        ],
+        [
+          "3",
+          "Purification of View",
+          "Ch. XVIII",
+          "Sees mind & body without a 'me'"
+        ],
+        [
+          "4",
+          "Overcoming Doubt",
+          "Ch. XIX",
+          "Sees causes across past, present & future"
+        ],
+        [
+          "5",
+          "Path & Not-Path",
+          "Ch. XX",
+          "Clears the 10 shiny early imperfections"
+        ],
+        [
+          "6",
+          "Knowledge & Vision of the Way",
+          "Ch. XXI",
+          "Climbs rise & fall through conformity"
+        ],
+        [
+          "7",
+          "Purification by Knowledge & Vision",
+          "Ch. XXII–XXIII",
+          "Direct realization of Nibbāna & its fruits"
+        ]
+      ]
+    }
+  ]
+}

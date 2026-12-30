@@ -3,7 +3,7 @@
   "order": 14,
   "headline": "Anatomy of the Eight Lobha-Mūla-Cittas: Feeling, Wrong View, and Prompted vs. Unprompted Clinging",
   "sectionScope": "Chapter 4 (cont.): The Characteristic of Lobha (pp. 29–30) — pleasant vs. indifferent feeling, asaṅkhārika vs. sasaṅkhārika, full Pali enumeration of the eight lobha-mūla-cittas, daily-life examples, and Chapter 4 review questions.",
-  "content": "Completing the taxonomy of the eight lobha-mūla-cittas, the chapter introduces two additional dimensions alongside wrong view (diṭṭhi): accompanying feeling and whether the citta is unprompted or prompted. Lobha-mūla-cittas can arise only with pleasant feeling (somanassa) or indifferent feeling (upekkhā)—never with unpleasant feeling. Four types arise with pleasant feeling (two with diṭṭhi, two without) and four with indifferent feeling (two with diṭṭhi, two without).\n\nSecond, each consciousness is either unprompted (asaṅkhārika—spontaneous, not induced) or prompted (sasaṅkhārika—induced by oneself or another's persuasion). Quoting the Visuddhimagga (XIV, 91), the author notes that sasaṅkhārika consciousness is 'sluggish and urged on,' making it weaker and less keen than spontaneous, unprompted clinging. Combining the three binary pairs (somanassa/upekkhā × with/without diṭṭhi × asaṅkhārika/sasaṅkhārika) yields exactly eight types of lobha-mūla-citta. Learning the Pāli terms clarifies nuances that English translations often flatten.\n\nConcrete examples bring the classification into ordinary life. From the Atthasālinī (Book II, Part IX, ch. III, §225), a nobleman's son who marries into a family holding wrong views gradually adopts and enjoys those views—illustrating prompted lobha with diṭṭhi. Someone who initially dislikes alcohol but later enjoys it after a friend's persuasion illustrates prompted lobha without diṭṭhi. Everyday pleasures—admiring colors, enjoying music, nice clothes, going to the cinema, or joking with friends—often involve pleasant lobha without diṭṭhi (though moments of self-view may intermix). Even neutral actions like wanting to stand up or picking up an object can be driven by lobha without diṭṭhi accompanied by indifferent feeling, revealing how pervasively attachment motivates daily behavior.",
+  "content": "Completing the map of the eight lobha-mūla-cittas, the chapter introduces two additional dimensions alongside wrong view (diṭṭhi): accompanying feeling and whether the citta is unprompted or prompted. Lobha-mūla-cittas can arise only with pleasant feeling (somanassa) or indifferent feeling (upekkhā)—never with unpleasant feeling. Four types arise with pleasant feeling (two with diṭṭhi, two without) and four with indifferent feeling (two with diṭṭhi, two without).\n\nSecond, each consciousness is either unprompted (asaṅkhārika—spontaneous, not induced) or prompted (sasaṅkhārika—induced by oneself or another's persuasion). Quoting the Visuddhimagga (XIV, 91), the author notes that sasaṅkhārika consciousness is 'sluggish and urged on,' making it weaker and less keen than spontaneous, unprompted clinging. Combining the three binary pairs (somanassa/upekkhā × with/without diṭṭhi × asaṅkhārika/sasaṅkhārika) yields exactly eight types of lobha-mūla-citta.\n\nLearning the Pāli terms clarifies nuances that English translations often flatten.\n\nConcrete examples bring the classification into ordinary life. From the Atthasālinī (Book II, Part IX, ch. III, §225), a nobleman's son who marries into a family holding wrong views gradually adopts and enjoys those views—illustrating prompted lobha with diṭṭhi. Someone who initially dislikes alcohol but later enjoys it after a friend's persuasion shows prompted lobha without diṭṭhi.\n\nEveryday pleasures—admiring colors, enjoying music, nice clothes, going to the cinema, or joking with friends—often involve pleasant lobha without diṭṭhi (though moments of self-view may intermix). Even neutral actions like wanting to stand up or picking up an object can be driven by lobha without diṭṭhi accompanied by indifferent feeling, revealing how pervasively attachment motivates daily behavior.",
   "keyTerms": [
     {
       "term": "Somanassa / Upekkhā",
@@ -22,7 +22,7 @@
     {
       "stream": "Social Psychology",
       "concept": "Peer influence and gradual attitude adoption",
-      "relation": "The Atthasālinī example of adopting a spouse's wrong views—or drinking after persuasion—illustrates sasaṅkhārika (prompted) conditioning through social conformity."
+      "relation": "The Atthasālinī example of adopting a spouse's wrong views—or drinking after persuasion—shows sasaṅkhārika (prompted) conditioning through social conformity."
     },
     {
       "stream": "Combinatorial Typology",
@@ -67,14 +67,62 @@
         "Pāli Designation"
       ],
       "rows": [
-        ["1", "Pleasant (somanassa)", "With (sampayutta)", "Unprompted", "Somanassa-sahagataṁ, diṭṭhigata-sampayuttaṁ, asaṅkhārikam ekaṁ"],
-        ["2", "Pleasant (somanassa)", "With (sampayutta)", "Prompted", "Somanassa-sahagataṁ, diṭṭhigata-sampayuttaṁ, sasaṅkhārikam ekaṁ"],
-        ["3", "Pleasant (somanassa)", "Without (vippayutta)", "Unprompted", "Somanassa-sahagataṁ, diṭṭhigata-vippayuttaṁ, asaṅkhārikam ekaṁ"],
-        ["4", "Pleasant (somanassa)", "Without (vippayutta)", "Prompted", "Somanassa-sahagataṁ, diṭṭhigata-vippayuttaṁ, sasaṅkhārikam ekaṁ"],
-        ["5", "Indifferent (upekkhā)", "With (sampayutta)", "Unprompted", "Upekkhā-sahagataṁ, diṭṭhigata-sampayuttaṁ, asaṅkhārikam ekaṁ"],
-        ["6", "Indifferent (upekkhā)", "With (sampayutta)", "Prompted", "Upekkhā-sahagataṁ, diṭṭhigata-sampayuttaṁ, sasaṅkhārikam ekaṁ"],
-        ["7", "Indifferent (upekkhā)", "Without (vippayutta)", "Unprompted", "Upekkhā-sahagataṁ, diṭṭhigata-vippayuttaṁ, asaṅkhārikam ekaṁ"],
-        ["8", "Indifferent (upekkhā)", "Without (vippayutta)", "Prompted", "Upekkhā-sahagataṁ, diṭṭhigata-vippayuttaṁ, sasaṅkhārikam ekaṁ"]
+        [
+          "1",
+          "Pleasant (somanassa)",
+          "With (sampayutta)",
+          "Unprompted",
+          "Somanassa-sahagataṁ, diṭṭhigata-sampayuttaṁ, asaṅkhārikam ekaṁ"
+        ],
+        [
+          "2",
+          "Pleasant (somanassa)",
+          "With (sampayutta)",
+          "Prompted",
+          "Somanassa-sahagataṁ, diṭṭhigata-sampayuttaṁ, sasaṅkhārikam ekaṁ"
+        ],
+        [
+          "3",
+          "Pleasant (somanassa)",
+          "Without (vippayutta)",
+          "Unprompted",
+          "Somanassa-sahagataṁ, diṭṭhigata-vippayuttaṁ, asaṅkhārikam ekaṁ"
+        ],
+        [
+          "4",
+          "Pleasant (somanassa)",
+          "Without (vippayutta)",
+          "Prompted",
+          "Somanassa-sahagataṁ, diṭṭhigata-vippayuttaṁ, sasaṅkhārikam ekaṁ"
+        ],
+        [
+          "5",
+          "Indifferent (upekkhā)",
+          "With (sampayutta)",
+          "Unprompted",
+          "Upekkhā-sahagataṁ, diṭṭhigata-sampayuttaṁ, asaṅkhārikam ekaṁ"
+        ],
+        [
+          "6",
+          "Indifferent (upekkhā)",
+          "With (sampayutta)",
+          "Prompted",
+          "Upekkhā-sahagataṁ, diṭṭhigata-sampayuttaṁ, sasaṅkhārikam ekaṁ"
+        ],
+        [
+          "7",
+          "Indifferent (upekkhā)",
+          "Without (vippayutta)",
+          "Unprompted",
+          "Upekkhā-sahagataṁ, diṭṭhigata-vippayuttaṁ, asaṅkhārikam ekaṁ"
+        ],
+        [
+          "8",
+          "Indifferent (upekkhā)",
+          "Without (vippayutta)",
+          "Prompted",
+          "Upekkhā-sahagataṁ, diṭṭhigata-vippayuttaṁ, sasaṅkhārikam ekaṁ"
+        ]
       ]
     }
   ],

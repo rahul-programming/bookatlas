@@ -1,0 +1,51 @@
+{
+  "id": "BK-014-ch-01",
+  "order": 1,
+  "headline": "Front Matter, BPS Editions & Opening of Part I (Virtue)",
+  "sectionScope": "BPS notice, 2011 digital edition acknowledgements, title page, dedication, copyright/edition history (1956–2011), and General Contents for Part I.",
+  "content": "This slice opens the revised, third online edition (© 2011, Buddhist Publication Society) of Bhadantācariya Buddhaghosa's *The Path of Purification* (*Visuddhimagga*), translated from the Pali by Bhikkhu Ñāṇamoli (BP 207, ISBN 978-955-24-0023-6, 794 pp.). Originally founded in 1958 in Kandy, Sri Lanka, the BPS produced this digital edition collaboratively with John Bullitt (*Access to Insight*), volunteer proofreaders, Bhikkhu Nyanatusita (BPS editor coordinating Pali corrections and formatting), and typesetters Bhikkhu Sacramento Upatissa and Nalin Ariyaratna.\n\nBhikkhu Ñāṇamoli dedicates his landmark translation—under the Pali blessing *Ciraṃ tiṭṭhatu saddhammo, sabbe sattā bhavantu sukhitattā* ('Long may the true Dhamma endure; may all beings be happy')—to his preceptor (*upajjhāya*), the late Ven. Pälänē Siri Vajirañāṇa Mahānāyakathera of Vajirārāma, Colombo.\n\nThe publication lineage traces four print editions: 1st (1956, Ananda Semage, Colombo), 2nd (1964), 3rd (1991, repr. 1999), and 4th (2010, BPS)—with the Amarasinghe/Fernando family sponsoring the print edition in merit of predeceased loved ones.\n\nThe General Contents opens with scholarly apparatus—*Bibliography, Printed Editions of the Visuddhimagga, List of Abbreviations, Message from H.H. the Dalai Lama, Forewords to the 3rd and 4th Editions, Translator's Preface,* and *Introduction*—before launching Part I — Virtue (*Sīla*): Chapter I (*Description of Virtue*, pp. 5–54) in two parts (*Introductory* and *Virtue*), and Chapter II (*The Ascetic Practices*, pp. 55–80). Redistributed free of charge in unaltered form under BPS terms, it also notes that printed hardbound copies remain available from BPS Kandy (54, Sangharaja Mawatha, http://www.bps.lk).",
+  "keyTerms": [
+    {
+      "term": "Visuddhimagga",
+      "meaning": "Literally 'The Path of Purification'; 5th-century Theravada encyclopedia by Ācariya Buddhaghosa."
+    },
+    {
+      "term": "Bhikkhu Ñāṇamoli",
+      "meaning": "Renowned English translator whose 1956 rendering set the BPS terminology standard."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Open Digital Publishing",
+      "concept": "Collaborative scholarly digitization",
+      "relation": "Access to Insight and BPS combined volunteer transcription with editorial Pali verification to release the 2011 edition freely."
+    }
+  ],
+  "keyTakeaway": "The 2011 BPS/Access to Insight digital edition preserves Bhikkhu Ñāṇamoli's classic 1956–2010 translation of Buddhaghosa's 23-chapter Visuddhimagga with corrected Pali typography.",
+  "exercises": [],
+  "diagram": {
+    "type": "timeline",
+    "title": "Publication Lineage of The Path of Purification",
+    "caption": "From 1956 first edition to 2011 revised digital edition.",
+    "nodes": [
+      {
+        "label": "1956 (1st ed.)",
+        "description": "Published by Ananda Semage, Colombo."
+      },
+      {
+        "label": "1964 (2nd ed.)",
+        "description": "Second revised edition (repr. 1979 by BPS)."
+      },
+      {
+        "label": "1991 / 2010 (3rd–4th ed.)",
+        "description": "BPS standard editions (794 pp., BP 207)."
+      },
+      {
+        "label": "2011 (Digital 3rd ed.)",
+        "description": "Access to Insight & BPS collaborative Pali-corrected PDF."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": []
+}

@@ -1,0 +1,93 @@
+{
+  "id": "BK-012-ch-15",
+  "order": 15,
+  "headline": "Endnotes to Chapter IX & Appendices I–II: Source Index for 89/121 Cittas and 52 Cetasikas",
+  "sectionScope": "Chapter IX notes (nn. 1–4), Colophon note on Mūlasoma Vihāra, Appendix I (textual sources for 89/121 cittas), and Appendix II (textual sources for 52 mental factors).",
+  "content": "This reference slice pairs Chapter IX & Colophon notes with Ven. U Sīlānanda's complete canonical-commentarial concordance appendices:\n\n- Chapter IX Notes (nn. 1–4): Cites *Asl. 144* (*Expos. 191*), *The Mirror of the Dhamma* (BPS Wheel 54 A/B), clarifies the supernormal power of manifesting 100 replicas of one's body (*n. 3*), and directs readers to Henepola Gunaratana's *The Jhānas* (pp. 51–55) for *samathayāna* vs. *vipassanāyāna* approaches (*n. 4*).\n- Colophon Note — Mūlasoma Vihāra: Identifies the monastery associated with Ācariya Anuruddha across three scholarly leads: King Vaṭṭagāmaṇi (88–76 BCE) building Somārāma for Queen Somā (*Mahāvaṃsa XXXIII.84*, near Abhayagiri Vihāra / 'Queen's Pavilion'); 10th-century stone inscriptions cited by Ven. Saddhātissa locating Mūlasoma Vihāra at Polonnaruwa; and Sri Lankan popular tradition linking it to the Munnessaram Hindu temple.\n- Appendix I — Textual Sources for 89 & 121 Cittas: Exact cross-reference table mapping every single citta—12 unwholesome, 18 rootless (7 unwholesome-resultant, 8 wholesome-resultant, 3 functional), 24 sense-sphere beautiful (8+8+8), 15 fine-material-sphere (5+5+5), 12 immaterial-sphere (4+4+4), and 8 or 40 supramundane (4/20 path + 4/20 fruit)—to paragraph numbers in *Dhammasaṅgaṇī* (*Dhs.*), *Visuddhimagga* Ch. XIV (*Vism.*), and page numbers in *Atthasālinī* (*Asl.*).\n- Appendix II — Textual Sources for 52 Mental Factors: Exact concordance mapping all 52 *cetasikas*—13 ethically variable (7 universals + 6 occasionals), 14 unwholesome (delusion through doubt), and 25 beautiful (19 universal beautiful + 3 abstinences + 2 illimitables + 1 non-delusion)—to *Dhs.*, *Vism.* (Ch. XIV, or Ch. IV* for *vitakka, vicāra, pīti*), and *Asl.* Notice that three occasionals (*decision, desire, attention*) and two illimitables (*compassion, appreciative joy*) carry ellipses under *Dhs.*, marking factors formalized later in the commentarial layer.",
+  "keyTerms": [
+    {
+      "term": "Mūlasoma Vihāra",
+      "meaning": "Historic Sri Lankan monastery linked to Ācariya Anuruddha (Abhayagiri area, Polonnaruwa, or Munnessaram tradition)."
+    },
+    {
+      "term": "Appendix I Concordance",
+      "meaning": "Maps all 89/121 cittas directly to Dhammasaṅgaṇī, Visuddhimagga XIV, and Atthasālinī."
+    },
+    {
+      "term": "Appendix II Concordance",
+      "meaning": "Maps all 52 cetasikas to Dhs., Vism. XIV/IV, and Asl., revealing which factors entered via commentarial synthesis."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Bibliometrics & Philology",
+      "concept": "Historical provenance tracking",
+      "relation": "The ellipses in Appendix II pinpoint exactly which cetasikas (e.g., attention, decision, desire, compassion, appreciative joy) were synthesized in the post-Dhs. commentarial tradition."
+    }
+  ],
+  "keyTakeaway": "Ven. U Sīlānanda's Appendices I–II turn the Abhidhammattha Saṅgaha into a verifiable lookup index back to the Dhammasaṅgaṇī, Visuddhimagga, and Atthasālinī.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Structure of the 52 Mental Factors (Appendix II)",
+    "caption": "Grouping indexed back to Dhs., Vism., and Asl.",
+    "nodes": [
+      {
+        "label": "Ethically Variable (13)",
+        "description": "7 Universals + 6 Occasionals (acquire ethical tone from citta)."
+      },
+      {
+        "label": "Unwholesome (14)",
+        "description": "4 universal unwholesome + greed/wrong-view/conceit + hate/envy/avarice/worry + sloth/torpor + doubt."
+      },
+      {
+        "label": "Beautiful (25)",
+        "description": "19 Beautiful Universals + 3 Abstinences + 2 Illimitables + Wisdom."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Summary of Appendix I: Citta Source Index",
+      "caption": "All 89 / 121 cittas indexed to Dhs., Vism. XIV, and Asl.",
+      "headers": [
+        "Citta Class",
+        "Count",
+        "Dhs. Para Range"
+      ],
+      "rows": [
+        [
+          "Unwholesome",
+          "12",
+          "365–427"
+        ],
+        [
+          "Rootless (Resultant + Functional)",
+          "18",
+          "431–574"
+        ],
+        [
+          "Sense-Sphere Beautiful",
+          "24",
+          "1–159, 498, 576"
+        ],
+        [
+          "Fine-Material Sphere",
+          "15",
+          "160–174, 499–500, 577–578"
+        ],
+        [
+          "Immaterial Sphere",
+          "12",
+          "265–268, 501–504, 579–582"
+        ],
+        [
+          "Supramundane",
+          "8 or 40",
+          "277–363, 505–553"
+        ]
+      ]
+    }
+  ]
+}

@@ -140,22 +140,80 @@ def extract_pdf_text(path: Path) -> str:
     )
 
 
+def _looks_like_toc_block(heading: str, body: str) -> bool:
+    """Detect Table of Contents fragments (trailing page numbers, dot leaders, Para/Page tables)."""
+    if re.search(r"(?:\.{3,}|\s{2,})\s*\d+\s*-?\s*$", heading):
+        return True
+    lines = [ln.strip() for ln in body.splitlines() if ln.strip()]
+    if not lines:
+        return True
+    if len(body) < 4000:
+        numbered_lines = sum(
+            1 for ln in lines if re.search(r"(?:\.{2,}|\s+)\d{1,4}(?:\s*[-–]\s*\d{1,4})?$", ln)
+        )
+        if numbered_lines / len(lines) >= 0.35:
+            return True
+    return False
+
+
+def _looks_like_running_header(body: str) -> bool:
+    """Detect PDF running page headers like 'Chapter I: Virtue\n 3 \n...'."""
+    lines = [ln.strip() for ln in body.splitlines() if ln.strip()]
+    if len(lines) >= 2 and re.match(r"^\d{1,4}$", lines[1]):
+        return True
+    return False
+
+
+def _chapter_key(heading: str) -> str:
+    """Extract canonical chapter/part identifier (e.g. 'chapter i', 'chapter 3', 'part ii')."""
+    flat = re.sub(r"\s+", " ", heading).lower().strip()
+    m = re.match(r"^(chapter|part)\s+([ivxlcdm]+|\d+)\b", flat)
+    if m:
+        return f"{m.group(1)} {m.group(2)}"
+    return flat[:60]
+
+
 def split_plain_text_into_chapters(text: str, fallback_chunk_chars: int = 18000) -> list[tuple[str, str]]:
     text = text.replace("\r\n", "\n").strip()
     matches = list(CHAPTER_SPLIT_RE.finditer(text))
     chapters: list[tuple[str, str]] = []
 
     if len(matches) >= 2:
-        prefix = text[: matches[0].start()].strip()
-        if len(prefix) >= 2000:
-            chapters.append(("Front Matter & Introduction", prefix))
+        # Filter out TOC entries and running page headers before splitting
+        valid_splits: list[tuple[int, str, str]] = []
+        last_key = ""
         for i, m in enumerate(matches):
             start = m.start()
             end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
-            heading = m.group(0).lstrip("#").strip()[:120]
+            heading = re.sub(r"\s+", " ", m.group(0).lstrip("#").strip())[:120]
             body = text[start:end].strip()
-            if len(body) >= 350:
-                chapters.append((heading or f"Section {i + 1}", body))
+
+            if _looks_like_toc_block(heading, body):
+                continue
+            if _looks_like_running_header(body):
+                continue
+            # Skip short fragments that are almost certainly TOC/header noise
+            if len(body) < 1200:
+                continue
+
+            ckey = _chapter_key(heading)
+            # Deduplicate repeated consecutive chapter headers (e.g. running headers without bare page numbers)
+            if ckey and ckey == last_key:
+                continue
+
+            valid_splits.append((start, heading, ckey))
+            last_key = ckey
+
+        if len(valid_splits) >= 2:
+            first_start = valid_splits[0][0]
+            prefix = text[:first_start].strip()
+            if len(prefix) >= 2000:
+                chapters.append(("Front Matter & Introduction", prefix))
+            for i, (start, heading, _) in enumerate(valid_splits):
+                end = valid_splits[i + 1][0] if i + 1 < len(valid_splits) else len(text)
+                body = text[start:end].strip()
+                if len(body) >= 350:
+                    chapters.append((heading or f"Section {i + 1}", body))
 
     total_kept = sum(len(b) for _, b in chapters)
     max_share = (max((len(b) for _, b in chapters), default=0) / max(1, len(text)))
@@ -324,6 +382,8 @@ def ingest_folder(folder: Path, force: bool = False) -> dict:
 
             bsrc = SOURCES_DIR / bid
             bsrc.mkdir(parents=True, exist_ok=True)
+            for stale in bsrc.glob("orig-ch-*.txt"):
+                stale.unlink()
             ch_records = []
             total_orig = 0
             for idx, (ch_title, ch_body) in enumerate(chapters, start=1):

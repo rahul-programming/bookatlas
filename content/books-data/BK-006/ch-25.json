@@ -3,7 +3,7 @@
   "order": 25,
   "headline": "Bodily vs. Mental Feeling and the Arahat's Freedom from Bondage",
   "sectionScope": "Chapter 8: Ahetuka Cittas (pp. 55–56) — Dukkha-vedanā and sukha-vedanā, body-door ubiquity, the Salla/Feeling Sutta on two arrows, Dependent Origination, and Hāliddaka Sutta",
-  "content": "Continuing the analysis of *kāya-viññāṇa* (body-consciousness), this section explains that painful bodily feeling (*dukkha-vedanā*) and pleasant bodily feeling (*sukha-vedanā*) are *nāmas* that arise *only* with the *ahetuka vipākacitta* experiencing tangible object through the body-sense. Bodily feeling is conditioned by physical impact on the body-sense, whereas mental feeling arises at different moments from different conditions. For instance, one may rest in comfortable surroundings experiencing pleasant bodily feeling (*kusala vipāka*) while also experiencing worried, unpleasant *mental* feeling accompanying *dosa-mūla-citta* (*akusala*). Because the body-sense pervades the entire body—inside and out—every touch of hardness, softness, heat, cold, bending, or stretching produces subtle or coarse bodily feelings all day long.\n\nEven an *arahat* experiences painful and pleasant bodily feelings through the body-sense as *ahetuka vipākacittas*. The decisive difference is what follows: the *arahat* has neither *akusala* nor *kusala cittas* afterward, only *kiriyacittas* (inoperative consciousnesses that produce no rebirth *kamma*).\n\nThe text quotes the *Kindred Sayings* (*Saṃyutta Nikāya*, IV, *Saḷāyatana-vagga*, Kindred Sayings about Feeling, Book I, §6), where the Buddha contrasts the \"untaught manyfolk\" with the \"well-taught *ariyan* disciple.\" Both feel pleasant, painful, and neutral feelings. Yet when struck by painful feeling, the untaught person weeps, despairs, and feels *twofold* feeling—both bodily and mental. Out of repugnance toward pain, the latent tendency to repugnance fastens on them; seeking refuge only in sensual pleasure, they delight in pleasant feeling, and the latent tendency to sensual pleasure fastens on them. Thus, whether feeling pleasure, pain, or neutrality, they feel it \"in bondage\" to birth, death, and *dukkha*. The *ariyan* disciple, by contrast, feels only *one* feeling—the bodily, not the mental—and therefore experiences all three feelings \"freed from bondage.\"\n\nLinking this to daily life and *Paṭiccasamuppāda* (Dependent Origination), the text notes that feeling conditions craving: not only do pleasant and neutral feelings condition craving, but unpleasant feeling does too, because we crave liberation from it (*Visuddhimagga*, XVII, 238). It then introduces the *Hāliddaka Sutta* (*Saṃyutta Nikāya*, IV, *Saḷāyatana-vagga*, §130), where the housefather Hāliddakāni asks Venerable Mahā Kaccāna how \"owing to diversity in elements arises diversity of contact, and owing to diversity of contact arises diversity of feeling.\" Kaccāna explains that after seeing a pleasant, unpleasant, or neutral object through the eye, corresponding pleasant, unpleasant, or indifferent contact gives rise to happy, unpleasant, or indifferent feeling.",
+  "content": "Continuing the analysis of *kāya-viññāṇa* (body-consciousness), this section explains that painful bodily feeling (*dukkha-vedanā*) and pleasant bodily feeling (*sukha-vedanā*) are *nāmas* that arise *only* with the *ahetuka vipākacitta* experiencing tangible object through the body-sense. Bodily feeling is conditioned by physical impact on the body-sense, whereas mental feeling arises at different moments from different conditions.\n\nFor instance, one may rest in comfortable surroundings experiencing pleasant bodily feeling (*kusala vipāka*) while also experiencing worried, unpleasant *mental* feeling accompanying *dosa-mūla-citta* (*akusala*). Because the body-sense pervades the entire body—inside and out—every touch of hardness, softness, heat, cold, bending, or stretching produces subtle or coarse bodily feelings all day long.\n\nEven an *arahat* experiences painful and pleasant bodily feelings through the body-sense as *ahetuka vipākacittas*. The decisive difference is what follows: the *arahat* has neither *akusala* nor *kusala cittas* afterward, only *kiriyacittas* (inoperative consciousnesses that produce no rebirth *kamma*).\n\nThe text quotes the *Kindred Sayings* (*Saṃyutta Nikāya*, IV, *Saḷāyatana-vagga*, Kindred Sayings about Feeling, Book I, §6), where the Buddha contrasts the \"untaught manyfolk\" with the \"well-taught *ariyan* disciple.\" Both feel pleasant, painful, and neutral feelings. Yet when struck by painful feeling, the untaught person weeps, despairs, and feels *twofold* feeling—both bodily and mental.\n\nOut of repugnance toward pain, the latent tendency to repugnance fastens on them; seeking refuge only in sensual pleasure, they delight in pleasant feeling, and the latent tendency to sensual pleasure fastens on them. Thus, whether feeling pleasure, pain, or neutrality, they feel it \"in bondage\" to birth, death, and *dukkha*. The *ariyan* disciple, by contrast, feels only *one* feeling—the bodily, not the mental—and therefore experiences all three feelings \"freed from bondage.\"\n\nLinking this to daily life and *Paṭiccasamuppāda* (Dependent Origination), the text notes that feeling conditions craving: not only do pleasant and neutral feelings condition craving, but unpleasant feeling does too, because we crave liberation from it (*Visuddhimagga*, XVII, 238). It then introduces the *Hāliddaka Sutta* (*Saṃyutta Nikāya*, IV, *Saḷāyatana-vagga*, §130), where the housefather Hāliddakāni asks Venerable Mahā Kaccāna how \"owing to diversity in elements arises diversity of contact, and owing to diversity of contact arises diversity of feeling.\" Kaccāna explains that after seeing a pleasant, unpleasant, or neutral object through the eye, corresponding pleasant, unpleasant, or indifferent contact gives rise to happy, unpleasant, or indifferent feeling.",
   "keyTerms": [
     {
       "term": "Dukkha-vedanā & sukha-vedanā",
@@ -63,13 +63,37 @@
     {
       "title": "Untaught Worldling vs. Well-Taught Ariyan Disciple",
       "caption": "Contrast from the Kindred Sayings about Feeling (Book I, §6).",
-      "headers": ["Dimension", "Untaught Manyfolk", "Well-Taught Ariyan Disciple"],
+      "headers": [
+        "Dimension",
+        "Untaught Manyfolk",
+        "Well-Taught Ariyan Disciple"
+      ],
       "rows": [
-        ["Feelings experienced", "Pleasant, painful, neutral", "Pleasant, painful, neutral"],
-        ["When struck by pain", "Twofold: bodily + mental anguish", "Onefold: bodily feeling only"],
-        ["Reaction to pain", "Repugnance; seeks refuge in sensual pleasure", "No weeping, repugnance, or craving refuge"],
-        ["Latent tendencies", "Repugnance and sensual craving fasten on", "Freed from bondage to those reactions"],
-        ["Post-vipāka (arahat)", "Akusala or kusala cittas", "Kiriyacittas (no new kamma accumulated)"]
+        [
+          "Feelings experienced",
+          "Pleasant, painful, neutral",
+          "Pleasant, painful, neutral"
+        ],
+        [
+          "When struck by pain",
+          "Twofold: bodily + mental anguish",
+          "Onefold: bodily feeling only"
+        ],
+        [
+          "Reaction to pain",
+          "Repugnance; seeks refuge in sensual pleasure",
+          "No weeping, repugnance, or craving refuge"
+        ],
+        [
+          "Latent tendencies",
+          "Repugnance and sensual craving fasten on",
+          "Freed from bondage to those reactions"
+        ],
+        [
+          "Post-vipāka (arahat)",
+          "Akusala or kusala cittas",
+          "Kiriyacittas (no new kamma accumulated)"
+        ]
       ]
     }
   ],

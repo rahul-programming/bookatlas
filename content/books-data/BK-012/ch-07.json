@@ -1,0 +1,78 @@
+{
+  "id": "BK-012-ch-07",
+  "order": 7,
+  "headline": "Chapter V Opening: Process-Freed Consciousness (Vīthimuttasaṅgahavibhāga)",
+  "sectionScope": "Chapter V (§§1–2): introductory verse bridging from active cognitive processes to passive process-freed consciousness, and the four sets of four categories.",
+  "content": "Chapter V (*Vīthimuttasaṅgahavibhāga*, §§1–2) transitions from the *active* flow of consciousness inside cognitive processes (Ch. IV) to passive, process-freed consciousness (*vīthimutta*)—which operates outside the six doors across three decisive existential functions: rebirth-linking (*paṭisandhi*), life-continuum (*bhavaṅga*), and death (*cuti*). Though Anuruddha's opening verse specifies 'at rebirth' (*sandhiyaṃ*), the chapter systematically covers all three roles.\n\n§2 — Four Sets of Four (*cattāri catukkāni*): The entire compendium of process-freed existence is framed under four quartets: (i) four planes of existence (*catasso bhūmiyo*: woeful, sensuous blissful, fine-material, immaterial); (ii) four modes of rebirth-linking (*catubbidhā paṭisandhi*); (iii) four kinds of *kamma* (*cattāri kammāni*—by function, order of ripening, time of ripening, and place of ripening); and (iv) fourfold advent of death (*catudhá maraṇ'uppatti*).",
+  "keyTerms": [
+    {
+      "term": "Vīthimutta",
+      "meaning": "Process-freed consciousness operating outside the six cognitive doors: paṭisandhi (rebirth-linking), bhavaṅga (life-continuum), and cuti (death)."
+    },
+    {
+      "term": "Cattāri Catukkāni",
+      "meaning": "The four quartets organizing Chapter V: 4 planes, 4 rebirth-linking modes, 4 kinds of kamma, and 4 causes of death."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Systems Lifecycle Design",
+      "concept": "Background state vs. event-driven loop",
+      "relation": "Ch. IV models event-driven cognitive interrupts; Ch. V models the underlying lifecycle (initialization/rebirth, idle continuum, termination/death)."
+    }
+  ],
+  "keyTakeaway": "Process-freed consciousness sustains the baseline stream of existence across rebirth-linking, bhavaṅga, and death—organized around four planes, four rebirth modes, four kamma classifications, and four causes of death.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "The Four Quartets of Process-Freed Consciousness (Ch. V §2)",
+    "caption": "Structural outline introduced in §2.",
+    "nodes": [
+      {
+        "label": "1. Four Planes",
+        "description": "Woeful, sensuous blissful, fine-material, and immaterial realms."
+      },
+      {
+        "label": "2. Four Rebirth Modes",
+        "description": "Four corresponding types of paṭisandhi rebirth-linking."
+      },
+      {
+        "label": "3. Four Kamma Sets",
+        "description": "By function, order of ripening, time, and place."
+      },
+      {
+        "label": "4. Four Causes of Death",
+        "description": "Fourfold advent of death (maraṇ'uppatti)."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Cognitive Process vs. Process-Freed Consciousness",
+      "caption": "Transition between Chapters IV and V.",
+      "headers": [
+        "Dimension",
+        "Ch. IV (Vīthi)",
+        "Ch. V (Vīthimutta)"
+      ],
+      "rows": [
+        [
+          "Mode",
+          "Active event-driven cognition",
+          "Passive baseline continuum"
+        ],
+        [
+          "Roles",
+          "Adverting, seeing, javana, registration",
+          "Rebirth-linking, bhavaṅga, death"
+        ],
+        [
+          "Object Presentation",
+          "Sixfold (4 sense-door + 2 mind-door)",
+          "Threefold (kamma, kamma-nimitta, gati-nimitta)"
+        ]
+      ]
+    }
+  ]
+}

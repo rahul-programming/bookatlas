@@ -3,7 +3,7 @@
   "order": 2,
   "headline": "Chapter I: The Requisites of Enlightenment (Bodhipakkhiya-dhamma)",
   "sectionScope": "Chapter I (Enumeration and Definition of the Seven Groups Totaling Thirty-Seven Requisites)",
-  "content": "Ledi Sayādaw enumerates the thirty-seven **bodhipakkhiya-dhammas** (requisites of enlightenment) for cultivating tranquillity (*samatha*) and insight (*vipassanā*) in this Buddha Sāsana: (1) *satipaṭṭhāna* (4), (2) *sammāpadhāna* (4), (3) *iddhipāda* (4), (4) *indriya* (5), (5) *bala* (5), (6) *bojjhaṅga* (7), and (7) *maggaṅga* (8). Forming part (*pakkhiya*) of *bodhi* (*magga-ñāṇa*), they act as its proximate causes (*padaṭṭhāna*), requisites (*sambhāra*), and sufficient conditions (*upanissaya*).",
+  "content": "Ledi Sayādaw enumerates the thirty-seven bodhipakkhiya-dhammas (requisites of enlightenment) for cultivating tranquillity (*samatha*) and insight (*vipassanā*) in this Buddha Sāsana: (1) *satipaṭṭhāna* (4), (2) *sammāpadhāna* (4), (3) *iddhipāda* (4), (4) *indriya* (5), (5) *bala* (5), (6) *bojjhaṅga* (7), and (7) *maggaṅga* (8). Forming part (*pakkhiya*) of *bodhi* (*magga-ñāṇa*), they act as its proximate causes (*padaṭṭhāna*), requisites (*sambhāra*), and sufficient conditions (*upanissaya*).",
   "keyTerms": [
     {
       "term": "Bodhipakkhiya-dhamma",
@@ -29,7 +29,7 @@
       "relation": "Defining the 37 factors as proximate causes, ingredients, and sufficient conditions treats awakening as an emergent outcome of structured, composable mental subsystems."
     },
     {
-      "stream": "Comparative Taxonomy",
+      "stream": "Comparative Map",
       "concept": "Overlapping functional lenses",
       "relation": "Rather than thirty-seven unrelated traits, the seven groups reorganize overlapping qualities (like mindfulness, energy, and concentration) into progressive operational configurations."
     }
@@ -50,7 +50,7 @@
       },
       {
         "label": "Bodhi / Magga-ñāṇa",
-        "description": "Knowledge of the noble supramundane paths culminating in liberation from worldly ills."
+        "description": "Knowledge of the noble supramundane paths leading to liberation from worldly ills."
       }
     ]
   },
@@ -66,14 +66,54 @@
         "Factors"
       ],
       "rows": [
-        ["1", "Satipaṭṭhāna", "Foundations of mindfulness", "4"],
-        ["2", "Sammāpadhāna", "Right efforts", "4"],
-        ["3", "Iddhipāda", "Bases of success", "4"],
-        ["4", "Indriya", "Controlling faculties", "5"],
-        ["5", "Bala", "Mental powers", "5"],
-        ["6", "Bojjhaṅga", "Factors of enlightenment", "7"],
-        ["7", "Maggaṅga", "Path factors", "8"],
-        ["Total", "Bodhipakkhiya-dhammā", "Requisites of enlightenment", "37"]
+        [
+          "1",
+          "Satipaṭṭhāna",
+          "Foundations of mindfulness",
+          "4"
+        ],
+        [
+          "2",
+          "Sammāpadhāna",
+          "Right efforts",
+          "4"
+        ],
+        [
+          "3",
+          "Iddhipāda",
+          "Bases of success",
+          "4"
+        ],
+        [
+          "4",
+          "Indriya",
+          "Controlling faculties",
+          "5"
+        ],
+        [
+          "5",
+          "Bala",
+          "Mental powers",
+          "5"
+        ],
+        [
+          "6",
+          "Bojjhaṅga",
+          "Factors of enlightenment",
+          "7"
+        ],
+        [
+          "7",
+          "Maggaṅga",
+          "Path factors",
+          "8"
+        ],
+        [
+          "Total",
+          "Bodhipakkhiya-dhammā",
+          "Requisites of enlightenment",
+          "37"
+        ]
       ]
     }
   ],

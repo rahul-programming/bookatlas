@@ -3,7 +3,7 @@
   "order": 5,
   "headline": "The Three Characteristics and Chapter 1 Review Questions",
   "sectionScope": "Chapter 1: The Four Paramattha Dhammas (page 11 — Conclusion & Questions)",
-  "content": "Chapter 1 concludes with the three universal marks: all conditioned *dhammas* (*citta*, *cetasika*, and *rūpa*) are unsatisfactory (**dukkha**) because they are impermanent (**anicca**), whereas **all** four *paramattha dhammas*—*nibbāna* included—are non-self (**anattā**: *sabbe dhammā anattā*, *Dhammapada* v. 279). Six review questions follow.",
+  "content": "Chapter 1 concludes with the three universal marks: all conditioned *dhammas* (*citta*, *cetasika*, and *rūpa*) are unsatisfactory (dukkha) because they are impermanent (anicca), whereas all four *paramattha dhammas*—*nibbāna* included—are non-self (anattā: *sabbe dhammā anattā*, *Dhammapada* v. 279). Six review questions follow.",
   "keyTerms": [
     {
       "term": "Anicca",
@@ -54,11 +54,27 @@
     {
       "title": "Matrix of the Three Characteristics Across Paramattha Dhammas",
       "caption": "Summary of page 11 before the Chapter 1 review questions.",
-      "headers": ["Characteristic", "Citta / Cetasika / Rūpa", "Nibbāna"],
+      "headers": [
+        "Characteristic",
+        "Citta / Cetasika / Rūpa",
+        "Nibbāna"
+      ],
       "rows": [
-        ["Anicca (impermanent)", "Yes", "No"],
-        ["Dukkha (unsatisfactory)", "Yes", "No"],
-        ["Anattā (non-self)", "Yes", "Yes"]
+        [
+          "Anicca (impermanent)",
+          "Yes",
+          "No"
+        ],
+        [
+          "Dukkha (unsatisfactory)",
+          "Yes",
+          "No"
+        ],
+        [
+          "Anattā (non-self)",
+          "Yes",
+          "Yes"
+        ]
       ]
     }
   ],

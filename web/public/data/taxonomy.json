@@ -1,13 +1,60 @@
 {
-  "generatedAt": "2026-12-30T05:56:29.370697+00:00",
-  "totalBooks": 11,
+  "generatedAt": "2026-12-30T16:05:19.950348+00:00",
+  "totalBooks": 14,
   "domains": [
     {
       "slug": "philosophy-contemplative",
       "name": "Philosophy & Contemplative",
       "description": "Classical and modern philosophy, ethics, epistemology, and contemplative traditions.",
-      "bookCount": 11,
+      "bookCount": 14,
       "subtopics": [
+        {
+          "name": "Mental Cultivation & Practice",
+          "count": 4,
+          "books": [
+            {
+              "id": "BK-002",
+              "title": "The Mind Overcoming Its Cankers",
+              "author": "Acharya Buddharakkhita"
+            },
+            {
+              "id": "BK-008",
+              "title": "Just Seeing",
+              "author": "Cynthia Thatcher"
+            },
+            {
+              "id": "BK-013",
+              "title": "15. Dhammaratana Guide-Through-The-Abhidhamma",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-014",
+              "title": "Path of Purification 2011",
+              "author": "16. Visuddhimagga"
+            }
+          ]
+        },
+        {
+          "name": "Abhidhamma & Buddhist Psychology",
+          "count": 3,
+          "books": [
+            {
+              "id": "BK-006",
+              "title": "Abhidhamma in Daily Life",
+              "author": "Nina van Gorkom"
+            },
+            {
+              "id": "BK-009",
+              "title": "Abhidhamma Studies",
+              "author": "Nyanaponika Thera"
+            },
+            {
+              "id": "BK-012",
+              "title": "14. Comprehensive Manual of Abhidhamma",
+              "author": "Unknown"
+            }
+          ]
+        },
         {
           "name": "Core Doctrine & Liberation Path",
           "count": 3,
@@ -26,38 +73,6 @@
               "id": "BK-011",
               "title": "The Requisites of Enlightenment",
               "author": "Ledi Sayadaw"
-            }
-          ]
-        },
-        {
-          "name": "Abhidhamma & Buddhist Psychology",
-          "count": 2,
-          "books": [
-            {
-              "id": "BK-006",
-              "title": "Abhidhamma in Daily Life",
-              "author": "Nina van Gorkom"
-            },
-            {
-              "id": "BK-009",
-              "title": "Abhidhamma Studies",
-              "author": "Nyanaponika Thera"
-            }
-          ]
-        },
-        {
-          "name": "Mental Cultivation & Practice",
-          "count": 2,
-          "books": [
-            {
-              "id": "BK-002",
-              "title": "The Mind Overcoming Its Cankers",
-              "author": "Acharya Buddharakkhita"
-            },
-            {
-              "id": "BK-008",
-              "title": "Just Seeing",
-              "author": "Cynthia Thatcher"
             }
           ]
         },
@@ -106,15 +121,30 @@
     "vipassana": [
       "BK-003",
       "BK-008",
-      "BK-011"
+      "BK-011",
+      "BK-014"
     ],
     "abhidhamma": [
       "BK-006",
-      "BK-009"
+      "BK-009",
+      "BK-012"
+    ],
+    "samadhi": [
+      "BK-004",
+      "BK-013",
+      "BK-014"
     ],
     "ajahn-chah": [
       "BK-003",
       "BK-004"
+    ],
+    "cetasika": [
+      "BK-006",
+      "BK-012"
+    ],
+    "citta": [
+      "BK-006",
+      "BK-012"
     ],
     "meditation": [
       "BK-001",
@@ -123,6 +153,14 @@
     "pali-canon": [
       "BK-007",
       "BK-010"
+    ],
+    "theravada": [
+      "BK-002",
+      "BK-014"
+    ],
+    "visuddhimagga": [
+      "BK-013",
+      "BK-014"
     ],
     "asavas": [
       "BK-002"
@@ -145,17 +183,17 @@
     "cankers": [
       "BK-002"
     ],
-    "cetasika": [
-      "BK-006"
-    ],
-    "citta": [
-      "BK-006"
-    ],
     "compassion": [
       "BK-001"
     ],
+    "conditionality": [
+      "BK-012"
+    ],
     "daily-life": [
       "BK-006"
+    ],
+    "dhammaratana": [
+      "BK-013"
     ],
     "dhammas": [
       "BK-009"
@@ -205,23 +243,29 @@
     "nyanatiloka": [
       "BK-010"
     ],
+    "panna": [
+      "BK-013"
+    ],
+    "path-of-purification": [
+      "BK-014"
+    ],
     "perception": [
       "BK-008"
     ],
     "practice": [
       "BK-005"
     ],
-    "samadhi": [
-      "BK-004"
+    "rupa": [
+      "BK-012"
     ],
     "seeing": [
       "BK-008"
     ],
+    "sila": [
+      "BK-013"
+    ],
     "suttas": [
       "BK-007"
-    ],
-    "theravada": [
-      "BK-002"
     ]
   }
 }

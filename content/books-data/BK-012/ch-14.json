@@ -1,0 +1,92 @@
+{
+  "id": "BK-012-ch-14",
+  "order": 14,
+  "headline": "Endnotes to Chapters IV–VIII: Technical Debates, Commentarial Sources & Ledi Sayādaw",
+  "sectionScope": "Endnotes for Chapters IV (nn. 1–6), V (nn. 1–4), VI (nn. 1–5), VII (nn. 1–7), and VIII (nn. 1–6).",
+  "content": "This slice consolidates 28 technical endnotes across Chapters IV–VIII, pinpointing key textual authorities and classic commentarial debates:\n\n- Chapter IV — Cognitive Process (nn. 1–6): The heart-base (*hadayavatthu*) is required for mind-door processes only in realms containing matter. While standard matter lasts 17 mind-moments, bodily and verbal intimation last 1 mind-moment, and among the 4 material characteristics, production/continuity = 1 arising sub-moment, impermanence = 1 dissolution sub-moment, and decay = 49 sub-moments (*n. 2*). The famous mango simile originates in *Asl. 271–72* (later expanded by *Vibhāvinī-Ṭīkā* to cover registration and falling back to sleep/*bhavaṅga*). Note 6 clarifies that if aversion arises toward an extremely desirable object, registration cittas switch from joy to equanimity.\n- Chapter V — Process-Freed (nn. 1–4): Explains why Mahā Brahmās live at most one *asaṅkheyyakappa* (periodic world-destruction by fire sweeps up through their realm; *DN 1, DN 27*). Cross-references *Asl. 97–102* on the ten courses of action and *DN 2 / MN 60 / MN 76* on the three wrong views.\n- Chapter VI — Matter & Nibbāna (nn. 1–5): Cites *Mahāniddesa* etymologies for *rūpa* (*ruppati, kuppati, ghaṭṭīyati, pīḷīyati, bhijjati* — oppressed/changed/broken by cold, heat, etc.), *Vism XI.93/109* for great essentials, and clarifies *sa-* in *sāsava* (tainted) means *capable of being an object of taints*, not associated with them.\n- Chapter VII — Categories (nn. 1–7): Links the 62 wrong views of *Brahmajāla Sutta* (*DN 1*) to eternalism and annihilationism; cites Ledi Sayādaw (*Requisites of Enlightenment*) to correct earlier editions' claim that *iddhipādas* are solely supramundane (*n. 4*); references Soma Thera, Nyanaponika, and U Sīlānanda on *Satipaṭṭhāna*.\n- Chapter VIII — Conditionality (nn. 1–6): Highlights Ledi Sayādaw's *Paramatthadīpanī* rejecting a narrow restriction on the heart-base at the 17th moment before death (*n. 3*); notes the untranslatable Pali pun deriving *nāma* ('mind/name') from *nam* ('to bend', *Asl. 392*); and cites *Vism VIII n. 11* on the Abhidhamma theory of concepts (*paññatti*).",
+  "keyTerms": [
+    {
+      "term": "49 Sub-moments (decay)",
+      "meaning": "Duration of material decay (jaratā) inside the 17-moment (51 sub-moment) lifespan of produced matter."
+    },
+    {
+      "term": "Asaṅkheyyakappa",
+      "meaning": "An incalculable aeon; maximum lifespan of Mahā Brahmās before periodic fire destroys lower realms."
+    },
+    {
+      "term": "Sāsava (prefix sa-)",
+      "meaning": "Means 'capable of being made an object of the taints,' rather than 'associated with' them."
+    },
+    {
+      "term": "Nāma (from nam)",
+      "meaning": "Classical Pali word-play: 'mind/name' bends (namati) toward objects."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Textual Criticism & Hermeneutics",
+      "concept": "Living commentarial debate",
+      "relation": "Notes on Ledi Sayādaw (Ch. VII n. 4, Ch. VIII n. 3) show Abhidhamma as a rigorously debated living tradition correcting prior interpretations."
+    }
+  ],
+  "keyTakeaway": "Across Chapters IV–VIII, the endnotes preserve vital timing exceptions (1-moment intimations, 49-sub-moment decay), cosmological constraints, semantic cautions (sāsava), and Ledi Sayādaw's major commentarial corrections.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Exact Sub-Moment Breakdown of a 17-Moment Material Lifespan",
+    "caption": "51 sub-moments (17 × 3) refined by Chapter IV note 2.",
+    "nodes": [
+      {
+        "label": "Arising (1 sub-moment)",
+        "description": "Corresponds to production / continuity characteristics."
+      },
+      {
+        "label": "Presence / Decay (49 sub-moments)",
+        "description": "Extended ageing phase (jaratā) between birth and breakup."
+      },
+      {
+        "label": "Dissolution (1 sub-moment)",
+        "description": "Corresponds to impermanence (aniccatā) characteristic."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Key Commentarial Notes (Chapters IV–VIII)",
+      "caption": "Summary of high-impact clarifications.",
+      "headers": [
+        "Chapter / Note",
+        "Topic",
+        "Clarification"
+      ],
+      "rows": [
+        [
+          "IV, n. 2",
+          "Intimation duration",
+          "Lasts 1 mind-moment (not 17); decay = 49 sub-moments"
+        ],
+        [
+          "IV, n. 6",
+          "Aversion at vivid object",
+          "Registration shifts from joy to equanimity"
+        ],
+        [
+          "V, n. 1",
+          "Mahā Brahmā lifespan",
+          "Capped at 1 asaṅkheyyakappa by cosmic fire"
+        ],
+        [
+          "VII, n. 4",
+          "Iddhipādas",
+          "Ledi Sayādaw: both mundane and supramundane"
+        ],
+        [
+          "VIII, n. 3",
+          "Pre-death heart-base",
+          "Ledi Sayādaw rejects narrow 17th-moment limit"
+        ]
+      ]
+    }
+  ]
+}

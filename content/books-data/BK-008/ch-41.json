@@ -3,7 +3,7 @@
   "order": 41,
   "headline": "Fluctuations Between Moments: Sharpening the Blade and Noting Intruding Thoughts",
   "sectionScope": "Chapter 6 (pp. 77–78): Macro and momentary fluctuations in mindfulness, Ānanda's awakening, equanimity ups and downs, and noting reflections between moments",
-  "content": "Fluctuations in mindfulness occur both across days or weeks and from moment to moment. Within a thirty-minute sit, runs of knowing bare nāma-rūpa mingle with ordinary mindfulness; on retreat, attention may shift rapidly between bare sound or touch and conventional objects like a barking dog, a hand, or branches outside. Alternating between strong sati, weak sati, and distraction is normal.\n\nLetting go of fierce striving can even unlock sati-paññā, as with Venerable Ānanda. Having striven unsuccessfully all night before an arahant council, he gave up by morning to rest—and attained awakening in the split-seconds between sitting and lying down. Mostly, practice sharpens the blade of mindfulness and wisdom until it cuts through delusion swiftly.\n\nEven at equanimity about formations (No. 11), Mahāsi Sayādaw observes that holding concentration steady for two or three hours is difficult; slackness or delighted anticipation causes meditators to advance and fall back repeatedly. Yet noting thinking and anticipation without discouragement gradually balances the five faculties (indriya)—faith, energy, mindfulness, concentration, and wisdom—bringing Nibbāna near.\n\nMahāsi Sayādaw's phrase \"between sequences\" or \"between moments of noticing\" stresses two points: vipassanā awareness is extraordinarily subtle compared with everyday attention, and noticing happens in discrete \"moments\" whose mental factors shift abruptly without smooth transitions. Because these microscopic shifts are nonself (anattā) and uncontrollable, expecting consistency or despairing over slumps is misplaced. Any intruding thought—even about the Dhamma—should become the next object of bare awareness without dwelling on its content, letting the momentum of noting continue.",
+  "content": "Fluctuations in mindfulness occur both across days or weeks and from moment to moment. Within a thirty-minute sit, runs of knowing bare nāma-rūpa mingle with ordinary mindfulness; on retreat, attention may shift rapidly between bare sound or touch and conventional objects like a barking dog, a hand, or branches outside. Alternating between strong sati, weak sati, and distraction is normal.\n\nLetting go of fierce striving can even unlock sati-paññā, as with Venerable Ānanda. Having striven unsuccessfully all night before an arahant council, he gave up by morning to rest—and attained awakening in the split-seconds between sitting and lying down. Mostly, practice sharpens the blade of mindfulness and wisdom until it cuts through delusion swiftly.\n\nEven at equanimity about formations (No. 11), Mahāsi Sayādaw observes that holding concentration steady for two or three hours is difficult; slackness or delighted anticipation causes meditators to advance and fall back repeatedly. Yet noting thinking and anticipation without discouragement gradually balances the five faculties (indriya)—faith, energy, mindfulness, concentration, and wisdom—bringing Nibbāna near.\n\nMahāsi Sayādaw's phrase \"between sequences\" or \"between moments of noticing\" stresses two points: vipassanā awareness is extraordinarily subtle compared with everyday attention, and noticing happens in discrete \"moments\" whose mental factors shift abruptly without smooth transitions. Because these microscopic shifts are nonself (anattā) and uncontrollable, expecting consistency or despairing over slumps is misplaced.\n\nAny intruding thought—even about the Dhamma—should become the next object of bare awareness without dwelling on its content, letting the momentum of noting continue.",
   "keyTerms": [
     {
       "term": "Nāma-rūpa",
@@ -30,7 +30,7 @@
     {
       "stream": "Skill Acquisition & Motor Learning",
       "concept": "Micro-Variability & Over-Effort",
-      "relation": "Just as athletes and musicians find that rigid, forced control impairs fluid performance, Ānanda's awakening illustrates how relaxing desperate striving allows trained faculties to leap forward."
+      "relation": "Just as athletes and musicians find that rigid, forced control impairs fluid performance, Ānanda's awakening shows how relaxing desperate striving allows trained faculties to leap forward."
     },
     {
       "stream": "Cognitive Psychology",
@@ -72,12 +72,32 @@
     {
       "title": "Ordinary Attention vs. Vipassanā Noticing",
       "caption": "Key contrasts drawn in Chapter 6 (pp. 77–78) on how mindfulness fluctuates and processes thoughts.",
-      "headers": ["Dimension", "Ordinary / Unnoted State", "Vipassanā Noticing"],
+      "headers": [
+        "Dimension",
+        "Ordinary / Unnoted State",
+        "Vipassanā Noticing"
+      ],
       "rows": [
-        ["Perceptual Scope", "Conventional wholes (barking dog, hand, branches)", "Bare phenomena (sound, touch, nāma-rūpa)"],
-        ["Continuity", "Assumed smooth and controllable", "Discrete moments shifting unpredictably (nonself)"],
-        ["Response to Thought", "Engages content, evaluates, anticipates", "Notes the thought itself without dwelling on content"],
-        ["Effect on Progress", "Triggers slumps, discouragement, craving, aversion", "Maintains momentum; balances the five indriya"]
+        [
+          "Perceptual Scope",
+          "Conventional wholes (barking dog, hand, branches)",
+          "Bare phenomena (sound, touch, nāma-rūpa)"
+        ],
+        [
+          "Continuity",
+          "Assumed smooth and controllable",
+          "Discrete moments shifting unpredictably (nonself)"
+        ],
+        [
+          "Response to Thought",
+          "Engages content, evaluates, anticipates",
+          "Notes the thought itself without dwelling on content"
+        ],
+        [
+          "Effect on Progress",
+          "Triggers slumps, discouragement, craving, aversion",
+          "Maintains momentum; balances the five indriya"
+        ]
       ]
     }
   ]

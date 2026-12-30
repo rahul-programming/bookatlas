@@ -1,7 +1,7 @@
 {
-  "totalBooks": 11,
-  "verifiedBooks": 11,
-  "sourceFolder": "/home/antigravity/bookatlas/local-books",
+  "totalBooks": 14,
+  "verifiedBooks": 14,
+  "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "books": [
     {
       "id": "BK-001",
@@ -31,7 +31,7 @@
       "pctOfOriginal": 37.2,
       "targetChapters": 26,
       "chaptersDone": 26,
-      "contentHash": "b4b7c1f08de1ba3a"
+      "contentHash": "f3a263eb90d96590"
     },
     {
       "id": "BK-002",
@@ -61,7 +61,7 @@
       "pctOfOriginal": 36.0,
       "targetChapters": 21,
       "chaptersDone": 21,
-      "contentHash": "330fe873d090c70b"
+      "contentHash": "2f8d99d0cea2bb7f"
     },
     {
       "id": "BK-003",
@@ -91,7 +91,7 @@
       "pctOfOriginal": 36.2,
       "targetChapters": 17,
       "chaptersDone": 17,
-      "contentHash": "04009e7d119f1420"
+      "contentHash": "408b2c3431ec53d1"
     },
     {
       "id": "BK-004",
@@ -121,7 +121,7 @@
       "pctOfOriginal": 36.1,
       "targetChapters": 18,
       "chaptersDone": 18,
-      "contentHash": "599fc3b3e7adb449"
+      "contentHash": "22533caa80cde8f6"
     },
     {
       "id": "BK-005",
@@ -151,7 +151,7 @@
       "pctOfOriginal": 38.2,
       "targetChapters": 10,
       "chaptersDone": 10,
-      "contentHash": "c3afdbb48d8046b3"
+      "contentHash": "21cae87a94003af3"
     },
     {
       "id": "BK-006",
@@ -181,7 +181,7 @@
       "pctOfOriginal": 39.1,
       "targetChapters": 83,
       "chaptersDone": 83,
-      "contentHash": "dec75dacb9b5984f"
+      "contentHash": "3001e163618fea14"
     },
     {
       "id": "BK-007",
@@ -211,7 +211,7 @@
       "pctOfOriginal": 37.0,
       "targetChapters": 43,
       "chaptersDone": 43,
-      "contentHash": "4cb12913c1463ea4"
+      "contentHash": "d7fe6fb72e89be32"
     },
     {
       "id": "BK-008",
@@ -241,7 +241,7 @@
       "pctOfOriginal": 39.0,
       "targetChapters": 48,
       "chaptersDone": 48,
-      "contentHash": "a42a2129d2a68b78"
+      "contentHash": "e32218d5c9ca3d6f"
     },
     {
       "id": "BK-009",
@@ -271,7 +271,7 @@
       "pctOfOriginal": 36.8,
       "targetChapters": 15,
       "chaptersDone": 15,
-      "contentHash": "cb9a8de6aefe5f49"
+      "contentHash": "bb98e70de43be27f"
     },
     {
       "id": "BK-010",
@@ -301,7 +301,7 @@
       "pctOfOriginal": 38.6,
       "targetChapters": 8,
       "chaptersDone": 8,
-      "contentHash": "1335d18490f7181a"
+      "contentHash": "2ab6b8393ca55dc0"
     },
     {
       "id": "BK-011",
@@ -331,7 +331,100 @@
       "pctOfOriginal": 38.2,
       "targetChapters": 11,
       "chaptersDone": 11,
-      "contentHash": "9c608d351f104b55"
+      "contentHash": "a46fb69f43e3d40f"
+    },
+    {
+      "id": "BK-012",
+      "slug": "14-comprehensive-manual-of-abhidhamma",
+      "stream": "philosophy-contemplative",
+      "streamName": "Philosophy & Contemplative",
+      "subtheme": "Abhidhamma & Buddhist Psychology",
+      "tags": [
+        "abhidhamma",
+        "citta",
+        "cetasika",
+        "rupa",
+        "conditionality"
+      ],
+      "tier": 1,
+      "priorityRank": 15,
+      "title": "14. Comprehensive Manual of Abhidhamma",
+      "author": "Unknown",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (16 chapters).",
+      "bookClass": "local_book",
+      "status": "verified",
+      "sourceMode": "local_file",
+      "sourceFile": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/14. Comprehensive_Manual_of_Abhidhamma.pdf",
+      "estimatedOrigChars": 577961,
+      "minTargetChars": 173389,
+      "contentChars": 182226,
+      "actualChars": 230896,
+      "pctOfOriginal": 31.5,
+      "targetChapters": 16,
+      "chaptersDone": 16,
+      "contentHash": "a6d379f14906da4f"
+    },
+    {
+      "id": "BK-013",
+      "slug": "15-dhammaratana-guide-through-the-abhidhamma",
+      "stream": "philosophy-contemplative",
+      "streamName": "Philosophy & Contemplative",
+      "subtheme": "Mental Cultivation & Practice",
+      "tags": [
+        "visuddhimagga",
+        "sila",
+        "samadhi",
+        "panna",
+        "dhammaratana"
+      ],
+      "tier": 1,
+      "priorityRank": 15,
+      "title": "15. Dhammaratana Guide-Through-The-Abhidhamma",
+      "author": "Unknown",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (13 chapters).",
+      "bookClass": "local_book",
+      "status": "verified",
+      "sourceMode": "local_file",
+      "sourceFile": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/15. Dhammaratana_Guide-Through-The-Abhidhamma.pdf",
+      "estimatedOrigChars": 231899,
+      "minTargetChars": 69570,
+      "contentChars": 77125,
+      "actualChars": 120869,
+      "pctOfOriginal": 33.3,
+      "targetChapters": 13,
+      "chaptersDone": 13,
+      "contentHash": "28d14d8aac3e7f57"
+    },
+    {
+      "id": "BK-014",
+      "slug": "path-of-purification-2011",
+      "stream": "philosophy-contemplative",
+      "streamName": "Philosophy & Contemplative",
+      "subtheme": "Mental Cultivation & Practice",
+      "tags": [
+        "visuddhimagga",
+        "path-of-purification",
+        "samadhi",
+        "vipassana",
+        "theravada"
+      ],
+      "tier": 1,
+      "priorityRank": 15,
+      "title": "Path of Purification 2011",
+      "author": "16. Visuddhimagga",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (29 chapters).",
+      "bookClass": "local_book",
+      "status": "verified",
+      "sourceMode": "local_file",
+      "sourceFile": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/16. Visuddhimagga - Path of Purification 2011.pdf",
+      "estimatedOrigChars": 2669927,
+      "minTargetChars": 800979,
+      "contentChars": 814562,
+      "actualChars": 895587,
+      "pctOfOriginal": 30.5,
+      "targetChapters": 29,
+      "chaptersDone": 29,
+      "contentHash": "2485d87df96661c5"
     }
   ]
 }

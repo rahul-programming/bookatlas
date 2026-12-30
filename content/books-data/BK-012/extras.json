@@ -1,0 +1,262 @@
+{
+  "ideaCards": [
+    {
+      "id": "IC-01",
+      "type": "Ontology",
+      "title": "Four Ultimates vs. Conventional Truth",
+      "content": "Abhidhamma separates conceptual constructs (sammuti/paññatti) from the four irreducible ultimate realities (paramattha): 89/121 cittas, 52 cetasikas, 28 rūpas, and unconditioned Nibbāna."
+    },
+    {
+      "id": "IC-02",
+      "type": "Mind",
+      "title": "Citta Is Activity, Not a Substance",
+      "content": "Defined strictly as cintanamattaṃ cittaṃ ('the sheer process of cognizing'), citta refutes any permanent ego-agent standing behind awareness."
+    },
+    {
+      "id": "IC-03",
+      "type": "Structure",
+      "title": "King & Retinue: Citta + 52 Cetasikas",
+      "content": "No citta ever arises alone. The 52 cetasikas share 4 bonds (arising, ceasing, object, base) and form exactly 33 distinct combination profiles ranging from 7 to 38 factors."
+    },
+    {
+      "id": "IC-04",
+      "type": "Axes",
+      "title": "Names Don't Exhaust Functions",
+      "content": "A citta's common name names only one role. One single mind-door adverting functional (manodvārāvajjana) also executes determining (voṭṭhapana) inside five-door processes."
+    },
+    {
+      "id": "IC-05",
+      "type": "Dynamics",
+      "title": "The 17-Moment Material Window",
+      "content": "Every material phenomenon lasts 17 mind-moments (51 sub-moments: 1 arising, 49 decay, 1 dissolution). A vivid eye-door process fills all 17 moments—ending in 7 active javanas and 2 registration moments."
+    },
+    {
+      "id": "IC-06",
+      "type": "Ethics",
+      "title": "Javana Is the Ethical Hinge",
+      "content": "Adverting, sensing, receiving, investigating, and determining are all passive. Only the 7-moment javana stage generates wholesome or unwholesome kamma (indeterminate for Arahants)."
+    },
+    {
+      "id": "IC-07",
+      "type": "Matter",
+      "title": "Matter Travels in Kalāpa Bundles",
+      "content": "Matter never occurs as isolated atoms—it clusters into 21 rūpakalāpas built on the pure octad (4 essentials + colour, odour, taste, nutritive essence) across 4 causes: kamma, citta, temperature, and nutriment."
+    },
+    {
+      "id": "IC-08",
+      "type": "Deduplication",
+      "title": "72 Concrete Entities Behind All Lists",
+      "content": "Chapter VII collapses 9 defilement lists → 14 cetasikas, 37 requisites of enlightenment → 14 entities (energy=9, mindfulness=8), and 4 ultimates → 72 concrete entities (vatthudhammā)."
+    },
+    {
+      "id": "IC-09",
+      "type": "Causality",
+      "title": "Analysis + Synthesis: 24 Paṭṭhāna Conditions",
+      "content": "Early Abhidhamma books prove non-self by dissection; the Paṭṭhāna proves interdependence via 24 typed causal forces—collapsible into 4 master conditions: Object, Decisive Support, Kamma, and Presence."
+    },
+    {
+      "id": "IC-10",
+      "type": "Language",
+      "title": "Twofold Theory of Concepts (Paññatti)",
+      "content": "Separates meaning-concepts (atthapaññatti: 6 varieties) from name-concepts (nāmapaññatti: 6 real/unreal pairings) so linguistic nouns are never mistaken for ultimate realities."
+    },
+    {
+      "id": "IC-11",
+      "type": "Meditation",
+      "title": "40 Subjects, 22 Counterpart Signs, 30 Absorptions",
+      "content": "All 40 calm subjects reach access; 22 yield a counterpart sign; 30 reach jhāna absorption (26 fine-material + 4 immaterial)."
+    },
+    {
+      "id": "IC-12",
+      "type": "Liberation",
+      "title": "Irreversible Path Surgery & Cessation",
+      "content": "Through 7 purifications and 3 emancipation doors, the 4 supramundane paths permanently eradicate all 14 unwholesome cetasikas (4+0+3+8), unlocking fruition and—for NR/Arahants with 8 jhānas—nirodhasamāpatti."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Oil Pressed from Sesame Seed",
+      "explanation": "Extracting ultimate realities (paramattha) out of everyday conceptual wholes (sammuti) through wise attention (Ch. I, §2)."
+    },
+    {
+      "title": "King and His Retinue",
+      "explanation": "Citta never arises alone; like a king, it arrives accompanied by its retinue of cetasikas (Ch. II, §1)."
+    },
+    {
+      "title": "Cotton Balls vs. Hammers on Anvils",
+      "explanation": "Why eye/ear/nose/tongue bare consciousness is neutral (cotton hitting cotton) while body-consciousness feels pleasure or pain (hammer breaking through cotton onto anvil; Ch. III, §4)."
+    },
+    {
+      "title": "Trees vs. Moss",
+      "explanation": "Rooted cittas (71) stand firm like trees anchored by roots; rootless cittas (18) drift weakly like moss (Ch. III, §5)."
+    },
+    {
+      "title": "The Three-Legged Tripod",
+      "explanation": "Mutuality condition (aññamañña): each leg supports the other two reciprocally (Ch. VIII, §21)."
+    },
+    {
+      "title": "Hotness Inside Chillies",
+      "explanation": "Conditioning force (paccayasatti) inheres in conditioning states and cannot exist apart from them (Ch. VIII, §2)."
+    },
+    {
+      "title": "Lamp Flame Producing Light, Colour & Heat",
+      "explanation": "Conascence condition (sahajāta): simultaneous co-arising of conditioned states (Ch. VIII, §20)."
+    },
+    {
+      "title": "Water and Oil Together",
+      "explanation": "Dissociation condition (vippayutta): mind and matter assist each other while remaining fundamentally distinct in nature (Ch. VIII, §25)."
+    },
+    {
+      "title": "Moon Emerging from Behind a Cloud",
+      "explanation": "The purified counterpart sign (paṭibhāganimitta) breaking free from the flawed learning sign (Ch. IX, §5)."
+    }
+  ],
+  "mindMap": {
+    "label": "A Comprehensive Manual of Abhidhamma",
+    "description": "Complete nine-chapter architecture of Ācariya Anuruddha's Abhidhammattha Saṅgaha.",
+    "children": [
+      {
+        "label": "Chs. I–III: Structure of Mind",
+        "description": "89/121 cittas, 52 cetasikas (33 profiles), and 6 axes (feeling, roots, functions, doors, objects, bases)."
+      },
+      {
+        "label": "Chs. IV–V: Cognitive & Existential Dynamics",
+        "description": "17-moment vīthi processes, 31 planes, kamma, rebirth-linking, and death."
+      },
+      {
+        "label": "Chs. VI–VII: Matter, Nibbāna & Categories",
+        "description": "28 rūpas (21 kalāpas), Nibbāna, 9 defilement lists, 37 requisites, and 5 totality schemata."
+      },
+      {
+        "label": "Chs. VIII–IX: Conditionality & Liberation",
+        "description": "Dependent Arising, 24 Paṭṭhāna conditions, paññatti, 40 kammaṭṭhānas, 7 purifications, and nirodhasamāpatti."
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "donut",
+      "title": "The 89 Cittas by Plane (Table 1.1)",
+      "caption": "Plane-first architecture of Chapter I.",
+      "data": [
+        {
+          "label": "Sense Sphere (54)",
+          "value": 54
+        },
+        {
+          "label": "Fine-Material (15)",
+          "value": 15
+        },
+        {
+          "label": "Immaterial (12)",
+          "value": 12
+        },
+        {
+          "label": "Supramundane (8)",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "title": "The 72 Concrete Entities (Vatthudhammā, Ch. VII §1)",
+      "caption": "Ultimate entities possessing intrinsic nature (sabhāva).",
+      "data": [
+        {
+          "label": "Cetasikas",
+          "value": 52
+        },
+        {
+          "label": "Concrete Rūpas",
+          "value": 18
+        },
+        {
+          "label": "Citta (shared)",
+          "value": 1
+        },
+        {
+          "label": "Nibbāna",
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "Complete Synthesis: BK-012 (16 Slices Covering the Entire Manual)",
+      "caption": "End-to-end roadmap of A Comprehensive Manual of Abhidhamma.",
+      "headers": [
+        "Slice",
+        "Scope",
+        "Core Topics"
+      ],
+      "rows": [
+        [
+          "ch-01",
+          "Front Matter",
+          "Contributors, General & Detailed Contents, Table Index"
+        ],
+        [
+          "ch-02",
+          "Preface & Intro",
+          "Dhamma theory, Suttanta vs. Abhidhamma, 7 books, 9 manuals, 6 Ṭīkās"
+        ],
+        [
+          "ch-03",
+          "Ch. I (§§1–20)",
+          "4 ultimates, 54 SS + 15 FMS cittas, complete 89/121 index"
+        ],
+        [
+          "ch-04",
+          "Ch. II (§§1–30)",
+          "All 52 cetasikas, sampayoganaya, 33 saṅgahanaya profiles"
+        ],
+        [
+          "ch-05",
+          "Ch. III (§§1–9)",
+          "Feeling (5/121), Roots (6/89), Functions (14/10 stages)"
+        ],
+        [
+          "ch-06",
+          "Ch. IV (§§1–6)",
+          "Six Sixes, 4 door prerequisites, 17-moment eye-door process"
+        ],
+        [
+          "ch-07",
+          "Ch. V (§§1–2)",
+          "Process-freed consciousness: 4 quartets"
+        ],
+        [
+          "ch-08",
+          "Ch. VI (§§1–32)",
+          "28 rūpas, 4 origins, 21 kalāpas, realm profiles, Nibbāna"
+        ],
+        [
+          "ch-09",
+          "Ch. VII (§§1–40)",
+          "72 entities, 9 defilement lists, 37 requisites, 5 totality schemata"
+        ],
+        [
+          "ch-10",
+          "Ch. VIII (§§1–32)",
+          "Dependent Arising, 24 Paṭṭhāna conditions, Table 8.3/8.4, paññatti"
+        ],
+        [
+          "ch-11",
+          "Ch. IX (§§1–45)",
+          "40 subjects, 7 purifications, 4 noble individuals, nirodhasamāpatti"
+        ],
+        [
+          "ch-12–15",
+          "Notes & Appendices",
+          "Ch. II–IX notes + U Sīlānanda's Appendices I–II concordances"
+        ],
+        [
+          "ch-16",
+          "Back Matter",
+          "5-tier Bibliography, full Pali-English Glossary, Index"
+        ]
+      ]
+    }
+  ]
+}

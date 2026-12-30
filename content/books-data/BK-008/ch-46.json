@@ -64,12 +64,32 @@
     {
       "title": "Ordinary Mind vs. Arahant in Everyday Life",
       "caption": "Comparing how unliberated and liberated minds handle neutral objects, concepts, ethics, and pleasure (pp. 87–88).",
-      "headers": ["Domain", "Ordinary Person", "Enlightened Person (Arahant)"],
+      "headers": [
+        "Domain",
+        "Ordinary Person",
+        "Enlightened Person (Arahant)"
+      ],
       "rows": [
-        ["Neutral Objects", "Ignored as persistent 'Things' (e.g., a wall)", "Seen vividly as momentary bursts of nāma-rūpa"],
-        ["Concepts & Names", "Fused with wrong view and partiality", "Kept 'on the shelf'—used functionally without clinging"],
-        ["Ethical Conduct", "Vulnerable to harmful acts under strong provocation", "Effortlessly pure; incapable of killing or stealing"],
-        ["Value Comparison", "Compares pleasant sensations to other sensations", "Compares all sensations to Nibbāna (real gold vs. beads)"]
+        [
+          "Neutral Objects",
+          "Ignored as persistent 'Things' (e.g., a wall)",
+          "Seen vividly as momentary bursts of nāma-rūpa"
+        ],
+        [
+          "Concepts & Names",
+          "Fused with wrong view and partiality",
+          "Kept 'on the shelf'—used functionally without clinging"
+        ],
+        [
+          "Ethical Conduct",
+          "Vulnerable to harmful acts under strong provocation",
+          "Effortlessly pure; incapable of killing or stealing"
+        ],
+        [
+          "Value Comparison",
+          "Compares pleasant sensations to other sensations",
+          "Compares all sensations to Nibbāna (real gold vs. beads)"
+        ]
       ]
     }
   ]

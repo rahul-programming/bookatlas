@@ -35,6 +35,7 @@ import {
 import type { BookDetail, CatalogBook, MindMapNode } from "../types";
 import { ChartRenderer } from "./ChartRenderer";
 import { DiagramRenderer } from "./DiagramRenderer";
+import { RichProse } from "./RichProse";
 import { TableRenderer } from "./TableRenderer";
 import { getBookMarker } from "./LibraryView";
 
@@ -878,16 +879,12 @@ export function BookReader({
 
               <h2 style={{ margin: "4px 0 14px", fontSize: "1.35rem" }}>{activeChapter.headline}</h2>
 
-              <div className="reader-prose">
-                {activeChapter.content
-                  .split("\n\n")
-                  .filter((p) => p.trim())
-                  .map((para, i) => (
-                    <p key={i}>
-                      {renderParagraphWithHighlights(para, chapterHighlights, removeHighlight)}
-                    </p>
-                  ))}
-              </div>
+              <RichProse
+                content={activeChapter.content}
+                highlights={chapterHighlights}
+                onRemoveHighlight={removeHighlight}
+                renderHighlights={renderParagraphWithHighlights}
+              />
 
               {activeChapter.keyTerms && activeChapter.keyTerms.length > 0 && (
                 <div style={{ marginTop: 22 }}>
@@ -943,12 +940,13 @@ export function BookReader({
                         FULL TECHNIQUE / PRACTICE EXERCISE{activeChapter.exercises!.length > 1 ? ` ${i + 1}` : ""}
                       </div>
                       <h3 style={{ margin: "0 0 10px", fontSize: "1.02rem" }}>{ex.title}</h3>
-                      <div className="reader-prose" style={{ fontSize: "0.95rem" }}>
-                        {ex.fullText.split(/\n{2,}/).map((para, pi) => (
-                          <p key={pi} style={{ margin: pi === 0 ? "0 0 10px" : "10px 0" }}>
-                            {para}
-                          </p>
-                        ))}
+                      <div style={{ fontSize: "0.95rem" }}>
+                        <RichProse
+                          content={ex.fullText}
+                          highlights={[]}
+                          onRemoveHighlight={() => {}}
+                          renderHighlights={(text) => text}
+                        />
                       </div>
                     </section>
                   ))}

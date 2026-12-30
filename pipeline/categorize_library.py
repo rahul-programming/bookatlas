@@ -48,7 +48,9 @@ DOMAIN_RULES: list[dict] = [
         "description": "Classical and modern philosophy, ethics, epistemology, and contemplative traditions.",
         "subtopics": {
             "Stoicism & Virtue Ethics": ["stoic", "marcus", "seneca", "epictetus", "virtue", "ethics", "morality", "justice"],
-            "Eastern & Contemplative": ["yoga", "tantra", "shaivism", "buddhis", "zen", "tao", "dharma", "meditation", "mindfulness", "advaita", "vedanta", "sutra", "compassion", "altruism", "rinpoche", "tibetan", "nirvana", "samsara"],
+            "Eastern & Contemplative": ["yoga", "tantra", "shaivism", "buddhis", "buddha", "bhikkhu", "zen", "tao", "dharma", "dhamma", "sutta", "nikaya", "theravada", "mahayana", "vajrayana", "pali", "advaita", "vedanta", "sutra", "compassion", "altruism", "rinpoche", "tibetan", "nirvana", "nibbana", "samsara", "ajahn"],
+            "Abhidhamma & Buddhist Psychology": ["abhidhamma", "abhidhammattha", "citta", "cetasika", "rupa", "khandha", "paramattha", "paccaya", "conditionality", "paticcasamuppada", "dependent origination", "mental factors", "cognitive process"],
+            "Mental Cultivation & Practice": ["visuddhimagga", "path of purification", "satipatthana", "vipassana", "anapanasati", "mindfulness", "meditation", "samadhi", "jhana", "kasina", "concentration", "insight", "sila", "panna", "asava", "purification"],
             "Epistemology & Metaphysics": ["epistemology", "metaphysics", "ontology", "truth", "knowledge", "reality", "plato", "aristotle", "kant"],
             "Existentialism & Meaning": ["meaning", "existential", "absurd", "nietzsche", "viktor", "freedom", "purpose"],
         },

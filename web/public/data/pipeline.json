@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T05:56:29.395984+00:00",
-  "sourceFolder": "/home/antigravity/bookatlas/local-books",
+  "generatedAt": "2026-12-30T16:05:20.247359+00:00",
+  "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
     "reason": "",
@@ -23,13 +23,13 @@
     ]
   },
   "summary": {
-    "totalBooks": 11,
-    "verified": 11,
+    "totalBooks": 14,
+    "verified": 14,
     "inProgress": 0,
     "paused": 0,
     "pending": 0,
-    "chaptersDone": 300,
-    "chaptersTotal": 300
+    "chaptersDone": 358,
+    "chaptersTotal": 358
   },
   "queue": []
 }

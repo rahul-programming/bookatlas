@@ -109,6 +109,36 @@
       "pct_of_original": 38.2,
       "errors": [],
       "updatedAt": "2026-12-30T05:56:29.007985+00:00"
+    },
+    "BK-012": {
+      "status": "verified",
+      "chapters_done": 16,
+      "target_chapters": 16,
+      "content_chars": 182226,
+      "actual_chars": 230896,
+      "pct_of_original": 31.5,
+      "errors": [],
+      "updatedAt": "2026-12-30T16:05:12.520904+00:00"
+    },
+    "BK-013": {
+      "status": "verified",
+      "chapters_done": 13,
+      "target_chapters": 13,
+      "content_chars": 77125,
+      "actual_chars": 120869,
+      "pct_of_original": 33.3,
+      "errors": [],
+      "updatedAt": "2026-12-30T16:05:13.159707+00:00"
+    },
+    "BK-014": {
+      "status": "verified",
+      "chapters_done": 29,
+      "target_chapters": 29,
+      "content_chars": 814562,
+      "actual_chars": 895587,
+      "pct_of_original": 30.5,
+      "errors": [],
+      "updatedAt": "2026-12-30T16:05:13.944106+00:00"
     }
   }
 }

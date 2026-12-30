@@ -3,7 +3,7 @@
   "order": 34,
   "headline": "Darkness and Light, and the Eight Sahetuka Rebirth-Consciousnesses",
   "sectionScope": "Chapter 11: Different Types of Rebirth-Consciousness (pp. 73–74)",
-  "content": "One's present circumstances do not dictate one's next rebirth; everything depends on which accumulated *kamma* ripens. To show this, the text quotes the *Gradual Sayings* (*Book of the Fours*, ch. IX, para. 5, \"Darkness\"), which classifies four kinds of people:\n1. **In darkness, bound for darkness**: born into poverty and deformity, practices evil in body, speech, and thought, and is reborn in woe and hell.\n2. **In darkness, bound for light**: born into the same wretched conditions, yet practices good and is reborn in heaven.\n3. **In light, bound for darkness**: born high, comely, and wealthy, yet practices evil and falls into hell.\n4. **In light, bound for light**: born high and wealthy, practices good, and is reborn in heaven.\n\nMoving from rootless to rooted rebirth, *kāmāvacara kusala kamma* of a higher degree produces **eight types of sahetuka vipākacittas** capable of performing *paṭisandhi* in the human plane and the sensuous heavenly planes (*kāma-bhūmi*). Every *sahetuka paṭisandhi-citta* is accompanied by at least two beautiful roots (*sobhana hetus*): **alobha** (non-attachment/generosity) and **adosa** (non-aversion/kindness). It may or may not be accompanied by the third root, **paññā** (wisdom, *ñāṇa*). Those born with all three roots are more inclined to develop wisdom and *can* attain enlightenment in that life by cultivating the Eightfold Path; those born with only two roots can still cultivate right understanding, yet cannot attain enlightenment in that particular lifespan.\n\nIn addition to the presence or absence of wisdom (*ñāṇa-sampayutta* vs. *ñāṇa-vippayutta*), these eight *sahetuka paṭisandhi-cittas* vary by **feeling**—pleasant (*somanassa*) or indifferent (*upekkhā*)—and by whether they are **unprompted** (*asaṅkhārika*, spontaneous) or **prompted** (*sasaṅkhārika*, induced by oneself or another). Together, these three binary variables ($2 \\times 2 \\times 2$) generate all eight types of sense-sphere *sahetuka* rebirth-consciousness, illuminating why human beings differ so markedly in temperament and spiritual capacity from birth.",
+  "content": "One's present circumstances do not dictate one's next rebirth; everything depends on which accumulated *kamma* ripens. To show this, the text quotes the *Gradual Sayings* (*Book of the Fours*, ch. IX, para. 5, \"Darkness\"), which classifies four kinds of people:\n1. In darkness, bound for darkness: born into poverty and deformity, practices evil in body, speech, and thought, and is reborn in woe and hell.\n2. In darkness, bound for light: born into the same wretched conditions, yet practices good and is reborn in heaven.\n3. In light, bound for darkness: born high, comely, and wealthy, yet practices evil and falls into hell.\n4. In light, bound for light: born high and wealthy, practices good, and is reborn in heaven.\n\nMoving from rootless to rooted rebirth, *kāmāvacara kusala kamma* of a higher degree produces eight types of sahetuka vipākacittas capable of performing *paṭisandhi* in the human plane and the sensuous heavenly planes (*kāma-bhūmi*). Every *sahetuka paṭisandhi-citta* is accompanied by at least two beautiful roots (*sobhana hetus*): alobha (non-attachment/generosity) and adosa (non-aversion/kindness). It may or may not be accompanied by the third root, paññā (wisdom, *ñāṇa*).\n\nThose born with all three roots are more inclined to develop wisdom and *can* attain enlightenment in that life by cultivating the Eightfold Path; those born with only two roots can still cultivate right understanding, yet cannot attain enlightenment in that particular lifespan.\n\nIn addition to the presence or absence of wisdom (*ñāṇa-sampayutta* vs. *ñāṇa-vippayutta*), these eight *sahetuka paṭisandhi-cittas* vary by feeling—pleasant (*somanassa*) or indifferent (*upekkhā*)—and by whether they are unprompted (*asaṅkhārika*, spontaneous) or prompted (*sasaṅkhārika*, induced by oneself or another). Together, these three binary variables ($2 \\times 2 \\times 2$) generate all eight types of sense-sphere *sahetuka* rebirth-consciousness, illuminating why human beings differ so markedly in temperament and spiritual capacity from birth.",
   "keyTerms": [
     {
       "term": "Kāma-bhūmi",
@@ -58,14 +58,62 @@
         "Pāli Term"
       ],
       "rows": [
-        ["1", "Pleasant (somanassa)", "With wisdom (3 roots)", "Unprompted", "Somanassa-sahagataṃ, ñāṇa-sampayuttaṃ, asaṅkhārikam"],
-        ["2", "Pleasant (somanassa)", "With wisdom (3 roots)", "Prompted", "Somanassa-sahagataṃ, ñāṇa-sampayuttaṃ, sasaṅkhārikam"],
-        ["3", "Pleasant (somanassa)", "Without wisdom (2 roots)", "Unprompted", "Somanassa-sahagataṃ, ñāṇa-vippayuttaṃ, asaṅkhārikam"],
-        ["4", "Pleasant (somanassa)", "Without wisdom (2 roots)", "Prompted", "Somanassa-sahagataṃ, ñāṇa-vippayuttaṃ, sasaṅkhārikam"],
-        ["5", "Indifferent (upekkhā)", "With wisdom (3 roots)", "Unprompted", "Upekkhā-sahagataṃ, ñāṇa-sampayuttaṃ, asaṅkhārikam"],
-        ["6", "Indifferent (upekkhā)", "With wisdom (3 roots)", "Prompted", "Upekkhā-sahagataṃ, ñāṇa-sampayuttaṃ, sasaṅkhārikam"],
-        ["7", "Indifferent (upekkhā)", "Without wisdom (2 roots)", "Unprompted", "Upekkhā-sahagataṃ, ñāṇa-vippayuttaṃ, asaṅkhārikam"],
-        ["8", "Indifferent (upekkhā)", "Without wisdom (2 roots)", "Prompted", "Upekkhā-sahagataṃ, ñāṇa-vippayuttaṃ, sasaṅkhārikam"]
+        [
+          "1",
+          "Pleasant (somanassa)",
+          "With wisdom (3 roots)",
+          "Unprompted",
+          "Somanassa-sahagataṃ, ñāṇa-sampayuttaṃ, asaṅkhārikam"
+        ],
+        [
+          "2",
+          "Pleasant (somanassa)",
+          "With wisdom (3 roots)",
+          "Prompted",
+          "Somanassa-sahagataṃ, ñāṇa-sampayuttaṃ, sasaṅkhārikam"
+        ],
+        [
+          "3",
+          "Pleasant (somanassa)",
+          "Without wisdom (2 roots)",
+          "Unprompted",
+          "Somanassa-sahagataṃ, ñāṇa-vippayuttaṃ, asaṅkhārikam"
+        ],
+        [
+          "4",
+          "Pleasant (somanassa)",
+          "Without wisdom (2 roots)",
+          "Prompted",
+          "Somanassa-sahagataṃ, ñāṇa-vippayuttaṃ, sasaṅkhārikam"
+        ],
+        [
+          "5",
+          "Indifferent (upekkhā)",
+          "With wisdom (3 roots)",
+          "Unprompted",
+          "Upekkhā-sahagataṃ, ñāṇa-sampayuttaṃ, asaṅkhārikam"
+        ],
+        [
+          "6",
+          "Indifferent (upekkhā)",
+          "With wisdom (3 roots)",
+          "Prompted",
+          "Upekkhā-sahagataṃ, ñāṇa-sampayuttaṃ, sasaṅkhārikam"
+        ],
+        [
+          "7",
+          "Indifferent (upekkhā)",
+          "Without wisdom (2 roots)",
+          "Unprompted",
+          "Upekkhā-sahagataṃ, ñāṇa-vippayuttaṃ, asaṅkhārikam"
+        ],
+        [
+          "8",
+          "Indifferent (upekkhā)",
+          "Without wisdom (2 roots)",
+          "Prompted",
+          "Upekkhā-sahagataṃ, ñāṇa-vippayuttaṃ, sasaṅkhārikam"
+        ]
       ]
     }
   ],

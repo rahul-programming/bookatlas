@@ -3,7 +3,7 @@
   "order": 26,
   "headline": "Diversity of Contact and Feeling Across All Six Doors",
   "sectionScope": "Chapter 8: Ahetuka Cittas (p. 57) — Conclusion of Hāliddaka Sutta across all six doors, direct experiential verification of ahetuka cittas, and chapter review questions",
-  "content": "Concluding the *Hāliddaka Sutta*, Venerable Mahā Kaccāna extends the same principle from the eye to every remaining doorway—ear, nose, tongue, body, and mind. Depending on whether the object encountered through each door is pleasant, unpleasant, or indifferent in effect, the corresponding sense- or mind-consciousness yields pleasant, unpleasant, or indifferent contact, which in turn conditions happy, unhappy, or indifferent feeling. Thus, \"owing to diversity in elements arises diversity of contact; owing to diversity of contact arises diversity of feeling.\"\n\nIn daily life, being mindful of realities appearing through the six doors lets us verify from direct experience that consciousness does not consist only of *akusala* or *sobhana* (*sahetuka*) states, but also includes rootless (*ahetuka*) *cittas*. Knowing that hearing sound has a different characteristic—and different conditions—from liking or disliking that sound reveals all these phenomena as conditioned, non-self elements.",
+  "content": "Concluding the *Hāliddaka Sutta*, Venerable Mahā Kaccāna extends the same principle from the eye to every remaining doorway—ear, nose, tongue, body, and mind. Depending on whether the object encountered through each door is pleasant, unpleasant, or indifferent in effect, the corresponding sense- or mind-consciousness yields pleasant, unpleasant, or indifferent contact, which in turn conditions happy, unhappy, or indifferent feeling.\n\nThus, \"owing to diversity in elements arises diversity of contact; owing to diversity of contact arises diversity of feeling.\"\n\nIn daily life, being mindful of realities appearing through the six doors lets us verify from direct experience that consciousness does not consist only of *akusala* or *sobhana* (*sahetuka*) states, but also includes rootless (*ahetuka*) *cittas*. Knowing that hearing sound has a different characteristic—and different conditions—from liking or disliking that sound reveals all these phenomena as conditioned, non-self elements.",
   "keyTerms": [
     {
       "term": "Phassa (Contact)",
@@ -21,7 +21,7 @@
       "relation": "Urging practitioners to test whether bare hearing differs from subsequent liking or disliking mirrors disciplined introspective verification of mental sequences."
     }
   ],
-  "keyTakeaway": "Across all six sense- and mind-doors, diverse elements condition diverse contact and diverse feeling. Direct mindfulness confirms that bare, rootless (ahetuka) sense-cognitions differ in both characteristic and condition from the rooted cittas that subsequently like or dislike the object.",
+  "keyTakeaway": "Across all six sense- and mind-doors, diverse elements condition diverse contact and diverse feeling. Direct mindfulness confirms that bare, rootless (ahetuka) sense-cognitions differ in both characteristic and condition from the rooted cittas that then like or dislike the object.",
   "diagram": {
     "type": "flow",
     "title": "From Diverse Elements to Feeling Across the Six Doors",
@@ -50,11 +50,27 @@
     {
       "title": "Element, Contact, and Feeling Correlation (Hāliddaka Sutta)",
       "caption": "Uniform causal pattern across ear, nose, tongue, body, and mind doors.",
-      "headers": ["Object Quality", "Contact Quality", "Resulting Feeling"],
+      "headers": [
+        "Object Quality",
+        "Contact Quality",
+        "Resulting Feeling"
+      ],
       "rows": [
-        ["Pleasant object", "Pleasant contact", "Happy / pleasant feeling"],
-        ["Unpleasant object", "Unpleasant contact", "Unhappy / unpleasant feeling"],
-        ["Indifferent object", "Indifferent contact", "Indifferent feeling"]
+        [
+          "Pleasant object",
+          "Pleasant contact",
+          "Happy / pleasant feeling"
+        ],
+        [
+          "Unpleasant object",
+          "Unpleasant contact",
+          "Unhappy / unpleasant feeling"
+        ],
+        [
+          "Indifferent object",
+          "Indifferent contact",
+          "Indifferent feeling"
+        ]
       ]
     }
   ],

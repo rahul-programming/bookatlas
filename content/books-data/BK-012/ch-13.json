@@ -1,0 +1,83 @@
+{
+  "id": "BK-012-ch-13",
+  "order": 13,
+  "headline": "Endnotes to Chapter III: Clarifications on Feeling, Roots, Javana, and Matter",
+  "sectionScope": "Notes 1–13 to Chapter III (Compendium of the Miscellaneous).",
+  "content": "Thirteen compact endnotes refine Chapter III's six cross-cutting axes (*feeling, roots, functions, doors, objects, bases*):\n\n- Feeling & Sense Sensitivity (nn. 1, 3–4): Tranquillity is the nearest support only for meditative joyful feeling. The five feeling definitions follow *Vism XIV.128*. The five physical sensitivities and first four sense objects are derived matter (*upādā-rūpa*), whereas the tangible object consists of three primary elements (earth, fire, air; *Asl. 263*).\n- Roots & *Javana* (nn. 5–6, 9–10): Mental pleasure can precede *javana* inside the joyful investigating consciousness for an exceptionally pleasant object. Roots (*hetu*) establish firm grounding (*suppatiṭṭhitabhāvasādhana*, *Vibhv.*). *Javana* is ethically indeterminate for Arahants. Stream-enterers and once-returners no longer experience the 4 greed-rooted cittas with wrong view or the doubt-rooted citta; non-returners no longer experience the 2 hatred-rooted cittas.\n- Two Meanings of *Rūpa* (n. 11): *Rūpa* designates both the generic category *matter/materiality* and the specific species *visible form* (the eye's object).",
+  "keyTerms": [
+    {
+      "term": "Rūpa (dual meaning)",
+      "meaning": "Generic materiality (all 28 phenomena) vs. specific visible form (eye-object)."
+    },
+    {
+      "term": "Suppatiṭṭhitabhāva",
+      "meaning": "Vibhāvinī-Ṭīkā gloss of hetu (root): establishing firm grounding for associated mental states."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Formal Semantics",
+      "concept": "Polysemy of technical terms",
+      "relation": "Note 11 warns readers to track context when 'rūpa' refers to the genus (matter) vs. the species (visible form)."
+    }
+  ],
+  "keyTakeaway": "Chapter III's endnotes prevent frequent errors around tangible objects (three primaries), Arahant indeterminate javanas, noble ones' missing unwholesome cittas, and the dual meaning of rūpa.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Unwholesome Cittas Eliminated Across Noble Stages (n. 10)",
+    "caption": "Which of the 12 akusala cittas cease permanently at each stage.",
+    "nodes": [
+      {
+        "label": "Worldling (12 active)",
+        "description": "All 8 greed, 2 hate, and 2 delusion cittas remain possible."
+      },
+      {
+        "label": "Stream-Enterer & Once-Returner",
+        "description": "Lose 4 view-associated greed cittas + 1 doubt citta (7 remain)."
+      },
+      {
+        "label": "Non-Returner",
+        "description": "Also loses both hatred-rooted cittas (5 remain)."
+      },
+      {
+        "label": "Arahant",
+        "description": "All 12 akusala cittas eradicated; javanas are indeterminate."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Key Chapter III Endnote Points",
+      "caption": "Condensed reference from notes 1–13.",
+      "headers": [
+        "Note",
+        "Concept",
+        "Distinction"
+      ],
+      "rows": [
+        [
+          "n. 4",
+          "Tangible object",
+          "Consists of 3 primary elements (not derived matter)"
+        ],
+        [
+          "n. 9",
+          "Arahant javana",
+          "Ethically indeterminate (functional, not wholesome)"
+        ],
+        [
+          "n. 10",
+          "Missing akusala cittas",
+          "5 absent in SE/OR; +2 hate absent in NR"
+        ],
+        [
+          "n. 11",
+          "Rūpa",
+          "Generic matter vs. specific visible form"
+        ]
+      ]
+    }
+  ]
+}

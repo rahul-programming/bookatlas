@@ -3,7 +3,7 @@
   "order": 79,
   "headline": "Counting 89 or 121 Cittas: Lokuttara Jhāna-Factors and the Present Moment",
   "sectionScope": "Chapter 23 (conclusion, p. 163): Phala-samāpatti, why 8 lokuttara cittas expand to 40 in the 121-citta reckoning, full summary table of 89/121 cittas, and practicing in the present moment",
-  "content": "Depending on their accumulations, practitioners who attain enlightenment with *lokuttara jhānacittas* experience them accompanied by *jhāna*-factors from different stages, and the resulting *phala-citta* can recur repeatedly to experience *nibbāna* (*phala-samāpatti*, attainment of fruition).\n\nThis explains why Abhidhamma counts *cittas* as either 89 or 121. In the shorter reckoning there are 8 *lokuttara cittas* (one *magga-citta* and one *phala-citta* for each of the four stages). In the expanded reckoning these 8 multiply into 40, because each can be accompanied by the *jhāna*-factors of any of the five stages of *rūpa-jhāna*—for example, *samādhi* (concentration) and *upekkhā* (indifferent feeling) at the fifth stage. *Arūpa-jhānacittas*, though focused on different meditation subjects, share those exact same two factors (*samādhi* and *upekkhā*), so only the five *rūpa-jhāna* factor sets are needed to yield 8 × 5 = 40 *lokuttara cittas*.\n\nAlthough the path to *nibbāna* appears unimaginably long, impatience for a distant result is misplaced. What must be done belongs strictly to the present moment: developing right understanding of the *nāma* and *rūpa* appearing right now.",
+  "content": "Depending on their accumulations, practitioners who attain enlightenment with *lokuttara jhānacittas* experience them accompanied by *jhāna*-factors from different stages, and the resulting *phala-citta* can recur repeatedly to experience *nibbāna* (*phala-samāpatti*, attainment of fruition).\n\nThis explains why Abhidhamma counts *cittas* as either 89 or 121. In the shorter reckoning there are 8 *lokuttara cittas* (one *magga-citta* and one *phala-citta* for each of the four stages).\n\nIn the expanded reckoning these 8 multiply into 40, because each can be accompanied by the *jhāna*-factors of any of the five stages of *rūpa-jhāna*—for example, *samādhi* (concentration) and *upekkhā* (indifferent feeling) at the fifth stage. *Arūpa-jhānacittas*, though focused on different meditation subjects, share those exact same two factors (*samādhi* and *upekkhā*), so only the five *rūpa-jhāna* factor sets are needed to yield 8 × 5 = 40 *lokuttara cittas*.\n\nAlthough the path to *nibbāna* appears unimaginably long, impatience for a distant result is misplaced. What must be done belongs strictly to the present moment: developing right understanding of the *nāma* and *rūpa* appearing right now.",
   "keyTerms": [
     {
       "term": "phala-samāpatti",
@@ -16,7 +16,7 @@
   ],
   "crossStreamParallels": [
     {
-      "stream": "Cognitive Taxonomy & Systems Design",
+      "stream": "Cognitive Map & Systems Design",
       "concept": "Orthogonal factor expansion",
       "relation": "Multiplying 8 core lokuttara states across 5 jhāna-factor profiles mirrors a Cartesian product in classification theory, turning a compact 89-state list into a granular 121-state map."
     }

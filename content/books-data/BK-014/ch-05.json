@@ -1,0 +1,47 @@
+{
+  "id": "BK-014-ch-05",
+  "order": 5,
+  "headline": "Translator's Editorial Conventions & Opening of Part I (Virtue)",
+  "sectionScope": "Closing note of Bhikkhu Ñāṇamoli's Translator's Preface on section headings, Canonical allusions, and rendering standards, followed by Part I title page.",
+  "content": "This brief transitional slice preserves the closing methodological notes of Bhikkhu Ñāṇamoli's Translator's Preface. He explains three structural aids for English readers:\n\n1. Sutta commentary word-order: Explanatory glosses follow the original Pali sentence order rather than rearranged English syntax.\n2. Retroactive Indian section headings: Because traditional Indian books place titles at the *end* of a topic rather than the beginning, the translation inserts headings at the *start* of sections for clarity. Notably, *'Description of Concentration'* at the end of Chapter XI governs everything back to Chapter III; the title at the end of Chapter XIII governs Chapters XII–XIII; and *'Description of the Soil in which Understanding Grows' (paññā-bhūmi-niddesa)* at the end of Chapter XVII governs Chapters XIV–XVII.\n3. Shorthand allusions & strict rendering: The *Visuddhimagga* abounds in terse shorthand references to the *Piṭakas* and internal passages; Ñāṇamoli flags having tracked them down while applying strict Pali Buddhist standards rather than imposing external concepts, closing with the canonical motto against clinging to provincial dialect (*Janapada-niruttiṃ nābhiniveseyya, samaññaṃ nātidhāveyyā ti*; see *Vism. XVII.24*).\n\nThe Part I: Virtue (*Sīla*) divider page follows, opening with the traditional homage: *Namo tassa bhagavato arahato sammāsambuddhassa*.",
+  "keyTerms": [
+    {
+      "term": "Paññā-bhūmi-niddesa",
+      "meaning": "'Description of the Soil in which Understanding Grows'; closing heading at Ch. XVII covering Chs. XIV–XVII."
+    },
+    {
+      "term": "Janapada-niruttiṃ nābhiniveseyya",
+      "meaning": "Canonical maxim cited by Ñāṇamoli: do not insist on provincial phrasing or overstep conventional usage."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Translation Studies",
+      "concept": "Source-faithful editorial signposting",
+      "relation": "Preserves traditional Pali ordering inside glosses while adding reader-facing headings to bridge classical Indian conventions and modern navigation."
+    }
+  ],
+  "keyTakeaway": "Ñāṇamoli's preface notes clarify how Indian end-placed headings govern multi-chapter spans (Chs. III–XI, XII–XIII, XIV–XVII) and affirm strict Pali-standard translation fidelity.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Multi-Chapter End-Placed Headings in the Visuddhimagga",
+    "caption": "Clarified in Bhikkhu Ñāṇamoli's Translator's Preface.",
+    "nodes": [
+      {
+        "label": "End of Ch. XI",
+        "description": "'Description of Concentration' governs Chs. III–XI."
+      },
+      {
+        "label": "End of Ch. XIII",
+        "description": "Direct-knowledges title governs Chs. XII–XIII."
+      },
+      {
+        "label": "End of Ch. XVII",
+        "description": "'Soil of Understanding' (paññā-bhūmi) governs Chs. XIV–XVII."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": []
+}

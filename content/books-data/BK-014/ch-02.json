@@ -1,0 +1,55 @@
+{
+  "id": "BK-014-ch-02",
+  "order": 2,
+  "headline": "General Contents — Part II: Concentration (Samādhi, Chapters III–XIII)",
+  "sectionScope": "Complete General Contents outline for Part II of the Visuddhimagga (Chs. III–XIII, pp. 81–421).",
+  "content": "This slice contains the complete General Contents index for Part II — Concentration (*Samādhi*) spanning eleven chapters (Chapters III–XIII, pp. 81–421)—over 40% of the entire *Visuddhimagga*:\n\n- Chapter III — Taking a Meditation Subject (pp. 81–112): *Development in Brief* and *Development in Detail*, opening with the Ten Impediments (*palibodha*) that obstruct undivided attention.\n- Chapter IV — The Earth Kasiṇa (pp. 113–161): Complete technical blueprint for concentration meditation: *18 Faults of a Monastery*, *5 Factors of a Resting Place*, *Lesser Impediments*, making and contemplating an earth *kasiṇa*, *Counterpart Sign*, *Access vs. Absorption Concentration*, *Guarding the Sign*, *10 Kinds of Skill in Absorption*, *5 Similes*, *Absorption in the Cognitive Series*, *First Jhāna*, *Extension of the Sign*, *Second, Third, and Fourth Jhānas*, and the *Fivefold Reckoning of Jhāna*.\n- Chapter V — The Remaining Kasiṇas (pp. 162–168): Concise instructions for the other 9 *kasiṇas*—*water, fire, air, blue, yellow, red, white, light,* and *limited-space*—plus *General* rules.\n- Chapter VI — Foulness as a Meditation Subject (pp. 169–185): *General Definitions* followed by all 10 corpse contemplations (*asubha*): *bloated, livid, festering, cut up, gnawed, scattered, hacked and scattered, bleeding, worm-infested,* and *skeleton*.\n- Chapter VII — Six Recollections (pp. 186–224): Detailed exegesis of the Triple Gem—*Buddha* (9 virtues: *accomplished* through *blessed*), *Dhamma* (6 qualities: *well proclaimed* through *directly experienceable by the wise*), *Saṅgha* (6 phrases: *good/straight/true/proper way* through *incomparable field of merit*)—plus *virtue, generosity,* and *deities*.\n- Chapter VIII — Other Recollections (pp. 225–290): Four major contemplative treatises: *(7) Mindfulness of Death*, *(8) Mindfulness Occupied with the Body* (32 parts), *(9) Mindfulness of Breathing* (*ānāpānasati*), and *(10) Recollection of Peace* (*upasama* / *Nibbāna*).\n- Chapter IX — The Divine Abidings (pp. 291–320): All four *brahmavihāras*—*loving-kindness (mettā), compassion (karuṇā), gladness (muditā),* and *equanimity (upekkhā)*.\n- Chapter X — The Immaterial States (pp. 321–336): The four formless attainments (*āruppa*): *boundless space, boundless consciousness, nothingness,* and *neither perception nor non-perception*.\n- Chapter XI — Concentration Conclusion: Nutriment & Elements (pp. 337–368): *Perception of Repulsiveness in Nutriment*; *Defining of the Four Elements* (word definitions, texts/commentary in brief and detail, short/long constituent and characteristic analyses, additional ways of giving attention); *Conclusion* and *Benefits of Developing Concentration*.\n- Chapter XII — The Supernormal Powers (pp. 369–399): *Benefits of Concentration (continued)*—the 10 kinds of *iddhi* and the first mundane *abhiññā*.\n- Chapter XIII — Other Direct-Knowledges (pp. 400–421): *(2) Divine Ear Element*, *(3) Penetration of Minds*, *(4) Recollection of Past Lives*, and *(5) Divine Eye (passing away and reappearance of beings)*.\n\nPage Allocation Inside Part II: Out of 341 pages (pp. 81–421), Ch. IV (Earth Kasiṇa) accounts for 49 pp., Ch. VIII (Death, Body, Breathing, Peace) 66 pp., Ch. VII (Six Recollections) 39 pp., Ch. III (Taking a Subject) 32 pp., Ch. XI (Nutriment & Elements) 32 pp., Ch. XII (Supernormal Powers) 31 pp., Ch. IX (Divine Abidings) 30 pp., Ch. XIII (Other Direct-Knowledges) 22 pp., Ch. VI (Foulness) 17 pp., Ch. X (Immaterial States) 16 pp., and Ch.\n\nV (Remaining Kasiṇas) 7 pp.—confirming the practical centrality of breathing, body, and the earth kasiṇa.",
+  "keyTerms": [
+    {
+      "term": "Earth Kasiṇa (Ch. IV)",
+      "meaning": "Buddhaghosa's master template chapter detailing monastery faults, signs, 10 absorption skills, extension, and all 4/5 jhānas."
+    },
+    {
+      "term": "Four Divine Abidings (Ch. IX)",
+      "meaning": "Loving-kindness (mettā), compassion (karuṇā), gladness (muditā), and equanimity (upekkhā)."
+    },
+    {
+      "term": "Direct Knowledges (Chs. XII–XIII)",
+      "meaning": "Supernormal powers (iddhi), divine ear, mind-penetration, past-life recollection, and divine eye."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Curriculum Architecture",
+      "concept": "Reference implementation + variations",
+      "relation": "Chapter IV gives the complete worked procedure on the earth kasiṇa; Chapters V–X specify only the deltas for the remaining 39 subjects."
+    }
+  ],
+  "keyTakeaway": "Part II spans eleven chapters (pp. 81–421) progressing from choosing a subject and mastering the earth kasiṇa through all 40 kammaṭṭhāna subjects, the four immaterial states, nutriment/elements, and the five mundane direct knowledges.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Structure of Part II: Concentration (Chs. III–XIII)",
+    "caption": "40 meditation subjects plus 5 direct knowledges.",
+    "nodes": [
+      {
+        "label": "Chs. III–IV: Setup & Earth Kasiṇa",
+        "description": "Impediments, temperaments, signs, 10 skills, 4/5 jhānas."
+      },
+      {
+        "label": "Chs. V–VIII: Kasiṇas, Asubha, Recollections",
+        "description": "9 kasiṇas, 10 corpses, 10 recollections (incl. breathing & death)."
+      },
+      {
+        "label": "Chs. IX–XI: Brahmavihāras, Āruppa, Elements",
+        "description": "4 divine abidings, 4 immaterial states, nutriment & 4 elements."
+      },
+      {
+        "label": "Chs. XII–XIII: Direct Knowledges",
+        "description": "Iddhi, divine ear, mind-penetration, past lives, divine eye."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": []
+}

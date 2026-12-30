@@ -1,0 +1,90 @@
+{
+  "title": "The Path of Purification (Visuddhimagga)",
+  "author": "Bhadantācariya Buddhaghosa (trans. Bhikkhu Ñāṇamoli)",
+  "onePageSummary": {
+    "elevatorPitch": "The monumental 5th-century encyclopedic masterpiece of Theravada Buddhism by Ācariya Buddhaghosa, translated by Bhikkhu Ñāṇamoli (BPS 4th/online edition, 2010–2011)—weaving all canonical doctrine and meditative practice into 23 chapters across Virtue (sīla), Concentration (samādhi), and Understanding (paññā).",
+    "executiveSummary": "Composed in Sri Lanka at the Mahāvihāra in Anurādhapura and translated into English with landmark precision by Bhikkhu Ñāṇamoli (first published 1956, BPS 4th ed. 2010, revised digital ed. 2011), The Path of Purification (Visuddhimagga) is universally recognized as the single most comprehensive non-canonical work in Theravada Buddhism. Structured around the threefold training and the Rathavinīta Sutta's seven purifications, Part I (Chs. I–II) expounds Virtue (sīla) and the 13 optional ascetic practices (dhutaṅga). Part II (Chs. III–XIII) expounds Concentration (samādhi): taking a meditation subject, the earth and remaining kasiṇas, 10 foulness/corpse contemplations, 10 recollections (Triple Gem through breathing and peace), 4 divine abidings, 4 immaterial states, nutriment and four elements, and the 5 mundane direct knowledges (abhiññā). Part III (Chs. XIV–XXIII) expounds Understanding (paññā): the soil of understanding (aggregates, bases, elements, faculties, truths, Dependent Origination with 24 conditions), the five wisdom purifications (View through Knowledge & Vision), and the culminating benefits of developing understanding—fruition and nirodha-samāpatti.",
+    "coreThesis": "The entire Theravada path from ordinary confusion to Nibbāna unfolds seamlessly across seven progressive purifications—rooted in moral restraint (sīla), stabilized by mental unification (samādhi), and consummated by liberating insight (paññā) into the aggregates, conditionality, and the three characteristics.",
+    "keyPillars": [
+      {
+        "title": "Part I — Virtue & Simplicity (Chs. I–II)",
+        "description": "Purification of Virtue (fourfold pārisuddhi-sīla and 1–5 classifications) plus the 13 optional dhutaṅga ascetic observances."
+      },
+      {
+        "title": "Part II — Concentration & 40 Subjects (Chs. III–XI)",
+        "description": "Impediments, temperaments, earth and 9 remaining kasiṇas, 10 asubha, 10 recollections, 4 divine abidings, 4 immaterial states, nutriment, and 4 elements."
+      },
+      {
+        "title": "Direct Knowledges (Chs. XII–XIII)",
+        "description": "The 5 mundane abhiññās: supernormal powers (iddhi), divine ear, mind-penetration, past-life recollection, and divine eye."
+      },
+      {
+        "title": "Soil of Understanding (Chs. XIV–XVII)",
+        "description": "Encyclopedic Abhidhamma-style analysis of 5 aggregates, 12 bases, 18 elements, 22 faculties, 4 Truths, and Dependent Origination with 24 conditions."
+      },
+      {
+        "title": "Five Wisdom Purifications (Chs. XVIII–XXII)",
+        "description": "Purification of View, Overcoming Doubt, Path/Not-Path (10 insight defilements), Way (8+1 insight knowledges), and Knowledge & Vision (4 noble paths)."
+      },
+      {
+        "title": "Benefits of Understanding (Ch. XXIII)",
+        "description": "Destruction of defilements, noble fruition attainment, cessation of perception and feeling (nirodha-samāpatti), and worthiness of gifts."
+      }
+    ],
+    "frameworkName": "The Seven Purifications & Twenty-Three Chapters",
+    "frameworkSummary": "Buddhaghosa unfolds the Buddha's reply to the tangle of craving—'A wise man, established in virtue, develops consciousness and understanding'—across three parts and twenty-three exhaustively annotated chapters.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Virtue (Chs. I–II)",
+        "summary": "Establish the fourfold virtue of purification and optional dhutaṅga simplicity."
+      },
+      {
+        "step": 2,
+        "name": "Concentration (Chs. III–XI)",
+        "summary": "Clear ten impediments, choose from forty kammaṭṭhāna subjects, and master form/immaterial jhānas."
+      },
+      {
+        "step": 3,
+        "name": "Direct Knowledges (Chs. XII–XIII)",
+        "summary": "Secondary mundane fruits of 4th-jhāna mastery: iddhi, divine ear, mind-reading, past lives, divine eye."
+      },
+      {
+        "step": 4,
+        "name": "Soil of Understanding (Chs. XIV–XVII)",
+        "summary": "Map aggregates, bases, elements, faculties, Four Truths, and Dependent Origination."
+      },
+      {
+        "step": 5,
+        "name": "Wisdom Purifications & Fruits (Chs. XVIII–XXIII)",
+        "summary": "Ascend Purifications 3–7 into the four supramundane paths, fruition, and cessation."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Practitioners Seeking Ethical & Ascetic Foundations",
+        "recommendedChapters": "Chs. I–II",
+        "rationale": "Unpacks the spirit, classifications, and monastic details of sīla and dhutaṅga."
+      },
+      {
+        "goalOrAudience": "Concentration & Meditation Students",
+        "recommendedChapters": "Chs. III–XIII",
+        "rationale": "Complete practical encyclopedia for all 40 kammaṭṭhāna subjects and jhānas."
+      },
+      {
+        "goalOrAudience": "Insight Meditators & Abhidhamma Scholars",
+        "recommendedChapters": "Chs. XIV–XXIII",
+        "rationale": "Comprehensive doctrinal foundation plus step-by-step map of all insight knowledges and noble paths."
+      }
+    ],
+    "strengths": [
+      "Unmatched synthesis of Pali Canon, ancient Mahāvihāra commentaries, and practical meditation instruction.",
+      "Bhikkhu Ñāṇamoli's rigorous, consistent English terminology harmonized with subsequent BPS editions.",
+      "Digital 2011 edition proofread and Pali-corrected collaboratively by Access to Insight and BPS (Bhikkhu Nyanatusita)."
+    ],
+    "internalTensionsAndDebates": [
+      "Encyclopedic breadth can overwhelm newcomers without a companion outline (such as U Dhammaratana's Guide Through the Visuddhimagga).",
+      "Balances strict traditional Mahāvihāra orthodoxy with occasional acknowledgements of earlier manuals like the Vimuttimagga."
+    ]
+  }
+}

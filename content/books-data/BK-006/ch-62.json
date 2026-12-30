@@ -3,7 +3,7 @@
   "order": 62,
   "headline": "The Criterion of Authentic Dhamma: The Discourse to Upāli",
   "sectionScope": "Chapter 19 (conclusion): Verifying Dhamma through mindfulness of nāma and rūpa, the Gradual Sayings (Book of the Sevens, VIII.9, 'The Message' to Upāli), commentary glosses, and Chapter 19 review questions",
-  "content": "Right understanding (*vipassanā*) can be developed even without opportunities for *dāna* or *sīla*. Mindfulness of *nāma* and *rūpa* reveals both wholesome and *akusala cittas*, reducing attachment to self and letting us verify the Buddha's teachings firsthand.\n\nIn the *Gradual Sayings* (Sevens, VIII.9, *The Message*), Upāli asks for a brief Dhamma teaching. The Buddha gives a clear test: doctrines that do **not** lead to complete weariness of the world, dispassion, ending, calm, knowledge, awakening, and the cool are *not* Dhamma; those that **do** are unreservedly Dhamma. The *Manorathapūraṇī* commentary defines \"knowledge\" as penetrating impermanence, *dukkha*, and *anattā*, \"awakening\" as enlightenment, and \"the cool\" as *nibbāna*.",
+  "content": "Right understanding (*vipassanā*) can be developed even without opportunities for *dāna* or *sīla*. Mindfulness of *nāma* and *rūpa* reveals both wholesome and *akusala cittas*, reducing attachment to self and letting us verify the Buddha's teachings firsthand.\n\nIn the *Gradual Sayings* (Sevens, VIII.9, *The Message*), Upāli asks for a brief Dhamma teaching. The Buddha gives a clear test: doctrines that do not lead to complete weariness of the world, dispassion, ending, calm, knowledge, awakening, and the cool are *not* Dhamma; those that do are unreservedly Dhamma. The *Manorathapūraṇī* commentary defines \"knowledge\" as penetrating impermanence, *dukkha*, and *anattā*, \"awakening\" as enlightenment, and \"the cool\" as *nibbāna*.",
   "keyTerms": [
     {
       "term": "seven marks of authentic Dhamma",
@@ -61,9 +61,18 @@
         "Commentarial Meaning"
       ],
       "rows": [
-        ["Knowledge", "Penetration of impermanence, dukkha, and anattā"],
-        ["Awakening", "Attainment of enlightenment"],
-        ["The Cool", "Nibbāna"]
+        [
+          "Knowledge",
+          "Penetration of impermanence, dukkha, and anattā"
+        ],
+        [
+          "Awakening",
+          "Attainment of enlightenment"
+        ],
+        [
+          "The Cool",
+          "Nibbāna"
+        ]
       ]
     }
   ]

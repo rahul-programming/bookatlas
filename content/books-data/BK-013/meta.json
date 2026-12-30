@@ -1,0 +1,93 @@
+{
+  "title": "Guide Through the Visuddhimagga",
+  "author": "U Dhammaratana",
+  "onePageSummary": {
+    "elevatorPitch": "Written by U Dhammaratana at Nālandā and published by the Buddhist Publication Society (BP 622), Guide Through the Visuddhimagga distills Buddhaghosācariya's monumental 23-chapter Theravada manual into a clear three-chapter roadmap structured around the threefold training (sīla, samādhi, paññā) and the seven purifications (satta visuddhiyo).",
+    "executiveSummary": "Because Buddhaghosācariya's Visuddhimagga is both an exhaustive meditation manual and the authoritative compendium of Theravada doctrine, lay readers and students easily lose the structural thread inside its dense scholastic expositions. U Dhammaratana composed this companion volume (first published in Varanasi in 1964, reissued by BPS Kandy in 2011) so practitioners can hold the complete blueprint in view while studying the full text. Mirroring the Rathavinīta Sutta's seven purifications and the threefold training, Chapter I (Virtue / Sīla) summarizes Vism I–II—Purification of Virtue and the thirteen optional ascetic practices (dhutaṅga). Chapter II (Concentration / Samādhi) summarizes Vism III–XIII—Purification of Mind, the forty meditation subjects (kammaṭṭhāna), temperaments, impediments, jhāna absorption, and the five supernormal powers (abhiññā). Chapter III (Wisdom / Paññā) summarizes Vism XIV–XXII—the doctrinal foundations of wisdom (five aggregates, sense bases, elements, twenty-two faculties, Four Noble Truths, and Dependent Origination with twenty-four conditions) and the remaining five purifications culminating in the four supramundane paths and fruits.",
+    "coreThesis": "Buddhaghosācariya's Visuddhimagga organizes the entire Theravada path to liberation as an integrated progression from moral discipline (sīla) and ascetic simplicity (dhutaṅga), through mental unification (samādhi) across forty meditation subjects, to liberating insight (paññā) via the remaining five of the seven purifications—and grasping that overarching scaffold first makes the encyclopedic text navigable for practitioners and students alike.",
+    "keyPillars": [
+      {
+        "title": "Dual Mapping: Threefold Training & Seven Purifications",
+        "description": "Every topic in the Visuddhimagga aligns simultaneously with sīla-samādhi-paññā and the Rathavinīta Sutta's satta visuddhiyo: Purification of Virtue (sīla), Purification of Mind (samādhi), and the five wisdom purifications (paññā)."
+      },
+      {
+        "title": "Historical Context: From Vimuttimagga to Visuddhimagga",
+        "description": "Upatissa Thera's earlier Vimuttimagga (extant in Chinese translation as The Path of Freedom) established the general structural plan that Buddhaghosācariya expanded exhaustively for the Mahāvihāra tradition of Sri Lanka."
+      },
+      {
+        "title": "Virtue as Order, Restraint & Non-Remorse",
+        "description": "Sīla operates as volition, abstinence, self-restraint, and non-transgression—anchored in conscience (ottappa) and shame (hiri)—with special monastic emphasis on the fourfold virtue of purification (pārisuddhi-sīla)."
+      },
+      {
+        "title": "Optional Simplicity (Dhutaṅga) Within the Middle Path",
+        "description": "The thirteen ascetic observances are never compulsory creeds; the Buddha refused Devadatta's demand to mandate five rigorous practices, allowing them strictly as optional aids to simplicity for suitable temperaments."
+      },
+      {
+        "title": "Forty Meditation Subjects & Absorption (Samādhi)",
+        "description": "Concentration training matches practitioner temperaments to the forty kammaṭṭhāna subjects, clears ten impediments, stabilizes the counterpart sign through access and fixed concentration, and develops the four jhānas and immaterial states."
+      },
+      {
+        "title": "Analytical Doctrinal Base & Five Wisdom Purifications",
+        "description": "Insight rests on direct analytical knowledge of the five aggregates, sense bases, elements, faculties, Four Truths, and twelve-link Dependent Origination, then traverses Purification of View through Purification by Knowledge and Vision."
+      }
+    ],
+    "frameworkName": "The Threefold Training & Seven Purifications Blueprint",
+    "frameworkSummary": "U Dhammaratana compresses the Visuddhimagga's 23 chapters into 3 logical chapters (Virtue, Concentration, Wisdom) so students always know where any specific rule, meditation subject, or Abhidhamma category sits on the path to Nibbāna.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Purification of Virtue & Dhutaṅga (Vism I–II)",
+        "summary": "Establish moral order across body, speech, and mind via the fourfold pārisuddhi-sīla and optional simplicity observances (dhutaṅga)."
+      },
+      {
+        "step": 2,
+        "name": "Purification of Mind & Concentration (Vism III–XI)",
+        "summary": "Clear ten impediments, diagnose temperament, choose from forty kammaṭṭhāna subjects, and progress from access concentration to jhāna absorption."
+      },
+      {
+        "step": 3,
+        "name": "Benefits of Samādhi & Supernormal Powers (Vism XII–XIII)",
+        "summary": "Understand the five abhiññās (miracles, divine ear, mind-penetration, past-life recollection, divine eye) as secondary fruits of mastery in concentration."
+      },
+      {
+        "step": 4,
+        "name": "Foundations of Wisdom (Vism XIV–XVII)",
+        "summary": "Master the 'soil of understanding': five aggregates, twelve sense bases, eighteen elements, twenty-two faculties, Four Noble Truths, and Dependent Origination with twenty-four conditions."
+      },
+      {
+        "step": 5,
+        "name": "The Five Wisdom Purifications (Vism XVIII–XXII)",
+        "summary": "Ascend from Purification of Views and Overcoming Doubt through Knowledge of Path/Not-Path and the Way, culminating in the four supramundane stages and destruction of defilements."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Readers Preparing to Study the Full Visuddhimagga",
+        "recommendedChapters": "Sections 1–2",
+        "rationale": "Explains the historical relation to the Vimuttimagga, maps the 23 chapters onto the 7 purifications, and unpacks sīla and dhutaṅga."
+      },
+      {
+        "goalOrAudience": "Samatha & Jhāna Practitioners",
+        "recommendedChapters": "Sections 3–7",
+        "rationale": "Covers the ten impediments, temperament diagnostics, forty meditation subjects, earth-kasiṇa signs, jhānas, immaterial states, and supernormal powers."
+      },
+      {
+        "goalOrAudience": "Vipassanā & Abhidhamma Students",
+        "recommendedChapters": "Sections 8–13",
+        "rationale": "Synthesizes the aggregates, eighty-nine cittas, twenty-four conditions, Dependent Origination, eighteen principal insights, and the four stages of sainthood."
+      }
+    ],
+    "strengths": [
+      "Reorganizes dense 850-page scholastic material into a transparent outline anchored in the threefold training.",
+      "Explicitly notes the Vimuttimagga-to-Visuddhimagga lineage and why Mahāvihāra vs. Abhayagirivihāra lineages diverged.",
+      "Clarifies technical Pali terminology consistently with the U Pe Tin and Bhikkhu Ñāṇamoli English translations.",
+      "Preserves key canonical cross-references across Nikāyas, Vinaya, Paṭisambhidāmagga, Niddesa, and Milindapañhā."
+    ],
+    "internalTensionsAndDebates": [
+      "Balances strict scholarly exhaustiveness of Buddhaghosācariya against the practical risk that lay students lose the main thread of practice.",
+      "Reconciles the inclusion of thirteen ascetic dhutaṅga observances with the Buddha's Middle Path rejection of self-mortification (attakilamathānuyoga).",
+      "Notes that sīla has both a restricted sense (bodily and verbal restraint in the threefold formula) and a wider sense encompassing mental actions.",
+      "Groups the 36 fine-material meditation subjects together by placing Vism XI before Vism X—a deliberate structural reordering for pedagogical clarity."
+    ]
+  }
+}
