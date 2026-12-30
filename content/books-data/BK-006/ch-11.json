@@ -1,0 +1,92 @@
+{
+  "id": "BK-006-ch-11",
+  "order": 11,
+  "headline": "The World Within a Fathom-Long Body: Rohitassa's Question and the End of Suffering",
+  "sectionScope": "Chapter 3 (cont.): Different Aspects of Citta (pp. 23–24) — experiential knowledge vs. theory, the 'world' as momentary sense objects, the Rohitassa Sutta (AN 4:45), and Chapter 3 review questions.",
+  "content": "Chapter 3 closes by stressing that only direct awareness of phenomena appearing through the six doors—not mere theoretical knowledge—can uproot the concept of self. Those experienced objects are our actual 'world': visible object when seeing, sound when hearing. Though each vanishes instantly, we remain absorbed and infatuated with fleeting sights, sounds, odours, tastes, tangibles, and mental objects; what is impermanent should not be taken for self.\n\nTo show where the 'end of the world' (the end of dukkha) lies, the author quotes the Gradual Sayings (Book of the Fours, ch. V, §5, Rohitassa). When the deva Rohitassa asks if travel can reach a world's end free of birth, aging, death, and rebirth, the Buddha says no. Rohitassa rejoices, recalling a past life as a skywalking hermit of psychic power whose stride spanned the eastern and western oceans; traveling for a hundred years without pausing except for basic necessities, he died without reaching it.\n\nThe Buddha then explains that ending suffering requires reaching the world's end—yet he proclaims the world, its origin, its cessation, and the path right inside 'this very fathom-long body, along with its perceptions and thoughts.' By becoming a calm world-knower living the holy life (brahmacariya), one knows oneself directly and longs neither for this world nor another.",
+  "keyTerms": [
+    {
+      "term": "The world (loka)",
+      "meaning": "In Abhidhamma terms, the momentary objects experienced through the six doors—visible object, sound, odour, flavour, tangible, and mental objects."
+    },
+    {
+      "term": "Rohitassa",
+      "meaning": "A deva who in a past life was a skywalking hermit unable to travel to the world's end even after a century of cosmic strides."
+    },
+    {
+      "term": "Brahmacariya",
+      "meaning": "The holy life; disciplined practice aimed at knowing the world within oneself and ending suffering."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Phenomenology",
+      "concept": "The lived world constituted in immediate experience",
+      "relation": "Defining the 'world' as what appears through the six sense-doors echoes the phenomenological insight that reality is always encountered as situated, moment-to-moment experience rather than a distant external endpoint."
+    },
+    {
+      "stream": "Contemplative Psychology",
+      "concept": "Inward inquiry over external questing",
+      "relation": "Rohitassa's century-long journey illustrates how external striving cannot resolve existential distress; resolution occurs by observing perception and thought directly."
+    }
+  ],
+  "keyTakeaway": "The 'end of the world'—the cessation of suffering—cannot be reached by outward travel; it is realized by directly knowing the fleeting sensory world inside this very fathom-long body and mind.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Two Ways of Seeking the End of the World",
+    "caption": "External spatial travel versus inward direct knowledge in the Rohitassa Sutta (AN 4:45).",
+    "comparison": {
+      "sideA": {
+        "title": "External Travel (Rohitassa's Past Effort)",
+        "points": [
+          "Psychic skywalker striding from eastern to western ocean",
+          "Traveled continuously for a 100-year lifespan",
+          "Died without ever reaching the end of birth, aging, and death"
+        ]
+      },
+      "sideB": {
+        "title": "Direct Self-Knowledge (The Buddha's Way)",
+        "points": [
+          "Located in this fathom-long body with its perceptions and thoughts",
+          "Awareness of fleeting objects appearing through the six doors",
+          "Ends longing for this world or another—the cessation of dukkha"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Theoretical Understanding vs. Experiential Awareness",
+      "caption": "Why knowing the world inside requires direct mindfulness through the six doors.",
+      "headers": [
+        "Dimension",
+        "Theoretical Knowledge",
+        "Direct Awareness (Insight)"
+      ],
+      "rows": [
+        [
+          "Focus",
+          "Concepts about citta and sense-doors",
+          "Present phenomena appearing at the six doors"
+        ],
+        [
+          "Depth",
+          "Helpful foundation, but relatively shallow",
+          "Penetrates impermanence of each momentary 'world'"
+        ],
+        [
+          "Effect on 'Self'",
+          "Cannot eradicate the concept of self",
+          "Eradicates clinging to self and ends dukkha"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chapter 3 Review Questions (1–3)",
+      "fullText": "1. People are born into different circumstances: some are born rich, others are born poor. What is the cause of this?\n2. People behave differently: some are stingy, others are generous. By what is this conditioned?\n3. Each citta which arises falls away completely. How is it possible that defilements can be accumulated?"
+    }
+  ]
+}

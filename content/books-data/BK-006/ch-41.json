@@ -1,0 +1,99 @@
+{
+  "id": "BK-006-ch-41",
+  "order": 41,
+  "headline": "Receiving, Investigating, Determining, and the Impermanence of Conditions",
+  "sectionScope": "Chapter 13 (Part 2): Body-sense distribution, Duality II sutta (SN 35.93), sampaṭicchana, santīraṇa (3 types), votthapana, and wise vs. unwise attention",
+  "content": "Continuing from the previous section, body-sense is a *rūpa* capable of receiving tangible impressions across the entire body except in insensitive parts. Summarizing the five *pañca-viññāṇa* functions—seeing (*dassana*), hearing (*savana*), smelling (*ghāyana*), tasting (*sāyana*), and touching (*phusana*)—the author stresses that these arise through conditions, not by a self. To underscore this, the text quotes *Duality II* (*Kindred Sayings* IV, *Saḷāyatana-vagga*, paragraph 93): consciousness arises owing to a dual condition (e.g., eye and visible object). Because eye, object, and the conditions for eye-consciousness are all impermanent and changing (\"becoming otherness\"), how could eye-consciousness itself be permanent? The meeting together of those three—eye, object, and eye-consciousness—is \"eye-contact,\" which is likewise impermanent, as are the feeling, awareness, and perception born from it.\n\nWithin the sense-door process, three further functions follow *pañca-viññāṇa*:\n\n1. **Receiving (*sampaṭicchana-kicca*):** performed by two *ahetuka vipākacittas* (one *akusala vipāka*, one *kusala vipāka*), receiving the object immediately after *pañca-viññāṇa* falls away.\n2. **Investigating (*santīraṇa-kicca*):** also produced by *kamma* as *ahetuka vipākacittas*, comprising three types: (a) *akusala vipāka* with *upekkhā*, (b) *kusala vipāka* with *upekkhā*, and (c) *kusala vipāka* with *somanassa* (when the object is extraordinarily pleasant).\n3. **Determining (*votthapana-kicca*):** not *vipāka*, *kusala*, or *akusala*, but the *ahetuka kiriyacitta* classified as *mano-dvārāvajjana-citta*. Thus this single *citta* performs two distinct functions: adverting in the mind-door process, and determining in the sense-door process.\n\nImmediately after *votthapana-citta*, *kusala* or *akusala cittas* arise. People often assume an unpleasant *akusala vipāka* must automatically trigger aversion (*dosa-mūla-citta*), or a pleasant object must trigger greed (*lobha-mūla-citta*). That happens when there is \"unwise attention.\" Yet *vipāka* and *kusala/akusala* arise from completely different conditions. While we cannot control or block *vipāka* when its kammic time arrives, \"wise attention\" prevents aversion toward unpleasant objects. Learning all these distinct functions—beyond merely *kusala* and *akusala*—deepens understanding that no self directs which *citta* arises next.",
+  "keyTerms": [
+    {
+      "term": "sampaṭicchana-citta",
+      "meaning": "Receiving-consciousness; rootless vipāka (akusala or kusala) that receives the sense-object right after pañca-viññāṇa."
+    },
+    {
+      "term": "santīraṇa-citta",
+      "meaning": "Investigating-consciousness; three rootless vipāka types (two with upekkhā, one extraordinarily pleasant kusala vipāka with somanassa)."
+    },
+    {
+      "term": "votthapana-citta",
+      "meaning": "Determining-consciousness; the functional citta mano-dvārāvajjana performing the determining role in a sense-door process."
+    },
+    {
+      "term": "eye-contact (cakkhu-samphassa)",
+      "meaning": "The meeting together of eye, visible object, and eye-consciousness, conditioning feeling, awareness, and perception."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Clinical Psychology",
+      "concept": "Stimulus vs. appraisal",
+      "relation": "Separating kammically conditioned vipāka (raw pleasant/unpleasant receipt) from subsequent kusala or akusala response via 'wise attention' mirrors separating an uncontrollable event from one's cognitive appraisal."
+    },
+    {
+      "stream": "Systems Philosophy",
+      "concept": "Dependent impermanence",
+      "relation": "Duality II argues logically that an emergent process cannot be permanent when every causal input sustaining it is transient."
+    }
+  ],
+  "keyTakeaway": "Sense-door cognition moves through receiving (sampaṭicchana), investigating (santīraṇa), and determining (votthapana) before moral impulse begins; because vipāka and kusala/akusala have entirely different conditions, unpleasant vipāka need not lead to aversion when wise attention is present.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Post-Sensory Functions Inside a Sense-Door Process",
+    "caption": "From bare sense-cognition to kammic-free determining and subsequent wholesome or unwholesome impulse.",
+    "nodes": [
+      {
+        "label": "Pañca-viññāṇa",
+        "description": "Bare seeing, hearing, smelling, tasting, or touching (ahetuka vipāka)."
+      },
+      {
+        "label": "Sampaṭicchana",
+        "description": "Receiving-consciousness (2 ahetuka vipāka types) takes the object."
+      },
+      {
+        "label": "Santīraṇa",
+        "description": "Investigating-consciousness (3 ahetuka vipāka types: 2 upekkhā, 1 somanassa)."
+      },
+      {
+        "label": "Votthapana",
+        "description": "Determining-consciousness (mano-dvārāvajjana as ahetuka kiriya)."
+      },
+      {
+        "label": "Javana Response",
+        "description": "Unwise attention yields lobha/dosa; wise attention allows kusala cittas."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Three Types of Santīraṇa-citta (Investigating-Consciousness)",
+      "caption": "All three are ahetuka vipākacittas conditioned by past kamma.",
+      "headers": [
+        "Type",
+        "Resultant Nature",
+        "Feeling",
+        "Object Context"
+      ],
+      "rows": [
+        [
+          "1",
+          "Akusala vipāka",
+          "Upekkhā (equanimity)",
+          "Unpleasant sense-object"
+        ],
+        [
+          "2",
+          "Kusala vipāka",
+          "Upekkhā (equanimity)",
+          "Ordinary pleasant sense-object"
+        ],
+        [
+          "3",
+          "Kusala vipāka",
+          "Somanassa (happy feeling)",
+          "Extraordinarily pleasant sense-object"
+        ]
+      ]
+    }
+  ]
+}

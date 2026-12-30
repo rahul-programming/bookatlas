@@ -1,0 +1,69 @@
+{
+  "id": "BK-006-ch-35",
+  "order": 35,
+  "headline": "Planes of Existence, Jhāna Rebirths, and the Full Tally of 19 Paṭisandhi-Cittas",
+  "sectionScope": "Chapter 11: Different Types of Rebirth-Consciousness (p. 75)",
+  "content": "Out of **thirty-one planes of existence** in total, **eleven are kāmā-bhūmis** (sensuous planes): one human plane, six heavenly planes, and four woeful planes. Beings in *kāma-bhūmis* receive sense impressions and experience *kāmāvacara* cittas, yet by cultivating *jhāna* (absorption) they can also develop *rūpa-jhānacittas* and *arūpa-jhānacittas*, and by cultivating the Eightfold Path they can experience *lokuttara* (supramundane) cittas directly realizing *nibbāna*.\n\nUnlike sense-sphere deeds, *jhāna kusala kamma* does not produce its result in the same lifespan in which it is attained; instead, it can ripen as the *paṭisandhi-citta* of the next life, which takes the exact same object as the *jhānacittas* arising shortly before death. The result of **rūpāvacara kusala citta** (fine-material *jhāna*) is rebirth in a *rūpa-brahma* plane, while **arūpāvacara kusala citta** (immaterial *jhāna*) produces rebirth in an *arūpa-brahma* plane. Because there are five stages of *rūpa-jhāna* and four stages of *arūpa-jhāna*, they generate **five rūpāvacara vipākacittas** and **four arūpāvacara vipākacittas**—nine *sahetuka* rebirth-consciousnesses in total, all inevitably accompanied by wisdom (*paññā*).\n\nCombining sense-sphere and *jhāna* results completes the **nineteen types of paṭisandhi-citta**: 1 *akusala vipāka santīraṇa-citta*, 1 *kusala vipāka santīraṇa-citta*, 8 *mahā-vipākacittas*, 5 *rūpāvacara vipākacittas*, and 4 *arūpāvacara vipākacittas*. Because no one knows which past deed will trigger the next rebirth, the Buddha continually encourages performing all forms of *kusala kamma*, noting in the *Itivuttaka* that every good deed is certain to bear fruit sooner or later.",
+  "keyTerms": [
+    {
+      "term": "Kāma-bhūmi (11 Sensuous Planes)",
+      "meaning": "1 human plane, 6 heavenly planes, and 4 woeful planes within the 31 total planes of existence."
+    },
+    {
+      "term": "Rūpāvacara & Arūpāvacara Vipākacittas",
+      "meaning": "5 fine-material and 4 immaterial rebirth-consciousnesses produced by the corresponding stages of jhāna; all 9 are sahetuka and accompanied by paññā."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Buddhist Cosmology (31 Planes)",
+      "concept": "Mapping Mental States to Realms",
+      "relation": "Each grade of kamma—unwholesome, sense-sphere wholesome, fine-material jhāna, and immaterial jhāna—corresponds systematically to its own tier of rebirth planes."
+    }
+  ],
+  "keyTakeaway": "All 19 paṭisandhi-cittas combine 1 akusala, 1 ahetuka kusala, 8 mahā-vipāka, 5 rūpāvacara, and 4 arūpāvacara vipākacittas; since jhāna ripens only in the next life and which kamma ripens is unknown, every kusala deed is invaluable.",
+  "diagram": {
+    "type": "flow",
+    "title": "The 19 Types of Paṭisandhi-Citta by Realm",
+    "caption": "Grouping all nineteen rebirth-consciousnesses across woeful, sensuous, and brahma planes.",
+    "nodes": [
+      {
+        "label": "Woeful Planes (1)",
+        "description": "1 ahetuka akusala vipāka santīraṇa-citta."
+      },
+      {
+        "label": "Sensuous Planes (9)",
+        "description": "1 ahetuka kusala santīraṇa-citta + 8 sahetuka mahā-vipākacittas."
+      },
+      {
+        "label": "Rūpa-Brahma Planes (5)",
+        "description": "5 rūpāvacara vipākacittas (always with paññā)."
+      },
+      {
+        "label": "Arūpa-Brahma Planes (4)",
+        "description": "4 arūpāvacara vipākacittas (always with paññā)."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Complete Summary of the 19 Paṭisandhi-Cittas",
+      "caption": "Exact tally from Abhidhamma in Daily Life, p. 75.",
+      "headers": [
+        "Paṭisandhi-Citta Type",
+        "Count",
+        "Roots",
+        "Conditioning Kamma"
+      ],
+      "rows": [
+        ["Akusala vipāka santīraṇa-citta", "1", "Ahetuka", "Akusala kamma"],
+        ["Kusala vipāka santīraṇa-citta", "1", "Ahetuka", "Kāmāvacara kusala kamma"],
+        ["Mahā-vipākacittas", "8", "Sahetuka (2 or 3 roots)", "Kāmāvacara kusala kammas"],
+        ["Rūpāvacara vipākacittas", "5", "Sahetuka (always with paññā)", "5 stages of rūpa-jhāna"],
+        ["Arūpāvacara vipākacittas", "4", "Sahetuka (always with paññā)", "4 stages of arūpa-jhāna"]
+      ]
+    }
+  ],
+  "exercises": []
+}

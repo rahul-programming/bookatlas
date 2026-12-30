@@ -1,0 +1,80 @@
+{
+  "id": "BK-006-ch-02",
+  "order": 2,
+  "headline": "Nāma, Rūpa, and the Four Jātis of Citta",
+  "sectionScope": "Chapter 1: The Four Paramattha Dhammas (pages 5–6)",
+  "content": "Chapter 1 opens by dividing all realities into two fundamental kinds: **mental phenomena (*nāma*)** and **physical phenomena (*rūpa*)**. *Nāma* experiences something; *rūpa* does not experience anything. What we casually take for a \"self\" consists solely of *nāma* and *rūpa* arising and falling away. To dismantle the assumption \"I am\" or \"I,\" the author cites the *Visuddhimagga* (XVIII, 25), quoting the *Kindred Sayings* (I, 135) chariot simile: just as assembled axles, wheels, frame, and poles yield the conventional label \"chariot\" even though no chariot exists when each part is examined, so the presence of the five *khandhas* of clinging yields the conventional term \"a being\" or \"a person,\" while ultimately only mentality-materiality (*nāma-rūpa*) exists. Seeing in this way is called correct vision.\n\n**Absolute Realities (*Paramattha Dhammas*).** *Nāma* and *rūpa* are **paramattha dhammas**—absolute or ultimate realities whose characteristics can be experienced directly regardless of what label we attach to them. Seeing, hearing, smelling, tasting, experiencing tangible objects through the body-sense, and thinking are all impermanent *nāmas*. Unless we distinguish *nāma* from *rūpa*, we keep imagining a self that performs these acts. Hearing, for example, is *nāma*: it has no form or shape and is not the ear, though it requires **earsense** as a necessary condition. Earsense and **sound** are both *rūpas* that experience nothing. Quoting *Visuddhimagga* XVIII, 34 and 36, the text stresses that neither *nāma* nor *rūpa* has independent \"efficient power\": *nāma* cannot eat, drink, speak, or adopt postures, while *rūpa* has no desire to do so. Supported by *nāma*'s desire, *rūpa* acts—just as men crossing the sea depend on a boat, and the boat depends on the men.\n\n**Citta and Its Four Jātis.** Conditioned *nāma* comprises **citta** (consciousness) and **cetasika** (mental factors arising with *citta*). Every *citta* knows or experiences an object (**ārammaṇa**)—never necessarily by thinking about it—and no *citta* ever arises without an object, even during dreamless sleep. Seeing knows only what is visible, distinct from subsequent *cittas* that identify or think about it. Classified by **jāti** (\"birth\" or \"nature\"), there are four types: **kusala** (wholesome cause), **akusala** (unwholesome cause), **vipāka** (karmic result of wholesome or unwholesome deeds), and **kiriya** (inoperative—neither cause nor result).",
+  "keyTerms": [
+    {
+      "term": "Paramattha Dhamma",
+      "meaning": "An absolute or ultimate reality whose characteristic can be directly experienced regardless of conventional naming."
+    },
+    {
+      "term": "Nāma / Rūpa",
+      "meaning": "Mental phenomena that experience an object (nāma) versus physical phenomena that do not experience anything (rūpa)."
+    },
+    {
+      "term": "Ārammaṇa",
+      "meaning": "The object known or experienced by a citta; no citta ever arises without an ārammaṇa."
+    },
+    {
+      "term": "Jāti",
+      "meaning": "Literally 'birth' or 'nature'; the fourfold moral-causal classification of cittas into kusala, akusala, vipāka, and kiriya."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Ontology & Mereology",
+      "concept": "Reduction of wholes to constituent parts",
+      "relation": "The chariot simile parallels mereological reductionism: composite labels ('person,' 'chariot') are useful conventions, not ultimate entities."
+    },
+    {
+      "stream": "Philosophy of Mind",
+      "concept": "Intentionality & mind-body interdependence",
+      "relation": "Every citta necessarily takes an object (ārammaṇa), while the boat-and-men simile models non-dualistic causal interdependence without granting either side self-sufficient power."
+    }
+  ],
+  "keyTakeaway": "Everyday 'self' is merely a conventional label for mutually dependent, impermanent nāma (which experiences objects) and rūpa (which does not); every citta takes an ārammaṇa and belongs to one of four jātis—kusala, akusala, vipāka, or kiriya.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Nāma vs. Rūpa: Fundamental Distinction",
+    "caption": "Mutually dependent ultimate realities lacking independent efficient power (Visuddhimagga XVIII, 34–36).",
+    "comparison": {
+      "sideA": {
+        "title": "Nāma (Mental Phenomena)",
+        "items": [
+          "Experiences or knows an object (ārammaṇa)",
+          "Has no form, shape, or physical organ",
+          "Cannot eat, drink, speak, or adopt postures by itself",
+          "Conditioned nāma includes citta and cetasika",
+          "Depends on rūpa like passengers depend on a boat"
+        ]
+      },
+      "sideB": {
+        "title": "Rūpa (Physical Phenomena)",
+        "items": [
+          "Does not experience or know anything",
+          "Includes sense-organs (e.g., earsense) and sense-objects (e.g., sound)",
+          "Has no desire to eat, drink, speak, or adopt postures",
+          "Acts physically when supported by nāma's desire",
+          "Depends on nāma like a boat depends on its crew"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Four Jātis (Natures) of Citta",
+      "caption": "Causal classification distinguishing actions from karmic results and inoperative moments.",
+      "headers": ["Jāti", "Causal Role", "Description"],
+      "rows": [
+        ["Kusala", "Cause (wholesome)", "Motivates wholesome deeds through body, speech, or mind that yield appropriate results."],
+        ["Akusala", "Cause (unwholesome)", "Motivates unwholesome deeds through body, speech, or mind that yield appropriate results."],
+        ["Vipāka", "Result", "Citta that is the karmic result of prior wholesome or unwholesome deeds."],
+        ["Kiriya", "Neither cause nor result", "Inoperative citta that produces no karmic result."]
+      ]
+    }
+  ],
+  "exercises": []
+}

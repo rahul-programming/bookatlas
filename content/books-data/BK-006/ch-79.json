@@ -1,0 +1,106 @@
+{
+  "id": "BK-006-ch-79",
+  "order": 79,
+  "headline": "Counting 89 or 121 Cittas: Lokuttara Jhāna-Factors and the Present Moment",
+  "sectionScope": "Chapter 23 (conclusion, p. 163): Phala-samāpatti, why 8 lokuttara cittas expand to 40 in the 121-citta reckoning, full summary table of 89/121 cittas, and practicing in the present moment",
+  "content": "Depending on their accumulations, practitioners who attain enlightenment with *lokuttara jhānacittas* experience them accompanied by *jhāna*-factors from different stages, and the resulting *phala-citta* can recur repeatedly to experience *nibbāna* (*phala-samāpatti*, attainment of fruition).\n\nThis explains why Abhidhamma counts *cittas* as either 89 or 121. In the shorter reckoning there are 8 *lokuttara cittas* (one *magga-citta* and one *phala-citta* for each of the four stages). In the expanded reckoning these 8 multiply into 40, because each can be accompanied by the *jhāna*-factors of any of the five stages of *rūpa-jhāna*—for example, *samādhi* (concentration) and *upekkhā* (indifferent feeling) at the fifth stage. *Arūpa-jhānacittas*, though focused on different meditation subjects, share those exact same two factors (*samādhi* and *upekkhā*), so only the five *rūpa-jhāna* factor sets are needed to yield 8 × 5 = 40 *lokuttara cittas*.\n\nAlthough the path to *nibbāna* appears unimaginably long, impatience for a distant result is misplaced. What must be done belongs strictly to the present moment: developing right understanding of the *nāma* and *rūpa* appearing right now.",
+  "keyTerms": [
+    {
+      "term": "phala-samāpatti",
+      "meaning": "Attainment of fruition—the repeated arising of phala-citta accompanied by jhāna-factors, taking nibbāna as its object."
+    },
+    {
+      "term": "89 vs. 121 cittas",
+      "meaning": "The two standard Abhidhamma enumerations of consciousness; they differ solely by expanding 8 lokuttara cittas into 40 (8 × 5 jhāna-factor levels)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Cognitive Taxonomy & Systems Design",
+      "concept": "Orthogonal factor expansion",
+      "relation": "Multiplying 8 core lokuttara states across 5 jhāna-factor profiles mirrors a Cartesian product in classification theory, turning a compact 89-state list into a granular 121-state map."
+    }
+  ],
+  "keyTakeaway": "The 89-citta and 121-citta counts describe the same complete spectrum of consciousness—the difference is whether the 8 lokuttara cittas are counted simply or multiplied by the 5 sets of jhāna-factors into 40. Rather than yearning impatiently for nibbāna, the practical task is understanding nāma and rūpa right now.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Expanding 8 Lokuttara Cittas into 40 (89 → 121)",
+    "caption": "How five sets of jhāna-factors account for the difference between the 89- and 121-citta reckonings.",
+    "nodes": [
+      {
+        "label": "4 Stages of Awakening",
+        "description": "Sotāpanna, sakadāgāmī, anāgāmī, and arahat."
+      },
+      {
+        "label": "8 Lokuttara Cittas",
+        "description": "One magga-citta and one phala-citta per stage (4 × 2 = 8)."
+      },
+      {
+        "label": "5 Jhāna-Factor Sets",
+        "description": "Factors of the 5 stages of rūpa-jhāna (arūpa-jhāna shares the 5th stage's samādhi and upekkhā)."
+      },
+      {
+        "label": "40 Lokuttara Cittas",
+        "description": "8 × 5 = 40, raising total cittas from 89 to 121."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Complete Summary of the 89 (or 121) Cittas",
+      "caption": "Canonical distribution of all consciousness types summarized at the close of Chapter 23 (p. 163).",
+      "headers": [
+        "Plane / Class",
+        "Sub-group",
+        "89-Citta Count",
+        "121-Citta Count"
+      ],
+      "rows": [
+        [
+          "Kāmāvacara (54)",
+          "Akusala cittas",
+          "12",
+          "12"
+        ],
+        [
+          "Kāmāvacara (54)",
+          "Ahetuka cittas",
+          "18",
+          "18"
+        ],
+        [
+          "Kāmāvacara (54)",
+          "Mahā-kusala, mahā-vipāka, mahā-kiriya (8 each)",
+          "24",
+          "24"
+        ],
+        [
+          "Rūpāvacara",
+          "Fine-material sphere jhāna cittas",
+          "15",
+          "15"
+        ],
+        [
+          "Arūpāvacara",
+          "Immaterial sphere jhāna cittas",
+          "12",
+          "12"
+        ],
+        [
+          "Lokuttara",
+          "Supramundane (magga & phala)",
+          "8",
+          "40"
+        ],
+        [
+          "Total",
+          "All consciousness types",
+          "89",
+          "121"
+        ]
+      ]
+    }
+  ]
+}

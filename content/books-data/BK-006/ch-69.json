@@ -1,0 +1,84 @@
+{
+  "id": "BK-006-ch-69",
+  "order": 69,
+  "headline": "Balancing the Five Faculties, Mindfulness of Breathing, and Samatha vs. Vipassanā",
+  "sectionScope": "Chapter 21 (continued): Guarding the sign and balancing the five spiritual faculties (indriyas), why mindfulness of breathing is uniquely difficult, samatha vs. vipassanā objects and aims, and Citta Hatthisāriputta (AN 6.60)",
+  "content": "Guarding the counterpart sign to reach *jhāna* requires a proper dwelling, suitable food, avoiding aimless talk, and balancing the **five spiritual faculties (*indriyas*)**—the *cetasikas* *saddhā* (confidence in wholesomeness), *viriya* (energy), *sati* (mindfulness), *samādhi* (concentration), and *paññā* (wisdom). Confidence must balance wisdom so faith does not turn blind or uncritical. Concentration must balance energy: excess concentration with weak energy breeds idleness, whereas excess energy with weak concentration breeds agitation. Without understanding *kusala* versus *akusala*, the *jhāna*-factors, and the balanced *indriyas*, practitioners risk mistaking ordinary states for access concentration or *jhāna*.\n\nMeditation subjects yield different depths. Recollections of the Buddha, Dhamma, and Sangha reach only access concentration; some subjects reach only first *rūpa-jhāna*; others reach all *rūpa-jhāna* stages. Although often assumed easy, **mindfulness of breathing** (*ānāpānasati*)—learned by *touch* at the nose-tip or upper lip—is among the most difficult subjects. As *Visuddhimagga* VIII, 208 explains, other subjects grow clearer at higher stages, whereas the breath grows *more subtle*, eventually ceasing to be manifest. *Visuddhimagga* VIII, 211 calls it \"no trivial matter,\" a field where only Buddhas, *Pacceka Buddhas*, and great disciples are at home, demanding exceptionally strong mindfulness and understanding.\n\nBoth *samatha* and *vipassanā* require *sati* and *paññā*, yet their objects and goals differ fundamentally. In *samatha*, awareness takes one of the forty meditation subjects to cultivate calm, which only *temporarily subdues* defilements without uprooting latent tendencies. In *vipassanā*, awareness takes any *nāma* or *rūpa* appearing right now through the six doors to eradicate wrong view of self and eventually all defilements.\n\nEven *jhāna* mastery cannot prevent falling back. In the *Gradual Sayings* (*Citta Hatthisāriputta*, AN 6.60), elders discussing Abhidhamma at Isipatana are repeatedly interrupted by Citta Hatthisāriputta. Mahā Koṭṭhita cautions the elders against praising Citta prematurely: even a monk who attains the first—or any—*jhāna* may grow proud (\"I have won to the first *jhāna*\"), mingle recklessly with lay and royal company, indulge in gossip, become corrupted by passion, and disavow the training.",
+  "keyTerms": [
+    {
+      "term": "five indriyas (spiritual faculties)",
+      "meaning": "Saddhā (confidence), viriya (energy), sati (mindfulness), samādhi (concentration), and paññā (wisdom)—which must be balanced to guard the sign and attain jhāna."
+    },
+    {
+      "term": "Pacceka Buddha",
+      "meaning": "A 'Silent Buddha' who attains enlightenment without a teacher but lacks the accumulated perfections to teach the Eightfold Path to others."
+    },
+    {
+      "term": "samatha vs. vipassanā",
+      "meaning": "Samatha focuses on one of 40 meditation subjects to temporarily suppress hindrances via calm; vipassanā observes any present-moment nāma or rūpa to eradicate latent defilements."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Virtue Epistemology",
+      "concept": "Balanced cognitive virtues",
+      "relation": "Balancing saddhā with paññā and viriya with samādhi mirrors classical golden-mean accounts where virtue collapses into blind credulity, apathy, or agitation when one faculty dominates."
+    }
+  ],
+  "keyTakeaway": "Samatha requires carefully balanced spiritual faculties and exact knowledge of realities—yet because it only temporarily suppresses defilements, even mastery of jhāna does not prevent falling back into passion without vipassanā.",
+  "exercises": [],
+  "diagram": {
+    "type": "comparison",
+    "title": "Samatha vs. Vipassanā",
+    "caption": "Distinct objects, aims, and effects on defilements.",
+    "comparison": {
+      "sideA": {
+        "title": "Samatha (Calm)",
+        "items": [
+          "Object: 1 of 40 meditation subjects",
+          "Aim: cultivate wholesome calm (up to jhāna)",
+          "Effect: temporarily subdues hindrances",
+          "Latent tendencies remain; risk of falling back"
+        ]
+      },
+      "sideB": {
+        "title": "Vipassanā (Insight)",
+        "items": [
+          "Object: any nāma or rūpa at the present moment",
+          "Aim: eradicate wrong view and all defilements",
+          "Effect: progressively uproots latent tendencies",
+          "Leads to permanent awakening across four stages"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Balancing the Five Spiritual Faculties (Indriyas)",
+      "caption": "How excess or deficiency of paired faculties obstructs jhāna attainment.",
+      "headers": [
+        "Faculty Pair",
+        "If Unbalanced",
+        "Balanced Condition"
+      ],
+      "rows": [
+        [
+          "Saddhā (confidence) & Paññā (wisdom)",
+          "Excess saddhā leads to uncritical, groundless faith",
+          "Confidence grounded in clear understanding of realities"
+        ],
+        [
+          "Viriya (energy) & Samādhi (concentration)",
+          "Excess energy → agitation; excess concentration → idleness",
+          "Steady, alert absorption without dullness or restlessness"
+        ],
+        [
+          "Sati (mindfulness)",
+          "Weak awareness loses track of subtle objects (e.g., breath)",
+          "Always beneficial; governs and coordinates the other four faculties"
+        ]
+      ]
+    }
+  ]
+}

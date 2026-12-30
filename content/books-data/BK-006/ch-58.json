@@ -1,0 +1,84 @@
+{
+  "id": "BK-006-ch-58",
+  "order": 58,
+  "headline": "The Manifold Classifications of Elements and Nibbāna as Unconstructed",
+  "sectionScope": "Chapter 18 (conclusion): Eighteen elements, six physical-mental elements, six feeling/ignorance elements, the two elements (constructed vs. unconstructed), and Chapter 18 review questions",
+  "content": "Continuing the *Discourse on the Manifold Elements*, the Buddha shows Ānanda several ways to be \"skilled in the elements.\" First are the **eighteen elements**—each of the six sense-doors paired with its object and consciousness: eye/visible object/visual consciousness, ear/sound/auditory, nose/smell/olfactory, tongue/taste/gustatory, body/tangible object/body-consciousness, and mind/mind-objects/mental consciousness.\n\nNext come two sixfold sets: **six physical-mental elements** (extension, cohesion, radiation/heat, mobility, space, and consciousness) and **six affective-cognitive elements** (happiness, anguish, gladness, sorrowing, equanimity, and ignorance).\n\nFinally, all reality reduces to **two elements**: the constructed (*saṅkhata*) element—all conditioned realities, the five *khandhas*—and the unconstructed (*asaṅkhata*) element, *nibbāna*. Even *nibbāna* is an element, not a person, devoid of self (*anattā*).\n\nCrucially, \"knowing and seeing\" these elements means direct *paññā* realizing *nāma* and *rūpa* as impersonal elements, not merely knowing them in theory or thinking about them. That direct knowledge ends fears, troubles, misfortunes, and *dukkha*.",
+  "keyTerms": [
+    {
+      "term": "eighteen elements (aṭṭhārasa dhātuyo)",
+      "meaning": "The six sense-bases, their six corresponding objects, and the six resulting types of consciousness."
+    },
+    {
+      "term": "saṅkhata dhātu",
+      "meaning": "The constructed element encompassing all conditioned realities (the five khandhas)."
+    },
+    {
+      "term": "asaṅkhata dhātu",
+      "meaning": "The unconstructed element—nibbāna, which is unconditioned and equally devoid of self (anattā)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Ontology & Metaphysics",
+      "concept": "Impersonal Absolute vs. Personal Deity",
+      "relation": "Defining nibbāna as an 'element' (asaṅkhata dhātu) explicitly excludes personal selfhood or creator-hood from ultimate liberation."
+    },
+    {
+      "stream": "Epistemology",
+      "concept": "Direct acquaintance vs. propositional knowledge",
+      "relation": "'Knowing and seeing' the elements parallels the distinction between direct experiential insight (paññā) and mere theoretical belief."
+    }
+  ],
+  "keyTakeaway": "Reality can be mapped as eighteen, six, or two elements—ultimately dividing into the constructed five khandhas and unconstructed nibbāna—all of which are impersonal and realized through direct paññā rather than theory alone.",
+  "exercises": [
+    {
+      "title": "Chapter 18 Review Questions",
+      "fullText": "1. When realities are classified as eighteen elements, what element is cetasika?\n2. Which paramattha dhammas are viññāṇa-dhātu (consciousness-element)?\n3. Is mind-consciousness-element (mano-viññāṇa-dhātu) included in viññāṇa-dhātu?\n4. Through how many doors can mind-element (mano-dhātu) experience an object?\n5. Why is also nibbāna an element?"
+    }
+  ],
+  "diagram": {
+    "type": "matrix",
+    "title": "Four Classifications of Elements (MN 115)",
+    "caption": "Multiple analytical lenses taught to Ānanda for seeing reality as impersonal elements.",
+    "quadrants": [
+      {
+        "label": "18 Elements (Sensorial)",
+        "description": "6 doors + 6 objects + 6 consciousnesses spanning eye, ear, nose, tongue, body, and mind."
+      },
+      {
+        "label": "6 Elements (Constitutional)",
+        "description": "Extension, cohesion, radiation (heat), mobility, space, and consciousness."
+      },
+      {
+        "label": "6 Elements (Affective/Cognitive)",
+        "description": "Happiness, anguish, gladness, sorrowing, equanimity, and ignorance."
+      },
+      {
+        "label": "2 Elements (Ultimate)",
+        "description": "Constructed (saṅkhata = 5 khandhas) and Unconstructed (asaṅkhata = nibbāna)."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Summary of the Eighteen Elements",
+      "caption": "Each sensory domain grouped into door, object, and consciousness elements.",
+      "headers": [
+        "Sense Domain",
+        "Door Element",
+        "Object Element",
+        "Consciousness Element"
+      ],
+      "rows": [
+        ["Sight", "Eye-element", "Visible object", "Visual consciousness"],
+        ["Hearing", "Ear-element", "Sound", "Auditory consciousness"],
+        ["Smell", "Nose-element", "Smell", "Olfactory consciousness"],
+        ["Taste", "Tongue-element", "Taste", "Gustatory consciousness"],
+        ["Touch", "Body-element", "Tangible object", "Body-consciousness"],
+        ["Mind", "Mind-element", "Mind-objects", "Mental consciousness"]
+      ]
+    }
+  ]
+}

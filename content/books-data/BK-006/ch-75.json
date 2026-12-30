@@ -1,0 +1,88 @@
+{
+  "id": "BK-006-ch-75",
+  "order": 75,
+  "headline": "Conclusion of Gosiṅga Discourse and Chapter 22 Review Questions",
+  "sectionScope": "Chapter 22 (conclusion): Closing confirmation in the Lesser Discourse in Gosiṅga (MN 31) and all nine Chapter 22 review questions",
+  "content": "Concluding the *Lesser Discourse in Gosiṅga*, Anuruddha, Nandiya, and Kimbila tell the Buddha that they behold no \"abiding in comfort\" higher or more excellent than passing beyond *n'eva-saññā-n'āsaññāyatana* into cessation and destroying the cankers through intuitive wisdom. The Buddha confirms: \"There is no other abiding in comfort that is higher or more excellent than this abiding in comfort.\" Nine review questions close Chapter 22.",
+  "keyTerms": [
+    {
+      "term": "abiding in comfort",
+      "meaning": "The supreme abiding reached by passing beyond the highest arūpa-jhāna into cessation and realizing the destruction of the cankers through wisdom."
+    },
+    {
+      "term": "object of jhānacitta vs. lokuttara jhānacitta",
+      "meaning": "Mundane jhānacitta takes a samatha meditation subject through the mind-door; lokuttara jhānacitta takes nibbāna."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Classical Pedagogy",
+      "concept": "Socratic consolidation after exposition",
+      "relation": "The nine review questions test precise discrimination across arūpa-jhāna, cessation, abhiññās, doorways, and nibbāna as object—preventing conflation of calm with awakening."
+    }
+  ],
+  "keyTakeaway": "The Buddha affirms that no abiding surpasses cessation joined with canker-destroying wisdom; Chapter 22 closes with nine questions consolidating the distinctions between rūpa-jhāna, arūpa-jhāna, cessation, abhiññā, and lokuttara jhānacitta.",
+  "exercises": [
+    {
+      "title": "Chapter 22 Review Questions",
+      "fullText": "1. What is the advantage of arūpa-jhāna, compared to rūpa-jhāna?\n2. What is the difference between the fourth stage of arūpa-jhāna, the \"Sphere of neither perception nor non-perception\", and \"cessation\"?\n3. Can anybody who has developed the fourth stage of arūpa-jhāna attain cessation?\n4. What is the purpose of the \"supernormal powers\" (abhiññās)?\n5. When six abhiññās are mentioned, which of those is the greatest?\n6. What benefit is there for those who develop both jhāna and vipassanā and attain enlightenment?\n7. What is the object of citta at the moment of jhāna?\n8. Through which door can the jhānacitta experience an object?\n9. What is the object of lokuttara jhānacitta?"
+    }
+  ],
+  "diagram": {
+    "type": "flow",
+    "title": "Chapter 22 Review Synthesis",
+    "caption": "Conceptual progression tested by the nine closing questions of Chapter 22.",
+    "nodes": [
+      {
+        "label": "Rūpa → Arūpa-Jhāna",
+        "description": "Refine beyond materiality via the mind-door on a samatha subject (Q1, Q7, Q8)."
+      },
+      {
+        "label": "Abhiññās (1–5 vs. 6)",
+        "description": "Mundane concentration powers versus the sixth power of eradicating defilements (Q4, Q5)."
+      },
+      {
+        "label": "Cessation (Nirodha)",
+        "description": "Beyond 4th arūpa-jhāna; accessible only to anāgāmīs and arahats (Q2, Q3)."
+      },
+      {
+        "label": "Lokuttara Jhānacitta",
+        "description": "Takes nibbāna as object and allows repeated fruition attainment (Q6, Q9)."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Map of Chapter 22 Review Questions",
+      "caption": "Topic grouping for the nine closing questions.",
+      "headers": [
+        "Questions",
+        "Core Topic",
+        "Key Distinction Tested"
+      ],
+      "rows": [
+        [
+          "Q1",
+          "Arūpa vs. rūpa-jhāna",
+          "Freedom from materiality-dependent meditation subjects"
+        ],
+        [
+          "Q2–Q3",
+          "Cessation (nirodha-samāpatti)",
+          "Subtle residual citta vs. stopped citta; eligibility (anāgāmī/arahat only)"
+        ],
+        [
+          "Q4–Q5",
+          "Abhiññās (supernormal powers)",
+          "Strengthening concentration vs. supreme sixth power (eradication)"
+        ],
+        [
+          "Q6–Q9",
+          "Doorways & objects",
+          "Mind-door samatha subject vs. nibbāna in lokuttara jhānacitta"
+        ]
+      ]
+    }
+  ]
+}

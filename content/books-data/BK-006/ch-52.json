@@ -1,0 +1,89 @@
+{
+  "id": "BK-006-ch-52",
+  "order": 52,
+  "headline": "Koṭṭhika Conclusion and Chapter 16 Review Questions",
+  "sectionScope": "Chapter 16 (conclusion): Final statement of the Koṭṭhika Sutta and 15 review questions on objects and doors",
+  "content": "Concluding the *Koṭṭhika Sutta*, Sāriputta reiterates that the bond is not the sense-organ or the object, but the desire and lust arising owing to them.\n\nThe chapter closes with fifteen review questions testing mastery of how *paramattha dhammas*, *paññatti*, and *cittas* map onto object classes (*ārammaṇa*) and the six doorways (*dvāra*)—including tangible objects, subtle *rūpas*, feelings, *paññā*, and words.",
+  "keyTerms": [
+    {
+      "term": "ārammaṇa classification",
+      "meaning": "Sorting realities such as cohesion, cold, bodily pain, mental displeasure, paññā, lobha-mūla-citta, and words into their exact object class."
+    },
+    {
+      "term": "doorway mapping",
+      "meaning": "Identifying whether an object is experienced through sense-doors, the mind-door, or both."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Instructional Design",
+      "concept": "Retrieval practice via classification",
+      "relation": "Rapidly categorizing edge cases (bodily pain vs. mental displeasure, cohesion vs. cold) forces active discrimination rather than passive reading."
+    }
+  ],
+  "keyTakeaway": "Precisely classifying objects (ārammaṇa) and doorways (dvāra)—and separating desire from the senses—consolidates the core framework of Chapter 16.",
+  "exercises": [
+    {
+      "title": "Chapter 16 Review Questions",
+      "fullText": "1. Through which doors can motion be experienced?\n2. Through which door can bodysense be experienced?\n3. What class of ārammaṇa (object) is cohesion?\n4. What class of ārammaṇa is lobha-mūla-citta (citta rooted in attachment)?\n5. Through which door can lobha-mūla-citta be experienced?\n6. Through which doors can lobha-mūla-citta experience an object?\n7. What class of ārammaṇa is cold?\n8. What class of ārammaṇa is painful bodily feeling?\n9. What class of ārammaṇa is unpleasant mental feeling?\n10. What class of ārammaṇa is paññā (wisdom)?\n11. Is the word \"peace\" an ārammaṇa? If so, what class?\n12. How many doors are rūpa and how many nāma?\n13. Can visible object be experienced through the mind-door?\n14. Through how many doors does citta know dhammārammaṇa?\n15. How many classes of ārammaṇa are known through the mind-door?"
+    }
+  ],
+  "diagram": {
+    "type": "flow",
+    "title": "Quick Diagnostic for Any Chapter 16 Question",
+    "caption": "Three-step check for classifying any phenomenon by ārammaṇa and dvāra.",
+    "nodes": [
+      {
+        "label": "1. Identify Reality",
+        "description": "Determine whether it is a sense-object, subtle rūpa, sense-organ, citta, cetasika, nibbāna, or paññatti."
+      },
+      {
+        "label": "2. Assign Object Class",
+        "description": "Five sense-objects vs. dhammārammaṇa (all others)."
+      },
+      {
+        "label": "3. Assign Doorway(s)",
+        "description": "Sense-objects: matching sense-door + mind-door; dhammārammaṇa: mind-door only."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Sample Classification Check for Chapter 16 Items",
+      "caption": "Quick reference contrasting tangible objects with dhammārammaṇa items.",
+      "headers": [
+        "Item",
+        "Object Class (Ārammaṇa)",
+        "Doorway(s) Where Known"
+      ],
+      "rows": [
+        [
+          "Motion / Cold",
+          "Phoṭṭhabbārammaṇa (tangible)",
+          "Body-door and mind-door"
+        ],
+        [
+          "Cohesion / Bodysense",
+          "Dhammārammaṇa",
+          "Mind-door only"
+        ],
+        [
+          "Painful feeling / Paññā",
+          "Dhammārammaṇa (cetasika)",
+          "Mind-door only"
+        ],
+        [
+          "Lobha-mūla-citta",
+          "Dhammārammaṇa (citta)",
+          "Mind-door only (can itself know all 6 doors)"
+        ],
+        [
+          "Word \"peace\"",
+          "Dhammārammaṇa (paññatti)",
+          "Mind-door only"
+        ]
+      ]
+    }
+  ]
+}

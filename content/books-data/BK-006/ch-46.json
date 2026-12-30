@@ -1,0 +1,97 @@
+{
+  "id": "BK-006-ch-46",
+  "order": 46,
+  "headline": "The 17-Moment Sense-Door Process and Tadārammaṇa (Registering)",
+  "sectionScope": "Chapter 15 (Part 1): Lifespan of rūpa (17 citta-moments), the full 17-moment sense-door process, tadārammaṇa (registering/retention), plane restrictions, and mind-door follow-up",
+  "content": "Sense-objects—visible object, sound, odor, flavor, and tangible object—are all *rūpas*, which last longer than *nāma*: approximately **seventeen moments of *citta***. When a *rūpa* impinges on a sense-organ, the process does not begin with five-door adverting instantly. First come three *bhavaṅga* moments that do not experience the impinging *rūpa*: **past *bhavaṅga*** (*atīta-bhavaṅga*), **vibrating *bhavaṅga*** (*bhavaṅga-calana*), and **arrest-*bhavaṅga*** (*bhavaṅgupaccheda*).\n\nThen the sense-door process runs its full seventeen-moment course: (1) *atīta-bhavaṅga*, (2) *bhavaṅga-calana*, (3) *bhavaṅgupaccheda*, (4) *pañca-dvārāvajjana* (five-door adverting), (5) *dvi-pañca-viññāṇa* (sense-cognition), (6) *sampaṭicchana* (receiving), (7) *santīraṇa* (investigating), (8) *votthapana* (determining), (9–15) seven ***javana-cittas*** (“running through the object,” *kusala* or *akusala* for non-*arahats*), and (16–17) two ***tadārammaṇa-cittas*** (or *tadālambana*, literally “that object”). By the time the seventh *javana* falls away, fifteen moments have elapsed since *atīta-bhavaṅga*. If the *rūpa* arose together with *atīta-bhavaṅga*, it survives those **two final moments**, during which *vipākacittas* perform **registering** or **retention**—“hanging on” to that same object.\n\nNot every sense-door process completes all seventeen moments. If more than three *bhavaṅga* moments elapse before adverting begins, the *rūpa* expires before *tadārammaṇa* can arise. As the footnote notes from *Abhidhammattha Saṅgaha* (Ch. 4), sense-objects are classified by how far the process reaches: **very great** (full course through *tadārammaṇa*), **great** (ending after *javana*), **slight** (ending after *votthapana*), or **very slight** (no process starts).\n\n*Tadārammaṇa* occurs only in the **sensuous plane of existence** (*kāma-bhūmi*) following *kāmāvacara javana-cittas*; beings in *rūpa-brahma* and *arūpa-brahma* planes lack *tadārammaṇa* because they are born through *jhāna* away from gross sense-impressions. Furthermore, *tadārammaṇa* can operate through all six doors: if it occurs in a sense-door process, it can also occur in the succeeding mind-door process (a “clear object”; otherwise “obscure”). When the object is unpleasant, all *vipākacittas* in that process and its following mind-door process—including *tadārammaṇa*—are *akusala vipāka*; when pleasant, all are *kusala vipāka*.",
+  "keyTerms": [
+    {
+      "term": "atīta- / calana- / upaccheda-bhavaṅga",
+      "meaning": "The three baseline life-continuum moments (past, vibrating, arrest) preceding sense-door adverting when a rūpa impinges."
+    },
+    {
+      "term": "tadārammaṇa (tadālambana)",
+      "meaning": "Registering or retention-consciousness ('hanging on to that object'); up to two vipāka moments at positions 16–17 of a full process."
+    },
+    {
+      "term": "very great / great / slight / very slight object",
+      "meaning": "Abhidhammattha Saṅgaha taxonomy based on whether a sense-door process reaches tadārammaṇa, javana, votthapana, or fails to start."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Cognitive Psychology",
+      "concept": "Iconic / echoic sensory persistence",
+      "relation": "Tadārammaṇa briefly 'hanging on' to a sense-object after active evaluation (javana) parallels short-lived post-stimulus sensory buffering before the trace fades."
+    },
+    {
+      "stream": "Signal Processing",
+      "concept": "Windowed sampling against signal duration",
+      "relation": "The 17-moment limit models a fixed-duration physical signal (rūpa) where delayed initiation cuts off the trailing stages of the processing pipeline."
+    }
+  ],
+  "keyTakeaway": "A full sense-door process unfolds across 17 citta-moments matching one rūpa's lifespan—from three bhavaṅga moments through adverting, sensation, receiving, investigating, determining, and seven javanas to two vipāka registering moments (tadārammaṇa) occurring solely in the sensuous plane.",
+  "exercises": [],
+  "diagram": {
+    "type": "timeline",
+    "title": "The Complete 17-Moment Sense-Door Process",
+    "caption": "Duration of one material sense-object (rūpa) mapped against sequential cittas.",
+    "nodes": [
+      {
+        "label": "Moments 1–3: Bhavaṅga",
+        "description": "Atīta-bhavaṅga (past), bhavaṅga-calana (vibrating), and bhavaṅgupaccheda (arrest)."
+      },
+      {
+        "label": "Moments 4–8: Preliminaries",
+        "description": "Pañca-dvārāvajjana (4), dvi-pañca-viññāṇa (5), sampaṭicchana (6), santīraṇa (7), votthapana (8)."
+      },
+      {
+        "label": "Moments 9–15: 7 Javanas",
+        "description": "Kusala, akusala, or (for arahats) kiriya cittas 'running through the object.'"
+      },
+      {
+        "label": "Moments 16–17: Tadārammaṇa",
+        "description": "Two vipākacittas register ('hang on to') the object before the rūpa falls away."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Object Strength & Process Completion (Abhidhammattha Saṅgaha, Ch. 4)",
+      "caption": "How many stages complete before a 17-moment rūpa expires.",
+      "headers": [
+        "Object Classification",
+        "Last Stage Completed",
+        "Tadārammaṇa Present?",
+        "Mind-Door Equivalent"
+      ],
+      "rows": [
+        [
+          "Very great (atimahanta)",
+          "Tadārammaṇa (moments 16–17)",
+          "Yes (2 moments)",
+          "Clear object"
+        ],
+        [
+          "Great (mahanta)",
+          "7th Javana",
+          "No",
+          "Obscure object"
+        ],
+        [
+          "Slight (paritta)",
+          "Votthapana (2–3 times)",
+          "No",
+          "—"
+        ],
+        [
+          "Very slight (atiparitta)",
+          "Bhavaṅga only (process doesn't start)",
+          "No",
+          "—"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "BK-006-ch-40",
+  "order": 40,
+  "headline": "Functions of Citta: Relinking, Life-Continuum, Adverting, and Five Sense-Cognitions",
+  "sectionScope": "Chapter 13 (Part 1): Kicca (function), paṭisandhi, bhavaṅga, āvajjana (two adverting cittas), and the five pairs of sense-cognitions (pañca-viññāṇa)",
+  "content": "Chapter 13 introduces the principle that every *citta* arises to perform a specific function (*kicca*)—no *citta* arises functionless. Because we cling to a self, we overlook that ordinary acts such as seeing and hearing are discrete functions performed by distinct *cittas* rather than by a person.\n\nThe first two functions are **relinking** (*paṭisandhi*), performed by the single rebirth-consciousness at the start of life, and **life-continuum** (*bhavaṅga*), which maintains continuity throughout life during dreamless sleep and in the gaps between distinct doorway processes (for example, between seeing and thinking about what was seen).\n\nWhen a *rūpa* impinges on one of the five senses and the *bhavaṅga* stream is interrupted, the third function—**adverting** (*āvajjana-kicca*)—begins. Two *ahetuka kiriyacittas* perform adverting:\n\n- ***Pañca-dvārāvajjana-citta* (five-door-adverting consciousness):** the first *citta* of a sense-door process. Quoting *Visuddhimagga* (XIV, 107), this \"mind-element\" acts as the forerunner of eye-consciousness and the other sense-cognitions; its function is to advert, its proximate cause is the interruption of *bhavaṅga*, and it is associated with equanimity (*upekkhā*) only. It takes the name of the active doorway—e.g., *cakkhu-dvārāvajjana-citta* (eye-door) or *sota-dvārāvajjana-citta* (ear-door). Though arising countless times daily, it always falls away before seeing or hearing occurs.\n- ***Mano-dvārāvajjana-citta* (mind-door-adverting consciousness):** after the sense-door process ends and *bhavaṅga* intervenes, this rootless functional *citta* adverts to the object through the mind-door, preceding *kusala* or *akusala cittas*.\n\nFollowing sense-door adverting arise the **five sense-cognitions** (*pañca-viññāṇa*), each performed by one pair of *ahetuka vipākacittas* (one *akusala vipāka*, one *kusala vipāka*). These pure resultant moments simply experience their respective sense-object without liking, disliking, thinking, or knowing conventional names:\n\n1. **Seeing** (*dassana-kicca*) — *cakkhu-viññāṇa*, experiencing only visible object.\n2. **Hearing** (*savana-kicca*) — *sota-viññāṇa*, experiencing only sound.\n3. **Smelling** (*ghāyana-kicca*) — *ghāna-viññāṇa*, experiencing only odor.\n4. **Tasting** (*sāyana-kicca*) — *jivhā-viññāṇa*, experiencing only flavor (e.g. sweet or salty), without knowing its name.\n5. **Touching / bodily cognition** (*phusana-kicca*) — *kāya-viññāṇa*, experiencing tangible *rūpas*: solidity (hardness/softness), temperature (heat/cold), and motion (oscillation/pressure).",
+  "keyTerms": [
+    {
+      "term": "kicca",
+      "meaning": "Function of consciousness; every citta arises to perform a definite function such as relinking, life-continuum, adverting, or seeing."
+    },
+    {
+      "term": "āvajjana-kicca",
+      "meaning": "The function of adverting to a new object, performed by pañca-dvārāvajjana-citta (sense-doors) and mano-dvārāvajjana-citta (mind-door)."
+    },
+    {
+      "term": "pañca-viññāṇa (dvi-pañca-viññāṇa)",
+      "meaning": "The five pairs of rootless resultant sense-cognitions (seeing, hearing, smelling, tasting, touching), each having an akusala and a kusala vipāka form."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Cognitive Science",
+      "concept": "Pre-conceptual sensory transduction",
+      "relation": "Just as early sensory processing registers raw color, pitch, or pressure prior to semantic labeling and emotional valence, pañca-viññāṇa merely experiences its object without liking, disliking, or naming it."
+    },
+    {
+      "stream": "Philosophy of Mind",
+      "concept": "Functionalism",
+      "relation": "Analyzing consciousness through discrete causal roles (kicca) rather than a persistent homunculus parallels functionalist accounts of mental operations."
+    }
+  ],
+  "keyTakeaway": "Seeing, hearing, smelling, tasting, and touching are not acts of a self but bare rootless resultant functions (pañca-viññāṇa) preceded by the equally rootless functional adverting cittas (āvajjana); liking, disliking, and naming all belong to later cittas.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Opening Functions of a Sense-Door Process",
+    "caption": "From baseline life-continuum to pure resultant sense-cognition.",
+    "nodes": [
+      {
+        "label": "Paṭisandhi → Bhavaṅga",
+        "description": "Relinking begins life; life-continuum sustains it between doorway processes."
+      },
+      {
+        "label": "Āvajjana (Adverting)",
+        "description": "Pañca-dvārāvajjana-citta (ahetuka kiriya, upekkhā) turns toward the impinging rūpa."
+      },
+      {
+        "label": "Pañca-viññāṇa (Sense-Cognition)",
+        "description": "One of the five pairs of ahetuka vipākacittas barely sees, hears, smells, tastes, or touches."
+      },
+      {
+        "label": "Mind-Door Follow-Up",
+        "description": "Later, after bhavaṅga, mano-dvārāvajjana adverts to the object through the mind-door."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Functions of Citta Introduced in Chapter 13 (Part 1)",
+      "caption": "Class, root status, and object scope of each function.",
+      "headers": [
+        "Function (Pāli)",
+        "Citta Type(s)",
+        "Class & Roots",
+        "Object / Role"
+      ],
+      "rows": [
+        [
+          "Relinking (paṭisandhi)",
+          "19 types",
+          "Vipāka (ahetuka or sahetuka)",
+          "First citta of a lifespan; links previous life"
+        ],
+        [
+          "Life-continuum (bhavaṅga)",
+          "19 types",
+          "Vipāka (matches paṭisandhi)",
+          "Maintains continuity between processes"
+        ],
+        [
+          "Adverting (āvajjana)",
+          "2 (five-door & mind-door)",
+          "Ahetuka kiriyacitta",
+          "Turns toward new object at doorway"
+        ],
+        [
+          "Seeing (dassana)",
+          "2 (cakkhu-viññāṇa)",
+          "Ahetuka vipākacitta",
+          "Visible object only (no liking/naming)"
+        ],
+        [
+          "Hearing (savana)",
+          "2 (sota-viññāṇa)",
+          "Ahetuka vipākacitta",
+          "Sound only"
+        ],
+        [
+          "Smelling (ghāyana)",
+          "2 (ghāna-viññāṇa)",
+          "Ahetuka vipākacitta",
+          "Odor only"
+        ],
+        [
+          "Tasting (sāyana)",
+          "2 (jivhā-viññāṇa)",
+          "Ahetuka vipākacitta",
+          "Flavor only (without conventional name)"
+        ],
+        [
+          "Touching (phusana)",
+          "2 (kāya-viññāṇa)",
+          "Ahetuka vipākacitta",
+          "Solidity, temperature, and motion"
+        ]
+      ]
+    }
+  ]
+}

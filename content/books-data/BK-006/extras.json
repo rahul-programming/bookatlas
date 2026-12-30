@@ -1,0 +1,3107 @@
+{
+  "ideaCards": [
+    {
+      "id": "BK-006-idea-01",
+      "type": "Core Concept",
+      "title": "Unified Aim of the Tipiṭaka",
+      "content": "Vinaya (rules exposing defilements), Suttanta (contextual discourses), and Abhidhamma (analysis of ultimate realities) differ in form and granularity, yet all three share one goal: moving practitioners from theory (pariyatti) through practice (paṭipatti) to direct realization (paṭivedha)."
+    },
+    {
+      "id": "BK-006-idea-02",
+      "type": "Core Concept",
+      "title": "Ultimate Realities vs. Conventional Concepts",
+      "content": "Conventional terms (paññatti) like 'person,' 'table,' or 'body' are useful labels for assembled parts, whereas only the four paramattha dhammas—citta, cetasika, rūpa, and nibbāna—possess unchangeable characteristics that can be directly experienced."
+    },
+    {
+      "id": "BK-006-idea-03",
+      "type": "Core Concept",
+      "title": "Mutual Dependence of Nāma and Rūpa",
+      "content": "Mental phenomena (nāma) cognize an object while physical phenomena (rūpa) do not. Neither has independent efficient power; they arise in mutual dependence throughout conditioned existence."
+    },
+    {
+      "id": "BK-006-idea-04",
+      "type": "Core Concept",
+      "title": "The Four Jātis of Citta",
+      "content": "Every consciousness belongs to one of four natures (jāti): kusala (wholesome cause), akusala (unwholesome cause), vipāka (karmic result), or kiriya (inoperative, neither cause nor result). Separating vipāka from akusala stops us from mistaking unpleasant sense-impressions for aversion."
+    },
+    {
+      "id": "BK-006-idea-05",
+      "type": "Core Concept",
+      "title": "Citta and Its Fifty-Two Cetasikas",
+      "content": "Citta never arises alone; it is always accompanied by mental factors (cetasikas) that share the same object, base, and arising/falling moment while each performs a distinct function—such as feeling (vedanā), perception (saññā), volition (cetanā), mindfulness (sati), or greed (lobha)."
+    },
+    {
+      "id": "BK-006-idea-06",
+      "type": "Core Concept",
+      "title": "The Five Khandhas as Present-Moment Realities",
+      "content": "All conditioned paramattha dhammas regroup into five aggregates (khandhas): rūpa (materiality), vedanā (feeling), saññā (perception/memory), saṅkhāra (the other 50 cetasikas), and viññāṇa (all cittas). Distinguishing bodily feeling (vipāka) from mental feeling (kusala/akusala) reveals their rapid impermanence."
+    },
+    {
+      "id": "BK-006-idea-07",
+      "type": "Core Concept",
+      "title": "Accumulations and Wise Attention",
+      "content": "No controlling 'self' picks whether kusala or akusala cittas arise next. Responses to the same object diverge according to latent accumulations and whether wise attention (yoniso manasikāra) follows votthapana-citta or mano-dvārāvajjana-citta."
+    },
+    {
+      "id": "BK-006-idea-08",
+      "type": "Core Concept",
+      "title": "Defilements Live Inside the Citta",
+      "content": "People blame sights, sounds, or other people for provoking greed and anger, yet defilements are accumulated tendencies within the citta itself—not lodged in external objects. Freedom comes from knowing realities at the six doors, not suppressing or destroying the senses."
+    },
+    {
+      "id": "BK-006-idea-09",
+      "type": "Core Concept",
+      "title": "Vīthi-Cittas vs. Vīthimutta-Cittas",
+      "content": "Consciousness alternates between process-freed cittas (vīthimutta: rebirth, life-continuum bhavaṅga, and dying) and active cognitive processes (vīthi-cittas) running through the five sense-doors and the mind-door."
+    },
+    {
+      "id": "BK-006-idea-10",
+      "type": "Core Concept",
+      "title": "Samatha vs. Vipassanā",
+      "content": "Samatha (development of calm) aims at tranquillity and temporarily suppresses the five hindrances during jhāna. Vipassanā (insight) aims not at calm, but at directly knowing nāma and rūpa as anicca, dukkha, and anattā to eradicate wrong view and defilements permanently."
+    },
+    {
+      "id": "BK-006-idea-11",
+      "type": "Core Concept",
+      "title": "Nibbāna as the Unconditioned Dhamma",
+      "content": "Nibbāna is not a heavenly plane or place of continued existence—any realm where nāma and rūpa continue would perpetuate dukkha. As the unconditioned (asaṅkhata) reality, nibbāna is unborn, not-made, does not arise or fall away, and is the end of lobha, dosa, moha, and rebirth."
+    },
+    {
+      "id": "BK-006-idea-12",
+      "type": "Core Concept",
+      "title": "Immediate Fruition of Lokuttara Magga-Citta",
+      "content": "Unlike mundane kāmāvacara kusala (which yields vipāka later, never in the same process) or jhāna-kusala (which yields vipāka in a next life), each of the four magga-cittas arises only once in saṃsāra and is succeeded immediately in the same process by two or three phala-cittas."
+    },
+    {
+      "id": "BK-006-idea-13",
+      "type": "Core Concept",
+      "title": "Why Cittas Count as 89 or 121",
+      "content": "Both enumerations cover the exact same spectrum of consciousness: 54 kāmāvacara, 15 rūpāvacara, and 12 arūpāvacara cittas. The sole difference is counting lokuttara cittas either as 8 (magga and phala for 4 stages) or as 40 (multiplied by the 5 sets of jhāna-factors)."
+    },
+    {
+      "id": "BK-006-idea-14",
+      "type": "Core Concept",
+      "title": "Four Limbs of Stream-Winning",
+      "content": "No one stumbles into enlightenment without conditions. Entering the Noble Eightfold Path ('the stream') depends on four limbs: associating with the upright (good friend in Dhamma), hearing the good Dhamma, applying the mind critically, and conforming to the Dhamma in daily mindfulness."
+    },
+    {
+      "id": "BK-006-idea-15",
+      "type": "Core Concept",
+      "title": "Gotrabhū: Threshold Between Mundane and Lokuttara",
+      "content": "In the mind-door process of enlightenment, gotrabhū ('change of lineage') is the final kāmāvacara citta before the plane shift. It is the very first citta to take nibbāna as its object, yet remains mundane and does not eradicate defilements—that belongs strictly to the following magga-citta."
+    },
+    {
+      "id": "BK-006-idea-16",
+      "type": "Core Concept",
+      "title": "The Enlightenment Javana Sequence in Scripture",
+      "content": "In the enlightenment mind-door process, mano-dvārāvajjana adverts to one characteristic (anicca, dukkha, or anattā), followed by parikamma (optional), upacāra, anuloma, gotrabhū, magga-citta, and 2–3 phala-cittas. The Paṭṭhāna explicitly names anuloma, gotrabhū, magga, and two phala-cittas under Proximity Condition."
+    },
+    {
+      "id": "BK-006-idea-17",
+      "type": "Core Concept",
+      "title": "Awakening in the Midst of Daily Life",
+      "content": "Because enlightenment lasts only a few split-second citta moments and vipassanā observes ordinary realities, solitude is not mandatory. Sāriputta attained arahatship while fanning the Buddha, Dīghanakha became a sotāpanna while listening, and Khemaka awakened while preaching."
+    },
+    {
+      "id": "BK-006-idea-18",
+      "type": "Core Concept",
+      "title": "Sa-upādi-sesa vs. An-upādi-sesa Nibbāna",
+      "content": "A living arahat exemplifies sa-upādi-sesa-nibbāna: all defilements and future rebirths are cut off, yet the five khandhas still run and residual past kamma can ripen without sorrow. At final passing, an-upādi-sesa-nibbāna marks the utter cessation of citta, cetasika, and rūpa."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Chariot (Conventional vs. Ultimate Reality)",
+      "explanation": "Just as 'chariot' is merely a conventional label applied when axle, wheels, and frame are assembled together, terms like 'person' or 'body' point to no enduring entity beyond the four paramattha dhammas."
+    },
+    {
+      "title": "Passengers and a Boat Crossing the Sea (Nāma & Rūpa)",
+      "explanation": "Mental phenomena (nāma) and physical phenomena (rūpa) lack independent efficient power; they rely on one another to operate just as passengers and a boat depend on each other to cross the sea (Visuddhimagga XVIII, 34–36)."
+    },
+    {
+      "title": "Tasting Rivers in Ocean Water (Distinguishing Cetasikas)",
+      "explanation": "As Nāgasena illustrates in the Milindapañha, separating co-arising citta and individual cetasikas is even subtler than tasting seawater to tell apart the waters of different rivers—requiring developed wisdom rather than casual introspection."
+    },
+    {
+      "title": "The Sound of a Lute (Impermanence of Khandhas)",
+      "explanation": "Conditioned aggregates arise and vanish instantaneously without remaining stored anywhere, just as a musical note sounded by a lute exists only briefly in the moment it is struck and then is completely gone."
+    },
+    {
+      "title": "Red-Hot Iron Pin and Searing Instruments (Fire Discourse, SN 35.194)",
+      "explanation": "The Buddha uses shocking images—searing the eye with a red-hot pin or ear with an iron spike—only to pivot away from self-harm toward the liberating contemplation that eye, object, consciousness, contact, and feeling are impermanent."
+    },
+    {
+      "title": "Three Responses to Smelling Delicious Food (Accumulations)",
+      "explanation": "The exact same olfactory object triggers greed (lobha) in someone attached to food, generosity (dāna) in one inclined to offer it to monks, and insight (paññā) in one who recognizes odor simply as an impermanent rūpa."
+    },
+    {
+      "title": "The Unborn, Not-Become, Not-Made (Udāna VIII.3)",
+      "explanation": "Just as there can be an escape from a trapped condition only if an exit exists outside it, liberation from born, compounded, and conditioned realities is possible solely because unconditioned nibbāna exists."
+    },
+    {
+      "title": "Licchavi Archers Shooting Through a Keyhole (SN 56.45)",
+      "explanation": "Splitting an arrow shot after shot through a tiny keyhole is an extraordinary mundane feat—yet piercing a single hair split seven times with another strand, and even more so penetrating the Four Noble Truths, is vastly harder."
+    },
+    {
+      "title": "Piercing a Sevenfold-Split Hair (Subtlety of the Four Noble Truths)",
+      "explanation": "Paired with the Licchavi archery simile, splitting a hair seven times over and piercing it with another strand illustrates the precision needed for vipassanā, encouraging earnest non-heedlessness rather than despair."
+    },
+    {
+      "title": "Interstellar Darkness vs. Ignorance (Gross Darkness, SN 56.46)",
+      "explanation": "Even the impenetrable gloom of interstellar space untouched by sun or moon is less fearsome than failing to understand the Four Noble Truths, for ignorance drives beings repeatedly into the darkness of rebirth, aging, and death."
+    },
+    {
+      "title": "Fanning the Buddha (Sāriputta's Arahatship, MN 74)",
+      "explanation": "Sāriputta awakened not in a secluded forest cave but while performing a simple daily task—standing behind the Buddha fanning him—demonstrating that insight matures amidst ordinary activities."
+    },
+    {
+      "title": "Cutting Off Becoming's Stream (Itivuttaka II.7)",
+      "explanation": "In both the living arahat (with base remaining) and final parinibbāna (without base remaining), the 'stream' of craving and rebirth is likened to a current severed at its source so future becomings utterly cease."
+    }
+  ],
+  "mindMap": {
+    "label": "Abhidhamma in Daily Life",
+    "description": "Complete concept map covering all 83 sections, key Pāli terms, review exercises, and structural models.",
+    "children": [
+      {
+        "label": "Sec. 01: Front Matter, Table of Contents, and Preface",
+        "description": "Publication Info (4th ed., Zolag 2010), Table of Contents (Chapters 1–24), and Preface",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Abhidhamma is not dry theoretical speculation apart from everyday life: its seven books and commentaries serve the same liberating goal as the Vinaya and Suttanta—turning conceptual study (pariyatti) into direct awareness of realities appearing through the six doors (paṭipatti) and eventual realization (paṭivedha)."
+          },
+          {
+            "label": "Tipiṭaka",
+            "description": "The 'Three Baskets' of the Buddha's teachings—Vinaya (discipline), Suttanta (discourses), and Abhidhamma (higher dhamma)—all directed toward the eradication of defilements."
+          },
+          {
+            "label": "Abhidhamma",
+            "description": "'Higher dhamma' or 'dhamma in detail' (prefix abhi = preponderance/distinction), analyzing all mental and physical realities appearing through the six doors."
+          },
+          {
+            "label": "Pariyatti / Paṭipatti / Paṭivedha",
+            "description": "The three-stage progression of Dhamma: theoretical study (pariyatti) leading to practical awareness (paṭipatti), culminating in direct realization of truth (paṭivedha)."
+          },
+          {
+            "label": "Dhamma",
+            "description": "Everything that is real and can be experienced through the senses and the mind—such as seeing, color, feeling, and even defilements."
+          },
+          {
+            "label": "Abhidhammattha Saṅgaha",
+            "description": "A concise encyclopedia of Abhidhamma composed by Ācariya Anuruddha between the 8th and 12th centuries CE, synthesizing the seven canonical books."
+          },
+          {
+            "label": "Model: From Scriptural Study to Direct Realization",
+            "description": "How the three Baskets of the Tipiṭaka feed the threefold path outlined in the Preface."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 02: Nāma, Rūpa, and the Four Jātis of Citta",
+        "description": "Chapter 1: The Four Paramattha Dhammas (pages 5–6)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Everyday 'self' is merely a conventional label for mutually dependent, impermanent nāma (which experiences objects) and rūpa (which does not); every citta takes an ārammaṇa and belongs to one of four jātis—kusala, akusala, vipāka, or kiriya."
+          },
+          {
+            "label": "Paramattha Dhamma",
+            "description": "An absolute or ultimate reality whose characteristic can be directly experienced regardless of conventional naming."
+          },
+          {
+            "label": "Nāma / Rūpa",
+            "description": "Mental phenomena that experience an object (nāma) versus physical phenomena that do not experience anything (rūpa)."
+          },
+          {
+            "label": "Ārammaṇa",
+            "description": "The object known or experienced by a citta; no citta ever arises without an ārammaṇa."
+          },
+          {
+            "label": "Jāti",
+            "description": "Literally 'birth' or 'nature'; the fourfold moral-causal classification of cittas into kusala, akusala, vipāka, and kiriya."
+          },
+          {
+            "label": "Model: Nāma vs. Rūpa: Fundamental Distinction",
+            "description": "Mutually dependent ultimate realities lacking independent efficient power (Visuddhimagga XVIII, 34–36)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 03: Planes of Citta and the Fifty-Two Cetasikas",
+        "description": "Chapter 1: The Four Paramattha Dhammas (pages 7–8)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Citta never arises alone: across 89/121 types and three planes (sensuous, jhāna, lokuttara), it always co-arises with cetasikas—including seven universals such as feeling (vedanā), contact (phassa), and perception (saññā)—plus either unwholesome (akusala) or beautiful (sobhana) factors."
+          },
+          {
+            "label": "Bhūmi (Plane of Citta)",
+            "description": "The domain in which a citta operates: sensuous plane (kāmāvacara), absorption (jhāna), or supramundane (lokuttara, experiencing nibbāna)."
+          },
+          {
+            "label": "Cetasika",
+            "description": "Mental factors (52 in total) that arise and fall away together with citta, sharing its object while performing distinct functions."
+          },
+          {
+            "label": "Vedanā",
+            "description": "The universal cetasika of feeling (pleasant, unpleasant, or indifferent); citta itself cognizes but does not feel."
+          },
+          {
+            "label": "Phassa",
+            "description": "The universal cetasika of contact, which 'contacts' the object so that citta can experience it."
+          },
+          {
+            "label": "Saññā",
+            "description": "The universal cetasika of perception or remembrance, which 'marks' an object for later recognition like a carpenter marking timber."
+          },
+          {
+            "label": "Model: From Harsh Sound to Reactive Aversion",
+            "description": "Why distinguishing vipāka from akusala matters in daily life (Ch. 1, p. 7)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 04: Rūpa, Nibbāna, and Conditioned vs. Unconditioned Realities",
+        "description": "Chapter 1: The Four Paramattha Dhammas (pages 9–10)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "All twenty-eight rūpas arise in clusters built on the four Great Elements (solidity, cohesion, temperature, motion), making 'hardness' real while 'body' and 'table' are mere concepts; among the four paramattha dhammas, only nibbāna is unconditioned (asaṅkhata), never arising, ceasing, or experiencing an object."
+          },
+          {
+            "label": "Mahā-bhūta-rūpa",
+            "description": "The four Great Elements of matter: Earth (solidity/hardness), Water (cohesion), Fire (temperature), and Wind (motion/pressure)."
+          },
+          {
+            "label": "Upādā-rūpa",
+            "description": "Derived rūpas (such as the five physical sense-organs and sense-objects) that always arise in groups alongside the four Great Elements."
+          },
+          {
+            "label": "Saṅkhāra / Saṅkhata Dhamma",
+            "description": "Conditioned realities (citta, cetasika, rūpa) formed by combinations of conditions; they must fall away when those conditions cease."
+          },
+          {
+            "label": "Nibbāna (Asaṅkhata Dhamma)",
+            "description": "The fourth paramattha dhamma: unconditioned nāma that neither arises nor falls away, does not experience an object, but can be the object of wisdom."
+          },
+          {
+            "label": "Model: The Four Paramattha Dhammas",
+            "description": "Cross-classifying the four ultimate realities by mentality/materiality and conditionality."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 05: The Three Characteristics and Chapter 1 Review Questions",
+        "description": "Chapter 1: The Four Paramattha Dhammas (page 11 — Conclusion & Questions)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Conditioned realities (citta, cetasika, rūpa) are anicca, dukkha, and anattā; nibbāna is neither anicca nor dukkha, yet all four paramattha dhammas share the characteristic of anattā (non-self)."
+          },
+          {
+            "label": "Anicca",
+            "description": "Impermanence; applies to all conditioned dhammas (citta, cetasika, rūpa), not to nibbāna."
+          },
+          {
+            "label": "Dukkha",
+            "description": "Suffering or unsatisfactoriness inherent in all conditioned dhammas because they are impermanent."
+          },
+          {
+            "label": "Anattā",
+            "description": "Non-self; applies universally to all four paramattha dhammas, including nibbāna (Dhammapada v. 279)."
+          },
+          {
+            "label": "Practice: Question 1",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Question 2",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Question 3",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Question 4",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Question 5",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Question 6",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Scope of the Three Characteristics (Tilakkhaṇa)",
+            "description": "Which characteristics apply to conditioned dhammas vs. unconditioned nibbāna."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 06: Mapping Paramattha Dhammas to the Five Khandhas",
+        "description": "Chapter 2: The Five Khandhas (pages 13–14)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The five khandhas simply reorganize the three conditioned paramattha dhammas—splitting the 52 cetasikas into vedanā, saññā, and the remaining 50 (saṅkhārakkhandha)—to reveal that mind and matter arise and vanish like the sound of a lute, with no store before or after."
+          },
+          {
+            "label": "Khandha",
+            "description": "'Group' or 'aggregate'; the fivefold classification of all conditioned realities (rūpa, vedanā, saññā, saṅkhāra, viññāṇa). Nibbāna is not a khandha."
+          },
+          {
+            "label": "Saṅkhārakkhandha",
+            "description": "The aggregate of 'mental formations' or 'activities' comprising the 50 cetasikas other than vedanā and saññā (distinct from saṅkhāra dhamma, which means all conditioned realities)."
+          },
+          {
+            "label": "Viññāṇakkhandha",
+            "description": "The aggregate of consciousness, comprising all 89 (or 121) cittas. Synonyms: viññāṇa, mano, citta."
+          },
+          {
+            "label": "Bodily Feeling",
+            "description": "Nāma conditioned by physical bodysense; either painful (akusala vipāka) or pleasant (kusala vipāka)—never indifferent."
+          },
+          {
+            "label": "Model: Re-mapping Paramattha Dhammas into the Five Khandhas",
+            "description": "Nibbāna is unconditioned and stands outside the khandha classification."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 07: Sixfold Feelings, Impermanence, and the Khandhas of Clinging",
+        "description": "Chapter 2: The Five Khandhas (pages 15–16)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "All feelings arise from impermanent contact through the six doors and cease without leaving a trace; freeing the mind from taking the five khandhas as 'I' or 'mine' lets one experience bodily sickness without mental sickness."
+          },
+          {
+            "label": "Akusala Vipāka vs. Dosa",
+            "description": "Painful bodily feeling is karmic result (vipāka) still felt by arahats; unpleasant mental feeling is unwholesome aversion (dosa), eradicated upon arahatship."
+          },
+          {
+            "label": "Sixfold Feeling",
+            "description": "Feelings classified by contact through the six doors: eye, ear, nose, tongue, body-sense, and mind."
+          },
+          {
+            "label": "Upādānakkhandha",
+            "description": "'Khandhas of clinging'—the five aggregates regarded as 'I' or 'mine' by non-arahats, resulting in sorrow whenever they change."
+          },
+          {
+            "label": "Nakulapitar Principle",
+            "description": "The Buddha's counsel to the elderly householder Nakulapitar: 'Though my body is sick, my mind shall not be sick.'"
+          },
+          {
+            "label": "Model: Clinging vs. Non-Clinging to the Five Khandhas",
+            "description": "Contrasting Sāriputta's explanation of Nakulapitar's illness with Sickness II contemplation."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 08: Body Sick, Mind Not Sick: Non-Clinging to the Five Khandhas and the Four Noble Truths",
+        "description": "Chapter 2 (cont.): The Five Khandhas (pp. 17–18) — freedom from sorrow through not taking the khandhas as self, the Four Noble Truths from the Kindred Sayings (SN III, Khandhavagga), and the fourteen review questions.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Freedom from mental sorrow does not require halting bodily decay; it comes from abandoning the view that any of the five impermanent khandhas is 'I' or 'mine' through the Noble Eightfold Path."
+          },
+          {
+            "label": "Ariyan disciple (ariya-sāvaka)",
+            "description": "A well-taught noble disciple who does not regard any of the five khandhas as self, belonging to self, or containing self."
+          },
+          {
+            "label": "Five khandhas of grasping (upādānakkhandha)",
+            "description": "The five aggregates—form, feeling, perception, mental formations, and consciousness—identified in the First Noble Truth as dukkha."
+          },
+          {
+            "label": "Dukkha",
+            "description": "Unsatisfactoriness, suffering, or ill inherent in conditioned, impermanent phenomena."
+          },
+          {
+            "label": "Arahat",
+            "description": "One who has attained the final stage of enlightenment and will be free from the khandhas after their final lifespan."
+          },
+          {
+            "label": "Practice: Chapter 2 Review Questions (1–14)",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: The Four Noble Truths Through the Five Khandhas",
+            "description": "How the Buddha frames suffering and liberation directly around the khandhas of grasping (SN III, §104)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 09: The Artistic Mind: Citta, Accumulation of Inclinations, Degrees of Defilement, and the Law of Kamma",
+        "description": "Chapter 3: Different Aspects of Citta (pp. 19–20) — proving citta through daily life and art, the Atthasālinī painter simile, continuity and accumulation, the three degrees of kilesa, and introduction to kamma and vipāka.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Even though each citta perishes immediately, its uninterrupted succession lets inclinations, defilements (subtle, medium, gross), and kamma accumulate—shaping both our character and the vipāka we experience."
+          },
+          {
+            "label": "Citta",
+            "description": "Consciousness; a mental reality that knows or experiences an object, distinct from physical phenomena (rūpa)."
+          },
+          {
+            "label": "Kilesa (Defilements)",
+            "description": "Impure mental inclinations such as lobha (attachment/greed), dosa (aversion/anger), and moha (ignorance), occurring in subtle, medium, and gross degrees."
+          },
+          {
+            "label": "Kamma",
+            "description": "Mental volition or intention that motivates wholesome (kusala) or unwholesome (akusala) deeds and accumulates to condition future results."
+          },
+          {
+            "label": "Vipākacitta",
+            "description": "A resultant consciousness that experiences a pleasant or unpleasant object as the fruit of one's own past deed."
+          },
+          {
+            "label": "Model: Three Degrees of Defilement (Kilesa)",
+            "description": "Escalating intensity from dormant latent tendencies to overt unwholesome action."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 10: One Citta at a Time: Kamma's Fruit, Uninterrupted Rebirth, and the Six Sense-Doors",
+        "description": "Chapter 3 (cont.): Different Aspects of Citta (pp. 21–22) — kusala and akusala vipāka, responsibility for one's own kamma, continuity across lives, the single-citta-at-a-time rule, and experiencing objects through the six doors.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Each citta arises alone, experiences one object through one of the six doors, and passes away instantly—yet this unbroken stream transmits both kamma-conditioned vipāka and accumulated character across lives."
+          },
+          {
+            "label": "Kusala / Akusala vipāka",
+            "description": "Resultant consciousness experiencing a pleasant (kusala vipāka) or unpleasant (akusala vipāka) object through the five senses due to one's own past kamma."
+          },
+          {
+            "label": "Rebirth-consciousness (paṭisandhi-citta)",
+            "description": "The first citta of the next life, immediately succeeding the last citta of the previous life and preserving the continuity of accumulations."
+          },
+          {
+            "label": "Six doors (dvāra)",
+            "description": "Eye, ear, nose, tongue, bodysense, and mind—the channels through which citta encounters its respective objects."
+          },
+          {
+            "label": "Proximate cause",
+            "description": "The immediate external trigger for an experience (e.g., another's blow), distinct from the underlying kamma that produces one's own vipāka."
+          },
+          {
+            "label": "Model: Uninterrupted Continuity of Citta Across Lives",
+            "description": "How accumulations and kamma persist despite each citta lasting only an instant."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 11: The World Within a Fathom-Long Body: Rohitassa's Question and the End of Suffering",
+        "description": "Chapter 3 (cont.): Different Aspects of Citta (pp. 23–24) — experiential knowledge vs. theory, the 'world' as momentary sense objects, the Rohitassa Sutta (AN 4:45), and Chapter 3 review questions.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The 'end of the world'—the cessation of suffering—cannot be reached by outward travel; it is realized by directly knowing the fleeting sensory world inside this very fathom-long body and mind."
+          },
+          {
+            "label": "The world (loka)",
+            "description": "In Abhidhamma terms, the momentary objects experienced through the six doors—visible object, sound, odour, flavour, tangible, and mental objects."
+          },
+          {
+            "label": "Rohitassa",
+            "description": "A deva who in a past life was a skywalking hermit unable to travel to the world's end even after a century of cosmic strides."
+          },
+          {
+            "label": "Brahmacariya",
+            "description": "The holy life; disciplined practice aimed at knowing the world within oneself and ending suffering."
+          },
+          {
+            "label": "Practice: Chapter 3 Review Questions (1–3)",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Two Ways of Seeking the End of the World",
+            "description": "External spatial travel versus inward direct knowledge in the Rohitassa Sutta (AN 4:45)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 12: Knowing Wholesome from Unwholesome: The Three Akusala Roots and the Characteristic of Lobha",
+        "description": "Chapter 4: The Characteristic of Lobha (pp. 25–26) — the four classes of citta, kusala vs. akusala, the three unwholesome roots (lobha, dosa, moha), the Visuddhimagga portrait of lobha, and the five strands of sense-pleasure.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Because ignorance (moha) accompanies every akusala citta, people easily confuse pleasant attachment (lobha) with wholesomeness—making clear classification of mind essential for recognizing subtle daily clinging."
+          },
+          {
+            "label": "Kusala / Akusala",
+            "description": "Wholesome (healthy, faultless, skillful, yielding happy results) versus unwholesome (yielding unhappy results) classes of citta."
+          },
+          {
+            "label": "Dāna, Sīla, Bhāvanā",
+            "description": "The three domains of wholesome activity: generosity, moral conduct, and mental development (samatha and vipassanā)."
+          },
+          {
+            "label": "Mūla / Hetu (Roots)",
+            "description": "The three unwholesome roots—lobha (attachment), dosa (aversion), and moha (ignorance)—used to classify akusala cittas."
+          },
+          {
+            "label": "Lobha",
+            "description": "Attachment, greed, or craving; a cetasika characterized by grasping (like birdlime), sticking (like meat in a hot pan), and not giving up (like lampblack dye)."
+          },
+          {
+            "label": "Five strands of sense-pleasures",
+            "description": "Agreeable, enticing visible objects, sounds, smells, tastes, and touches cognizable through the five physical senses (MN 13)."
+          },
+          {
+            "label": "Model: The Three Groups of Akusala Cittas by Root (Mūla)",
+            "description": "How moha (ignorance) underlies all unwholesome consciousness, joined by lobha or dosa in two-rooted types."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 13: Pleasure Versus Peril: Attachment, Aging, Wrong View (Diṭṭhi), and the Eight Lobha-Mūla-Cittas",
+        "description": "Chapter 4 (cont.): The Characteristic of Lobha (pp. 27–28) — pleasant feeling with lobha vs. mettā, perils of sense-pleasures and material beauty (MN 13), kinds of wrong view (diṭṭhi), and introduction to the eight lobha-mūla-cittas.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Pleasant feeling is morally ambiguous—it arises with both lobha and kusala—and attachment becomes far deeper when paired with wrong views (diṭṭhi) about self, permanence, or the irrelevance of kamma."
+          },
+          {
+            "label": "Vedanā (Feeling)",
+            "description": "A universal cetasika arising with every citta; takes the moral quality (kusala or akusala) of the consciousness it accompanies."
+          },
+          {
+            "label": "Mettā (Loving-kindness)",
+            "description": "A wholesome state that may share pleasant feeling with lobha, yet differs fundamentally in characteristic."
+          },
+          {
+            "label": "Diṭṭhi (Wrong view)",
+            "description": "An unwholesome cetasika arising only with lobha-mūla-citta; includes self-belief (eternalism or annihilationism) and denial of kamma and vipāka."
+          },
+          {
+            "label": "Diṭṭhigata-sampayutta / vippayutta",
+            "description": "Associated with wrong view (4 types of lobha-mūla-citta) versus dissociated from wrong view (4 types of lobha-mūla-citta)."
+          },
+          {
+            "label": "Model: Lobha-Mūla-Citta With vs. Without Wrong View (Diṭṭhi)",
+            "description": "The primary two-way split of the eight lobha-mūla-cittas introduced at the close of this section."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 14: Anatomy of the Eight Lobha-Mūla-Cittas: Feeling, Wrong View, and Prompted vs. Unprompted Clinging",
+        "description": "Chapter 4 (cont.): The Characteristic of Lobha (pp. 29–30) — pleasant vs. indifferent feeling, asaṅkhārika vs. sasaṅkhārika, full Pali enumeration of the eight lobha-mūla-cittas, daily-life examples, and Chapter 4 review questions.",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Attachment is far more subtle than intense craving: across eight distinct types combining feeling, wrong view, and spontaneity, lobha quietly drives even ordinary neutral habits like standing up or reaching for an object."
+          },
+          {
+            "label": "Somanassa / Upekkhā",
+            "description": "Pleasant feeling (somanassa-sahagata) and indifferent feeling (upekkhā-sahagata); lobha-mūla-cittas never arise with unpleasant feeling."
+          },
+          {
+            "label": "Asaṅkhārika (Unprompted)",
+            "description": "Spontaneous, uninduced, keen consciousness arising without external or internal urging."
+          },
+          {
+            "label": "Sasaṅkhārika (Prompted)",
+            "description": "Induced, sluggish consciousness urged on by oneself or by another's advice or persuasion."
+          },
+          {
+            "label": "Practice: Chapter 4 Review Questions (1–3)",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: The 8 Lobha-Mūla-Cittas (Grouped by Feeling & Wrong View)",
+            "description": "Each quadrant contains two types: one unprompted (asaṅkhārika) and one prompted (sasaṅkhārika)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 15: Subtle Lobha, Vinaya Discipline, and the Ten Akusala Kamma-Pathas",
+        "description": "Chapter 5: Different Degrees of Lobha (pp. 31–32)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Attachment operates on both gross and subtle levels, accumulating with every lobha-mūla-citta; the Suttanta, Vinaya, and Abhidhamma together help us observe these subtle motivations before they ripen into the ten akusala kamma-pathas."
+          },
+          {
+            "label": "Lobha (Attachment)",
+            "description": "An unwholesome root ranging from gross greed to subtle enjoyment (e.g., delighting in a lotus scent or music), accumulated with every lobha-mūla-citta and eradicated only by wisdom."
+          },
+          {
+            "label": "Kamma / Cetanā",
+            "description": "The mental factor (cetasika) of intention or volition arising with citta; used more broadly for the deeds willed by cetanā."
+          },
+          {
+            "label": "Kamma-patha",
+            "description": "Literally 'course of action'—the ten unwholesome (akusala) or wholesome (kusala) deeds accomplished through body, speech, or mind."
+          },
+          {
+            "label": "Moha (Ignorance)",
+            "description": "The unwholesome root accompanying every akusala citta and therefore present in all ten akusala kamma-pathas."
+          },
+          {
+            "label": "Vinaya (Pācittiya rules)",
+            "description": "Monastic discipline rules—such as Pācittiya 53 and 85—designed to cultivate watchfulness over subtle akusala impulses in daily conduct and speech."
+          },
+          {
+            "label": "Model: From Subtle Lobha to Akusala Kamma-Patha",
+            "description": "How unwholesome roots accumulate through everyday experience and condition unwholesome courses of action."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 16: The Ten Akusala Kamma-Pathas, Three Grave Wrong Views, and Stages of Eradicating Lobha",
+        "description": "Chapter 5: Different Degrees of Lobha (pp. 33–34)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The ten akusala kamma-pathas arise from lobha or dosa (always with moha), including three grave wrong views; freeing oneself begins when the sotāpanna eradicates diṭṭhi, though subtle attachment and conceit persist until arahatship."
+          },
+          {
+            "label": "Ahetuka-diṭṭhi",
+            "description": "The wrong view (mental akusala kamma-patha) asserting there is no cause for the existence of beings or for their purity or corruption."
+          },
+          {
+            "label": "Akiriyā-diṭṭhi",
+            "description": "The wrong view asserting there are no wholesome or unwholesome deeds that produce results."
+          },
+          {
+            "label": "Natthika-diṭṭhi",
+            "description": "Annihilation view—the belief that kamma has no results and that there is no further life after death."
+          },
+          {
+            "label": "Diṭṭhigata-sampayutta vs. Vippayutta",
+            "description": "The four lobha-mūla-cittas accompanied by wrong view (eradicated by the sotāpanna) versus the four without wrong view (which still carry conceit until arahatship)."
+          },
+          {
+            "label": "Conceit (Māna)",
+            "description": "Subtle self-upholding that compares oneself with others as better, equal, or even inferior; arises only with diṭṭhigata-vippayutta lobha-mūla-cittas and ends only at arahatship."
+          },
+          {
+            "label": "Model: Lobha-Mūla-Cittas: With Wrong View vs. Without Wrong View",
+            "description": "How enlightenment separates the eight types of attachment-rooted consciousness into two eradication tiers."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 17: The Four Stages of Enlightenment and Dwelling at Ease",
+        "description": "Chapter 5: Different Degrees of Lobha (p. 35, incl. Questions)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Attachment is dismantled progressively across the four stages of enlightenment until the arahat, seeing the arising and ceasing of all objects, ceases to cling and dwells at ease."
+          },
+          {
+            "label": "Sakadāgāmī (Once-returner)",
+            "description": "The second stage of enlightenment; has attenuated lobha further than the sotāpanna."
+          },
+          {
+            "label": "Anāgāmī (Non-returner)",
+            "description": "The third stage of enlightenment; free of clinging to five-sense objects, but still retains conceit and clinging to rebirth."
+          },
+          {
+            "label": "Arahat (Perfected One)",
+            "description": "The fourth and final stage of enlightenment; has eradicated all forms of lobha and attains the end of rebirth, dwelling at ease."
+          },
+          {
+            "label": "Dwelling at Ease",
+            "description": "The arahat's freedom from sorrow amidst the instability and cessation of conditioned sense-objects and mind-states."
+          },
+          {
+            "label": "Practice: Chapter 5 Review Questions (p. 35)",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Progressive Eradication of Lobha Across Four Stages",
+            "description": "Each stage of awakening eliminates a deeper layer of attachment, culminating in arahatship."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 18: The Characteristic of Dosa: Self-Harm, Fear, Sadness, and Companion Cetasikas",
+        "description": "Chapter 6: The Characteristic of Dosa (pp. 37–38)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Dosa harms the angry person like a rival's curse and spans anger, fear, and grief (conditioned by lobha); recognizing it alongside kukkucca, issā, macchariya, and domanassa vedanā exposes its true root."
+          },
+          {
+            "label": "Dosa (Aversion / Anger)",
+            "description": "An akusala cetasika and unwholesome root (akusala hetu) characterized by aversion toward the experienced object; encompasses anger, fear, sadness, and slight uneasiness."
+          },
+          {
+            "label": "Kukkucca (Regret / Worry)",
+            "description": "An akusala cetasika arising with dosa-mūla-citta when brooding over bad deeds done or good deeds omitted in the past."
+          },
+          {
+            "label": "Issā (Envy)",
+            "description": "An akusala cetasika arising with dosa-mūla-citta when disliking another person's enjoyment of pleasant things."
+          },
+          {
+            "label": "Macchariya (Stinginess)",
+            "description": "An akusala cetasika arising with dosa-mūla-citta when unwilling for others to share in one's good fortune."
+          },
+          {
+            "label": "Domanassa Vedanā",
+            "description": "Unpleasant mental feeling that invariably accompanies every dosa-mūla-citta."
+          },
+          {
+            "label": "Model: The Dosa Constellation: Conditioning and Manifestations",
+            "description": "How attachment and ignorance feed dosa-mūla-citta and its companion mental factors."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 19: Two Types of Dosa-Mūla-Citta, Akusala Vipāka, and Evil Speech",
+        "description": "Chapter 6: The Characteristic of Dosa (pp. 39–40)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Both unprompted and prompted dosa-mūla-cittas react to fleeting unpleasant vipāka with aversion, fueling killing, vandalism, and destructive speech like Kokāliya's slander; training rules and mettā curb accumulation while wisdom uproots the latent tendency."
+          },
+          {
+            "label": "Paṭigha",
+            "description": "A synonym for dosa (aversion/anger) used in Abhidhamma classifications of dosa-mūla-citta."
+          },
+          {
+            "label": "Asaṅkhārika vs. Sasaṅkhārika",
+            "description": "Unprompted (spontaneous) versus prompted (induced, e.g., by being reminded of an offense) types of dosa-mūla-citta."
+          },
+          {
+            "label": "Akusala Vipāka",
+            "description": "Unwholesome resultant consciousness—an unpleasant sense-experience caused by one's own past unwholesome kamma rather than by another person."
+          },
+          {
+            "label": "Precepts as Training Rules",
+            "description": "Guidelines supporting the development of wisdom rather than absolute commandments, recognizing that defilements are anattā and conditioned."
+          },
+          {
+            "label": "Mettā (Loving-kindness)",
+            "description": "Wholesome mental quality cultivated to prevent further accumulation of dosa, though wisdom alone eradicates its latent tendency."
+          },
+          {
+            "label": "Model: The Two Types of Dosa-Mūla-Citta",
+            "description": "Both share unpleasant feeling (domanassa) and aversion (paṭigha), differing only in whether they are prompted."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 20: The Karaṇīya Mettā-Sutta, Non-Enmity, and Eradicating Dosa Stage by Stage",
+        "description": "Chapter 6: The Characteristic of Dosa (pp. 41–42, incl. Questions)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Wrath is quelled only by not-wrath and boundless mettā; while dosa is fully uprooted at the anāgāmī stage, mindful awareness of dosa as fleeting nāma reduces brooding and builds compassion."
+          },
+          {
+            "label": "Divine Abiding (Brahmavihāra)",
+            "description": "Sustaining unbounded loving-kindness (mettā) and mindfulness toward all beings in every posture without enemy or foe."
+          },
+          {
+            "label": "Not-Wrath (Avera)",
+            "description": "The timeless rule from Mahāvagga X, 349: wrath is never calmed by wrath, only by letting go of resentful brooding."
+          },
+          {
+            "label": "Anāgāmī (Non-Returner)",
+            "description": "The third stage of enlightenment; completely eradicates dosa and its latent tendency."
+          },
+          {
+            "label": "Practice: Chapter 6 Review Question (p. 42)",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Breaking the Cycle of Wrath Through Mindfulness and Mettā",
+            "description": "Rehearsing grievances perpetuates anger, whereas mindful understanding shifts the mind toward non-enmity."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 21: Ignorance (Moha): Concepts vs. Ultimate Realities and the World in the Ariyan Sense",
+        "description": "Chapter 7: Ignorance (pp. 45–46)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Spiritual ignorance (moha) is not lack of schooling, but blindness to ultimate realities (nāma and rūpa) appearing momentarily through the six doors; as the root of all akusala, it is dispelled only by wisdom knowing 'the world in the ariyan sense.'"
+          },
+          {
+            "label": "Moha (Ignorance / Delusion)",
+            "description": "The root of all akusala; blindness to paramattha dhammas that accompanies every akusala citta and arises from unwise attention."
+          },
+          {
+            "label": "World in the Ariyan Sense",
+            "description": "The Buddha's definition (SN IV §84) of 'the world' as all transitory phenomena appearing through the six doors—sense-organs, objects, consciousness, contact, and feeling."
+          },
+          {
+            "label": "Concept vs. Paramattha Dhamma",
+            "description": "Conventional ideas like 'tree' or 'chair' (not directly experienced as realities) versus ultimate realities like visible object and hardness (with unchangeable characteristics)."
+          },
+          {
+            "label": "Atthasālinī Definition of Moha",
+            "description": "Characteristic: blindness/opposition to knowledge; Function: covering the object's nature; Manifestation: opposing right conduct; Proximate cause: unwise attention."
+          },
+          {
+            "label": "Model: Two Worlds: Concepts vs. Ultimate Realities",
+            "description": "Why moha persists when we mistake conventional labels for directly experienced paramattha dhammas."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 22: The Two Types of Moha-Mūla-Citta: Doubt and Restlessness",
+        "description": "Chapter 7: Ignorance (pp. 47–48) — Classification of moha-mūla-cittas, Atthasālinī definition of vicikicchā, doubt vs. wrong view, and the parable of the poisoned arrow",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Ignorance gives rise to two unprompted, indifferent-feeling states—doubt (vicikicchā) and restlessness (uddhacca). Doubt differs from wrong view (diṭṭhi) and cannot be resolved through historical trivia or speculative metaphysics; it is eradicated only by direct wisdom (paññā) of the Four Noble Truths and present-moment nāma and rūpa."
+          },
+          {
+            "label": "Moha-mūla-citta",
+            "description": "Consciousness rooted solely in ignorance (moha). There are two types—one with doubt (vicikicchā) and one with restlessness (uddhacca)—both unprompted (asaṅkhārika) and accompanied by indifferent feeling (upekkhā)."
+          },
+          {
+            "label": "Vicikicchā",
+            "description": "Skeptical doubt or mental wavering about the Triple Gem, kamma/vipāka, or the characteristics of nāma and rūpa. Distinct from wrong view (diṭṭhi), it is characterized by shifting about and indecision."
+          },
+          {
+            "label": "Diṭṭhi",
+            "description": "Wrong view (such as taking the impermanent for permanent or believing in a self). Arises only with lobha-mūla-cittas and is conditioned by moha, but is different from both moha and vicikicchā."
+          },
+          {
+            "label": "Brahmacariya",
+            "description": "Literally 'Brahma-faring' or the holy life—living and developing the Noble Eightfold Path toward enlightenment, undertaken by monks and, in a wider sense, by lay practitioners as well."
+          },
+          {
+            "label": "Model: Doubt (Vicikicchā) vs. Wrong View (Diṭṭhi)",
+            "description": "How skeptical wavering differs from clung-to misconceptions in Abhidhamma analysis."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 23: Restlessness (Uddhacca), Sati, and the Root Danger of Ignorance",
+        "description": "Chapter 7: Ignorance (pp. 49–50) — Completion of Māluṅkyāputta sutta, uddhacca vs. sati, eradication across enlightenment stages, Jambukhādaka dialogue, and chapter review question",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Uddhacca distracts the mind from every wholesome act (dāna, sīla, bhāvanā) and accompanies all akusala cittas. Though subtle because of indifferent feeling, moha fuels lobha, dosa, and all ten unwholesome actions; doubt falls at stream-entry, but restlessness ceases only at arahatship via the Noble Eightfold Path."
+          },
+          {
+            "label": "Uddhacca",
+            "description": "Restlessness or distraction specifically with respect to wholesome states (kusala). Accompanies every akusala citta and excludes sati (mindfulness)."
+          },
+          {
+            "label": "Sati",
+            "description": "Mindfulness or non-forgetfulness of what is wholesome. Arises with every kusala citta—whether in dāna, sīla, or bhāvanā—and in vipassanā attends directly to nāma or rūpa."
+          },
+          {
+            "label": "Akusala kamma patha",
+            "description": "The ten unwholesome courses of action (such as killing, stealing, and lying) performed through body, speech, or mind, all conditioned by moha."
+          },
+          {
+            "label": "Sotāpanna",
+            "description": "The 'stream-winner' at the first stage of enlightenment, who has permanently eradicated doubt (vicikicchā) while still retaining uddhacca-sampayutta moha-mūla-citta until arahatship."
+          },
+          {
+            "label": "Practice: Chapter 7 Review Question 1",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: How Ignorance Conditions Unwholesome Action—and How It Ends",
+            "description": "From moha as the root of akusala to gradual eradication through the stages of enlightenment."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 24: Rootless Consciousness (Ahetuka Cittas) and the Five Pairs of Sense-Cognitions",
+        "description": "Chapter 8: Ahetuka Cittas (pp. 53–54) — The six hetus, sahetuka vs. ahetuka cittas, overview of the 18 ahetuka cittas, kamma vs. vipāka, and the dvi-pañca-viññāṇa",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Before liking or disliking ever arises, bare sensory experiences occur as rootless (ahetuka) vipākacittas conditioned by past kamma. Among the five pairs (dvi-pañca-viññāṇa), seeing, hearing, smelling, and tasting always carry indifferent feeling (upekkhā); only body-consciousness carries bodily pain or pleasure."
+          },
+          {
+            "label": "Hetu",
+            "description": "Mental root (cetasika) that conditions and stabilizes a citta. There are six: three akusala (lobha, dosa, moha) and three sobhana (alobha, adosa, amoha)."
+          },
+          {
+            "label": "Ahetuka citta",
+            "description": "Rootless consciousness arising without any of the six hetus. There are 18 types: 15 vipākacittas (7 akusala vipāka, 8 kusala vipāka) and 3 kiriyacittas."
+          },
+          {
+            "label": "Dvi-pañca-viññāṇa",
+            "description": "The 'two times five' (ten) sense-door vipākacittas: paired akusala vipāka and kusala vipāka cittas for seeing, hearing, smelling, tasting, and body-consciousness."
+          },
+          {
+            "label": "Vipāka",
+            "description": "The mental result of kamma—exclusively citta and cetasika. Although sense organs (rūpa) are produced by kamma, rūpa itself is never called vipāka."
+          },
+          {
+            "label": "Model: Classification of Cittas by Roots (Hetu) and Function",
+            "description": "How the six roots and karmic status organize ahetuka vs. sahetuka consciousness."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 25: Bodily vs. Mental Feeling and the Arahat's Freedom from Bondage",
+        "description": "Chapter 8: Ahetuka Cittas (pp. 55–56) — Dukkha-vedanā and sukha-vedanā, body-door ubiquity, the Salla/Feeling Sutta on two arrows, Dependent Origination, and Hāliddaka Sutta",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Bodily feeling (pleasant or painful vipāka) arises strictly from physical contact on the body-sense, while mental anguish is a separate, conditioned akusala response. In the Feeling Sutta, liberation means feeling pleasant, painful, or neutral sensations without adding mental repugnance or craving—experiencing them free from bondage."
+          },
+          {
+            "label": "Dukkha-vedanā & sukha-vedanā",
+            "description": "Painful bodily feeling and pleasant bodily feeling—nāmas that arise exclusively with body-consciousness (kāya-viññāṇa) as akusala vipāka and kusala vipāka respectively."
+          },
+          {
+            "label": "Kiriyacitta",
+            "description": "Inoperative consciousness that is neither karmic cause (kusala/akusala) nor karmic result (vipāka). After vipāka, arahats experience only kiriyacittas."
+          },
+          {
+            "label": "Paṭiccasamuppāda",
+            "description": "Dependent Origination—the Buddha's teaching of the conditionality of all nāmas and rūpas, showing how feeling (vedanā) conditions craving (taṇhā)."
+          },
+          {
+            "label": "Twofold feeling",
+            "description": "In the Feeling Sutta, the untaught worldling experiences both bodily pain (vipāka) and mental anguish/aversion (akusala); the ariyan experiences only the bodily feeling."
+          },
+          {
+            "label": "Model: How Unchecked Feeling Fuels the Cycle of Bondage",
+            "description": "The Dependent Origination loop illustrated by the untaught worldling in the Feeling Sutta."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 26: Diversity of Contact and Feeling Across All Six Doors",
+        "description": "Chapter 8: Ahetuka Cittas (p. 57) — Conclusion of Hāliddaka Sutta across all six doors, direct experiential verification of ahetuka cittas, and chapter review questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Across all six sense- and mind-doors, diverse elements condition diverse contact and diverse feeling. Direct mindfulness confirms that bare, rootless (ahetuka) sense-cognitions differ in both characteristic and condition from the rooted cittas that subsequently like or dislike the object."
+          },
+          {
+            "label": "Phassa (Contact)",
+            "description": "The mental factor meeting object and sense-door consciousness. Diversity in elements conditions diversity in contact, which conditions diversity in feeling."
+          },
+          {
+            "label": "Six doorways",
+            "description": "Eye, ear, nose, tongue, body, and mind—the six channels through which distinct objects are experienced and verified directly."
+          },
+          {
+            "label": "Practice: Chapter 8 Review Question 1",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Practice: Chapter 8 Review Question 2",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: From Diverse Elements to Feeling Across the Six Doors",
+            "description": "The causal sequence stated by Venerable Mahā Kaccāna in the Hāliddaka Sutta."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 27: The Hidden Sequence: Receiving, Investigating, and Five-Door Adverting",
+        "description": "Chapter 9: Ahetuka Cittas which are Unknown in Daily Life (pp. 59–60) — Sampaṭicchana-citta, santīraṇa-citta, complete tally of 15 ahetuka vipākacittas, and pañca-dvārāvajjana-citta",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "A single sense impression triggers a rapid, involuntary chain of ahetuka cittas sharing one rūpa object: pañca-dvārāvajjana (kiriya) turns toward the object, dvi-pañca-viññāṇa experiences it, sampaṭicchana receives it, and santīraṇa investigates it—completing all fifteen ahetuka vipākacittas (7 akusala, 8 kusala)."
+          },
+          {
+            "label": "Sampaṭicchana-citta",
+            "description": "Receiving-consciousness—an ahetuka vipākacitta that follows any of the five sense-cognitions to receive the same sense object. Two types (akusala vipāka and kusala vipāka), both with upekkhā."
+          },
+          {
+            "label": "Santīraṇa-citta",
+            "description": "Investigating-consciousness—an ahetuka vipākacitta following sampaṭicchana-citta to investigate the object. Three types: akusala vipāka (upekkhā), kusala vipāka (upekkhā), and kusala vipāka (somanassa)."
+          },
+          {
+            "label": "Pañca-dvārāvajjana-citta",
+            "description": "Five-door-adverting-consciousness—an ahetuka kiriyacitta that turns toward a sense object impinging on one of the five sense-doors before sense-cognition occurs."
+          },
+          {
+            "label": "Somanassa",
+            "description": "Pleasant mental feeling—accompanies the kusala vipāka santīraṇa-citta when the sense object is extraordinarily pleasant."
+          },
+          {
+            "label": "Model: Early Stages of a Five-Sense-Door Process",
+            "description": "How kamma-produced vipākacittas and five-door adverting succeed one another on the same rūpa object."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 28: Determining, Mind-Door Adverting, and the Arahat's Smile",
+        "description": "Chapter 9: Ahetuka Cittas which are Unknown in Daily Life (pp. 61–62) — Mano-dvārāvajjana/votthapana duality, sense-door vs. mind-door processes, hasituppāda-citta, and summary of the 3 ahetuka kiriyacittas",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The three ahetuka kiriyacittas are pañca-dvārāvajjana (turns toward impinging sense objects), mano-dvārāvajjana (both determines sense objects as votthapana and adverts to just-fallen-away objects in the mind-door), and hasituppāda (the arahat's smile). Non-arahats experience 17 of the 18 ahetuka cittas—every transition shaped by accumulations, not a self."
+          },
+          {
+            "label": "Mano-dvārāvajjana-citta",
+            "description": "Mind-door-adverting-consciousness—an ahetuka kiriyacitta that serves two functions: determining (votthapana) in a sense-door process and adverting (āvajjana) in a mind-door process."
+          },
+          {
+            "label": "Votthapana-citta",
+            "description": "Functional name ('determining', 'fixing', or 'establishing') for mano-dvārāvajjana-citta when it follows santīraṇa-citta in a sense-door process, preceding kusala or akusala cittas."
+          },
+          {
+            "label": "Hasituppāda-citta",
+            "description": "Smile-producing-consciousness—an ahetuka kiriyacitta unique to arahats, who never laugh aloud and accumulate no new kamma."
+          },
+          {
+            "label": "Anattā",
+            "description": "Non-self. Neither votthapana-citta nor the kusala/akusala cittas that follow it are controlled by a self; they arise strictly by conditions and past accumulations."
+          },
+          {
+            "label": "Model: Dual Roles of Mano-Dvārāvajjana-Citta",
+            "description": "One ahetuka kiriyacitta performing two distinct functions across sense-door and mind-door processes."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 29: Sense-Door Processes, Wise Attention, and Conquering Objects",
+        "description": "Chapter 9: Ahetuka Cittas which are Unknown in Daily Life (pp. 63–64)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "After a sense-door process's rootless cittas determine an object, whether akusala or kusala cittas follow depends on unwise versus wise attention; mindfulness of nāma and rūpa closes every sense-door to Māra."
+          },
+          {
+            "label": "Ayoniso Manasikāra (Unwise Attention)",
+            "description": "Attention to a sense or mind object that conditions unwholesome (akusala) cittas such as attachment or aversion to arise."
+          },
+          {
+            "label": "Yoniso Manasikāra (Wise Attention)",
+            "description": "Attention to a sense or mind object that conditions wholesome (kusala) cittas, including mindfulness of nāma and rūpa."
+          },
+          {
+            "label": "Māra",
+            "description": "Literally the \"Evil One\"; in this discourse, everything unwholesome and associated with dukkha (suffering) that gains access through unguarded sense-doors."
+          },
+          {
+            "label": "Practice: Chapter 9 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Sense-Door Process to Wise or Unwise Attention",
+            "description": "How an impinging sense object moves through rootless cittas before conditioning moral response."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 30: Paṭisandhi-Citta: How Kamma Initiates Life and Produces the Body",
+        "description": "Chapter 10: The First Citta in Life (pp. 65–67)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "In five-khandha planes, life starts when kamma produces the paṭisandhi-citta and its co-arising rūpa together; human birth is always kusala vipāka, and four factors—kamma, citta, temperature, and nutrition—sustain bodily rūpa."
+          },
+          {
+            "label": "Paṭisandhi-citta (Rebirth-Consciousness)",
+            "description": "The first citta of a new lifespan, performing the function of relinking (paṭisandhi) the previous life's cuti-citta to the present life as a vipāka result of past kamma."
+          },
+          {
+            "label": "Kicca (Function of Citta)",
+            "description": "The specific role a citta performs in a mental process or life-cycle; there are fourteen functions of citta in all."
+          },
+          {
+            "label": "Four Factors Producing Bodily Rūpa",
+            "description": "Kamma, citta, temperature, and nutrition—the four conditions that generate material phenomena inside a living body (whereas external matter and plants arise from temperature alone)."
+          },
+          {
+            "label": "Model: From Past Life to First Moment of a New Life",
+            "description": "Causal continuity linking past kamma, the dying-consciousness, and the onset of a new lifespan."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 31: Cuti-Citta, Continuity Without a Self, and the Rarity of Human Birth",
+        "description": "Chapter 10: The First Citta in Life (pp. 67–69)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Rebirth involves no transmigrating self, only causal continuity linking cuti-citta to paṭisandhi-citta; because past kamma is unpredictable and human birth is extraordinarily rare, only enlightenment removes the danger of woeful rebirth."
+          },
+          {
+            "label": "Cuti-citta (Dying-Consciousness)",
+            "description": "The final citta of a lifespan; immediately after it falls away, the paṭisandhi-citta of the next life arises."
+          },
+          {
+            "label": "Neither Absolute Identity nor Absolute Otherness",
+            "description": "The Visuddhimagga's principle of rebirth continuity: the new being is not the same person as before, nor wholly unrelated, because it is causally conditioned by the past."
+          },
+          {
+            "label": "Simile of the Blind Turtle and the Yoke",
+            "description": "The Buddha's illustration in MN 129 showing that regaining human rebirth after falling into woeful planes is rarer than a blind sea-turtle thrusting its neck through a drifting yoke once a century."
+          },
+          {
+            "label": "Model: Dying-Consciousness to Next Rebirth",
+            "description": "How the object of the final moral cittas carries directly into the succeeding paṭisandhi-citta."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 32: The Heap of Bones and the Sotāpanna's Limit on Rebirth",
+        "description": "Chapter 10: The First Citta in Life (pp. 69–70)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Human birth is a rare opportunity to cultivate insight; attaining the first stage of enlightenment (sotāpanna) caps remaining rebirths at seven and guarantees the final end of dukkha."
+          },
+          {
+            "label": "Dukkha",
+            "description": "Suffering or unsatisfactoriness inherent in birth, old age, sickness, death, and all conditioned phenomena."
+          },
+          {
+            "label": "Sotāpanna (Stream-Enterer)",
+            "description": "One who has attained the first stage of enlightenment by directly seeing the Four Noble Truths; guaranteed to be reborn at most seven more times."
+          },
+          {
+            "label": "Mount Vepulla",
+            "description": "The peak north of Vulture's Peak in Magadha used by the Buddha to visualize the heap of a single being's bones over one aeon."
+          },
+          {
+            "label": "Practice: Chapter 10 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: From Endless Rebirth to Liberation",
+            "description": "Contrasting the cycle driven by ignorance and craving with the sotāpanna's assured exit."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 33: Sense-Sphere Rebirth, Rootless Santīraṇa-Cittas, and the Nineteen Types",
+        "description": "Chapter 11: Different Types of Rebirth-Consciousness (pp. 71–72)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Human rebirth arises solely from kāmāvacara kusala kamma—never jhāna—and is divided into ahetuka (rootless) and sahetuka (beautiful-rooted) vipāka; across all planes there are nineteen types of paṭisandhi-citta."
+          },
+          {
+            "label": "Kāmāvacara Cittas",
+            "description": "Cittas pertaining to the sense-sphere; includes both wholesome and unwholesome daily-life cittas experiencing sense objects, not merely lobha."
+          },
+          {
+            "label": "Ahetuka vs. Sahetuka Paṭisandhi-citta",
+            "description": "Rebirth-consciousness either without beautiful roots (ahetuka) or accompanied by sobhana hetus such as alobha, adosa, and optionally paññā (sahetuka)."
+          },
+          {
+            "label": "Santīraṇa-citta as Paṭisandhi",
+            "description": "Two investigating cittas (both accompanied by upekkhā) also perform the rebirth-linking function outside a sense-door process—one akusala vipāka and one kusala vipāka."
+          },
+          {
+            "label": "Model: The Three Santīraṇa-Cittas and Rebirth Functions",
+            "description": "Which rootless investigating cittas can double as paṭisandhi-cittas."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 34: Darkness and Light, and the Eight Sahetuka Rebirth-Consciousnesses",
+        "description": "Chapter 11: Different Types of Rebirth-Consciousness (pp. 73–74)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Present conduct—not present birth status—decides future rebirth; kāmāvacara kusala kamma generates eight sahetuka paṭisandhi-cittas differentiated by feeling, wisdom, and prompting, and only three-rooted births can reach enlightenment in that life."
+          },
+          {
+            "label": "Kāma-bhūmi",
+            "description": "The sensuous planes of existence (human and lower heavenly worlds) where kāmāvacara sahetuka paṭisandhi-cittas can arise."
+          },
+          {
+            "label": "Ñāṇa-sampayutta / Ñāṇa-vippayutta",
+            "description": "Accompanied by wisdom (three beautiful roots: alobha, adosa, paññā) versus dissociated from wisdom (two beautiful roots: alobha and adosa only)."
+          },
+          {
+            "label": "Asaṅkhārika / Sasaṅkhārika",
+            "description": "Unprompted (arising spontaneously) versus prompted (induced by another's encouragement or one's own deliberation)."
+          },
+          {
+            "label": "Model: Generating the Eight Sahetuka Paṭisandhi-Cittas",
+            "description": "Three binary dimensions combine (2 × 2 × 2 = 8) to form all sense-sphere rooted rebirth types."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 35: Planes of Existence, Jhāna Rebirths, and the Full Tally of 19 Paṭisandhi-Cittas",
+        "description": "Chapter 11: Different Types of Rebirth-Consciousness (p. 75)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "All 19 paṭisandhi-cittas combine 1 akusala, 1 ahetuka kusala, 8 mahā-vipāka, 5 rūpāvacara, and 4 arūpāvacara vipākacittas; since jhāna ripens only in the next life and which kamma ripens is unknown, every kusala deed is invaluable."
+          },
+          {
+            "label": "Kāma-bhūmi (11 Sensuous Planes)",
+            "description": "1 human plane, 6 heavenly planes, and 4 woeful planes within the 31 total planes of existence."
+          },
+          {
+            "label": "Rūpāvacara & Arūpāvacara Vipākacittas",
+            "description": "5 fine-material and 4 immaterial rebirth-consciousnesses produced by the corresponding stages of jhāna; all 9 are sahetuka and accompanied by paññā."
+          },
+          {
+            "label": "Model: The 19 Types of Paṭisandhi-Citta by Realm",
+            "description": "Grouping all nineteen rebirth-consciousnesses across woeful, sensuous, and brahma planes."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 36: Mindfulness of Death and the End of Rebirth",
+        "description": "Chapter 11 (conclusion): Ripening of generosity, arahatship, the Brick Hall discourse on mindfulness of death (AN 8.73), and Chapter 11 question",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Wholesome deeds like generosity condition happy rebirths, but true urgency arises from mindfulness of death—inspecting the mind morning and evening to abandon unwholesome states and strive for the deathless, where no paṭisandhi-citta succeeds the cuti-citta."
+          },
+          {
+            "label": "cuti-citta",
+            "description": "Dying-consciousness; for an arahat, it is not succeeded by a rebirth-consciousness (paṭisandhi-citta)."
+          },
+          {
+            "label": "paṭisandhi-citta",
+            "description": "Rebirth-consciousness that arises in a new existence immediately after the preceding life's cuti-citta."
+          },
+          {
+            "label": "maraṇasati (mindfulness of death)",
+            "description": "Daily morning and evening reflection on the fragility of life to detect and urgently abandon lingering unwholesome states."
+          },
+          {
+            "label": "mahā-kusala / mahā-vipāka / mahā-kiriya",
+            "description": "Terms designating wholesome, resultant, and functional sense-sphere (kāmāvacara) cittas."
+          },
+          {
+            "label": "Practice: Chapter 11 Review Question",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Daily Mindfulness of Death Reflection (Nādika Discourse)",
+            "description": "Morning and evening self-review taught by the Buddha at the Brick Hall."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 37: Bhavaṅga: The Life-Continuum and Its Inherited Object",
+        "description": "Chapter 12 (Part 1): Definition, frequency, identity with paṭisandhi-citta, nineteen types, inherited object, river simile, and drum-and-fly disturbance simile",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Countless bhavaṅga-cittas sustain the continuum of life between sense and mind processes; identical in kammic origin, type, roots, feeling, and object to the paṭisandhi-citta, they flow like a river until disturbed by a new object impinging on a doorway."
+          },
+          {
+            "label": "bhavaṅga-citta",
+            "description": "Literally 'factor of life' (life-continuum); vipākacitta maintaining continuity during dreamless sleep and between waking processes."
+          },
+          {
+            "label": "dvi-hetuka / ti-hetuka",
+            "description": "Rebirth with two beautiful roots (alobha, adosa) versus three roots (adding paññā, wisdom), which determines whether enlightenment is possible in that life."
+          },
+          {
+            "label": "Paramattha-Mañjūsā",
+            "description": "Sub-commentary to the Visuddhimagga explaining how a new sense-object disturbs the bhavaṅga via the sugar-grains-and-fly drum simile."
+          },
+          {
+            "label": "Model: Kammic Continuity from Previous Death to Bhavaṅga Stream",
+            "description": "How a single kamma and object determine both rebirth and every life-continuum moment."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 38: Interruption of Bhavaṅga and the Seventeen-Moment Duration of Rūpa",
+        "description": "Chapter 12 (Part 2): Atīta-bhavaṅga, bhavaṅga-calana, bhavaṅgupaccheda, seventeen-moment lifespan of rūpa, incomplete processes, and transition to mind-door processes",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "All three named pre-process bhavaṅgas share one continuity function; a rūpa lasts roughly seventeen citta-moments, so processes may complete, truncate after votthapana, or fail to start altogether, before bhavaṅga resumes and bridges into a mind-door process."
+          },
+          {
+            "label": "atīta-bhavaṅga",
+            "description": "Past bhavaṅga; the single moment elapsing right as a sense-object impinges on a sense-door."
+          },
+          {
+            "label": "bhavaṅga-calana",
+            "description": "Vibrating bhavaṅga; disturbed by the new object without experiencing it."
+          },
+          {
+            "label": "bhavaṅgupaccheda",
+            "description": "Arrest-bhavaṅga; the last bhavaṅga moment before the stream is interrupted by an adverting citta."
+          },
+          {
+            "label": "votthapana-citta",
+            "description": "Determining-consciousness in a sense-door process; weak objects may terminate the process right here without javana."
+          },
+          {
+            "label": "Model: Sense-Door Interruption Bridging to the Mind-Door Process",
+            "description": "Comparative sequence from impinging rūpa through bhavaṅga arrest to post-sensory mind-door cognition."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 39: The Mind-Door and the Parable of the Lute",
+        "description": "Chapter 12 (conclusion): Defining the mind-door as bhavaṅgupaccheda, impermanence and anattā, the Lute Sutta (SN 35.205), and Chapter 12 questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Unlike the five material sense-doors, the mind-door is the arrest-bhavaṅga itself (nāma); recognizing how rapidly both sense-objects and cittas arise from compounded parts dissolves the illusion of 'I' and 'Mine,' just as smashing the lute yields no inherent sound."
+          },
+          {
+            "label": "mano-dvāra (mind-door)",
+            "description": "Not a material organ, but the nāma (citta) called bhavaṅgupaccheda that immediately precedes mano-dvārāvajjana-citta."
+          },
+          {
+            "label": "anattā (not-self)",
+            "description": "The absence of any permanent 'I,' 'I am,' or 'Mine' in any conditioned mental or material aggregate."
+          },
+          {
+            "label": "saṅkhārakkhandha",
+            "description": "The aggregate of mental formations, one of the five aggregates analyzed in the Lute discourse."
+          },
+          {
+            "label": "Practice: Chapter 12 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Sense-Doors vs. the Mind-Door",
+            "description": "Ontological distinction between the five physical doorways and the mental doorway."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 40: Functions of Citta: Relinking, Life-Continuum, Adverting, and Five Sense-Cognitions",
+        "description": "Chapter 13 (Part 1): Kicca (function), paṭisandhi, bhavaṅga, āvajjana (two adverting cittas), and the five pairs of sense-cognitions (pañca-viññāṇa)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Seeing, hearing, smelling, tasting, and touching are not acts of a self but bare rootless resultant functions (pañca-viññāṇa) preceded by the equally rootless functional adverting cittas (āvajjana); liking, disliking, and naming all belong to later cittas."
+          },
+          {
+            "label": "kicca",
+            "description": "Function of consciousness; every citta arises to perform a definite function such as relinking, life-continuum, adverting, or seeing."
+          },
+          {
+            "label": "āvajjana-kicca",
+            "description": "The function of adverting to a new object, performed by pañca-dvārāvajjana-citta (sense-doors) and mano-dvārāvajjana-citta (mind-door)."
+          },
+          {
+            "label": "pañca-viññāṇa (dvi-pañca-viññāṇa)",
+            "description": "The five pairs of rootless resultant sense-cognitions (seeing, hearing, smelling, tasting, touching), each having an akusala and a kusala vipāka form."
+          },
+          {
+            "label": "Model: Opening Functions of a Sense-Door Process",
+            "description": "From baseline life-continuum to pure resultant sense-cognition."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 41: Receiving, Investigating, Determining, and the Impermanence of Conditions",
+        "description": "Chapter 13 (Part 2): Body-sense distribution, Duality II sutta (SN 35.93), sampaṭicchana, santīraṇa (3 types), votthapana, and wise vs. unwise attention",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Sense-door cognition moves through receiving (sampaṭicchana), investigating (santīraṇa), and determining (votthapana) before moral impulse begins; because vipāka and kusala/akusala have entirely different conditions, unpleasant vipāka need not lead to aversion when wise attention is present."
+          },
+          {
+            "label": "sampaṭicchana-citta",
+            "description": "Receiving-consciousness; rootless vipāka (akusala or kusala) that receives the sense-object right after pañca-viññāṇa."
+          },
+          {
+            "label": "santīraṇa-citta",
+            "description": "Investigating-consciousness; three rootless vipāka types (two with upekkhā, one extraordinarily pleasant kusala vipāka with somanassa)."
+          },
+          {
+            "label": "votthapana-citta",
+            "description": "Determining-consciousness; the functional citta mano-dvārāvajjana performing the determining role in a sense-door process."
+          },
+          {
+            "label": "eye-contact (cakkhu-samphassa)",
+            "description": "The meeting together of eye, visible object, and eye-consciousness, conditioning feeling, awareness, and perception."
+          },
+          {
+            "label": "Model: Post-Sensory Functions Inside a Sense-Door Process",
+            "description": "From bare sense-cognition to kammic-free determining and subsequent wholesome or unwholesome impulse."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 42: Accumulations, Wise Attention, and the Discourse Illustrated by Fire",
+        "description": "Chapter 13 (conclusion): Different accumulations at the same object, blaming the world vs. defilements in citta, the Fire discourse (SN 35.194/235), and Chapter 13 questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Defilements reside in accumulated tendencies within the citta rather than in external objects; rather than destroying the six sense-doors, freedom comes from wisely noticing that every doorway, object, consciousness, contact, and feeling is impermanent."
+          },
+          {
+            "label": "accumulations",
+            "description": "Latent tendencies built up from prior kusala and akusala moments that condition how cittas respond to the same object."
+          },
+          {
+            "label": "wise attention (yoniso manasikāra)",
+            "description": "Condition enabling kusala cittas to follow votthapana or mano-dvārāvajjana regardless of whether the object is pleasant or unpleasant."
+          },
+          {
+            "label": "disenchantment → dispassion → freedom",
+            "description": "Progressive liberating sequence in the Fire discourse when impermanence is seen across eye, object, consciousness, contact, and feeling."
+          },
+          {
+            "label": "Practice: Chapter 13 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Escaping Defilements: Shock Imagery vs. Noble Insight",
+            "description": "Core pedagogical pivot in the Discourse Illustrated by Fire (SN 35.194)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 43: The Function of Javana: Running Through the Object",
+        "description": "Chapter 14 (Part 1): Sense-door and mind-door processes, javana (impulsion), sequence of seven javana-cittas, and the 55 javana-citta types introduced",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Between neutral sense-door preliminaries and mental reaction lies javana—a rapid burst of seven identical cittas 'running through the object' where kamma and defilements are actively accumulated, spanning 55 distinct citta types across ordinary, jhāna, arahat, and lokuttara states."
+          },
+          {
+            "label": "javana",
+            "description": "The function of 'running through the object' (impulsion or apperception), normally performed by seven successive cittas of the same type."
+          },
+          {
+            "label": "mahā-kiriyacittas",
+            "description": "Eight sense-sphere inoperative cittas accompanied by sobhana hetus; they replace mahā-kusala cittas in the arahat and accumulate no kamma."
+          },
+          {
+            "label": "hasituppāda-citta",
+            "description": "The single rootless functional (ahetuka kiriya) smile-producing consciousness of an arahat, performing the function of javana."
+          },
+          {
+            "label": "magga-citta / phala-citta",
+            "description": "Path-consciousness (lokuttara kusala) and fruit-consciousness (lokuttara vipāka); four pairs experiencing nibbāna across the four stages of enlightenment."
+          },
+          {
+            "label": "Model: From Bare Sense-Cognition to Javana Impulsion",
+            "description": "Sense-door and subsequent mind-door processes leading to seven successive javana-cittas."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 44: Accumulation During Javana, Insight-Wisdom, and Elder Mahā-Tissa",
+        "description": "Chapter 14 (Part 2): Immediate result of lokuttara magga-citta, 55 javana summary, rapid alternation of kusala/akusala, sotāpanna vs. non-ariyan sīla, and Elder Mahā-Tissa (Visuddhimagga I, 55)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Javana is where kamma and defilements accumulate in rapid seven-moment bursts; while ordinary intention cannot command akusala away, developing paññā until it penetrates nāma and rūpa—as Elder Mahā-Tissa did—removes the wrong view of self that feeds defilement."
+          },
+          {
+            "label": "phala-citta (lokuttara vipāka)",
+            "description": "The only vipākacittas capable of performing the function of javana, arising immediately after magga-citta in the same process."
+          },
+          {
+            "label": "sotāpanna",
+            "description": "First-stage noble person (stream-enterer) who has eradicated the wrong view of self and no longer has conditions to break the five precepts."
+          },
+          {
+            "label": "perception of foulness (asubha-saññā)",
+            "description": "Contemplation of the body's unlovely elements (such as bones) to counter grasping at beauty and selfhood."
+          },
+          {
+            "label": "Model: Precept-Keeping: Non-Ariyan vs. Sotāpanna",
+            "description": "Why eradicating the wrong view of self transforms the stability and purity of sīla."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 45: Heedlessness vs. Earnestness at the Six Sense-Doors",
+        "description": "Chapter 14 (conclusion): Reflecting on Mahā-Tissa, the Discourse on Dwelling Heedless (SN 35.97), and Chapter 14 review questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Rather than being entranced by sensory details like the heedless mind, earnest guarding of the six doorways initiates a chain from uncorrupted heart through delight, joy, calm, and ease to clear ideas."
+          },
+          {
+            "label": "heedlessness (pamāda)",
+            "description": "Dwelling with uncontrolled sense-faculties so the heart is corrupted by objects, leading to sorrow and unclear ideas."
+          },
+          {
+            "label": "earnestness (appamāda)",
+            "description": "Guarding the sense-doors through right understanding so the heart stays uncorrupted, giving rise to calm, ease, and clarity."
+          },
+          {
+            "label": "Practice: Chapter 14 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Dwelling Heedless vs. Dwelling Earnest (SN 35.97)",
+            "description": "Contrasting causal chains arising from uncontrolled versus controlled sense-faculties."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 46: The 17-Moment Sense-Door Process and Tadārammaṇa (Registering)",
+        "description": "Chapter 15 (Part 1): Lifespan of rūpa (17 citta-moments), the full 17-moment sense-door process, tadārammaṇa (registering/retention), plane restrictions, and mind-door follow-up",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "A full sense-door process unfolds across 17 citta-moments matching one rūpa's lifespan—from three bhavaṅga moments through adverting, sensation, receiving, investigating, determining, and seven javanas to two vipāka registering moments (tadārammaṇa) occurring solely in the sensuous plane."
+          },
+          {
+            "label": "atīta- / calana- / upaccheda-bhavaṅga",
+            "description": "The three baseline life-continuum moments (past, vibrating, arrest) preceding sense-door adverting when a rūpa impinges."
+          },
+          {
+            "label": "tadārammaṇa (tadālambana)",
+            "description": "Registering or retention-consciousness ('hanging on to that object'); up to two vipāka moments at positions 16–17 of a full process."
+          },
+          {
+            "label": "very great / great / slight / very slight object",
+            "description": "Abhidhammattha Saṅgaha taxonomy based on whether a sense-door process reaches tadārammaṇa, javana, votthapana, or fails to start."
+          },
+          {
+            "label": "Model: The Complete 17-Moment Sense-Door Process",
+            "description": "Duration of one material sense-object (rūpa) mapped against sequential cittas."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 47: The 11 Tadārammaṇa Types, Cuti (Dying), and the Near-Death Process",
+        "description": "Chapter 15 (Part 2): 11 vipākacittas performing tadārammaṇa, cuti-citta as the final function, The Barb (Sutta-Nipāta III.8), Three Terrors (AN 3.62), and the 5-javana death process",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Tadārammaṇa is performed by 11 vipākacittas (3 santīraṇa + 8 mahā-vipāka), while cuti-citta closes every life after a weakened 5-javana death process whose object—past kamma, kamma-sign, or destiny-sign—becomes the object of the next life's paṭisandhi-citta."
+          },
+          {
+            "label": "cuti-citta",
+            "description": "Dying-consciousness; the final citta of a lifespan, performing only the function of terminating that life."
+          },
+          {
+            "label": "11 tadārammaṇa cittas",
+            "description": "3 ahetuka santīraṇa-cittas plus 8 sahetuka mahā-vipākacittas capable of registering an object in the sensuous plane."
+          },
+          {
+            "label": "three terrors",
+            "description": "Aging, sickness, and death (AN 3.62), which part mother and son until transcended via the Noble Eightfold Path."
+          },
+          {
+            "label": "Model: The Near-Death Process and Transition to Rebirth",
+            "description": "Weakened 5-javana sequence before cuti-citta hands off the object to the next life."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 48: Clarifying Cuti, Venerable Phagguna, and the 14 Functions of Citta",
+        "description": "Chapter 15 (conclusion): Paṭisandhi/bhavaṅga/cuti unity (19 types), pain near death, Venerable Phagguna (AN 6.56), full list of 14 kiccas, and Chapter 15 questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Cuti-citta does not choose the next life—it simply ends the current one as the final twin of paṭisandhi and bhavaṅga (19 possible types). Even amid intense dying pain, hearing or reflecting on Dhamma in time can spark liberation, completing the full map of 14 citta functions."
+          },
+          {
+            "label": "19 paṭisandhi/bhavaṅga/cuti cittas",
+            "description": "The identical vipākacitta type produced by one life's rebirth-kamma, serving as its beginning, baseline continuity, and ending."
+          },
+          {
+            "label": "five lower fetters",
+            "description": "Defilements completely eradicated at the third stage of enlightenment (anāgāmī, non-returner)."
+          },
+          {
+            "label": "14 kiccas",
+            "description": "Complete Abhidhamma enumeration of consciousness functions from paṭisandhi (1) through cuti (14)."
+          },
+          {
+            "label": "Practice: Chapter 15 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Lifecycle Unity of One Kamma Across 19 Citta Types",
+            "description": "Paṭisandhi, bhavaṅga, and cuti share the exact same vipāka type and object."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 49: Objects (Ārammaṇa), Doors, and the Discourse on the Six Sixes",
+        "description": "Chapter 16 (Part 1): Every citta has an object, concepts vs. realities (log of wood), ariyan view of sukha/dukkha (SN 35.136), six classes of ārammaṇa, mahā-bhūta-rūpas, and MN 148 introduction",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Every citta knows one of six classes of ārammaṇa through its proper doorway. Separating raw sense-characteristics (like color, hardness, heat, pressure) from conceptual overlays (like 'log of wood')—and recognizing that cohesion (āpo-dhātu) is a mind-door object—dispels confusion about the world."
+          },
+          {
+            "label": "ārammaṇa",
+            "description": "Object known by a citta; no citta arises without an object. Classified into six types."
+          },
+          {
+            "label": "mahā-bhūta-rūpas",
+            "description": "The four primary material elements arising together in every rūpa unit: Earth (solidity), Water (cohesion), Fire (temperature), and Wind (motion)."
+          },
+          {
+            "label": "āpo-dhātu (cohesion)",
+            "description": "The Element of Water; though always co-arising with the other three primary elements, it cannot be felt via body-sense and is known only through the mind-door."
+          },
+          {
+            "label": "Six Sixes (MN 148)",
+            "description": "Six groups of six dependently arisen realities: internal doors, external objects, consciousnesses, contacts, feelings, and cravings."
+          },
+          {
+            "label": "Model: Dependent Chain in the Discourse on the Six Sixes (MN 148)",
+            "description": "Six sets of six realities linking sense-doors and objects to craving."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 50: Latent Tendencies at the Six Doors and the Six Classes of Dhammārammaṇa",
+        "description": "Chapter 16 (continued): The six-door discourse on latent tendencies (attachment, repugnance, ignorance), turning away toward liberation, and the six subdivisions of dhammārammaṇa (sense-organs, subtle rūpas, citta, cetasika, nibbāna, and concepts)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Freedom from latent attachment, repugnance, and ignorance comes through mindful understanding of feeling across the six doors, while every object beyond the five sense-objects—from subtle rūpas and mental states to nibbāna and concepts—is known only through the mind-door as dhammārammaṇa."
+          },
+          {
+            "label": "dhammārammaṇa",
+            "description": "The sixth class of objects, knowable exclusively through the mind-door; subdivided into five pasāda-rūpas, sixteen subtle rūpas, citta, cetasika, nibbāna, and concepts (paññatti)."
+          },
+          {
+            "label": "pasāda-rūpa",
+            "description": "One of the five physical sense-organs capable of receiving sense-impressions; classified as gross rūpa (olārika) yet knowable only via the mind-door."
+          },
+          {
+            "label": "sukhuma-rūpa",
+            "description": "The sixteen subtle classes of rūpa (such as ojā, kāya-viññatti, and vacī-viññatti) included within dhammārammaṇa."
+          },
+          {
+            "label": "lokiya / lokuttara citta",
+            "description": "Mundane cittas (lokiya) experience conditioned dhammas; supramundane cittas (lokuttara) directly experience unconditioned nibbāna at enlightenment."
+          },
+          {
+            "label": "Model: From Sensory Impingement to Freedom",
+            "description": "How wisdom transforms the response to pleasant, painful, and neutral feelings across the six doors."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 51: Concepts, the Six Doorways, and the Bond of Desire (Koṭṭhika Sutta)",
+        "description": "Chapter 16 (continued): Paññatti vs. paramattha dhammas, five rūpa doors vs. the mind-door (bhavaṅgupaccheda), javana defilements, and Sāriputta's simile of the two oxen (SN 35.191)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Five doorways are rūpa and the mind-door (bhavaṅgupaccheda) is nāma; clinging to concepts must be separated from knowing realities, and bondage lies not in sense-organs or objects but in the desire and lust accumulated within the citta."
+          },
+          {
+            "label": "paññatti",
+            "description": "Concepts (ideas of persons or things) and conventional terms; even terms like 'nāma' and 'rūpa' are paññattis denoting paramattha dhammas."
+          },
+          {
+            "label": "dvāra (doorway)",
+            "description": "The means through which citta experiences an object: five physical pasāda-rūpas (rūpa) and the mind-door, bhavaṅgupaccheda (nāma)."
+          },
+          {
+            "label": "bhavaṅgupaccheda",
+            "description": "Arrest-bhavaṅga, the last bhavaṅga-citta preceding mano-dvārāvajjana-citta, functioning as the mind-door."
+          },
+          {
+            "label": "bond of desire and lust",
+            "description": "From SN 35.191: neither sense-organ nor object is the bond, just as neither ox binds the other; craving is the yoke uniting them."
+          },
+          {
+            "label": "Model: The Six Doorways: Sense-Doors vs. Mind-Door",
+            "description": "Structural and functional contrast between the five physical doors and the mental door."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 52: Koṭṭhika Conclusion and Chapter 16 Review Questions",
+        "description": "Chapter 16 (conclusion): Final statement of the Koṭṭhika Sutta and 15 review questions on objects and doors",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Precisely classifying objects (ārammaṇa) and doorways (dvāra)—and separating desire from the senses—consolidates the core framework of Chapter 16."
+          },
+          {
+            "label": "ārammaṇa classification",
+            "description": "Sorting realities such as cohesion, cold, bodily pain, mental displeasure, paññā, lobha-mūla-citta, and words into their exact object class."
+          },
+          {
+            "label": "doorway mapping",
+            "description": "Identifying whether an object is experienced through sense-doors, the mind-door, or both."
+          },
+          {
+            "label": "Practice: Chapter 16 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Quick Diagnostic for Any Chapter 16 Question",
+            "description": "Three-step check for classifying any phenomenon by ārammaṇa and dvāra."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 53: Full Knowledge of Dukkha, Direct Verification, and Doors as Conditions",
+        "description": "Chapter 17 (start): Purpose of the holy life (SN 35.81), the method of direct insight beyond belief or speculation (SN 35.152), Abhidhamma as lived practice, and pasāda-rūpas acting as doors only when citta experiences an object",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Abhidhamma serves direct verification of dukkha beyond belief or speculation; physical sense-organs arise continually yet become doorways (dvāra) only when citta actually experiences an object through them."
+          },
+          {
+            "label": "full knowledge of dukkha",
+            "description": "The goal of the holy life (SN 35.81): thoroughly knowing the eye, objects, mind, and all feelings born of six-door contact as impermanent and unsatisfactory."
+          },
+          {
+            "label": "method beyond belief (SN 35.152)",
+            "description": "Directly recognizing with wisdom the presence or absence of lust, aversion, and ignorance at the six doors—independent of hearsay, logic, or speculation."
+          },
+          {
+            "label": "dvāra as conditional role",
+            "description": "Although pasāda-rūpas arise continuously throughout life, they serve as doorways (dvāra) only when citta actually experiences an object through them."
+          },
+          {
+            "label": "Model: Multiple Conditions Required for Seeing",
+            "description": "Seeing-consciousness arises only when kamma, object, and active doorway converge."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 54: Process Cittas, Process-Free Cittas, and Physical Bases (Vatthu)",
+        "description": "Chapter 17 (continued): Vīthi-cittas vs. vīthi-mutta cittas, multi-door functions of sampaticchana and santīraṇa, the distinction between doorway (dvāra) and physical base (vatthu), the six vatthus including hadaya-vatthu, and vatthu as base for both citta and cetasikas",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Doorway (dvāra) is the means of experiencing an object whereas physical base (vatthu) is the material place of origin; the five pasāda-rūpas serve as vatthu only for the pañca-viññāṇas, while the hadaya-vatthu supports all other process and process-free cittas along with their cetasikas."
+          },
+          {
+            "label": "vīthi-citta / vīthi-mutta citta",
+            "description": "Process cittas (vīthi) experience objects through one of the six doors; process-free cittas (paṭisandhi, bhavaṅga, cuti) experience their object without any doorway."
+          },
+          {
+            "label": "vatthu (physical base)",
+            "description": "The material rūpa serving as place of origin for a citta and its cetasikas in planes where both nāma and rūpa exist."
+          },
+          {
+            "label": "hadaya-vatthu (heart-base)",
+            "description": "The sixth vatthu (a rūpa, distinct from the nāma mind-door), serving as physical base for all cittas other than the five pairs of sense-cognitions."
+          },
+          {
+            "label": "Model: Dvāra vs. Vatthu in the Eye-Door Process",
+            "description": "How doorway and physical base diverge across cittas inside a single eye-door process."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 55: The Twelve Āyatanas, Conditioned Reality, and Chapter 17 Questions",
+        "description": "Chapter 17 (conclusion): Six inward and six outward āyatanas (Vis. XV, 1–17), the incurious nature of conditioned dhammas, Rādha's discourse on understanding (SN 23.4), and 10 review questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The twelve āyatanas frame experience as the impersonal, un-owned meeting of inward and outward conditions—yet Abhidhamma taxonomy reaches its real purpose only in destroying lust, hatred, and ignorance."
+          },
+          {
+            "label": "twelve āyatanas",
+            "description": "Six inward sense-fields (5 sense-organs + manāyatana) paired with six outward sense-fields (5 sense-objects + dhammāyatana)."
+          },
+          {
+            "label": "manāyatana / dhammāyatana",
+            "description": "Manāyatana includes all cittas; dhammāyatana includes cetasikas, subtle rūpas, and nibbāna."
+          },
+          {
+            "label": "incurious and uninterested (Vis. XV, 15)",
+            "description": "Description of conditioned realities arising automatically by rule without intention, ownership, or pre-existence."
+          },
+          {
+            "label": "Practice: Chapter 17 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: The Twelve Āyatanas (Sense-Fields)",
+            "description": "Six inward bases paired with six outward objects (Visuddhimagga XV, 1–17)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 56: The Eighteen Elements (Dhātus) and the Classification of Citta",
+        "description": "Chapter 18 (start): Meaning of dhātu as bearing intrinsic nature, full list of 18 elements, nāma vs. rūpa breakdown, dhamma-dhātu vs. dhammārammaṇa, and the seven viññāṇa-dhātus",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Classifying experience into eighteen elements—including distinguishing mano-dhātu, mano-viññāṇa-dhātu, and dhamma-dhātu (excluding citta and paññatti)—reveals that what feels like a self is only selfless nāma and rūpa elements arising by conditions."
+          },
+          {
+            "label": "dhātu (element)",
+            "description": "From dharati ('to hold/bear'): a paramattha dhamma bearing its own intrinsic characteristic, devoid of self."
+          },
+          {
+            "label": "mano-dhātu (mind-element)",
+            "description": "Collectively designates exactly three cittas operating at the five sense-doors: pañca-dvārāvajjana and the two sampaṭicchana-cittas."
+          },
+          {
+            "label": "mano-viññāṇa-dhātu",
+            "description": "Mind-consciousness-element: every citta other than the ten sense-cognitions and three mano-dhātu cittas (includes six-door and door-free cittas)."
+          },
+          {
+            "label": "dhamma-dhātu",
+            "description": "Cetasikas, subtle rūpas, and nibbāna—excludes both cittas (counted separately) and concepts (not paramattha dhammas)."
+          },
+          {
+            "label": "Model: The Eighteen Elements Grouped by Nature",
+            "description": "How the 18 dhātus partition ultimate realities without including concepts (paññatti)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 57: Mindfulness of Elements: Body, Mind, and the Wise Investigator",
+        "description": "Chapter 18 (continued): Satipaṭṭhāna contemplation of the four elements (butcher simile, Visuddhimagga XI.30), bodily impurities (provision-bag simile), mental phenomena as elements, and the Discourse on the Manifold Elements (MN 115)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Both body and mind are composed solely of conditioned elements devoid of self; mastering elements, sense-fields, conditioned genesis, and causal possibility dissolves fear, trouble, and the illusion of a 'living being.'"
+          },
+          {
+            "label": "four great elements (mahābhūta)",
+            "description": "Extension/solidity, cohesion, heat/temperature, and motion—the primary physical realities experienced continually in daily life."
+          },
+          {
+            "label": "resolution of the compact",
+            "description": "Breaking down the conventional perception of a 'person' or 'living being' into distinct nāma- and rūpa-elements."
+          },
+          {
+            "label": "conditioned genesis (paṭiccasamuppāda)",
+            "description": "Dependent Origination—the conditional arising of phenomena, one of four domains mastered by the wise investigator."
+          },
+          {
+            "label": "possible and impossible (ṭhāna-aṭṭhāna)",
+            "description": "Right understanding of what can and cannot occur according to governing conditions."
+          },
+          {
+            "label": "Model: From Conventional Perception to Wise Investigation",
+            "description": "How element-analysis in the Satipaṭṭhāna-sutta and MN 115 transforms perception."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 58: The Manifold Classifications of Elements and Nibbāna as Unconstructed",
+        "description": "Chapter 18 (conclusion): Eighteen elements, six physical-mental elements, six feeling/ignorance elements, the two elements (constructed vs. unconstructed), and Chapter 18 review questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Reality can be mapped as eighteen, six, or two elements—ultimately dividing into the constructed five khandhas and unconstructed nibbāna—all of which are impersonal and realized through direct paññā rather than theory alone."
+          },
+          {
+            "label": "eighteen elements (aṭṭhārasa dhātuyo)",
+            "description": "The six sense-bases, their six corresponding objects, and the six resulting types of consciousness."
+          },
+          {
+            "label": "saṅkhata dhātu",
+            "description": "The constructed element encompassing all conditioned realities (the five khandhas)."
+          },
+          {
+            "label": "asaṅkhata dhātu",
+            "description": "The unconstructed element—nibbāna, which is unconditioned and equally devoid of self (anattā)."
+          },
+          {
+            "label": "Practice: Chapter 18 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Four Classifications of Elements (MN 115)",
+            "description": "Multiple analytical lenses taught to Ānanda for seeing reality as impersonal elements."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 59: Sobhana and Asobhana Cittas: Beautiful Consciousness in Daily Life",
+        "description": "Chapter 19 (opening): Four jātis, sobhana vs. asobhana cittas, 30 asobhana cittas (12 akusala + 18 ahetuka), sobhana hetus, mahā-kusala cittas in daily life vs. higher planes, pure giving, and honoring the Buddha",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Cittas divide into thirty asobhana (12 akusala + 18 ahetuka) and sobhana types rooted in alobha and adosa (with or without paññā); cultivating mahā-kusala through pure dāna, sīla, and bhāvanā is the truest homage to the Buddha."
+          },
+          {
+            "label": "jāti",
+            "description": "The 'birth' or fundamental moral/causal nature of a citta: kusala, akusala, vipāka, or kiriya."
+          },
+          {
+            "label": "sobhana / asobhana cittas",
+            "description": "Cittas accompanied by beautiful cetasikas (always with alobha and adosa) versus those lacking them (12 akusala + 18 ahetuka = 30)."
+          },
+          {
+            "label": "mahā-kusala citta",
+            "description": "Sense-sphere (kāmāvacara) wholesome citta performing dāna, sīla, and bhāvanā in daily life."
+          },
+          {
+            "label": "sobhana hetus",
+            "description": "The three beautiful roots: alobha (non-attachment), adosa (non-aversion), and amoha/paññā (wisdom)."
+          },
+          {
+            "label": "Model: Asobhana vs. Sobhana Cittas (Sensuous Plane)",
+            "description": "Structural divide between unbeautiful (30) and beautiful consciousness in daily life."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 60: The Four Wheels of Kusala and Eight Types of Mahā-Kusala Citta",
+        "description": "Chapter 19 (continued): Lay role in preserving Dhamma (DN 16), the four 'wheels' conditioning kusala (DN 34), and the eight types of mahā-kusala citta",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Wholesome deeds arise not from a controlling self but from four supporting conditions—place, Dhamma friends, self-adjustment, and past merit—manifesting as eight distinct mahā-kusala cittas varying by feeling, wisdom, and prompting."
+          },
+          {
+            "label": "four wheels (cakka)",
+            "description": "Four helpful conditions for kusala: favorable residence, good Dhamma association, right self-adjustment, and past merit."
+          },
+          {
+            "label": "somanassa / upekkhā",
+            "description": "Pleasant mental feeling versus indifferent (neutral) feeling accompanying mahā-kusala cittas."
+          },
+          {
+            "label": "ñāṇa-sampayutta / ñāṇa-vippayutta",
+            "description": "Accompanied by wisdom (paññā)—such as knowing a deed is kusala or being mindful of nāma/rūpa—versus unaccompanied by wisdom."
+          },
+          {
+            "label": "asaṅkhārika / sasaṅkhārika",
+            "description": "Unprompted (spontaneous) versus prompted (induced by another person or one's own deliberation)."
+          },
+          {
+            "label": "Model: The Four Wheels Conditioning Kusala (DN 34)",
+            "description": "Mutually reinforcing vehicles that sustain wholesome cittas without a controlling self."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 61: Mahā-Vipāka, Mahā-Kiriya, and the Fifty-Four Kāmāvacara Cittas",
+        "description": "Chapter 19 (continued): Eight mahā-vipākacittas (paṭisandhi, bhavaṅga, cuti, tadārammaṇa), eight mahā-kiriyacittas of the arahat, complete count of 54 kāmāvacara cittas (30 asobhana + 24 sobhana), and higher sobhana bhūmis",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The sensuous plane comprises exactly 54 cittas—30 asobhana and 24 kāma-sobhana (8 mahā-kusala, 8 mahā-vipāka, 8 mahā-kiriya)—whereas all higher planes of citta (rūpa, arūpa, lokuttara) are exclusively sobhana."
+          },
+          {
+            "label": "mahā-vipākacitta",
+            "description": "Eight types of sense-sphere resultant sobhana cittas performing paṭisandhi, bhavaṅga, cuti, and (optionally) tadārammaṇa."
+          },
+          {
+            "label": "mahā-kiriyacitta",
+            "description": "Eight types of sense-sphere inoperative sobhana cittas replacing mahā-kusala as javana in the arahat."
+          },
+          {
+            "label": "kāmāvacara cittas (54)",
+            "description": "All cittas of the sensuous plane of consciousness: 30 asobhana plus 24 kāma-sobhana cittas."
+          },
+          {
+            "label": "bhūmi (plane of citta)",
+            "description": "Level of consciousness (kāma, rūpa, arūpa, lokuttara), distinct from plane of existence (discussed in Ch. 20)."
+          },
+          {
+            "label": "Model: The Four Planes of Citta (Bhūmi)",
+            "description": "Only kāmāvacara cittas span both asobhana and sobhana; all higher planes are purely sobhana."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 62: The Criterion of Authentic Dhamma: The Discourse to Upāli",
+        "description": "Chapter 19 (conclusion): Verifying Dhamma through mindfulness of nāma and rūpa, the Gradual Sayings (Book of the Sevens, VIII.9, 'The Message' to Upāli), commentary glosses, and Chapter 19 review questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Authentic Dhamma is unmistakably recognized by whether it leads through insight into impermanence, dukkha, and anattā toward dispassion, calm, awakening, and nibbāna."
+          },
+          {
+            "label": "seven marks of authentic Dhamma",
+            "description": "Weariness of the world, dispassion, ending, calm, knowledge, awakening, and the cool."
+          },
+          {
+            "label": "Manorathapūraṇī gloss",
+            "description": "Commentary defining 'knowledge' as the three characteristics, 'awakening' as enlightenment, and 'the cool' as nibbāna."
+          },
+          {
+            "label": "Practice: Chapter 19 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Upāli's Sevenfold Criterion for Authentic Dhamma",
+            "description": "Progressive fruits specified in the Gradual Sayings (AN 7.79/VIII.9) and Manorathapūraṇī."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 63: The Thirty-One Planes of Existence and the Fruits of Kamma",
+        "description": "Chapter 20 (opening): Rebirth beyond control, four woeful planes, human plane, six deva planes, sixteen rūpa-brahma planes (including asañña-satta), four arūpa-brahma planes, and the Amity discourse (AN 7.58/VI.9a)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "All thirty-one planes of existence—11 sensuous, 16 rūpa-brahma, and 4 arūpa-brahma—are impermanent results of kamma, proving that neither pleasure nor realm is permanent and even nāma and rūpa can arise separately under specific conditions."
+          },
+          {
+            "label": "31 planes of existence",
+            "description": "11 sensuous planes (4 woeful, 1 human, 6 deva) + 16 rūpa-brahma planes + 4 arūpa-brahma planes."
+          },
+          {
+            "label": "four woeful planes (apāya)",
+            "description": "Hell planes, animal world, petas (hungry ghosts), and asuras (demons)—impermanent results of akusala kamma."
+          },
+          {
+            "label": "asañña-satta plane",
+            "description": "One of the 16 rūpa-brahma planes where beings possess only rūpa (a body) with no saññā, citta, or nāma."
+          },
+          {
+            "label": "arūpa-brahma planes",
+            "description": "Four immaterial planes resulting from arūpa-jhāna, where beings consist solely of nāma without rūpa."
+          },
+          {
+            "label": "Model: Hierarchy of the Thirty-One Planes of Existence",
+            "description": "From woeful sensuous rebirths to immaterial realms—all impermanent and kamma-conditioned."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 64: Planes of Citta vs. Planes of Existence, and Comforting the Dying",
+        "description": "Chapter 20 (continued): The four planes of citta, where kāma-sobhana and asobhana cittas arise across the thirty-one planes of existence, reflecting on rebirth and hell, and the four comfortable assurances in Visiting the Sick (SN 55.54)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Plane of existence is not the same as plane of citta: sensuous-plane cittas operate even in lofty brahma realms, aversion arises only where sense-desire exists, and contemplating the uncertainty of rebirth should turn us toward wholesome development right now."
+          },
+          {
+            "label": "plane of citta vs. plane of existence",
+            "description": "A plane of existence is the world of rebirth conditioned by kamma; a plane of citta depends on the object (ārammaṇa) experienced—kāmāvacara, rūpāvacara, arūpāvacara, or lokuttara."
+          },
+          {
+            "label": "asobhana cittas",
+            "description": "Cittas not accompanied by beautiful (sobhana) cetasikas, comprising both akusala cittas and ahetuka (rootless) cittas."
+          },
+          {
+            "label": "four comfortable assurances",
+            "description": "Unwavering loyalty to the Buddha, Dhamma, Sangha, and noble virtues (sīla) offered to comfort a sick lay-disciple facing death."
+          },
+          {
+            "label": "Model: Two Ways of Classifying Planes",
+            "description": "Distinguishing the realm of rebirth from the type of consciousness arising within it."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 65: Relinquishing Every Plane: The Four Noble Truths and End of Rebirth",
+        "description": "Chapter 20 (conclusion): Completing Visiting the Sick (SN 55.54), why no rebirth in any plane is superior to the highest heaven, the Four Noble Truths, the Mahā-parinibbāna-sutta quote, and Chapter 20 questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Even the highest Brahma World is impermanent and bound to the five khandhas; true safety lies not in better rebirths, but in penetrating the Four Noble Truths until craving and rebirth cease."
+          },
+          {
+            "label": "cessation from the person pack",
+            "description": "Sutta expression referring to liberation from the five khandhas of clinging (upādānakkhandhas), surpassing even rebirth in the Brahma World."
+          },
+          {
+            "label": "Four Ariyan Truths",
+            "description": "Dukkha (unsatisfactoriness of conditioned realities), its origin (craving), its cessation (nibbāna), and the path leading to its cessation (the Eightfold Path)."
+          },
+          {
+            "label": "Practice: Chapter 20 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Ascending Detachment in Visiting the Sick (SN 55.54)",
+            "description": "Progressive relinquishment from family ties to the cessation of the five khandhas of clinging."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 66: The Five Hindrances and Wholesome Calm (Samatha)",
+        "description": "Chapter 21 (beginning): The five hindrances (nīvaraṇa) defined with Visuddhimagga quotes, samatha as temporary freedom from hindrances, why paññā is indispensable to distinguish wholesome calm from indifferent feeling or attachment, and introduction to jhāna",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Samatha suppresses the five hindrances only through wholesome calm guided by paññā; without keen discernment, one easily mistakes attachment to quiet or neutral, ignorant feeling for true calm."
+          },
+          {
+            "label": "nīvaraṇa (five hindrances)",
+            "description": "Akusala cetasikas obstructing kusala and jhāna: kāmacchanda, vyāpāda, thīna-middha, uddhacca-kukkucca, and vicikicchā."
+          },
+          {
+            "label": "samatha",
+            "description": "The development of wholesome calm through a suitable meditation subject to temporarily suppress the five hindrances."
+          },
+          {
+            "label": "jhāna",
+            "description": "Absorption—a high degree of wholesome calm free from sense-impressions; distinct from 'trance,' which carries misleading associations."
+          },
+          {
+            "label": "Model: Apparent Calm vs. Genuine Samatha",
+            "description": "Why paññā is essential to distinguish wholesome calm from subtle akusala states."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 67: The Five Jhāna-Factors That Inhibit the Hindrances",
+        "description": "Chapter 21 (continued): Detailed analysis of vitakka, vicāra, pīti, sukha, and samādhi (ekaggatā) with Visuddhimagga definitions, the pīti vs. sukha distinction (desert-pond simile), and which hindrance each factor opposes",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Each of the five jhāna-factors is a specific cetasika that counters a matching hindrance—yet every one can also appear in unwholesome cittas, making paññā indispensable to develop genuine absorption rather than subtle attachment."
+          },
+          {
+            "label": "jhāna-factors",
+            "description": "Five wholesome cetasikas—vitakka, vicāra, pīti, sukha, and samādhi—that oppose and temporarily inhibit the five hindrances."
+          },
+          {
+            "label": "pīti vs. sukha",
+            "description": "Pīti (rapture/zest) belongs to saṅkhārakkhandha and delights in obtaining a desirable object; sukha (mental bliss) belongs to vedanākkhandha and experiences it once obtained."
+          },
+          {
+            "label": "ekaggatā cetasika (samādhi)",
+            "description": "Universal mental factor that focuses each citta on one object; developed wholesomely with paññā, it becomes the jhāna-factor concentration."
+          },
+          {
+            "label": "Model: Pīti (Rapture) vs. Sukha (Bliss)",
+            "description": "Based on Visuddhimagga IV, 100 and the desert-traveler simile."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 68: Prerequisites for Jhāna, Forty Meditation Subjects, and Access Concentration",
+        "description": "Chapter 21 (continued): Atthasālinī/Peṭakopadesa summary of jhāna-factors vs. hindrances, sīla and seclusion prerequisites, severing impediments, the forty samatha meditation subjects, the counterpart sign (paṭibhāga nimitta), and access concentration (upacāra samādhi)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Samatha demands purified sīla, freedom from worldly impediments, and an individually suited subject among the forty meditation objects; even when the flawless counterpart sign and access concentration arise, the citta is still sensuous-plane and must carefully guard the sign."
+          },
+          {
+            "label": "forty meditation subjects",
+            "description": "Canonical set of samatha objects: 10 kasiṇas, 10 asubhas, 10 recollections, 1 nutriment perception, 1 four-elements analysis, 4 brahma-vihāras, and 4 arūpa subjects."
+          },
+          {
+            "label": "paṭibhāga nimitta (counterpart sign)",
+            "description": "A perfected, flawless mental image derived from a meditation subject such as a kasiṇa, marking a high degree of calm."
+          },
+          {
+            "label": "upacāra samādhi (access concentration)",
+            "description": "Concentration attained when the counterpart sign appears; hindrances cease temporarily, yet the citta remains kāmāvacara rather than jhānacitta."
+          },
+          {
+            "label": "Model: Progression Toward First Jhāna",
+            "description": "Conditions outlined in the Visuddhimagga from moral preparation to absorption."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 69: Balancing the Five Faculties, Mindfulness of Breathing, and Samatha vs. Vipassanā",
+        "description": "Chapter 21 (continued): Guarding the sign and balancing the five spiritual faculties (indriyas), why mindfulness of breathing is uniquely difficult, samatha vs. vipassanā objects and aims, and Citta Hatthisāriputta (AN 6.60)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Samatha requires carefully balanced spiritual faculties and exact knowledge of realities—yet because it only temporarily suppresses defilements, even mastery of jhāna does not prevent falling back into passion without vipassanā."
+          },
+          {
+            "label": "five indriyas (spiritual faculties)",
+            "description": "Saddhā (confidence), viriya (energy), sati (mindfulness), samādhi (concentration), and paññā (wisdom)—which must be balanced to guard the sign and attain jhāna."
+          },
+          {
+            "label": "Pacceka Buddha",
+            "description": "A 'Silent Buddha' who attains enlightenment without a teacher but lacks the accumulated perfections to teach the Eightfold Path to others."
+          },
+          {
+            "label": "samatha vs. vipassanā",
+            "description": "Samatha focuses on one of 40 meditation subjects to temporarily suppress hindrances via calm; vipassanā observes any present-moment nāma or rūpa to eradicate latent defilements."
+          },
+          {
+            "label": "Model: Samatha vs. Vipassanā",
+            "description": "Distinct objects, aims, and effects on defilements."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 70: Eradicating the Hindrances Through Vipassanā",
+        "description": "Chapter 21 (conclusion): Resolution of Citta Hatthisāriputta's story, successive eradication of the five hindrances across stages of enlightenment, and Chapter 21 questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Samatha alone leaves the heart vulnerable to falling back; only vipassanā uproots the five hindrances permanently across the stages of sotāpanna, anāgāmī, and arahat."
+          },
+          {
+            "label": "sotāpanna / anāgāmī / arahat",
+            "description": "Successive noble stages that permanently eradicate specific hindrances through vipassanā insight, culminating in complete freedom from all defilements."
+          },
+          {
+            "label": "Practice: Chapter 21 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Permanent Eradication of the Five Hindrances",
+            "description": "Hindrances uprooted at successive stages of awakening through vipassanā."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 71: Jhānacittas, the Mind-Door Absorption Process, and the Five Rūpa-Jhāna Factors",
+        "description": "Chapter 22 (part 1): Everyday kāmāvacara cittas vs. jhānacittas, the four planes of consciousness, mind-door absorption process, first-time jhāna, hindrances, and progressive dropping of rūpa-jhāna factors",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Unlike everyday kāmāvacara cittas caught in sensory clinging, jhānacittas arise through a sequential mind-door absorption process culminating in gotrabhū and appanā, temporarily silencing the hindrances and progressively refining consciousness by dropping coarser jhāna-factors."
+          },
+          {
+            "label": "kāmāvacara cittas",
+            "description": "Cittas of the sensuous plane of consciousness that experience sense-objects and dominate everyday unwholesome and wholesome mental activity."
+          },
+          {
+            "label": "jhānacitta (appanā)",
+            "description": "Absorption consciousness arising through the mind-door that takes a meditation subject (not sense-objects) and temporarily suppresses the five hindrances."
+          },
+          {
+            "label": "gotrabhū",
+            "description": "Change-of-lineage citta; the final kāmāvacara citta in the absorption process that overcomes the sense-sphere immediately before appanā arises."
+          },
+          {
+            "label": "five jhāna-factors",
+            "description": "Vitakka (applied thinking), vicāra (sustained thinking), pīti (rapture), sukha (happy feeling), and samādhi (concentration), developed to inhibit the hindrances."
+          },
+          {
+            "label": "Model: The Mind-Door Absorption (Jhāna) Process",
+            "description": "Sequence of kāmāvacara cittas preparing the mind-door before appanā (jhānacitta) arises (Visuddhimagga IV, 74–78)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 72: Rūpāvacara Classifications and the Four Stages of Arūpa-Jhāna",
+        "description": "Chapter 22 (part 2): Fourth and fifth rūpa-jhāna stages, fourfold vs. fivefold systems, 15 rūpāvacara cittas, and the four immaterial jhānas (arūpa-jhāna)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Five stages of rūpa-jhāna yield 15 rūpāvacara cittas (5 kusala, 5 vipāka producing rūpa-brahma rebirth, and 5 kiriya for arahats); transcending materiality altogether leads into the four progressively subtler immaterial spheres of arūpa-jhāna."
+          },
+          {
+            "label": "fourfold vs. fivefold jhāna system",
+            "description": "The fivefold Abhidhamma count drops one factor per stage; the fourfold Sutta count reflects practitioners who drop vitakka and vicāra simultaneously at stage two."
+          },
+          {
+            "label": "rūpāvacara vipākacitta",
+            "description": "Resultant fine-material jhāna consciousness that yields rebirth in a rūpa-brahma plane and performs only paṭisandhi, bhavaṅga, and cuti functions."
+          },
+          {
+            "label": "arūpa-jhāna",
+            "description": "Four stages of immaterial absorption whose objects are entirely independent of materiality: boundless space, boundless consciousness, nothingness, and neither perception nor non-perception."
+          },
+          {
+            "label": "ākāsānañcāyatana",
+            "description": "First arūpa-jhāna, attained by removing attention from the expanded kasiṇa materiality and focusing on boundless space."
+          },
+          {
+            "label": "Model: The Four Progressive Stages of Arūpa-Jhāna",
+            "description": "Each immaterial absorption takes a subtler object after seeing the danger in and ending attachment to the previous stage (Visuddhimagga X)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 73: Arūpāvacara Cittas, the Six Abhiññās, and the Three Marvels",
+        "description": "Chapter 22 (part 3): Subtle residual perception in the 4th arūpa-jhāna, 12 arūpāvacara cittas, direct knowledge (abhiññā), and the Saṅgārava discourse on the three marvels",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The 12 arūpāvacara cittas culminate in residual subtlety and condition arūpa-brahma rebirth; although jhāna mastery can unlock five mundane abhiññās, the sixth power—eradicating defilements—and the marvel of teaching surpass all supernormal feats."
+          },
+          {
+            "label": "arūpāvacara cittas (12)",
+            "description": "The four immaterial jhāna stages multiplied across kusala (4), vipāka yielding arūpa-brahma rebirth (4), and kiriya for arahats (4)."
+          },
+          {
+            "label": "abhiññā",
+            "description": "Direct knowledge or supernormal powers; five mundane powers developed via jhāna mastery, plus the sixth supramundane power of eradicating all defilements."
+          },
+          {
+            "label": "marvel of teaching",
+            "description": "Instructing others on how to reason, direct attention, and abandon unwholesome states; declared by both Saṅgārava and the Buddha to excel psychic marvels."
+          },
+          {
+            "label": "Model: Mundane Abhiññās vs. Supramundane Liberation",
+            "description": "Contrasting the five psychic powers grounded in samatha mastery with the sixth abhiññā and the marvel of teaching."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 74: Abiding in Ease vs. Expunging, Lokuttara Jhānacittas, and Cessation",
+        "description": "Chapter 22 (part 4): Happy rebirth as still dukkha, Discourse on Expunging (MN 8), lokuttara jhānacittas, nirodha-samāpatti vs. death (MN 43), and Gosiṅga discourse (MN 31)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Jhāna provides peaceful 'abidings in ease' rather than eradication of defilements; combined with vipassanā, however, it supports lokuttara jhānacittas and, for anāgāmīs and arahats mastering the fourth arūpa-jhāna, nirodha-samāpatti—distinct from death by preserved vitality, heat, and purified organs."
+          },
+          {
+            "label": "abiding in ease vs. expunging",
+            "description": "MN 8 distinction: jhāna grants peaceful present dwelling, whereas true expunging (eradication) removes defilements permanently through wisdom."
+          },
+          {
+            "label": "lokuttara jhānacitta",
+            "description": "Supramundane path or fruition consciousness accompanied by jhāna-factors and taking nibbāna as its object; allows repeated entry into phala-citta."
+          },
+          {
+            "label": "nirodha-samāpatti (cessation)",
+            "description": "Temporary stopping of perception and feeling attainable only by anāgāmīs and arahats who have mastered the fourth arūpa-jhāna; emerges directly into phala-citta."
+          },
+          {
+            "label": "Model: A Corpse vs. a Monk in Cessation (Nirodha-Samāpatti)",
+            "description": "Sāriputta's distinction in the Greater Discourse of the Miscellany (Middle Length Sayings I, no. 43)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 75: Conclusion of Gosiṅga Discourse and Chapter 22 Review Questions",
+        "description": "Chapter 22 (conclusion): Closing confirmation in the Lesser Discourse in Gosiṅga (MN 31) and all nine Chapter 22 review questions",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The Buddha affirms that no abiding surpasses cessation joined with canker-destroying wisdom; Chapter 22 closes with nine questions consolidating the distinctions between rūpa-jhāna, arūpa-jhāna, cessation, abhiññā, and lokuttara jhānacitta."
+          },
+          {
+            "label": "abiding in comfort",
+            "description": "The supreme abiding reached by passing beyond the highest arūpa-jhāna into cessation and realizing the destruction of the cankers through wisdom."
+          },
+          {
+            "label": "object of jhānacitta vs. lokuttara jhānacitta",
+            "description": "Mundane jhānacitta takes a samatha meditation subject through the mind-door; lokuttara jhānacitta takes nibbāna."
+          },
+          {
+            "label": "Practice: Chapter 22 Review Questions",
+            "description": "Full review questions / exercise included in chapter."
+          },
+          {
+            "label": "Model: Chapter 22 Review Synthesis",
+            "description": "Conceptual progression tested by the nine closing questions of Chapter 22."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 76: Lokuttara Cittas, Bodhi, and the Noble Eightfold Path",
+        "description": "Chapter 23 (part 1): Why only magga-cittas eradicate latent tendencies, four stages of enlightenment, stages of insight-wisdom (vipassanā), bodhi as lokuttara paññā, and wrong path vs. eightfold Path",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Only lokuttara magga-cittas—arising after ordered vipassanā insight penetrates nāma/rūpa and the three characteristics—permanently eradicate defilements across four stages, starting with diṭṭhi and wrong-path clinging at the stage of sotāpanna."
+          },
+          {
+            "label": "magga-citta (path-consciousness)",
+            "description": "Lokuttara kusala citta that experiences nibbāna and permanently eradicates the latent tendencies of defilements appropriate to each stage of enlightenment."
+          },
+          {
+            "label": "bodhi (enlightenment)",
+            "description": "Literally knowledge or understanding; specifically lokuttara paññā accompanying the brief lokuttara cittas that experience nibbāna."
+          },
+          {
+            "label": "sīlabbatupādāna",
+            "description": "Clinging to rules and ritual; one of the three wrong-view forms of upādāna eradicated by the sotāpanna, encompassing wrong practice of vipassanā."
+          },
+          {
+            "label": "four stages of enlightenment",
+            "description": "Sotāpanna (streamwinner), sakadāgāmī (once-returner), anāgāmī (non-returner), and arahat — progressive eradication of defilements via magga-cittas."
+          },
+          {
+            "label": "Model: From Daily-Life Mindfulness to Lokuttara Awakening",
+            "description": "Ordered progression from distinguishing nāma and rūpa to experiencing nibbāna via magga-citta."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 77: What the Sotāpanna Eradicates: Wrong Practice, Doubt, Stinginess, Envy, and Latent Tendencies",
+        "description": "Chapter 23 (part 2): Selecting objects as wrong practice, sotāpanna's eradication of vicikicchā, five kinds of macchariya, issā, latent tendencies (anusayas), speech kamma-pathas, and classifying defilements",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The sotāpanna crosses irreversibly from puthujjana to ariyan by uprooting diṭṭhi, vicikicchā, macchariya, issā, and lying—guaranteeing freedom from woeful rebirth—even though subtler defilements like idle talk remain until arahatship."
+          },
+          {
+            "label": "vicikicchā (doubt)",
+            "description": "Hindrance obstructing kusala through uncertainty about the Buddha, Dhamma, Sangha, or the right practice; eradicated by the sotāpanna."
+          },
+          {
+            "label": "macchariya (five kinds of stinginess)",
+            "description": "Inability to bear sharing dwellings, families, gain (four requisites), Dhamma, or praise; eradicated by the sotāpanna."
+          },
+          {
+            "label": "issā (envy)",
+            "description": "Dosa-mūla cetasika characterized by jealousy and dissatisfaction at another's success; eradicated by the sotāpanna."
+          },
+          {
+            "label": "anusaya (latent tendency)",
+            "description": "Dormant accumulation of defilements persisting in every citta, including bhavaṅga-citta, even when not actively manifesting."
+          },
+          {
+            "label": "Model: Aspects of Defilement Classification in Abhidhamma",
+            "description": "Four major lenses discussed in Chapter 23 that highlight how deeply defilements are accumulated."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 78: Magga-Citta, Phala-Citta, and Nibbāna as the Unconditioned End of Dukkha",
+        "description": "Chapter 23 (continued, pp. 161–162): Four magga-cittas and four phala-cittas, why nibbāna is not a place or plane, cuti-citta vs. rebirth, the Udāna 'Unborn' passage, immediate lokuttara fruition, and jhāna mastery as a base for insight",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Nibbāna is not a realm of continued existence but the unconditioned cessation of conditioned arising (dukkha). Unlike mundane wholesome kamma, each of the four magga-cittas arises only once and yields its phala-citta fruition immediately within the very same cognitive process."
+          },
+          {
+            "label": "magga-citta & phala-citta",
+            "description": "The four path-consciousnesses (lokuttara kusala) that eradicate defilements once and for all, immediately followed by two or three fruition-consciousnesses (lokuttara vipāka) experiencing nibbāna."
+          },
+          {
+            "label": "asaṅkhata vs. saṅkhata",
+            "description": "Unconditioned reality (nibbāna, not arising from conditions) versus conditioned, compounded phenomena (citta, cetasika, rūpa) that arise, fall away, and are dukkha."
+          },
+          {
+            "label": "cuti-citta & paṭisandhi-citta",
+            "description": "Dying-consciousness and rebirth-consciousness; for a non-arahat the former conditions the latter, whereas for an arahat the cuti-citta has no successor."
+          },
+          {
+            "label": "lokuttara jhānacitta",
+            "description": "Supramundane consciousness accompanied by jhāna-factors, attained when jhāna mastery has been made a base for vipassanā insight."
+          },
+          {
+            "label": "Model: Mundane Wholesome Kamma vs. Lokuttara Magga-Citta",
+            "description": "Timing of vipāka fruition across planes of consciousness (Chapter 23, p. 162)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 79: Counting 89 or 121 Cittas: Lokuttara Jhāna-Factors and the Present Moment",
+        "description": "Chapter 23 (conclusion, p. 163): Phala-samāpatti, why 8 lokuttara cittas expand to 40 in the 121-citta reckoning, full summary table of 89/121 cittas, and practicing in the present moment",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The 89-citta and 121-citta counts describe the same complete spectrum of consciousness—the difference is whether the 8 lokuttara cittas are counted simply or multiplied by the 5 sets of jhāna-factors into 40. Rather than yearning impatiently for nibbāna, the practical task is understanding nāma and rūpa right now."
+          },
+          {
+            "label": "phala-samāpatti",
+            "description": "Attainment of fruition—the repeated arising of phala-citta accompanied by jhāna-factors, taking nibbāna as its object."
+          },
+          {
+            "label": "89 vs. 121 cittas",
+            "description": "The two standard Abhidhamma enumerations of consciousness; they differ solely by expanding 8 lokuttara cittas into 40 (8 × 5 jhāna-factor levels)."
+          },
+          {
+            "label": "Model: Expanding 8 Lokuttara Cittas into 40 (89 → 121)",
+            "description": "How five sets of jhāna-factors account for the difference between the 89- and 121-citta reckonings."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 80: The Four Limbs of Stream-Winning and the Difficulty of Piercing the Truths",
+        "description": "Chapter 24 (pp. 165–166): Sāriputta sutta (SN 55.5) on the four limbs of stream-winning, the good friend in Dhamma vs. scriptural reading, testing truth in practice, and The Keyhole sutta (SN 56.45)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Enlightenment requires four linked conditions—a good friend in Dhamma, hearing the true teaching, personal reflection without blind obedience, and direct practice of the Eightfold Path in daily life. The Buddha's Licchavi archery simile warns against heedlessness by showing how subtle penetrating the Four Noble Truths truly is."
+          },
+          {
+            "label": "four limbs of stream-winning",
+            "description": "Association with the upright, hearing the good Dhamma, applying the mind (wise investigation), and conforming to the Dhamma (practicing the Eightfold Path)."
+          },
+          {
+            "label": "the stream",
+            "description": "The Noble Eightfold Path itself—right view, right thought, right speech, right action, right livelihood, right effort, right mindfulness, and right concentration."
+          },
+          {
+            "label": "saddhā (confidence)",
+            "description": "Confidence in the Buddha's teachings that grows experientially—not from blind belief—as right understanding of nāma and rūpa reduces clinging to 'self.'"
+          },
+          {
+            "label": "Model: Four Limbs Leading to the Stream (Sāriputta Sutta, SN 55.5)",
+            "description": "Progressive conditions required to enter the Noble Eightfold Path and attain stream-winning."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 81: Samatha vs. Vipassanā and the Exact Mind-Door Process of Enlightenment",
+        "description": "Chapter 24 (continued, pp. 167–168): Patience vs. clinging to results, samatha vs. vipassanā aims, the mind-door enlightenment process (mano-dvārāvajjana, parikamma, upacāra, anuloma, gotrabhū, magga, phala), and canonical basis in Paṭṭhāna",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Enlightenment unfolds inside a single, ultra-brief mind-door process moving from one of the three characteristics (mano-dvārāvajjana → parikamma → upacāra → anuloma) to nibbāna (gotrabhū → magga-citta → 2–3 phala-cittas). Even brief moments of vipassanā mindfulness in daily life build the conditions toward this canonical sequence."
+          },
+          {
+            "label": "parikamma, upacāra, anuloma",
+            "description": "The preliminary mahā-kusala javana-cittas accompanied by paññā that take one of the three characteristics (anicca, dukkha, or anattā) before gotrabhū."
+          },
+          {
+            "label": "gotrabhū (change of lineage)",
+            "description": "The last mundane kāmāvacara citta before a plane shift. In enlightenment it is the first citta to experience nibbāna, yet it does not eradicate defilements."
+          },
+          {
+            "label": "Paṭṭhāna Proximity Condition",
+            "description": "Canonical citation ('Feeling Triplet') that names anuloma, gotrabhū, magga-citta, and two phala-cittas, confirming the 7-javana sequence in scripture."
+          },
+          {
+            "label": "Model: The Mind-Door Process of Enlightenment (7 Javana Moments)",
+            "description": "Exact sequence of cittas when enlightenment is attained (Visuddhimagga XXI; Paṭṭhāna)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 82: Reviewing Enlightenment, Awakening in Daily Life, and the Two Nibbāna States",
+        "description": "Chapter 24 (continued, pp. 169–170): Reviewing knowledge after lokuttara cittas, enlightenment amidst daily activities (Sāriputta, Dīghanakha, Khemaka), attaining stages in one life (Ānanda), and sa-upādi-sesa vs. an-upādi-sesa nibbāna (Itivuttaka II.7)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Enlightenment does not require retreating from ordinary life: Sāriputta awakened while fanning the Buddha and Khemaka while preaching. The living arahat exemplifies sa-upādi-sesa-nibbāna (free of defilements with khandhas still running), while final passing brings an-upādi-sesa-nibbāna (complete cessation of khandhas)."
+          },
+          {
+            "label": "reviewing knowledge (paccavekkhaṇa)",
+            "description": "Post-enlightenment kāmāvacara mind-door processes in which the ariyan reviews magga, phala, defilements abandoned, defilements remaining, and nibbāna."
+          },
+          {
+            "label": "sa-upādi-sesa-nibbāna",
+            "description": "The state of nibbāna with the five khandhas still remaining—a living arahat who has ended all defilements and future rebirth."
+          },
+          {
+            "label": "an-upādi-sesa-nibbāna",
+            "description": "Final nibbāna without the five khandhas remaining, at the final death of an arahat when nāma and rūpa cease altogether."
+          },
+          {
+            "label": "Model: Two Elements of Nibbāna (Itivuttaka II.7)",
+            "description": "Distinguishing the living arahat from final passing away."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 83: Gross Darkness, Comprehensive Pāli Glossary, and Companion Works",
+        "description": "Chapter 24 (conclusion, p. 171: Gross Darkness sutta, SN 56.46), full Glossary (pp. 173–185), and Books list (pp. 187–188)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The final sutta (Gross Darkness) warns that ignorance of the Four Noble Truths—not cosmic gloom—is the deepest darkness because it sustains endless rebirth. The book's thirteen-page glossary and companion bibliography anchor every Pāli term so readers can move seamlessly from introductory study to deeper Abhidhamma texts."
+          },
+          {
+            "label": "gross darkness (SN 56.46)",
+            "description": "Ignorance of the Four Noble Truths—far more fearsome than interstellar darkness because it propels beings repeatedly into rebirth and suffering."
+          },
+          {
+            "label": "paramattha dhamma vs. paññatti",
+            "description": "Absolute realities possessing their own unchangeable characteristics versus conventional terms and concepts."
+          },
+          {
+            "label": "vīthi-citta vs. vīthimutta-citta",
+            "description": "Consciousnesses arising within cognitive processes through the six doors versus process-freed cittas (rebirth, bhavaṅga, dying)."
+          },
+          {
+            "label": "sa-upādi-sesa vs. an-upādi-sesa nibbāna",
+            "description": "Nibbāna realized by a living arahat with khandhas remaining versus final nibbāna without khandhas after death."
+          },
+          {
+            "label": "Model: Conceptual Map of the Abhidhamma Glossary",
+            "description": "Organizing the 13-page glossary (pp. 173–185) into four core clusters."
+          }
+        ]
+      }
+    ]
+  },
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "Complete Book Synthesis: Sections 01–83 (Full Arc)",
+      "caption": "End-to-end overview of every section in Abhidhamma in Daily Life by Nina van Gorkom.",
+      "headers": [
+        "Section",
+        "Headline & Focus",
+        "Key Concepts & Terms",
+        "Core Takeaway"
+      ],
+      "rows": [
+        [
+          "Sec. 01",
+          "Front Matter, Table of Contents, and Preface",
+          "Tipiṭaka, Abhidhamma, Pariyatti / Paṭipatti / Paṭivedha, Dhamma",
+          "The Abhidhamma is not dry theoretical speculation apart from everyday life: its seven books and commentaries serve the same liberating goal as the Vinaya and Suttanta—turning conceptual study (pariyatti) into direct awareness of realities appearing through the six doors (paṭipatti) and eventual realization (paṭivedha)."
+        ],
+        [
+          "Sec. 02",
+          "Nāma, Rūpa, and the Four Jātis of Citta",
+          "Paramattha Dhamma, Nāma / Rūpa, Ārammaṇa, Jāti",
+          "Everyday 'self' is merely a conventional label for mutually dependent, impermanent nāma (which experiences objects) and rūpa (which does not); every citta takes an ārammaṇa and belongs to one of four jātis—kusala, akusala, vipāka, or kiriya."
+        ],
+        [
+          "Sec. 03",
+          "Planes of Citta and the Fifty-Two Cetasikas",
+          "Bhūmi (Plane of Citta), Cetasika, Vedanā, Phassa",
+          "Citta never arises alone: across 89/121 types and three planes (sensuous, jhāna, lokuttara), it always co-arises with cetasikas—including seven universals such as feeling (vedanā), contact (phassa), and perception (saññā)—plus either unwholesome (akusala) or beautiful (sobhana) factors."
+        ],
+        [
+          "Sec. 04",
+          "Rūpa, Nibbāna, and Conditioned vs. Unconditioned Realities",
+          "Mahā-bhūta-rūpa, Upādā-rūpa, Saṅkhāra / Saṅkhata Dhamma, Nibbāna (Asaṅkhata Dhamma)",
+          "All twenty-eight rūpas arise in clusters built on the four Great Elements (solidity, cohesion, temperature, motion), making 'hardness' real while 'body' and 'table' are mere concepts; among the four paramattha dhammas, only nibbāna is unconditioned (asaṅkhata), never arising, ceasing, or experiencing an object."
+        ],
+        [
+          "Sec. 05",
+          "The Three Characteristics and Chapter 1 Review Questions",
+          "Anicca, Dukkha, Anattā",
+          "Conditioned realities (citta, cetasika, rūpa) are anicca, dukkha, and anattā; nibbāna is neither anicca nor dukkha, yet all four paramattha dhammas share the characteristic of anattā (non-self)."
+        ],
+        [
+          "Sec. 06",
+          "Mapping Paramattha Dhammas to the Five Khandhas",
+          "Khandha, Saṅkhārakkhandha, Viññāṇakkhandha, Bodily Feeling",
+          "The five khandhas simply reorganize the three conditioned paramattha dhammas—splitting the 52 cetasikas into vedanā, saññā, and the remaining 50 (saṅkhārakkhandha)—to reveal that mind and matter arise and vanish like the sound of a lute, with no store before or after."
+        ],
+        [
+          "Sec. 07",
+          "Sixfold Feelings, Impermanence, and the Khandhas of Clinging",
+          "Akusala Vipāka vs. Dosa, Sixfold Feeling, Upādānakkhandha, Nakulapitar Principle",
+          "All feelings arise from impermanent contact through the six doors and cease without leaving a trace; freeing the mind from taking the five khandhas as 'I' or 'mine' lets one experience bodily sickness without mental sickness."
+        ],
+        [
+          "Sec. 08",
+          "Body Sick, Mind Not Sick: Non-Clinging to the Five Khandhas and the Four Noble Truths",
+          "Ariyan disciple (ariya-sāvaka), Five khandhas of grasping (upādānakkhandha), Dukkha, Arahat",
+          "Freedom from mental sorrow does not require halting bodily decay; it comes from abandoning the view that any of the five impermanent khandhas is 'I' or 'mine' through the Noble Eightfold Path."
+        ],
+        [
+          "Sec. 09",
+          "The Artistic Mind: Citta, Accumulation of Inclinations, Degrees of Defilement, and the Law of Kamma",
+          "Citta, Kilesa (Defilements), Kamma, Vipākacitta",
+          "Even though each citta perishes immediately, its uninterrupted succession lets inclinations, defilements (subtle, medium, gross), and kamma accumulate—shaping both our character and the vipāka we experience."
+        ],
+        [
+          "Sec. 10",
+          "One Citta at a Time: Kamma's Fruit, Uninterrupted Rebirth, and the Six Sense-Doors",
+          "Kusala / Akusala vipāka, Rebirth-consciousness (paṭisandhi-citta), Six doors (dvāra), Proximate cause",
+          "Each citta arises alone, experiences one object through one of the six doors, and passes away instantly—yet this unbroken stream transmits both kamma-conditioned vipāka and accumulated character across lives."
+        ],
+        [
+          "Sec. 11",
+          "The World Within a Fathom-Long Body: Rohitassa's Question and the End of Suffering",
+          "The world (loka), Rohitassa, Brahmacariya",
+          "The 'end of the world'—the cessation of suffering—cannot be reached by outward travel; it is realized by directly knowing the fleeting sensory world inside this very fathom-long body and mind."
+        ],
+        [
+          "Sec. 12",
+          "Knowing Wholesome from Unwholesome: The Three Akusala Roots and the Characteristic of Lobha",
+          "Kusala / Akusala, Dāna, Sīla, Bhāvanā, Mūla / Hetu (Roots), Lobha",
+          "Because ignorance (moha) accompanies every akusala citta, people easily confuse pleasant attachment (lobha) with wholesomeness—making clear classification of mind essential for recognizing subtle daily clinging."
+        ],
+        [
+          "Sec. 13",
+          "Pleasure Versus Peril: Attachment, Aging, Wrong View (Diṭṭhi), and the Eight Lobha-Mūla-Cittas",
+          "Vedanā (Feeling), Mettā (Loving-kindness), Diṭṭhi (Wrong view), Diṭṭhigata-sampayutta / vippayutta",
+          "Pleasant feeling is morally ambiguous—it arises with both lobha and kusala—and attachment becomes far deeper when paired with wrong views (diṭṭhi) about self, permanence, or the irrelevance of kamma."
+        ],
+        [
+          "Sec. 14",
+          "Anatomy of the Eight Lobha-Mūla-Cittas: Feeling, Wrong View, and Prompted vs. Unprompted Clinging",
+          "Somanassa / Upekkhā, Asaṅkhārika (Unprompted), Sasaṅkhārika (Prompted)",
+          "Attachment is far more subtle than intense craving: across eight distinct types combining feeling, wrong view, and spontaneity, lobha quietly drives even ordinary neutral habits like standing up or reaching for an object."
+        ],
+        [
+          "Sec. 15",
+          "Subtle Lobha, Vinaya Discipline, and the Ten Akusala Kamma-Pathas",
+          "Lobha (Attachment), Kamma / Cetanā, Kamma-patha, Moha (Ignorance)",
+          "Attachment operates on both gross and subtle levels, accumulating with every lobha-mūla-citta; the Suttanta, Vinaya, and Abhidhamma together help us observe these subtle motivations before they ripen into the ten akusala kamma-pathas."
+        ],
+        [
+          "Sec. 16",
+          "The Ten Akusala Kamma-Pathas, Three Grave Wrong Views, and Stages of Eradicating Lobha",
+          "Ahetuka-diṭṭhi, Akiriyā-diṭṭhi, Natthika-diṭṭhi, Diṭṭhigata-sampayutta vs. Vippayutta",
+          "The ten akusala kamma-pathas arise from lobha or dosa (always with moha), including three grave wrong views; freeing oneself begins when the sotāpanna eradicates diṭṭhi, though subtle attachment and conceit persist until arahatship."
+        ],
+        [
+          "Sec. 17",
+          "The Four Stages of Enlightenment and Dwelling at Ease",
+          "Sakadāgāmī (Once-returner), Anāgāmī (Non-returner), Arahat (Perfected One), Dwelling at Ease",
+          "Attachment is dismantled progressively across the four stages of enlightenment until the arahat, seeing the arising and ceasing of all objects, ceases to cling and dwells at ease."
+        ],
+        [
+          "Sec. 18",
+          "The Characteristic of Dosa: Self-Harm, Fear, Sadness, and Companion Cetasikas",
+          "Dosa (Aversion / Anger), Kukkucca (Regret / Worry), Issā (Envy), Macchariya (Stinginess)",
+          "Dosa harms the angry person like a rival's curse and spans anger, fear, and grief (conditioned by lobha); recognizing it alongside kukkucca, issā, macchariya, and domanassa vedanā exposes its true root."
+        ],
+        [
+          "Sec. 19",
+          "Two Types of Dosa-Mūla-Citta, Akusala Vipāka, and Evil Speech",
+          "Paṭigha, Asaṅkhārika vs. Sasaṅkhārika, Akusala Vipāka, Precepts as Training Rules",
+          "Both unprompted and prompted dosa-mūla-cittas react to fleeting unpleasant vipāka with aversion, fueling killing, vandalism, and destructive speech like Kokāliya's slander; training rules and mettā curb accumulation while wisdom uproots the latent tendency."
+        ],
+        [
+          "Sec. 20",
+          "The Karaṇīya Mettā-Sutta, Non-Enmity, and Eradicating Dosa Stage by Stage",
+          "Divine Abiding (Brahmavihāra), Not-Wrath (Avera), Anāgāmī (Non-Returner)",
+          "Wrath is quelled only by not-wrath and boundless mettā; while dosa is fully uprooted at the anāgāmī stage, mindful awareness of dosa as fleeting nāma reduces brooding and builds compassion."
+        ],
+        [
+          "Sec. 21",
+          "Ignorance (Moha): Concepts vs. Ultimate Realities and the World in the Ariyan Sense",
+          "Moha (Ignorance / Delusion), World in the Ariyan Sense, Concept vs. Paramattha Dhamma, Atthasālinī Definition of Moha",
+          "Spiritual ignorance (moha) is not lack of schooling, but blindness to ultimate realities (nāma and rūpa) appearing momentarily through the six doors; as the root of all akusala, it is dispelled only by wisdom knowing 'the world in the ariyan sense.'"
+        ],
+        [
+          "Sec. 22",
+          "The Two Types of Moha-Mūla-Citta: Doubt and Restlessness",
+          "Moha-mūla-citta, Vicikicchā, Diṭṭhi, Brahmacariya",
+          "Ignorance gives rise to two unprompted, indifferent-feeling states—doubt (vicikicchā) and restlessness (uddhacca). Doubt differs from wrong view (diṭṭhi) and cannot be resolved through historical trivia or speculative metaphysics; it is eradicated only by direct wisdom (paññā) of the Four Noble Truths and present-moment nāma and rūpa."
+        ],
+        [
+          "Sec. 23",
+          "Restlessness (Uddhacca), Sati, and the Root Danger of Ignorance",
+          "Uddhacca, Sati, Akusala kamma patha, Sotāpanna",
+          "Uddhacca distracts the mind from every wholesome act (dāna, sīla, bhāvanā) and accompanies all akusala cittas. Though subtle because of indifferent feeling, moha fuels lobha, dosa, and all ten unwholesome actions; doubt falls at stream-entry, but restlessness ceases only at arahatship via the Noble Eightfold Path."
+        ],
+        [
+          "Sec. 24",
+          "Rootless Consciousness (Ahetuka Cittas) and the Five Pairs of Sense-Cognitions",
+          "Hetu, Ahetuka citta, Dvi-pañca-viññāṇa, Vipāka",
+          "Before liking or disliking ever arises, bare sensory experiences occur as rootless (ahetuka) vipākacittas conditioned by past kamma. Among the five pairs (dvi-pañca-viññāṇa), seeing, hearing, smelling, and tasting always carry indifferent feeling (upekkhā); only body-consciousness carries bodily pain or pleasure."
+        ],
+        [
+          "Sec. 25",
+          "Bodily vs. Mental Feeling and the Arahat's Freedom from Bondage",
+          "Dukkha-vedanā & sukha-vedanā, Kiriyacitta, Paṭiccasamuppāda, Twofold feeling",
+          "Bodily feeling (pleasant or painful vipāka) arises strictly from physical contact on the body-sense, while mental anguish is a separate, conditioned akusala response. In the Feeling Sutta, liberation means feeling pleasant, painful, or neutral sensations without adding mental repugnance or craving—experiencing them free from bondage."
+        ],
+        [
+          "Sec. 26",
+          "Diversity of Contact and Feeling Across All Six Doors",
+          "Phassa (Contact), Six doorways",
+          "Across all six sense- and mind-doors, diverse elements condition diverse contact and diverse feeling. Direct mindfulness confirms that bare, rootless (ahetuka) sense-cognitions differ in both characteristic and condition from the rooted cittas that subsequently like or dislike the object."
+        ],
+        [
+          "Sec. 27",
+          "The Hidden Sequence: Receiving, Investigating, and Five-Door Adverting",
+          "Sampaṭicchana-citta, Santīraṇa-citta, Pañca-dvārāvajjana-citta, Somanassa",
+          "A single sense impression triggers a rapid, involuntary chain of ahetuka cittas sharing one rūpa object: pañca-dvārāvajjana (kiriya) turns toward the object, dvi-pañca-viññāṇa experiences it, sampaṭicchana receives it, and santīraṇa investigates it—completing all fifteen ahetuka vipākacittas (7 akusala, 8 kusala)."
+        ],
+        [
+          "Sec. 28",
+          "Determining, Mind-Door Adverting, and the Arahat's Smile",
+          "Mano-dvārāvajjana-citta, Votthapana-citta, Hasituppāda-citta, Anattā",
+          "The three ahetuka kiriyacittas are pañca-dvārāvajjana (turns toward impinging sense objects), mano-dvārāvajjana (both determines sense objects as votthapana and adverts to just-fallen-away objects in the mind-door), and hasituppāda (the arahat's smile). Non-arahats experience 17 of the 18 ahetuka cittas—every transition shaped by accumulations, not a self."
+        ],
+        [
+          "Sec. 29",
+          "Sense-Door Processes, Wise Attention, and Conquering Objects",
+          "Ayoniso Manasikāra (Unwise Attention), Yoniso Manasikāra (Wise Attention), Māra",
+          "After a sense-door process's rootless cittas determine an object, whether akusala or kusala cittas follow depends on unwise versus wise attention; mindfulness of nāma and rūpa closes every sense-door to Māra."
+        ],
+        [
+          "Sec. 30",
+          "Paṭisandhi-Citta: How Kamma Initiates Life and Produces the Body",
+          "Paṭisandhi-citta (Rebirth-Consciousness), Kicca (Function of Citta), Four Factors Producing Bodily Rūpa",
+          "In five-khandha planes, life starts when kamma produces the paṭisandhi-citta and its co-arising rūpa together; human birth is always kusala vipāka, and four factors—kamma, citta, temperature, and nutrition—sustain bodily rūpa."
+        ],
+        [
+          "Sec. 31",
+          "Cuti-Citta, Continuity Without a Self, and the Rarity of Human Birth",
+          "Cuti-citta (Dying-Consciousness), Neither Absolute Identity nor Absolute Otherness, Simile of the Blind Turtle and the Yoke",
+          "Rebirth involves no transmigrating self, only causal continuity linking cuti-citta to paṭisandhi-citta; because past kamma is unpredictable and human birth is extraordinarily rare, only enlightenment removes the danger of woeful rebirth."
+        ],
+        [
+          "Sec. 32",
+          "The Heap of Bones and the Sotāpanna's Limit on Rebirth",
+          "Dukkha, Sotāpanna (Stream-Enterer), Mount Vepulla",
+          "Human birth is a rare opportunity to cultivate insight; attaining the first stage of enlightenment (sotāpanna) caps remaining rebirths at seven and guarantees the final end of dukkha."
+        ],
+        [
+          "Sec. 33",
+          "Sense-Sphere Rebirth, Rootless Santīraṇa-Cittas, and the Nineteen Types",
+          "Kāmāvacara Cittas, Ahetuka vs. Sahetuka Paṭisandhi-citta, Santīraṇa-citta as Paṭisandhi",
+          "Human rebirth arises solely from kāmāvacara kusala kamma—never jhāna—and is divided into ahetuka (rootless) and sahetuka (beautiful-rooted) vipāka; across all planes there are nineteen types of paṭisandhi-citta."
+        ],
+        [
+          "Sec. 34",
+          "Darkness and Light, and the Eight Sahetuka Rebirth-Consciousnesses",
+          "Kāma-bhūmi, Ñāṇa-sampayutta / Ñāṇa-vippayutta, Asaṅkhārika / Sasaṅkhārika",
+          "Present conduct—not present birth status—decides future rebirth; kāmāvacara kusala kamma generates eight sahetuka paṭisandhi-cittas differentiated by feeling, wisdom, and prompting, and only three-rooted births can reach enlightenment in that life."
+        ],
+        [
+          "Sec. 35",
+          "Planes of Existence, Jhāna Rebirths, and the Full Tally of 19 Paṭisandhi-Cittas",
+          "Kāma-bhūmi (11 Sensuous Planes), Rūpāvacara & Arūpāvacara Vipākacittas",
+          "All 19 paṭisandhi-cittas combine 1 akusala, 1 ahetuka kusala, 8 mahā-vipāka, 5 rūpāvacara, and 4 arūpāvacara vipākacittas; since jhāna ripens only in the next life and which kamma ripens is unknown, every kusala deed is invaluable."
+        ],
+        [
+          "Sec. 36",
+          "Mindfulness of Death and the End of Rebirth",
+          "cuti-citta, paṭisandhi-citta, maraṇasati (mindfulness of death), mahā-kusala / mahā-vipāka / mahā-kiriya",
+          "Wholesome deeds like generosity condition happy rebirths, but true urgency arises from mindfulness of death—inspecting the mind morning and evening to abandon unwholesome states and strive for the deathless, where no paṭisandhi-citta succeeds the cuti-citta."
+        ],
+        [
+          "Sec. 37",
+          "Bhavaṅga: The Life-Continuum and Its Inherited Object",
+          "bhavaṅga-citta, dvi-hetuka / ti-hetuka, Paramattha-Mañjūsā",
+          "Countless bhavaṅga-cittas sustain the continuum of life between sense and mind processes; identical in kammic origin, type, roots, feeling, and object to the paṭisandhi-citta, they flow like a river until disturbed by a new object impinging on a doorway."
+        ],
+        [
+          "Sec. 38",
+          "Interruption of Bhavaṅga and the Seventeen-Moment Duration of Rūpa",
+          "atīta-bhavaṅga, bhavaṅga-calana, bhavaṅgupaccheda, votthapana-citta",
+          "All three named pre-process bhavaṅgas share one continuity function; a rūpa lasts roughly seventeen citta-moments, so processes may complete, truncate after votthapana, or fail to start altogether, before bhavaṅga resumes and bridges into a mind-door process."
+        ],
+        [
+          "Sec. 39",
+          "The Mind-Door and the Parable of the Lute",
+          "mano-dvāra (mind-door), anattā (not-self), saṅkhārakkhandha",
+          "Unlike the five material sense-doors, the mind-door is the arrest-bhavaṅga itself (nāma); recognizing how rapidly both sense-objects and cittas arise from compounded parts dissolves the illusion of 'I' and 'Mine,' just as smashing the lute yields no inherent sound."
+        ],
+        [
+          "Sec. 40",
+          "Functions of Citta: Relinking, Life-Continuum, Adverting, and Five Sense-Cognitions",
+          "kicca, āvajjana-kicca, pañca-viññāṇa (dvi-pañca-viññāṇa)",
+          "Seeing, hearing, smelling, tasting, and touching are not acts of a self but bare rootless resultant functions (pañca-viññāṇa) preceded by the equally rootless functional adverting cittas (āvajjana); liking, disliking, and naming all belong to later cittas."
+        ],
+        [
+          "Sec. 41",
+          "Receiving, Investigating, Determining, and the Impermanence of Conditions",
+          "sampaṭicchana-citta, santīraṇa-citta, votthapana-citta, eye-contact (cakkhu-samphassa)",
+          "Sense-door cognition moves through receiving (sampaṭicchana), investigating (santīraṇa), and determining (votthapana) before moral impulse begins; because vipāka and kusala/akusala have entirely different conditions, unpleasant vipāka need not lead to aversion when wise attention is present."
+        ],
+        [
+          "Sec. 42",
+          "Accumulations, Wise Attention, and the Discourse Illustrated by Fire",
+          "accumulations, wise attention (yoniso manasikāra), disenchantment → dispassion → freedom",
+          "Defilements reside in accumulated tendencies within the citta rather than in external objects; rather than destroying the six sense-doors, freedom comes from wisely noticing that every doorway, object, consciousness, contact, and feeling is impermanent."
+        ],
+        [
+          "Sec. 43",
+          "The Function of Javana: Running Through the Object",
+          "javana, mahā-kiriyacittas, hasituppāda-citta, magga-citta / phala-citta",
+          "Between neutral sense-door preliminaries and mental reaction lies javana—a rapid burst of seven identical cittas 'running through the object' where kamma and defilements are actively accumulated, spanning 55 distinct citta types across ordinary, jhāna, arahat, and lokuttara states."
+        ],
+        [
+          "Sec. 44",
+          "Accumulation During Javana, Insight-Wisdom, and Elder Mahā-Tissa",
+          "phala-citta (lokuttara vipāka), sotāpanna, perception of foulness (asubha-saññā)",
+          "Javana is where kamma and defilements accumulate in rapid seven-moment bursts; while ordinary intention cannot command akusala away, developing paññā until it penetrates nāma and rūpa—as Elder Mahā-Tissa did—removes the wrong view of self that feeds defilement."
+        ],
+        [
+          "Sec. 45",
+          "Heedlessness vs. Earnestness at the Six Sense-Doors",
+          "heedlessness (pamāda), earnestness (appamāda)",
+          "Rather than being entranced by sensory details like the heedless mind, earnest guarding of the six doorways initiates a chain from uncorrupted heart through delight, joy, calm, and ease to clear ideas."
+        ],
+        [
+          "Sec. 46",
+          "The 17-Moment Sense-Door Process and Tadārammaṇa (Registering)",
+          "atīta- / calana- / upaccheda-bhavaṅga, tadārammaṇa (tadālambana), very great / great / slight / very slight object",
+          "A full sense-door process unfolds across 17 citta-moments matching one rūpa's lifespan—from three bhavaṅga moments through adverting, sensation, receiving, investigating, determining, and seven javanas to two vipāka registering moments (tadārammaṇa) occurring solely in the sensuous plane."
+        ],
+        [
+          "Sec. 47",
+          "The 11 Tadārammaṇa Types, Cuti (Dying), and the Near-Death Process",
+          "cuti-citta, 11 tadārammaṇa cittas, three terrors",
+          "Tadārammaṇa is performed by 11 vipākacittas (3 santīraṇa + 8 mahā-vipāka), while cuti-citta closes every life after a weakened 5-javana death process whose object—past kamma, kamma-sign, or destiny-sign—becomes the object of the next life's paṭisandhi-citta."
+        ],
+        [
+          "Sec. 48",
+          "Clarifying Cuti, Venerable Phagguna, and the 14 Functions of Citta",
+          "19 paṭisandhi/bhavaṅga/cuti cittas, five lower fetters, 14 kiccas",
+          "Cuti-citta does not choose the next life—it simply ends the current one as the final twin of paṭisandhi and bhavaṅga (19 possible types). Even amid intense dying pain, hearing or reflecting on Dhamma in time can spark liberation, completing the full map of 14 citta functions."
+        ],
+        [
+          "Sec. 49",
+          "Objects (Ārammaṇa), Doors, and the Discourse on the Six Sixes",
+          "ārammaṇa, mahā-bhūta-rūpas, āpo-dhātu (cohesion), Six Sixes (MN 148)",
+          "Every citta knows one of six classes of ārammaṇa through its proper doorway. Separating raw sense-characteristics (like color, hardness, heat, pressure) from conceptual overlays (like 'log of wood')—and recognizing that cohesion (āpo-dhātu) is a mind-door object—dispels confusion about the world."
+        ],
+        [
+          "Sec. 50",
+          "Latent Tendencies at the Six Doors and the Six Classes of Dhammārammaṇa",
+          "dhammārammaṇa, pasāda-rūpa, sukhuma-rūpa, lokiya / lokuttara citta",
+          "Freedom from latent attachment, repugnance, and ignorance comes through mindful understanding of feeling across the six doors, while every object beyond the five sense-objects—from subtle rūpas and mental states to nibbāna and concepts—is known only through the mind-door as dhammārammaṇa."
+        ],
+        [
+          "Sec. 51",
+          "Concepts, the Six Doorways, and the Bond of Desire (Koṭṭhika Sutta)",
+          "paññatti, dvāra (doorway), bhavaṅgupaccheda, bond of desire and lust",
+          "Five doorways are rūpa and the mind-door (bhavaṅgupaccheda) is nāma; clinging to concepts must be separated from knowing realities, and bondage lies not in sense-organs or objects but in the desire and lust accumulated within the citta."
+        ],
+        [
+          "Sec. 52",
+          "Koṭṭhika Conclusion and Chapter 16 Review Questions",
+          "ārammaṇa classification, doorway mapping",
+          "Precisely classifying objects (ārammaṇa) and doorways (dvāra)—and separating desire from the senses—consolidates the core framework of Chapter 16."
+        ],
+        [
+          "Sec. 53",
+          "Full Knowledge of Dukkha, Direct Verification, and Doors as Conditions",
+          "full knowledge of dukkha, method beyond belief (SN 35.152), dvāra as conditional role",
+          "The Abhidhamma serves direct verification of dukkha beyond belief or speculation; physical sense-organs arise continually yet become doorways (dvāra) only when citta actually experiences an object through them."
+        ],
+        [
+          "Sec. 54",
+          "Process Cittas, Process-Free Cittas, and Physical Bases (Vatthu)",
+          "vīthi-citta / vīthi-mutta citta, vatthu (physical base), hadaya-vatthu (heart-base)",
+          "Doorway (dvāra) is the means of experiencing an object whereas physical base (vatthu) is the material place of origin; the five pasāda-rūpas serve as vatthu only for the pañca-viññāṇas, while the hadaya-vatthu supports all other process and process-free cittas along with their cetasikas."
+        ],
+        [
+          "Sec. 55",
+          "The Twelve Āyatanas, Conditioned Reality, and Chapter 17 Questions",
+          "twelve āyatanas, manāyatana / dhammāyatana, incurious and uninterested (Vis. XV, 15)",
+          "The twelve āyatanas frame experience as the impersonal, un-owned meeting of inward and outward conditions—yet Abhidhamma taxonomy reaches its real purpose only in destroying lust, hatred, and ignorance."
+        ],
+        [
+          "Sec. 56",
+          "The Eighteen Elements (Dhātus) and the Classification of Citta",
+          "dhātu (element), mano-dhātu (mind-element), mano-viññāṇa-dhātu, dhamma-dhātu",
+          "Classifying experience into eighteen elements—including distinguishing mano-dhātu, mano-viññāṇa-dhātu, and dhamma-dhātu (excluding citta and paññatti)—reveals that what feels like a self is only selfless nāma and rūpa elements arising by conditions."
+        ],
+        [
+          "Sec. 57",
+          "Mindfulness of Elements: Body, Mind, and the Wise Investigator",
+          "four great elements (mahābhūta), resolution of the compact, conditioned genesis (paṭiccasamuppāda), possible and impossible (ṭhāna-aṭṭhāna)",
+          "Both body and mind are composed solely of conditioned elements devoid of self; mastering elements, sense-fields, conditioned genesis, and causal possibility dissolves fear, trouble, and the illusion of a 'living being.'"
+        ],
+        [
+          "Sec. 58",
+          "The Manifold Classifications of Elements and Nibbāna as Unconstructed",
+          "eighteen elements (aṭṭhārasa dhātuyo), saṅkhata dhātu, asaṅkhata dhātu",
+          "Reality can be mapped as eighteen, six, or two elements—ultimately dividing into the constructed five khandhas and unconstructed nibbāna—all of which are impersonal and realized through direct paññā rather than theory alone."
+        ],
+        [
+          "Sec. 59",
+          "Sobhana and Asobhana Cittas: Beautiful Consciousness in Daily Life",
+          "jāti, sobhana / asobhana cittas, mahā-kusala citta, sobhana hetus",
+          "Cittas divide into thirty asobhana (12 akusala + 18 ahetuka) and sobhana types rooted in alobha and adosa (with or without paññā); cultivating mahā-kusala through pure dāna, sīla, and bhāvanā is the truest homage to the Buddha."
+        ],
+        [
+          "Sec. 60",
+          "The Four Wheels of Kusala and Eight Types of Mahā-Kusala Citta",
+          "four wheels (cakka), somanassa / upekkhā, ñāṇa-sampayutta / ñāṇa-vippayutta, asaṅkhārika / sasaṅkhārika",
+          "Wholesome deeds arise not from a controlling self but from four supporting conditions—place, Dhamma friends, self-adjustment, and past merit—manifesting as eight distinct mahā-kusala cittas varying by feeling, wisdom, and prompting."
+        ],
+        [
+          "Sec. 61",
+          "Mahā-Vipāka, Mahā-Kiriya, and the Fifty-Four Kāmāvacara Cittas",
+          "mahā-vipākacitta, mahā-kiriyacitta, kāmāvacara cittas (54), bhūmi (plane of citta)",
+          "The sensuous plane comprises exactly 54 cittas—30 asobhana and 24 kāma-sobhana (8 mahā-kusala, 8 mahā-vipāka, 8 mahā-kiriya)—whereas all higher planes of citta (rūpa, arūpa, lokuttara) are exclusively sobhana."
+        ],
+        [
+          "Sec. 62",
+          "The Criterion of Authentic Dhamma: The Discourse to Upāli",
+          "seven marks of authentic Dhamma, Manorathapūraṇī gloss",
+          "Authentic Dhamma is unmistakably recognized by whether it leads through insight into impermanence, dukkha, and anattā toward dispassion, calm, awakening, and nibbāna."
+        ],
+        [
+          "Sec. 63",
+          "The Thirty-One Planes of Existence and the Fruits of Kamma",
+          "31 planes of existence, four woeful planes (apāya), asañña-satta plane, arūpa-brahma planes",
+          "All thirty-one planes of existence—11 sensuous, 16 rūpa-brahma, and 4 arūpa-brahma—are impermanent results of kamma, proving that neither pleasure nor realm is permanent and even nāma and rūpa can arise separately under specific conditions."
+        ],
+        [
+          "Sec. 64",
+          "Planes of Citta vs. Planes of Existence, and Comforting the Dying",
+          "plane of citta vs. plane of existence, asobhana cittas, four comfortable assurances",
+          "Plane of existence is not the same as plane of citta: sensuous-plane cittas operate even in lofty brahma realms, aversion arises only where sense-desire exists, and contemplating the uncertainty of rebirth should turn us toward wholesome development right now."
+        ],
+        [
+          "Sec. 65",
+          "Relinquishing Every Plane: The Four Noble Truths and End of Rebirth",
+          "cessation from the person pack, Four Ariyan Truths",
+          "Even the highest Brahma World is impermanent and bound to the five khandhas; true safety lies not in better rebirths, but in penetrating the Four Noble Truths until craving and rebirth cease."
+        ],
+        [
+          "Sec. 66",
+          "The Five Hindrances and Wholesome Calm (Samatha)",
+          "nīvaraṇa (five hindrances), samatha, jhāna",
+          "Samatha suppresses the five hindrances only through wholesome calm guided by paññā; without keen discernment, one easily mistakes attachment to quiet or neutral, ignorant feeling for true calm."
+        ],
+        [
+          "Sec. 67",
+          "The Five Jhāna-Factors That Inhibit the Hindrances",
+          "jhāna-factors, pīti vs. sukha, ekaggatā cetasika (samādhi)",
+          "Each of the five jhāna-factors is a specific cetasika that counters a matching hindrance—yet every one can also appear in unwholesome cittas, making paññā indispensable to develop genuine absorption rather than subtle attachment."
+        ],
+        [
+          "Sec. 68",
+          "Prerequisites for Jhāna, Forty Meditation Subjects, and Access Concentration",
+          "forty meditation subjects, paṭibhāga nimitta (counterpart sign), upacāra samādhi (access concentration)",
+          "Samatha demands purified sīla, freedom from worldly impediments, and an individually suited subject among the forty meditation objects; even when the flawless counterpart sign and access concentration arise, the citta is still sensuous-plane and must carefully guard the sign."
+        ],
+        [
+          "Sec. 69",
+          "Balancing the Five Faculties, Mindfulness of Breathing, and Samatha vs. Vipassanā",
+          "five indriyas (spiritual faculties), Pacceka Buddha, samatha vs. vipassanā",
+          "Samatha requires carefully balanced spiritual faculties and exact knowledge of realities—yet because it only temporarily suppresses defilements, even mastery of jhāna does not prevent falling back into passion without vipassanā."
+        ],
+        [
+          "Sec. 70",
+          "Eradicating the Hindrances Through Vipassanā",
+          "sotāpanna / anāgāmī / arahat",
+          "Samatha alone leaves the heart vulnerable to falling back; only vipassanā uproots the five hindrances permanently across the stages of sotāpanna, anāgāmī, and arahat."
+        ],
+        [
+          "Sec. 71",
+          "Jhānacittas, the Mind-Door Absorption Process, and the Five Rūpa-Jhāna Factors",
+          "kāmāvacara cittas, jhānacitta (appanā), gotrabhū, five jhāna-factors",
+          "Unlike everyday kāmāvacara cittas caught in sensory clinging, jhānacittas arise through a sequential mind-door absorption process culminating in gotrabhū and appanā, temporarily silencing the hindrances and progressively refining consciousness by dropping coarser jhāna-factors."
+        ],
+        [
+          "Sec. 72",
+          "Rūpāvacara Classifications and the Four Stages of Arūpa-Jhāna",
+          "fourfold vs. fivefold jhāna system, rūpāvacara vipākacitta, arūpa-jhāna, ākāsānañcāyatana",
+          "Five stages of rūpa-jhāna yield 15 rūpāvacara cittas (5 kusala, 5 vipāka producing rūpa-brahma rebirth, and 5 kiriya for arahats); transcending materiality altogether leads into the four progressively subtler immaterial spheres of arūpa-jhāna."
+        ],
+        [
+          "Sec. 73",
+          "Arūpāvacara Cittas, the Six Abhiññās, and the Three Marvels",
+          "arūpāvacara cittas (12), abhiññā, marvel of teaching",
+          "The 12 arūpāvacara cittas culminate in residual subtlety and condition arūpa-brahma rebirth; although jhāna mastery can unlock five mundane abhiññās, the sixth power—eradicating defilements—and the marvel of teaching surpass all supernormal feats."
+        ],
+        [
+          "Sec. 74",
+          "Abiding in Ease vs. Expunging, Lokuttara Jhānacittas, and Cessation",
+          "abiding in ease vs. expunging, lokuttara jhānacitta, nirodha-samāpatti (cessation)",
+          "Jhāna provides peaceful 'abidings in ease' rather than eradication of defilements; combined with vipassanā, however, it supports lokuttara jhānacittas and, for anāgāmīs and arahats mastering the fourth arūpa-jhāna, nirodha-samāpatti—distinct from death by preserved vitality, heat, and purified organs."
+        ],
+        [
+          "Sec. 75",
+          "Conclusion of Gosiṅga Discourse and Chapter 22 Review Questions",
+          "abiding in comfort, object of jhānacitta vs. lokuttara jhānacitta",
+          "The Buddha affirms that no abiding surpasses cessation joined with canker-destroying wisdom; Chapter 22 closes with nine questions consolidating the distinctions between rūpa-jhāna, arūpa-jhāna, cessation, abhiññā, and lokuttara jhānacitta."
+        ],
+        [
+          "Sec. 76",
+          "Lokuttara Cittas, Bodhi, and the Noble Eightfold Path",
+          "magga-citta (path-consciousness), bodhi (enlightenment), sīlabbatupādāna, four stages of enlightenment",
+          "Only lokuttara magga-cittas—arising after ordered vipassanā insight penetrates nāma/rūpa and the three characteristics—permanently eradicate defilements across four stages, starting with diṭṭhi and wrong-path clinging at the stage of sotāpanna."
+        ],
+        [
+          "Sec. 77",
+          "What the Sotāpanna Eradicates: Wrong Practice, Doubt, Stinginess, Envy, and Latent Tendencies",
+          "vicikicchā (doubt), macchariya (five kinds of stinginess), issā (envy), anusaya (latent tendency)",
+          "The sotāpanna crosses irreversibly from puthujjana to ariyan by uprooting diṭṭhi, vicikicchā, macchariya, issā, and lying—guaranteeing freedom from woeful rebirth—even though subtler defilements like idle talk remain until arahatship."
+        ],
+        [
+          "Sec. 78",
+          "Magga-Citta, Phala-Citta, and Nibbāna as the Unconditioned End of Dukkha",
+          "magga-citta & phala-citta, asaṅkhata vs. saṅkhata, cuti-citta & paṭisandhi-citta, lokuttara jhānacitta",
+          "Nibbāna is not a realm of continued existence but the unconditioned cessation of conditioned arising (dukkha). Unlike mundane wholesome kamma, each of the four magga-cittas arises only once and yields its phala-citta fruition immediately within the very same cognitive process."
+        ],
+        [
+          "Sec. 79",
+          "Counting 89 or 121 Cittas: Lokuttara Jhāna-Factors and the Present Moment",
+          "phala-samāpatti, 89 vs. 121 cittas",
+          "The 89-citta and 121-citta counts describe the same complete spectrum of consciousness—the difference is whether the 8 lokuttara cittas are counted simply or multiplied by the 5 sets of jhāna-factors into 40. Rather than yearning impatiently for nibbāna, the practical task is understanding nāma and rūpa right now."
+        ],
+        [
+          "Sec. 80",
+          "The Four Limbs of Stream-Winning and the Difficulty of Piercing the Truths",
+          "four limbs of stream-winning, the stream, saddhā (confidence)",
+          "Enlightenment requires four linked conditions—a good friend in Dhamma, hearing the true teaching, personal reflection without blind obedience, and direct practice of the Eightfold Path in daily life. The Buddha's Licchavi archery simile warns against heedlessness by showing how subtle penetrating the Four Noble Truths truly is."
+        ],
+        [
+          "Sec. 81",
+          "Samatha vs. Vipassanā and the Exact Mind-Door Process of Enlightenment",
+          "parikamma, upacāra, anuloma, gotrabhū (change of lineage), Paṭṭhāna Proximity Condition",
+          "Enlightenment unfolds inside a single, ultra-brief mind-door process moving from one of the three characteristics (mano-dvārāvajjana → parikamma → upacāra → anuloma) to nibbāna (gotrabhū → magga-citta → 2–3 phala-cittas). Even brief moments of vipassanā mindfulness in daily life build the conditions toward this canonical sequence."
+        ],
+        [
+          "Sec. 82",
+          "Reviewing Enlightenment, Awakening in Daily Life, and the Two Nibbāna States",
+          "reviewing knowledge (paccavekkhaṇa), sa-upādi-sesa-nibbāna, an-upādi-sesa-nibbāna",
+          "Enlightenment does not require retreating from ordinary life: Sāriputta awakened while fanning the Buddha and Khemaka while preaching. The living arahat exemplifies sa-upādi-sesa-nibbāna (free of defilements with khandhas still running), while final passing brings an-upādi-sesa-nibbāna (complete cessation of khandhas)."
+        ],
+        [
+          "Sec. 83",
+          "Gross Darkness, Comprehensive Pāli Glossary, and Companion Works",
+          "gross darkness (SN 56.46), paramattha dhamma vs. paññatti, vīthi-citta vs. vīthimutta-citta, sa-upādi-sesa vs. an-upādi-sesa nibbāna",
+          "The final sutta (Gross Darkness) warns that ignorance of the Four Noble Truths—not cosmic gloom—is the deepest darkness because it sustains endless rebirth. The book's thirteen-page glossary and companion bibliography anchor every Pāli term so readers can move seamlessly from introductory study to deeper Abhidhamma texts."
+        ]
+      ]
+    }
+  ]
+}

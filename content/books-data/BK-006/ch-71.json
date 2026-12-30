@@ -1,0 +1,104 @@
+{
+  "id": "BK-006-ch-71",
+  "order": 71,
+  "headline": "Jhānacittas, the Mind-Door Absorption Process, and the Five Rūpa-Jhāna Factors",
+  "sectionScope": "Chapter 22 (part 1): Everyday kāmāvacara cittas vs. jhānacittas, the four planes of consciousness, mind-door absorption process, first-time jhāna, hindrances, and progressive dropping of rūpa-jhāna factors",
+  "content": "In daily life, both sense-door and mind-door processes include *javana-cittas* that, for non-arahats, are either *kusala* or *akusala*. Most of the time they are *akusala* because we cling continuously—to visible object and seeing, sound and hearing, concepts of people and things, and life itself. Subtle clinging often passes unnoticed whenever *lobha-mūla-cittas* arise with indifferent feeling. Unless one applies oneself to *dāna*, *sīla*, or *bhāvanā*, thinking proceeds largely with *akusala citta*, and even after wholesome deeds, attachment or aversion quickly follows seeing and hearing. All cittas operating within this everyday realm belong to the sensuous plane of consciousness (*kāmāvacara cittas*).\n\nSeeing the dangers of sense-impressions and the defilements bound up with them, wise people—even before the Buddha's time—developed *jhāna* to gain temporary freedom from sense-objects. *Jhānacittas* belong to higher planes of consciousness and experience a meditation subject with absorption through the mind-door. They comprise *rūpāvacara cittas* (fine-material *jhāna*, tied to materiality) and *arūpāvacara cittas* (immaterial *jhāna*, refined beyond materiality). Beyond all three mundane planes stands a fourth: the *lokuttara cittas* (supramundane cittas), which take *nibbāna* as their object.\n\nA *jhānacitta* never takes visible object, sound, or other sense-objects. It arises within a mind-door process beginning with *kāmāvacara cittas*: (1) *mano-dvārāvajjana-citta* (mind-door adverting), (2) *parikamma* (preparatory consciousness, omitted by some practitioners), (3) *upacāra* (access or proximity), (4) *anuloma* (adaptation), (5) *gotrabhū* (\"change of lineage,\" the last *kāmāvacara citta* overcoming the sense-sphere), and (6) *jhānacitta* (*appanā*, absorption).\n\nAccording to the *Visuddhimagga* (IV, 74–78), when *jhāna* arises for the first time, only a single moment of *jhānacitta* occurs before *bhavaṅga-citta* resumes, followed by a mind-door reviewing process. Because the ability is still weak, the meditator must further suppress sensuous desire and the other hindrances—ill-will, sloth, torpor, restlessness, regret, and doubt. Once completely purified of obstructing states, absorption can endure even a whole day, \"like a bee that has gone into a completely purified hive\" (*Visuddhimagga* IV, 125).\n\n*Jhānacittas* are *kusala kamma* of a high degree. Attaining *jhāna* temporarily eliminates the hindrances by cultivating five *jhāna*-factors: applied thinking (*vitakka*), sustained thinking (*vicāra*), rapture (*pīti*), happy feeling (*sukha*), and concentration (*samādhi*). *Rūpa-jhāna* unfolds in five progressively refined stages. The first stage requires all five factors. At the second stage, *vitakka* (directing and \"touching\" the object) is no longer needed, leaving four factors. At the third stage, *vicāra* (sustained thinking) is also abandoned, leaving only *pīti*, *sukha*, and *samādhi*.",
+  "keyTerms": [
+    {
+      "term": "kāmāvacara cittas",
+      "meaning": "Cittas of the sensuous plane of consciousness that experience sense-objects and dominate everyday unwholesome and wholesome mental activity."
+    },
+    {
+      "term": "jhānacitta (appanā)",
+      "meaning": "Absorption consciousness arising through the mind-door that takes a meditation subject (not sense-objects) and temporarily suppresses the five hindrances."
+    },
+    {
+      "term": "gotrabhū",
+      "meaning": "Change-of-lineage citta; the final kāmāvacara citta in the absorption process that overcomes the sense-sphere immediately before appanā arises."
+    },
+    {
+      "term": "five jhāna-factors",
+      "meaning": "Vitakka (applied thinking), vicāra (sustained thinking), pīti (rapture), sukha (happy feeling), and samādhi (concentration), developed to inhibit the hindrances."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Pre-Buddhist absorption and interior stillness",
+      "relation": "The text notes that wise practitioners even before the Buddha cultivated jhāna to step away from sense-impressions, highlighting absorption as a broadly accessible mental discipline distinct from lokuttara insight."
+    },
+    {
+      "stream": "Cognitive Psychology",
+      "concept": "Attentional narrowing and background capture",
+      "relation": "Unnoticed lobha-mūla-cittas with neutral feeling parallel subtle habitual capture by sensory stimuli, whereas appanā represents sustained, high-stability attentional absorption free from sensory distraction."
+    }
+  ],
+  "keyTakeaway": "Unlike everyday kāmāvacara cittas caught in sensory clinging, jhānacittas arise through a sequential mind-door absorption process culminating in gotrabhū and appanā, temporarily silencing the hindrances and progressively refining consciousness by dropping coarser jhāna-factors.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "The Mind-Door Absorption (Jhāna) Process",
+    "caption": "Sequence of kāmāvacara cittas preparing the mind-door before appanā (jhānacitta) arises (Visuddhimagga IV, 74–78).",
+    "nodes": [
+      {
+        "label": "1. Mano-dvārāvajjana",
+        "description": "Mind-door adverting-consciousness turns toward the meditation subject."
+      },
+      {
+        "label": "2. Parikamma",
+        "description": "Preparatory consciousness (omitted for sharper practitioners, leaving three kāmāvacara steps)."
+      },
+      {
+        "label": "3. Upacāra",
+        "description": "Proximity or access consciousness approaching absorption."
+      },
+      {
+        "label": "4. Anuloma",
+        "description": "Adaptation citta harmonizing the preceding wholesome moments with what follows."
+      },
+      {
+        "label": "5. Gotrabhū",
+        "description": "Change-of-lineage; final kāmāvacara citta overcoming the sensuous sphere."
+      },
+      {
+        "label": "6. Jhānacitta (Appanā)",
+        "description": "Absorption consciousness; arises for one moment on first attainment before bhavaṅga and reviewing."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Four Planes of Citta",
+      "caption": "Classification of consciousness planes introduced at the start of Chapter 22.",
+      "headers": [
+        "Plane of Citta",
+        "English Equivalent",
+        "Primary Object / Domain"
+      ],
+      "rows": [
+        [
+          "Kāmāvacara cittas",
+          "Sensuous plane",
+          "Sense-objects, concepts, and everyday kusala/akusala life"
+        ],
+        [
+          "Rūpāvacara cittas",
+          "Fine-material jhāna",
+          "Meditation subjects still connected with materiality"
+        ],
+        [
+          "Arūpāvacara cittas",
+          "Immaterial jhāna",
+          "Refined immaterial objects independent of materiality"
+        ],
+        [
+          "Lokuttara cittas",
+          "Supramundane cittas",
+          "Nibbāna (attained upon enlightenment)"
+        ]
+      ]
+    }
+  ]
+}

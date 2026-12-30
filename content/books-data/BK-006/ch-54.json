@@ -1,0 +1,97 @@
+{
+  "id": "BK-006-ch-54",
+  "order": 54,
+  "headline": "Process Cittas, Process-Free Cittas, and Physical Bases (Vatthu)",
+  "sectionScope": "Chapter 17 (continued): Vīthi-cittas vs. vīthi-mutta cittas, multi-door functions of sampaticchana and santīraṇa, the distinction between doorway (dvāra) and physical base (vatthu), the six vatthus including hadaya-vatthu, and vatthu as base for both citta and cetasikas",
+  "content": "In a sense-door process such as the eye-door process, every participating *citta*—eye-door-adverting (*cakkhu-dvārāvajjana*), seeing (*cakkhu-viññāṇa*), receiving (*sampaṭicchana*), investigating (*santīraṇa*), determining (*votthapana*), *javana*, and retention (*tadārammaṇa*)—experiences visible object through the **same** eye-door while performing its own distinct function. Only after that *rūpa* falls away is it experienced through the mind-door (*mano-dvāra*).\n\nCittas occurring within a cognitive process are called *vīthi-cittas* (\"course\" or \"process\" *cittas*), named after their doorway: *cakkhu-dvāra-vīthi-cittas*, *sota-dvāra-vīthi-cittas*, and *mano-dvāra-vīthi-cittas*. By contrast, *paṭisandhi-citta* (rebirth), *bhavaṅga-citta* (life-continuum), and *cuti-citta* (dying) are *vīthi-mutta cittas* (\"process-free *cittas*\"). Arising between processes, they experience the same object as the final *javana-cittas* of the preceding life without depending on any doorway.\n\nDifferent *cittas* vary in how many doors they use:\n- **One door**: Hearing-consciousness (*sota-viññāṇa*, both *kusala* and *akusala vipāka*) operates solely through the ear-door.\n- **Five doors**: Receiving-consciousness (*sampaṭicchana-citta*) receives objects through whichever of the five sense-doors is contacted.\n- **Multiple doors and door-free**: Investigating-consciousness (*santīraṇa-citta*) investigates at five sense-doors, performs retention (*tadārammaṇa*) across six doors, and performs *paṭisandhi*, *bhavaṅga*, and *cuti* without any doorway.\n\nBeyond doorway (*dvāra*, the means of experiencing an object), Abhidhamma identifies the **physical base** (*vatthu*), the *rūpa* serving as a *citta*'s place of origin in planes containing both *nāma* and *rūpa*. Although the five *pasāda-rūpas* serve as both *dvāra* and *vatthu*, these two roles differ sharply. For seeing-consciousness, eyesense (*cakkhuppasāda-rūpa*) is **both** doorway and physical base. Yet for every other *citta* in that same eye-door process, eyesense is only the doorway—their physical base lies elsewhere. Likewise, the five sense-organs (*cakkhuppasāda*, *sotappasāda*, *ghānappasāda*, *jivhāppasāda*, and *kāyappasāda*, spread across all sensitive body parts) serve as *vatthu* strictly for the five pairs of sense-cognitions (*pañca-viññāṇas*).\n\nAll remaining *cittas* rely on a sixth physical base that is **not** a sense-organ: the **heart-base** (*hadaya-vatthu*). Note the commentarial term: the *Paṭṭhāna* speaks simply of \"that *rūpa*\" supporting mind-element and mind-consciousness-element under support condition (*nissaya paccaya*), without naming its exact anatomical site. Unlike the mind-door (*bhavaṅgupaccheda*, which is *nāma*), *hadaya-vatthu* is *rūpa*. Thus, when sound strikes the ear, five-door-adverting uses *hadaya-vatthu*, hearing-consciousness uses *sotappasāda-rūpa*, and all subsequent *cittas* in that ear-door process—plus every mind-door and process-free *citta* (*paṭisandhi*, *bhavaṅga*, *cuti*)—originate on *hadaya-vatthu*. Each *vatthu* supports not only *citta* but also its accompanying *cetasikas*, so in five-aggregate planes the four *nāmakkhandhas* always arise together with *rūpakkhandha*.",
+  "keyTerms": [
+    {
+      "term": "vīthi-citta / vīthi-mutta citta",
+      "meaning": "Process cittas (vīthi) experience objects through one of the six doors; process-free cittas (paṭisandhi, bhavaṅga, cuti) experience their object without any doorway."
+    },
+    {
+      "term": "vatthu (physical base)",
+      "meaning": "The material rūpa serving as place of origin for a citta and its cetasikas in planes where both nāma and rūpa exist."
+    },
+    {
+      "term": "hadaya-vatthu (heart-base)",
+      "meaning": "The sixth vatthu (a rūpa, distinct from the nāma mind-door), serving as physical base for all cittas other than the five pairs of sense-cognitions."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Neuroscience",
+      "concept": "Peripheral receptors vs. central neural substrate",
+      "relation": "Restricting sense-organ bases to raw sensory cognitions while assigning all higher processing and resting states to a central base (hadaya-vatthu) roughly parallels separating peripheral sensory transduction from central integration."
+    },
+    {
+      "stream": "Software Architecture",
+      "concept": "Input interface vs. execution host",
+      "relation": "Separating dvāra (channel through which data arrives) from vatthu (physical substrate where the process executes) mirrors distinguishing an I/O port from the runtime hardware."
+    }
+  ],
+  "keyTakeaway": "Doorway (dvāra) is the means of experiencing an object whereas physical base (vatthu) is the material place of origin; the five pasāda-rūpas serve as vatthu only for the pañca-viññāṇas, while the hadaya-vatthu supports all other process and process-free cittas along with their cetasikas.",
+  "exercises": [],
+  "diagram": {
+    "type": "matrix",
+    "title": "Dvāra vs. Vatthu in the Eye-Door Process",
+    "caption": "How doorway and physical base diverge across cittas inside a single eye-door process.",
+    "quadrants": [
+      {
+        "label": "Seeing-Consciousness (Cakkhu-viññāṇa)",
+        "description": "Doorway (dvāra): eyesense (cakkhuppasāda). Physical base (vatthu): eyesense (same rūpa does both jobs)."
+      },
+      {
+        "label": "Other Eye-Door Process Cittas",
+        "description": "Doorway (dvāra): eyesense. Physical base (vatthu): heart-base (hadaya-vatthu)."
+      },
+      {
+        "label": "Mind-Door Process Cittas",
+        "description": "Doorway (dvāra): bhavaṅgupaccheda (nāma). Physical base (vatthu): heart-base (hadaya-vatthu, rūpa)."
+      },
+      {
+        "label": "Process-Free Cittas (Vīthi-mutta)",
+        "description": "Paṭisandhi, bhavaṅga, cuti. Doorway: none. Physical base (vatthu): heart-base (hadaya-vatthu)."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Comparison of Doorways (Dvāra) and Physical Bases (Vatthu)",
+      "caption": "Matching each category of citta to its doorway count and material base in five-aggregate planes.",
+      "headers": [
+        "Citta Category",
+        "Doorway(s) (Dvāra)",
+        "Physical Base (Vatthu)"
+      ],
+      "rows": [
+        [
+          "Pañca-viññāṇas (e.g., sota-viññāṇa)",
+          "Single matching sense-door (1 door)",
+          "Matching pasāda-rūpa (e.g., sotappasāda)"
+        ],
+        [
+          "Pañca-dvārāvajjana & sampaṭicchana",
+          "Five sense-doors",
+          "Hadaya-vatthu"
+        ],
+        [
+          "Santīraṇa (investigating / retention / life-continuum)",
+          "5 doors (santīraṇa), 6 doors (tadārammaṇa), or none",
+          "Hadaya-vatthu"
+        ],
+        [
+          "Mano-dvāra-vīthi-cittas",
+          "Mind-door (bhavaṅgupaccheda)",
+          "Hadaya-vatthu"
+        ],
+        [
+          "Paṭisandhi, bhavaṅga, cuti (vīthi-mutta)",
+          "None (process-free)",
+          "Hadaya-vatthu"
+        ]
+      ]
+    }
+  ]
+}

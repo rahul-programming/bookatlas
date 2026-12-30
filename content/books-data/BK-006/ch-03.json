@@ -1,0 +1,75 @@
+{
+  "id": "BK-006-ch-03",
+  "order": 3,
+  "headline": "Planes of Citta and the Fifty-Two Cetasikas",
+  "sectionScope": "Chapter 1: The Four Paramattha Dhammas (pages 7–8)",
+  "content": "Knowing which *jāti* a *citta* belongs to is indispensable for cultivating wholesomeness. Both **kusala vipāka** (result of a wholesome deed) and **akusala vipāka** (result of an unwholesome deed) belong to the single *jāti* of **vipāka**. We cannot grow in virtue if we confuse *akusala* with *kusala*, or *akusala* with *vipāka*. When someone speaks harsh words to us, the hearing-consciousness that experiences the sound is **akusala vipāka**—the result of our own past unwholesome deed. The aversion that arises moments later, however, is **not** *vipāka*; it accompanies an **akusala citta**.\n\n**Planes of Consciousness (*Bhūmi*).** Beyond *jāti*, *cittas* are classified by plane of consciousness (**bhūmi**). The **sensuous plane** (*kāmāvacara cittas*) comprises sense-impressions—seeing, hearing, smelling, tasting, and body-impressions—together with the *kusala* and *akusala cittas* triggered on account of pleasant or unpleasant sensory objects. Higher planes do not experience sense-impressions: practitioners of *samatha* (tranquil meditation) attain absorption via **jhānacittas**, while the highest plane, **lokuttara citta** (supramundane consciousness), directly experiences *nibbāna*. Considering intensities as well—since *akusala cittas* rooted in *lobha* (attachment), *dosa* (aversion), and *moha* (ignorance) vary greatly in strength and may or may not motivate deeds—there are **89 types of citta**, or **121** when *lokuttara cittas* are subdivided by the *jhāna*-factors accompanying them.\n\n**Cetasikas: Mental Factors Co-Arising with Citta.** The second *paramattha dhamma* that is *nāma* is **cetasika**—mental factors that accompany *citta*. Only one *citta* occurs at a time, yet it never arises alone; several *cetasikas* arise together with it, share the same object, and fall away with it. While *citta* is the \"chief in knowing\" (it merely cognizes the object), each *cetasika* performs a distinct quality or function. **Seven universal cetasikas** must accompany every *citta*, three of which are introduced here:\n- **Vedanā (feeling):** *Citta* does not feel; *vedanā* feels—pleasant, unpleasant, or indifferent (neutral). Seeing-consciousness itself carries indifferent feeling; dislike and unpleasant feeling appear only in subsequent *cittas*.\n- **Phassa (contact):** \"Contacts\" the object so *citta* can experience it.\n- **Saññā (perception/remembrance):** Marks the object as a condition for recognizing it again (\"this is the same\"), like carpenters marking timber (*Visuddhimagga* XIV, 130). It is *saññā*, not a self, that remembers a color is red, a house, or a bird's call.\n\n**Variable Cetasikas: Akusala and Sobhana.** Altogether there are **fifty-two cetasikas**. Unlike universals, **akusala cetasikas** arise only with *akusala cittas*—including *lobha*, *dosa*, *moha*, conceit (*māna*), wrong view (*diṭṭhi*), and envy (*issā*). **Sobhana (beautiful) cetasikas** arise with *sobhana cittas* (covering *kusala*, plus *vipāka* and *kiriya* cittas accompanied by beautiful factors)—including generosity (*alobha*), loving-kindness (*adosa*), and wisdom (*amoha* or *paññā*). We can experience *cetasikas* directly whenever we notice a shift in mental tone: from generosity to stinginess, attachment to aversion, or pleasant to unpleasant feeling. Knowing these 52 *cetasikas* helps us see defilements and virtues alike as impersonal, momentary *dhammas*.",
+  "keyTerms": [
+    {
+      "term": "Bhūmi (Plane of Citta)",
+      "meaning": "The domain in which a citta operates: sensuous plane (kāmāvacara), absorption (jhāna), or supramundane (lokuttara, experiencing nibbāna)."
+    },
+    {
+      "term": "Cetasika",
+      "meaning": "Mental factors (52 in total) that arise and fall away together with citta, sharing its object while performing distinct functions."
+    },
+    {
+      "term": "Vedanā",
+      "meaning": "The universal cetasika of feeling (pleasant, unpleasant, or indifferent); citta itself cognizes but does not feel."
+    },
+    {
+      "term": "Phassa",
+      "meaning": "The universal cetasika of contact, which 'contacts' the object so that citta can experience it."
+    },
+    {
+      "term": "Saññā",
+      "meaning": "The universal cetasika of perception or remembrance, which 'marks' an object for later recognition like a carpenter marking timber."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Cognitive Science",
+      "concept": "Separation of raw sensation, affect, and recognition",
+      "relation": "Abhidhamma separates raw cognition (citta), valence/feeling (vedanā), sensory coupling (phassa), and pattern-tagging (saññā) within a single moment."
+    },
+    {
+      "stream": "Stoic Ethics",
+      "concept": "Distinguishing external impression from reactive judgment",
+      "relation": "Separating unpleasant sound (akusala vipāka) from subsequent aversion (akusala citta) parallels distinguishing an involuntary impression from one's assent."
+    }
+  ],
+  "keyTakeaway": "Citta never arises alone: across 89/121 types and three planes (sensuous, jhāna, lokuttara), it always co-arises with cetasikas—including seven universals such as feeling (vedanā), contact (phassa), and perception (saññā)—plus either unwholesome (akusala) or beautiful (sobhana) factors.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Harsh Sound to Reactive Aversion",
+    "caption": "Why distinguishing vipāka from akusala matters in daily life (Ch. 1, p. 7).",
+    "nodes": [
+      {
+        "label": "Unpleasant Words Spoken",
+        "description": "External sound (rūpa) impinges on the physical earsense (rūpa)."
+      },
+      {
+        "label": "Hearing-Consciousness",
+        "description": "Akusala vipāka citta with indifferent feeling—purely a karmic result of past deeds, not a new fault."
+      },
+      {
+        "label": "Subsequent Akusala Citta",
+        "description": "Aversion (dosa) and unpleasant feeling arise moments later—a fresh unwholesome cause, distinct from vipāka."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Key Categories of Cetasikas (52 Total)",
+      "caption": "Universal vs. variable mental factors co-arising with citta.",
+      "headers": ["Category", "Scope", "Examples & Functions"],
+      "rows": [
+        ["Universal (7 total)", "Arise with every citta", "Vedanā (feeling), Phassa (contact), Saññā (marking/recognition)."],
+        ["Akusala (Unwholesome)", "Only with akusala cittas", "Lobha (attachment), dosa (aversion), moha (ignorance), māna (conceit), diṭṭhi (wrong view), issā (envy)."],
+        ["Sobhana (Beautiful)", "With sobhana cittas (kusala, sobhana vipāka, sobhana kiriya)", "Alobha (generosity), adosa (loving-kindness), amoha/paññā (wisdom)."]
+      ]
+    }
+  ],
+  "exercises": []
+}

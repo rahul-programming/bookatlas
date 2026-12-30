@@ -1,0 +1,92 @@
+{
+  "id": "BK-006-ch-37",
+  "order": 37,
+  "headline": "Bhavaṅga: The Life-Continuum and Its Inherited Object",
+  "sectionScope": "Chapter 12 (Part 1): Definition, frequency, identity with paṭisandhi-citta, nineteen types, inherited object, river simile, and drum-and-fly disturbance simile",
+  "content": "Chapter 12 investigates what sustains mental life when there are no sense-impressions, no thinking, and no *akusala* or *kusala cittas* arising. Without consciousness there could be no life at all; the type of *citta* that arises and falls away in those intervals is the *bhavaṅga-citta*—literally \"factor of life,\" usually rendered \"life-continuum.\" Its function is to preserve continuity throughout a lifespan so that what we call a being continues from moment to moment. *Bhavaṅga-cittas* arise in countless numbers not only during dreamless sleep (unlike dreaming sleep, which contains *akusala* and *kusala cittas*), but also constantly during waking life in the gaps between distinct sense-door and mind-door processes.\n\nThe first *bhavaṅga-citta* immediately succeeds the single *paṭisandhi-citta* (rebirth-consciousness) of a given existence. Every *bhavaṅga-citta* throughout that entire life is a *vipākacitta* produced by the very same *kamma* that generated the *paṭisandhi-citta*. Consequently, it belongs to the exact same type of *citta*, carries the same *hetus* (roots), and is accompanied by the same *cetasikas* (mental factors). Since there are nineteen types of *paṭisandhi-citta*, there are correspondingly nineteen types of *bhavaṅga-citta*:\n\n- **Akusala vipāka** (woeful-plane rebirth): all *bhavaṅga-cittas* are *akusala vipāka*.\n- **Ahetuka kusala vipāka** (born handicapped from the first moment): all *bhavaṅga-cittas* are rootless wholesome resultants.\n- **Sahetuka** (with beautiful roots): if born with two roots (*alobha*, *adosa*), all *bhavaṅga-cittas* have two roots—wisdom can be cultivated, but enlightenment cannot occur in that life. If born with three roots (including *paññā*), all *bhavaṅga-cittas* include wisdom, enabling enlightenment if the Eightfold Path is developed. Likewise, *somanassa* (happy feeling) at rebirth persists across every *bhavaṅga* moment.\n\nBecause every *citta* must experience an object, the *bhavaṅga-citta* also has an object, though it never enters a doorway process to receive fresh sense-objects. Instead, it retains the exact same object experienced by the *paṭisandhi-citta*—which was itself the object experienced by the final *kusala* or *akusala cittas* shortly before the previous life's *cuti-citta* (pleasant for happy rebirth, unpleasant for unhappy rebirth). Quoting *Visuddhimagga* (XIV, 114), the text likens this uninterrupted stream to the current of a river.\n\nWhen a sense object strikes a sense organ, hearing or seeing cannot occur instantaneously. Before the *pañca-dvārāvajjana-citta* (five-door-adverting consciousness) turns toward the sound, several *bhavaṅga-cittas* still arise and fall away. Although each *citta* takes only one object, the *bhavaṅga* stream can be \"disturbed\" by the impinging object. The *Paramattha-Mañjūsā* (478) illustrates this with grains of sugar on a drumhead: tapping one grain makes a fly resting on another grain move.",
+  "keyTerms": [
+    {
+      "term": "bhavaṅga-citta",
+      "meaning": "Literally 'factor of life' (life-continuum); vipākacitta maintaining continuity during dreamless sleep and between waking processes."
+    },
+    {
+      "term": "dvi-hetuka / ti-hetuka",
+      "meaning": "Rebirth with two beautiful roots (alobha, adosa) versus three roots (adding paññā, wisdom), which determines whether enlightenment is possible in that life."
+    },
+    {
+      "term": "Paramattha-Mañjūsā",
+      "meaning": "Sub-commentary to the Visuddhimagga explaining how a new sense-object disturbs the bhavaṅga via the sugar-grains-and-fly drum simile."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Neuroscience / Cognitive Science",
+      "concept": "Default / resting-state baseline activity",
+      "relation": "Just as neural background rhythms persist between discrete perceptual events and in deep sleep, bhavaṅga maintains an uninterrupted mental baseline between doorway processes."
+    },
+    {
+      "stream": "Systems Theory",
+      "concept": "Coupled-substrate perturbation",
+      "relation": "The drumhead simile mirrors resonance in a coupled system where disturbance at one node perturbs another without direct information transfer."
+    }
+  ],
+  "keyTakeaway": "Countless bhavaṅga-cittas sustain the continuum of life between sense and mind processes; identical in kammic origin, type, roots, feeling, and object to the paṭisandhi-citta, they flow like a river until disturbed by a new object impinging on a doorway.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "Kammic Continuity from Previous Death to Bhavaṅga Stream",
+    "caption": "How a single kamma and object determine both rebirth and every life-continuum moment.",
+    "nodes": [
+      {
+        "label": "Final Javana (Prev. Life)",
+        "description": "Last akusala or kusala cittas before cuti-citta experience an unpleasant or pleasant object."
+      },
+      {
+        "label": "Cuti-citta",
+        "description": "Dying-consciousness closes the previous lifespan."
+      },
+      {
+        "label": "Paṭisandhi-citta (1 moment)",
+        "description": "Rebirth-consciousness inherits the kamma, roots, feeling, and exact object."
+      },
+      {
+        "label": "Bhavaṅga Stream (Countless)",
+        "description": "Same type, roots, cetasikas, and object flow like a river until disturbed at a doorway."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Rebirth-Consciousness and Matching Bhavaṅga Types",
+      "caption": "All nineteen types of paṭisandhi-citta correspond one-to-one with bhavaṅga-citta.",
+      "headers": [
+        "Rebirth Category",
+        "Resultant / Root Status",
+        "Implications for That Life"
+      ],
+      "rows": [
+        [
+          "Woeful-plane rebirth",
+          "Akusala vipāka (ahetuka)",
+          "All bhavaṅga-cittas are unwholesome resultants with an unpleasant inherited object."
+        ],
+        [
+          "Handicapped human rebirth",
+          "Ahetuka kusala vipāka",
+          "All bhavaṅga-cittas lack roots; congenital impairment from the first moment of life."
+        ],
+        [
+          "Two-rooted happy rebirth",
+          "Sahetuka (alobha, adosa)",
+          "Can cultivate wisdom, but cannot attain enlightenment during that lifetime."
+        ],
+        [
+          "Three-rooted happy rebirth",
+          "Sahetuka (alobha, adosa, paññā)",
+          "Inclined toward wisdom; can attain enlightenment by developing the Eightfold Path."
+        ]
+      ]
+    }
+  ]
+}

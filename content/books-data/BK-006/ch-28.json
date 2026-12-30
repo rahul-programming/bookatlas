@@ -1,0 +1,79 @@
+{
+  "id": "BK-006-ch-28",
+  "order": 28,
+  "headline": "Determining, Mind-Door Adverting, and the Arahat's Smile",
+  "sectionScope": "Chapter 9: Ahetuka Cittas which are Unknown in Daily Life (pp. 61–62) — Mano-dvārāvajjana/votthapana duality, sense-door vs. mind-door processes, hasituppāda-citta, and summary of the 3 ahetuka kiriyacittas",
+  "content": "Continuing the sequence of the eighteen *ahetuka cittas*, this section explains the remaining two *ahetuka kiriyacittas*: **mind-door-adverting-consciousness** (*mano-dvārāvajjana-citta*) and the **smile-producing-consciousness** (*hasituppāda-citta*).\n\nSense-door *cittas* know only their bare sense object—when reading, for instance, seeing-consciousness knows only visible color, not the meaning of the letters. Only after the eye-door process completes do mind-door processes grasp meaning and think about what was seen.\n\nRemarkably, a single type of *ahetuka kiriyacitta*—*mano-dvārāvajjana-citta*—performs *two different functions* depending on which process it enters:\n\n1. **In a sense-door process (*votthapana* / determining):** Immediately after *santīraṇa-citta* investigates the object, this *citta* determines (fixes/establishes) the object, earning the functional name *votthapana-citta* (it is not a separate citta among the 89 types). It is neither *kusala* nor *akusala*, yet it is immediately followed by *akusala* or *kusala cittas* (or *kiriyacittas* for *arahats*). Which kind follows is strictly *anattā* (non-self), governed entirely by one's accumulated tendencies—not by a controlling self.\n2. **In a mind-door process (*āvajjana* / adverting):** Once a sense-door process ends and its sense object has just fallen away, a mind-door process rapidly begins. Here *mano-dvārāvajjana-citta* acts as the first *citta*, adverting to that recently fallen-away object through the mind-door. Whereas *pañca-dvārāvajjana-citta* can advert only to a present object still impinging on a sense organ, *mano-dvārāvajjana-citta* can experience an object that has already fallen away. Again, accumulated *kusala* or *akusala* tendencies determine the succeeding *cittas*.\n\nThe text addresses an insightful objection: how can *kusala* or *akusala cittas* arise inside a sense-door process before we even know *what* the object is? It offers the analogy of a child liking a brightly colored balloon before knowing the word \"balloon\"—liking or disliking can arise prior to conceptual identification.\n\nFinally, the third *ahetuka kiriyacitta* is ***hasituppāda-citta***, the smile-producing-consciousness unique to *arahats*. Non-arahats smile from *lobha* or *kusala citta*. *Arahats* have neither *akusala* nor *kusala cittas* (accumulating no new *kamma*) and never laugh aloud; when they smile, it is motivated either by *sobhana kiriyacitta* or by *hasituppāda-citta*. Thus, while *arahats* experience all eighteen *ahetuka cittas*, ordinary people and non-*arahat* noble ones can experience seventeen—all of them arising constantly in daily life without roots or a controlling self.",
+  "keyTerms": [
+    {
+      "term": "Mano-dvārāvajjana-citta",
+      "meaning": "Mind-door-adverting-consciousness—an ahetuka kiriyacitta that serves two functions: determining (votthapana) in a sense-door process and adverting (āvajjana) in a mind-door process."
+    },
+    {
+      "term": "Votthapana-citta",
+      "meaning": "Functional name ('determining', 'fixing', or 'establishing') for mano-dvārāvajjana-citta when it follows santīraṇa-citta in a sense-door process, preceding kusala or akusala cittas."
+    },
+    {
+      "term": "Hasituppāda-citta",
+      "meaning": "Smile-producing-consciousness—an ahetuka kiriyacitta unique to arahats, who never laugh aloud and accumulate no new kamma."
+    },
+    {
+      "term": "Anattā",
+      "meaning": "Non-self. Neither votthapana-citta nor the kusala/akusala cittas that follow it are controlled by a self; they arise strictly by conditions and past accumulations."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Developmental & Affective Psychology",
+      "concept": "Pre-conceptual valence (liking before naming)",
+      "relation": "The analogy of a child liking a brightly colored balloon before knowing what a balloon is matches findings that affective preference often precedes explicit conceptual categorization."
+    },
+    {
+      "stream": "Systems Design",
+      "concept": "Polymorphic functional component",
+      "relation": "A single citta type (mano-dvārāvajjana) executing either 'determining' or 'adverting' depending on process context mirrors a single module fulfilling distinct roles across two pipelines."
+    }
+  ],
+  "keyTakeaway": "The three ahetuka kiriyacittas are pañca-dvārāvajjana (turns toward impinging sense objects), mano-dvārāvajjana (both determines sense objects as votthapana and adverts to just-fallen-away objects in the mind-door), and hasituppāda (the arahat's smile). Non-arahats experience 17 of the 18 ahetuka cittas—every transition shaped by accumulations, not a self.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Dual Roles of Mano-Dvārāvajjana-Citta",
+    "caption": "One ahetuka kiriyacitta performing two distinct functions across sense-door and mind-door processes.",
+    "comparison": {
+      "sideA": {
+        "title": "In a Sense-Door Process (Votthapana)",
+        "items": [
+          "Follows santīraṇa-citta (investigating-consciousness)",
+          "Performs the function of determining / fixing the object",
+          "Operates on a sense object still impinging on the door",
+          "Succeeded by akusala or kusala cittas (or kiriya for arahats)",
+          "Not a separate citta type among the 89 cittas"
+        ]
+      },
+      "sideB": {
+        "title": "In a Mind-Door Process (Āvajjana)",
+        "items": [
+          "First citta of the mind-door process",
+          "Performs the function of adverting through the mind-door",
+          "Experiences a sense object that has already fallen away",
+          "Succeeded by kusala or akusala cittas based on accumulations",
+          "Enables grasping meaning and thinking (e.g., reading letters)"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Three Ahetuka Kiriyacittas",
+      "caption": "Inoperative rootless consciousnesses—neither cause (kamma) nor result (vipāka).",
+      "headers": ["Citta (Pāli)", "English Name", "Function", "Who Experiences It"],
+      "rows": [
+        ["Pañca-dvārāvajjana-citta", "Five-door-adverting", "Adverts to a present object impinging on a sense-door", "All beings (17/18 for non-arahats)"],
+        ["Mano-dvārāvajjana-citta", "Mind-door-adverting", "Adverts in mind-door process; determines (votthapana) in sense-door process", "All beings"],
+        ["Hasituppāda-citta", "Smile-producing", "Produces gentle smiling (arahats never laugh aloud)", "Arahats only"]
+      ]
+    }
+  ],
+  "exercises": []
+}

@@ -1,0 +1,88 @@
+{
+  "id": "BK-006-ch-65",
+  "order": 65,
+  "headline": "Relinquishing Every Plane: The Four Noble Truths and End of Rebirth",
+  "sectionScope": "Chapter 20 (conclusion): Completing Visiting the Sick (SN 55.54), why no rebirth in any plane is superior to the highest heaven, the Four Noble Truths, the Mahā-parinibbāna-sutta quote, and Chapter 20 questions",
+  "content": "Continuing the Buddha's bedside instruction to Mahānāma (*Visiting the Sick*, SN 55.54), the wise lay-disciple gently leads the dying friend upward beyond every layer of attachment. Once longing for parents is dropped, he points out lingering longing for children, and then for the five human pleasures of sense. From there, he directs the sick man's mind successively toward higher heavenly planes—the Four Deva Kings, the Suite of the Thirty-three, the Yāma Devas, the Devas of Delight, the Creative Devas, the Devas who rejoice in others' creations—and finally to the *Brahma* World. Yet he does not stop even there: \"Even the *Brahma* World is impermanent, not lasting, prisoned in a person [the five *khandhas* of clinging]. Well for you, friend, if you raise your mind above the *Brahma* World and fix it on cessation from the person pack.\" The Buddha declares that the release of a lay-disciple who achieves this is no different from that of a monk freed from the *āsavas*.\n\nThe core lesson is stark: being subject to birth is inherently dangerous. Freedom from rebirth altogether is better than rebirth even in the highest heaven. Ending rebirth requires directly realizing the **Four Ariyan (Noble) Truths**: (1) *dukkha*—recognizing that seeing, hearing, attachment, or any present *nāma* or *rūpa* merely arises and falls away and thus cannot yield lasting satisfaction; (2) the origin of *dukkha*—craving, weakened through the Eightfold Path; (3) the cessation of *dukkha*—*nibbāna*; and (4) the Path leading to cessation—the Eightfold Path. As the Buddha declares at Koṭigāma in the *Mahā-parinibbāna-sutta* (DN 16), it is only through not penetrating these four truths that beings wander so long in rebirth; once grasped, craving for renewed becoming is rooted out and there is no more birth.",
+  "keyTerms": [
+    {
+      "term": "cessation from the person pack",
+      "meaning": "Sutta expression referring to liberation from the five khandhas of clinging (upādānakkhandhas), surpassing even rebirth in the Brahma World."
+    },
+    {
+      "term": "Four Ariyan Truths",
+      "meaning": "Dukkha (unsatisfactoriness of conditioned realities), its origin (craving), its cessation (nibbāna), and the path leading to its cessation (the Eightfold Path)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Classical Apophatic Thought",
+      "concept": "Transcending even sublime states",
+      "relation": "Urging the dying disciple past every heaven and even the Brahma World mirrors apophatic traditions that reject resting in exalted visions short of ultimate liberation."
+    }
+  ],
+  "keyTakeaway": "Even the highest Brahma World is impermanent and bound to the five khandhas; true safety lies not in better rebirths, but in penetrating the Four Noble Truths until craving and rebirth cease.",
+  "exercises": [
+    {
+      "title": "Chapter 20 Review Questions",
+      "fullText": "1. Why do the Buddha's teachings speak about hell?\n2. What is a plane of existence?\n3. What is the difference between \"plane of citta\" and \"plane of existence\"?\n4. The human plane is a sensuous plane of existence. Are there in the human plane only cittas which are kāmāvacara cittas (cittas of the sensuous plane of citta)?\n5. The rūpa-brahma planes are not sensuous planes of existence. Can there be kāmāvacara cittas in the rūpa-brahma planes? If so, all types?"
+    }
+  ],
+  "diagram": {
+    "type": "timeline",
+    "title": "Ascending Detachment in Visiting the Sick (SN 55.54)",
+    "caption": "Progressive relinquishment from family ties to the cessation of the five khandhas of clinging.",
+    "nodes": [
+      {
+        "label": "1. Family & Human Senses",
+        "description": "Abandon longing for parents, children, and the five human sense pleasures because death is certain."
+      },
+      {
+        "label": "2. Six Deva Heavens",
+        "description": "Turn attention successively from Four Deva Kings up to the Devas rejoicing in others' work."
+      },
+      {
+        "label": "3. Brahma World",
+        "description": "Recognize even the Brahma realm as impermanent, non-lasting, and bound to the five khandhas."
+      },
+      {
+        "label": "4. Cessation (Nibbāna)",
+        "description": "Fix the mind on cessation from the 'person pack'—a release equal to a monk freed from āsavas."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Four Ariyan (Noble) Truths in Daily Experience",
+      "caption": "Connecting each Noble Truth directly to present-moment realities.",
+      "headers": [
+        "Noble Truth",
+        "Core Reality",
+        "Daily-Life Application"
+      ],
+      "rows": [
+        [
+          "1. Dukkha",
+          "Impermanence of conditioned phenomena",
+          "Seeing, hearing, or attachment arises and falls away; it cannot give lasting satisfaction"
+        ],
+        [
+          "2. Origin of dukkha",
+          "Craving (taṇhā)",
+          "Clinging to nāma, rūpa, and future existence drives renewed becoming"
+        ],
+        [
+          "3. Cessation of dukkha",
+          "Nibbāna",
+          "Complete extinction of craving and end of rebirth"
+        ],
+        [
+          "4. Path to cessation",
+          "Noble Eightfold Path",
+          "Cultivating right understanding of present realities to reduce and eradicate clinging"
+        ]
+      ]
+    }
+  ]
+}

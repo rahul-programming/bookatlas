@@ -1,0 +1,70 @@
+{
+  "id": "BK-006-ch-62",
+  "order": 62,
+  "headline": "The Criterion of Authentic Dhamma: The Discourse to Upāli",
+  "sectionScope": "Chapter 19 (conclusion): Verifying Dhamma through mindfulness of nāma and rūpa, the Gradual Sayings (Book of the Sevens, VIII.9, 'The Message' to Upāli), commentary glosses, and Chapter 19 review questions",
+  "content": "Right understanding (*vipassanā*) can be developed even without opportunities for *dāna* or *sīla*. Mindfulness of *nāma* and *rūpa* reveals both wholesome and *akusala cittas*, reducing attachment to self and letting us verify the Buddha's teachings firsthand.\n\nIn the *Gradual Sayings* (Sevens, VIII.9, *The Message*), Upāli asks for a brief Dhamma teaching. The Buddha gives a clear test: doctrines that do **not** lead to complete weariness of the world, dispassion, ending, calm, knowledge, awakening, and the cool are *not* Dhamma; those that **do** are unreservedly Dhamma. The *Manorathapūraṇī* commentary defines \"knowledge\" as penetrating impermanence, *dukkha*, and *anattā*, \"awakening\" as enlightenment, and \"the cool\" as *nibbāna*.",
+  "keyTerms": [
+    {
+      "term": "seven marks of authentic Dhamma",
+      "meaning": "Weariness of the world, dispassion, ending, calm, knowledge, awakening, and the cool."
+    },
+    {
+      "term": "Manorathapūraṇī gloss",
+      "meaning": "Commentary defining 'knowledge' as the three characteristics, 'awakening' as enlightenment, and 'the cool' as nibbāna."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Pragmatism & Verificationism",
+      "concept": "Soteriological criterion of truth",
+      "relation": "Rather than appealing to dogmatic authority alone, the Buddha offers Upāli a pragmatic test: evaluate teachings by the inner fruits they produce."
+    }
+  ],
+  "keyTakeaway": "Authentic Dhamma is unmistakably recognized by whether it leads through insight into impermanence, dukkha, and anattā toward dispassion, calm, awakening, and nibbāna.",
+  "exercises": [
+    {
+      "title": "Chapter 19 Review Questions",
+      "fullText": "1. Which cittas are ahetuka (without hetu)? Are they always asobhana?\n2. Do arahats have asobhana cittas?\n3. Why is the jhānacitta not kāmāvacara citta?\n4. Are mahā-kusala cittas always accompanied by somanassa (pleasant feeling)?\n5. Can vipākacitta be sobhana citta?\n6. Can kiriyacitta be sobhana citta?\n7. Why has the arahat mahā-kiriyacittas instead of mahā-kusala cittas?\n8. How many types of kāmāvacara cittas are there?"
+    }
+  ],
+  "diagram": {
+    "type": "flow",
+    "title": "Upāli's Sevenfold Criterion for Authentic Dhamma",
+    "caption": "Progressive fruits specified in the Gradual Sayings (AN 7.79/VIII.9) and Manorathapūraṇī.",
+    "nodes": [
+      {
+        "label": "Weariness & Dispassion",
+        "description": "Turning away from clinging to worldly sense-objects."
+      },
+      {
+        "label": "Ending & Calm",
+        "description": "Subsiding of defilements and restlessness."
+      },
+      {
+        "label": "Knowledge",
+        "description": "Penetration of impermanence, dukkha, and anattā."
+      },
+      {
+        "label": "Awakening & The Cool",
+        "description": "Attainment of enlightenment and realization of nibbāna."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Commentary Glosses on the Message to Upāli",
+      "caption": "Explanations from the Manorathapūraṇī commentary.",
+      "headers": [
+        "Term in Sutta",
+        "Commentarial Meaning"
+      ],
+      "rows": [
+        ["Knowledge", "Penetration of impermanence, dukkha, and anattā"],
+        ["Awakening", "Attainment of enlightenment"],
+        ["The Cool", "Nibbāna"]
+      ]
+    }
+  ]
+}

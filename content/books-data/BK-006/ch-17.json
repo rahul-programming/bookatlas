@@ -1,0 +1,101 @@
+{
+  "id": "BK-006-ch-17",
+  "order": 17,
+  "headline": "The Four Stages of Enlightenment and Dwelling at Ease",
+  "sectionScope": "Chapter 5: Different Degrees of Lobha (p. 35, incl. Questions)",
+  "content": "Continuing the progression of eradicating *lobha*, the chapter contrasts the remaining three stages of enlightenment beyond the *sotāpanna*. The *sakadāgāmī* (once-returner) has reduced *lobha* further than the *sotāpanna*. The *anāgāmī* (non-returner) has eliminated all clinging to five-sense objects, yet still retains conceit (*māna*) and clinging to rebirth. Only the *arahat*—the perfected one at the fourth and final stage—has completely eradicated every form of *lobha*.\n\nFreed of all defilements, the *arahat* lives completely at ease. The chapter quotes the *Kindred Sayings* (IV, *Saḷāyatanavagga*, Third Fifty, ch. IV, §136, *Not including*), spoken among the Sakkas at Devadaha: devas and humans delight in and grow excited by sounds, scents, savors, touch, and mind-states, so the instability and cessation of those objects cause them to *\"live woefully.\"* By contrast, the *Tathāgata*—the *arahat* and Fully-Enlightened One—sees as they really are the arising, destruction, satisfaction, misery, and escape from objects. Neither delighting in nor excited by them, he *\"dwells at ease\"* precisely because of their instability and ceasing. Having penetrated the impermanence of conditioned realities, the *arahat* attains the end of rebirth.",
+  "keyTerms": [
+    {
+      "term": "Sakadāgāmī (Once-returner)",
+      "meaning": "The second stage of enlightenment; has attenuated lobha further than the sotāpanna."
+    },
+    {
+      "term": "Anāgāmī (Non-returner)",
+      "meaning": "The third stage of enlightenment; free of clinging to five-sense objects, but still retains conceit and clinging to rebirth."
+    },
+    {
+      "term": "Arahat (Perfected One)",
+      "meaning": "The fourth and final stage of enlightenment; has eradicated all forms of lobha and attains the end of rebirth, dwelling at ease."
+    },
+    {
+      "term": "Dwelling at Ease",
+      "meaning": "The arahat's freedom from sorrow amidst the instability and cessation of conditioned sense-objects and mind-states."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Developmental Psychology",
+      "concept": "Stage-wise ego transcendence",
+      "relation": "The gradual weakening of attachment from sotāpanna to arahat mirrors multi-stage models where deep-seated biases unwind sequentially."
+    },
+    {
+      "stream": "Existential Philosophy",
+      "concept": "Impermanence as distress vs. liberation",
+      "relation": "Ordinary beings suffer from the transience of objects, whereas the arahat transforms that exact transience into peace by ceasing to cling."
+    },
+    {
+      "stream": "Systems Thinking",
+      "concept": "Decoupling from volatile inputs",
+      "relation": "Emotional stability improves when internal state is no longer tightly coupled to unstable external sense-objects."
+    }
+  ],
+  "keyTakeaway": "Attachment is dismantled progressively across the four stages of enlightenment until the arahat, seeing the arising and ceasing of all objects, ceases to cling and dwells at ease.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Progressive Eradication of Lobha Across Four Stages",
+    "caption": "Each stage of awakening eliminates a deeper layer of attachment, culminating in arahatship.",
+    "nodes": [
+      {
+        "label": "1. Sotāpanna",
+        "description": "Eradicates diṭṭhi (wrong view) and the four diṭṭhigata-sampayutta lobha-mūla-cittas."
+      },
+      {
+        "label": "2. Sakadāgāmī",
+        "description": "Once-returner; possesses less lobha than the sotāpanna."
+      },
+      {
+        "label": "3. Anāgāmī",
+        "description": "Never-returner; no clinging to five-sense objects, though conceit and clinging to rebirth remain."
+      },
+      {
+        "label": "4. Arahat",
+        "description": "Eradicates all lobha, including conceit and clinging to rebirth; ends rebirth and dwells at ease."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Worldly Delight vs. The Arahat's Equanimity",
+      "caption": "Contrast drawn in Kindred Sayings IV, Saḷāyatanavagga §136 (quoted p. 35).",
+      "headers": [
+        "Aspect",
+        "Devas & Ordinary Humans",
+        "The Tathāgata / Arahat"
+      ],
+      "rows": [
+        [
+          "Response to sense-objects & mind-states",
+          "Delight in and are excited by sounds, scents, savors, touch, and mind-states.",
+          "Sees their arising, destruction, satisfaction, misery, and escape; does not delight or get excited."
+        ],
+        [
+          "Effect of instability & cessation",
+          "Live woefully because cherished objects pass away.",
+          "Dwells at ease precisely because of their instability and ceasing."
+        ],
+        [
+          "Future rebirth",
+          "Continues conditioned existence through clinging.",
+          "Attains the end of rebirth—cessation of conditioned realities."
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chapter 5 Review Questions (p. 35)",
+      "fullText": "1. When the objective is not dāna (generosity), sīla (morality) or bhāvanā (mental development), can talking be done with kusala citta?\n2. Which cetasika is kamma?\n3. Which are the ten akusala kamma-pathas?\n4. Are all kinds of wrong view, diṭṭhi, akusala kamma-patha?\n5. Why does attachment always lead to sorrow?\n6. Who has eradicated all kinds of lobha?"
+    }
+  ]
+}

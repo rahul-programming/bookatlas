@@ -1,0 +1,93 @@
+{
+  "id": "BK-006-ch-73",
+  "order": 73,
+  "headline": "Arūpāvacara Cittas, the Six Abhiññās, and the Three Marvels",
+  "sectionScope": "Chapter 22 (part 3): Subtle residual perception in the 4th arūpa-jhāna, 12 arūpāvacara cittas, direct knowledge (abhiññā), and the Saṅgārava discourse on the three marvels",
+  "content": "In the fourth stage of *arūpa-jhāna* (*n'eva-saññā-n'āsaññāyatana*), the *Visuddhimagga* (X, 49–50) explains that perception is \"neither perception\"—because it cannot perform the decisive function of perception—\"nor non-perception,\" because it persists in a subtle state as a residual formation. The same subtlety characterizes feeling, consciousness, contact (*phassa*), and every other *cetasika* accompanying that *jhānacitta*.\n\nMirroring *rūpa-jhāna*, the four stages of *arūpa-jhāna* produce **12 *arūpāvacara cittas*** in total: 4 *kusala cittas*, 4 *vipākacittas*, and 4 *kiriyacittas* (for the arahat). Like *rūpāvacara kusala citta*, *arūpāvacara kusala citta* cannot ripen in the same lifespan; it yields rebirth in the happy *arūpa-brahma* planes. When *paṭisandhi-citta* is an *arūpāvacara vipākacitta*, all *bhavaṅga-cittas* and the *cuti-citta* of that existence belong to the identical type, performing exclusively those three functions.\n\nPractitioners who attain the highest *rūpa-jhāna* in the *kasiṇa* meditations and exercise complete mind-control in fourteen ways (*Visuddhimagga* XII)—for example, entering successive stages forwards and backwards—can cultivate direct knowledge or supernormal powers (*abhiññā*). Five are mundane powers: (1) magical powers (*iddhi*), such as passing through walls, walking on water, and travelling through the air; (2) divine ear, hearing heavenly and human sounds far and near; (3) knowledge of others' minds; (4) divine eye, seeing beings decease and be reborn; and (5) remembrance of former lives. Far greater than all five is the **sixth *abhiññā***, realized only by *lokuttara citta* through fully developed insight: the complete eradication of all defilements at arahatship.\n\nThis hierarchy is illuminated in the *Gradual Sayings* (III, 60, *Saṅgārava*). When the brāhmin Saṅgārava remarked that monks with supernormal powers seemed fewer than in earlier times, the Buddha described three marvels: the **marvel of more-power** (becoming many from one, passing through mountains, walking on water, touching moon and sun), the **marvel of thought-reading** (reading another's mind by a sign), and the **marvel of teaching** (instructing others: \"Reason thus, not thus. Apply your mind thus, not thus. Abandon this state, acquire that state and abide therein\"). Asked which excelled, Saṅgārava judged the first two to be \"of the nature of an illusion,\" but praised the marvel of teaching as the most wonderful. The Buddha confirmed that he and far more than five hundred monks possessed all three, and Saṅgārava took refuge as a lay-follower—underscoring that teaching leading to the end of sorrow is the supreme marvel.",
+  "keyTerms": [
+    {
+      "term": "arūpāvacara cittas (12)",
+      "meaning": "The four immaterial jhāna stages multiplied across kusala (4), vipāka yielding arūpa-brahma rebirth (4), and kiriya for arahats (4)."
+    },
+    {
+      "term": "abhiññā",
+      "meaning": "Direct knowledge or supernormal powers; five mundane powers developed via jhāna mastery, plus the sixth supramundane power of eradicating all defilements."
+    },
+    {
+      "term": "marvel of teaching",
+      "meaning": "Instructing others on how to reason, direct attention, and abandon unwholesome states; declared by both Saṅgārava and the Buddha to excel psychic marvels."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Philosophy of Education",
+      "concept": "Transformative pedagogy vs. spectacle",
+      "relation": "Just as Saṅgārava dismissed magical power and thought-reading as illusion-like compared to teaching, transformative wisdom prioritizes durable cognitive liberation over impressive demonstrations."
+    },
+    {
+      "stream": "Epistemology",
+      "concept": "Liminal phenomenal states",
+      "relation": "Neither-perception-nor-non-perception describes a boundary condition of cognition where mental factors persist as residual dispositions without executing sharp representational functions."
+    }
+  ],
+  "keyTakeaway": "The 12 arūpāvacara cittas culminate in residual subtlety and condition arūpa-brahma rebirth; although jhāna mastery can unlock five mundane abhiññās, the sixth power—eradicating defilements—and the marvel of teaching surpass all supernormal feats.",
+  "exercises": [],
+  "diagram": {
+    "type": "comparison",
+    "title": "Mundane Abhiññās vs. Supramundane Liberation",
+    "caption": "Contrasting the five psychic powers grounded in samatha mastery with the sixth abhiññā and the marvel of teaching.",
+    "comparison": {
+      "sideA": {
+        "title": "Five Mundane Powers & Spectacle",
+        "items": [
+          "Magical powers (iddhi): walls, water, air",
+          "Divine ear & divine eye (rebirth/decease)",
+          "Reading others' minds & recalling past lives",
+          "Judged 'of the nature of an illusion' by Saṅgārava"
+        ]
+      },
+      "sideB": {
+        "title": "Sixth Power & Marvel of Teaching",
+        "items": [
+          "Realized exclusively by lokuttara citta",
+          "Requires fully developed insight (vipassanā)",
+          "Eradicates all defilements at arahatship",
+          "Marvel of teaching guides others to end sorrow"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Summary of the 12 Arūpāvacara Cittas",
+      "caption": "Distribution of immaterial jhāna consciousness across functional classes.",
+      "headers": [
+        "Functional Class",
+        "Count",
+        "Who Experiences It",
+        "Result / Role"
+      ],
+      "rows": [
+        [
+          "Arūpāvacara kusala",
+          "4",
+          "Worldlings & non-arahat ariyans",
+          "Produces rebirth in arūpa-brahma planes"
+        ],
+        [
+          "Arūpāvacara vipāka",
+          "4",
+          "Beings in arūpa-brahma planes",
+          "Performs only paṭisandhi, bhavaṅga, and cuti"
+        ],
+        [
+          "Arūpāvacara kiriya",
+          "4",
+          "Arahats attaining arūpa-jhāna",
+          "Functional only; produces no rebirth vipāka"
+        ]
+      ]
+    }
+  ]
+}

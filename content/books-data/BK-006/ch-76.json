@@ -1,0 +1,96 @@
+{
+  "id": "BK-006-ch-76",
+  "order": 76,
+  "headline": "Lokuttara Cittas, Bodhi, and the Noble Eightfold Path",
+  "sectionScope": "Chapter 23 (part 1): Why only magga-cittas eradicate latent tendencies, four stages of enlightenment, stages of insight-wisdom (vipassanā), bodhi as lokuttara paññā, and wrong path vs. eightfold Path",
+  "content": "While *kāmāvacara*, *rūpāvacara*, and *arūpāvacara kusala cittas* are all wholesome, none of them eradicate the latent tendencies of defilements. **Only *lokuttara kusala cittas* (*magga-cittas*, path-consciousness) eradicate latent tendencies.** Because defilements—*lobha*, *dosa*, *moha*, avarice, jealousy, worry, doubt, conceit, and deeply rooted self-clinging—are so heavily accumulated, they cannot be uprooted all at once. Wrong view (*diṭṭhi*) must be eradicated first, because as long as we take realities for self, no defilement can be uprooted.\n\nEnlightenment unfolds across four stages: **sotāpanna** (streamwinner), **sakadāgāmī** (once-returner), **anāgāmī** (non-returner), and **arahat**. At each stage, a *magga-citta* experiences *nibbāna* and permanently eradicates its specific set of defilements. The *sotāpanna* completely eradicates *diṭṭhi*, though other defilements remain until arahatship brings total eradication.\n\nOne cannot know enlightenment—or attain it—without having developed insight-wisdom (*vipassanā*) through its ordered stages (*Visuddhimagga* XX–XXI). First, doubt between *nāma* and *rūpa* must be eliminated. Theoretical understanding (merely thinking that *nāma* experiences and *rūpa* does not) cannot substitute for direct mindfulness of one characteristic at a time—for instance, sound (*rūpa*) versus hearing (*nāma*). Only after distinguishing *nāma* from *rūpa* can higher insight realize their arising and falling away. Continuing to investigate realities through the six doors, *paññā* penetrates the three characteristics of conditioned realities—impermanence (*anicca*), *dukkha*, and non-self (*anattā*)—until it experiences *nibbāna*, the unconditioned reality.\n\nBecause the English word \"enlightenment\" invites confusion, the Pāli term ***bodhi*** (knowledge, understanding) clarifies the matter: enlightenment refers to *paññā* developed to the degree of *lokuttara paññā* accompanying *lokuttara cittas* with *nibbāna* as object. *Nibbāna* itself neither arises nor falls away, yet the *lokuttara cittas* experiencing it last only a few moments before sensuous-sphere cittas—and, for non-arahats, even *akusala cittas*—resume. Eradicated defilements, however, never arise again.\n\nOnly the **Noble Eightfold Path** leads to enlightenment. Following a wrong path entails *diṭṭhi*; among the four kinds of clinging (*upādāna*), three are forms of *diṭṭhi* eradicated by the *sotāpanna*, including \"clinging to rules and ritual\" (*sīlabbatupādāna*), which covers the wrong practice of *vipassanā*. Developing the eightfold Path means being mindful of whatever *nāma* and *rūpa* appear in daily life—seeing, visible object, hearing, sound, thinking, feeling, attachment, anger, or even mindfulness and wisdom themselves—seeing them as impermanent, *dukkha*, and non-self rather than as \"self.\"",
+  "keyTerms": [
+    {
+      "term": "magga-citta (path-consciousness)",
+      "meaning": "Lokuttara kusala citta that experiences nibbāna and permanently eradicates the latent tendencies of defilements appropriate to each stage of enlightenment."
+    },
+    {
+      "term": "bodhi (enlightenment)",
+      "meaning": "Literally knowledge or understanding; specifically lokuttara paññā accompanying the brief lokuttara cittas that experience nibbāna."
+    },
+    {
+      "term": "sīlabbatupādāna",
+      "meaning": "Clinging to rules and ritual; one of the three wrong-view forms of upādāna eradicated by the sotāpanna, encompassing wrong practice of vipassanā."
+    },
+    {
+      "term": "four stages of enlightenment",
+      "meaning": "Sotāpanna (streamwinner), sakadāgāmī (once-returner), anāgāmī (non-returner), and arahat — progressive eradication of defilements via magga-cittas."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Epistemology",
+      "concept": "Propositional knowledge vs. direct acquaintance",
+      "relation": "Nina van Gorkom contrasts theoretical thinking about nāma and rūpa with direct mindfulness of one characteristic at a time—echoing the difference between knowing-that and direct experiential knowing."
+    },
+    {
+      "stream": "Philosophy of Religion",
+      "concept": "Transient realization vs. permanent transformation",
+      "relation": "Although lokuttara cittas last only a few moments before ordinary cittas resume, their structural transformation (eradicating specific defilements) is irreversible."
+    }
+  ],
+  "keyTakeaway": "Only lokuttara magga-cittas—arising after ordered vipassanā insight penetrates nāma/rūpa and the three characteristics—permanently eradicate defilements across four stages, starting with diṭṭhi and wrong-path clinging at the stage of sotāpanna.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "From Daily-Life Mindfulness to Lokuttara Awakening",
+    "caption": "Ordered progression from distinguishing nāma and rūpa to experiencing nibbāna via magga-citta.",
+    "nodes": [
+      {
+        "label": "Daily-Life Mindfulness",
+        "description": "Aware of one reality at a time through the six doors: seeing, sound, feeling, thinking, even defilements."
+      },
+      {
+        "label": "Distinguish Nāma & Rūpa",
+        "description": "First insight stage eliminates doubt between experiencing nāma and non-experiencing rūpa."
+      },
+      {
+        "label": "Three Characteristics",
+        "description": "Paññā realizes arising and falling away, penetrating anicca, dukkha, and anattā."
+      },
+      {
+        "label": "Magga-Citta (Bodhi)",
+        "description": "Lokuttara paññā experiences unconditioned nibbāna and permanently eradicates stage-specific defilements."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Mundane Wholesome Cittas vs. Lokuttara Kusala Cittas",
+      "caption": "Why even the highest samatha kusala cannot substitute for magga-citta.",
+      "headers": [
+        "Type of Kusala Citta",
+        "Object",
+        "Effect on Latent Defilements"
+      ],
+      "rows": [
+        [
+          "Kāmāvacara kusala (mahā-kusala)",
+          "Sense-objects, concepts, or nāma/rūpa",
+          "Does not eradicate latent tendencies"
+        ],
+        [
+          "Rūpāvacara kusala (rūpa-jhāna)",
+          "Fine-material samatha subject",
+          "Temporarily suppresses hindrances only"
+        ],
+        [
+          "Arūpāvacara kusala (arūpa-jhāna)",
+          "Immaterial samatha subject",
+          "Temporarily suppresses hindrances only"
+        ],
+        [
+          "Lokuttara kusala (magga-citta)",
+          "Nibbāna (unconditioned reality)",
+          "Permanently eradicates latent tendencies stage by stage"
+        ]
+      ]
+    }
+  ]
+}

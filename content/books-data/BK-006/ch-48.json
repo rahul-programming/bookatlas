@@ -1,0 +1,127 @@
+{
+  "id": "BK-006-ch-48",
+  "order": 48,
+  "headline": "Clarifying Cuti, Venerable Phagguna, and the 14 Functions of Citta",
+  "sectionScope": "Chapter 15 (conclusion): Paṭisandhi/bhavaṅga/cuti unity (19 types), pain near death, Venerable Phagguna (AN 6.56), full list of 14 kiccas, and Chapter 15 questions",
+  "content": "A common misconception holds that *cuti-citta* determines one’s next rebirth. In reality, ***cuti-citta*’s sole function is ending the present lifespan**. Within any single life, *paṭisandhi-citta*, all *bhavaṅga-cittas*, and *cuti-citta* are the **exact same type of *vipākacitta*** produced by the same prior *kamma*, and all share the same object. **Nineteen types of *citta*** can perform these three functions (*paṭisandhi*, *bhavaṅga*, *cuti*). It is the *kamma* that will produce the *next* rebirth which conditions the final *javana-cittas* to take a pleasant or unpleasant object—not *cuti-citta*.\n\nConsequently, someone suffering intense physical pain before death does not necessarily die with *akusala* final *javanas*. Aversion may arise while feeling pain, yet the last *javana-cittas* can still be *kusala*, depending on the ripening rebirth-producing *kamma*.\n\nThe *Phagguna* sutta (*Gradual Sayings*, Book of the Sixes, VI.2) illustrates the power of Dhamma even at the threshold of death. Venerable Phagguna, a *sakadāgāmī* (once-returner) not yet free from the five lower fetters, lay critically ill with a violent headache like a sword chopping his skull. The Buddha visited and instructed him with Dhamma-talk; shortly after departing, Phagguna died with completely purified faculties. When Ānanda remarked on this, the Buddha explained the **six advantages of hearing Dhamma in time and testing its goodness in time**: a dying *sakadāgāmī* who (1) hears the Buddha teach, (2) hears a disciple teach, or (3) reflects on learned Dhamma can break free of the five lower fetters (*anāgāmī* stage)—and similarly an *anāgāmī* can attain *arahatship*.\n\nThe chapter closes by consolidating all **fourteen functions (*kicca*) of *citta***: (1) *paṭisandhi*, (2) *bhavaṅga*, (3) *āvajjana*, (4) seeing, (5) hearing, (6) smelling, (7) tasting, (8) touching, (9) *sampaṭicchana*, (10) *santīraṇa*, (11) *votthapana*, (12) *javana*, (13) *tadārammaṇa*, and (14) *cuti*.",
+  "keyTerms": [
+    {
+      "term": "19 paṭisandhi/bhavaṅga/cuti cittas",
+      "meaning": "The identical vipākacitta type produced by one life's rebirth-kamma, serving as its beginning, baseline continuity, and ending."
+    },
+    {
+      "term": "five lower fetters",
+      "meaning": "Defilements completely eradicated at the third stage of enlightenment (anāgāmī, non-returner)."
+    },
+    {
+      "term": "14 kiccas",
+      "meaning": "Complete Abhidhamma enumeration of consciousness functions from paṭisandhi (1) through cuti (14)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Palliative Care & Chaplaincy",
+      "concept": "Meaning and clarity during severe pain",
+      "relation": "Phagguna's purified faculties amid acute headache reflect the distinction between bodily suffering and final mental orientation."
+    },
+    {
+      "stream": "Systems Architecture",
+      "concept": "Complete functional taxonomy",
+      "relation": "The 14 kiccas give an exhaustive finite interface covering every role an instance of citta can play across a lifecycle."
+    }
+  ],
+  "keyTakeaway": "Cuti-citta does not choose the next life—it simply ends the current one as the final twin of paṭisandhi and bhavaṅga (19 possible types). Even amid intense dying pain, hearing or reflecting on Dhamma in time can spark liberation, completing the full map of 14 citta functions.",
+  "exercises": [
+    {
+      "title": "Chapter 15 Review Questions",
+      "fullText": "1. Why can tadārammaṇa-citta not arise in the rūpa-brahma planes and in the arūpa-brahma planes?\n2. By how many types of citta can the function of cuti (dying) be performed?"
+    }
+  ],
+  "diagram": {
+    "type": "cycle",
+    "title": "Lifecycle Unity of One Kamma Across 19 Citta Types",
+    "caption": "Paṭisandhi, bhavaṅga, and cuti share the exact same vipāka type and object.",
+    "nodes": [
+      {
+        "label": "Paṭisandhi (1st moment)",
+        "description": "Links past life into new existence; takes the object of the prior life's final 5 javanas."
+      },
+      {
+        "label": "Bhavaṅga (throughout life)",
+        "description": "Same vipāka type and object, running whenever no doorway process is active."
+      },
+      {
+        "label": "Cuti (final moment)",
+        "description": "Same vipāka type and object; closes this life without deciding the next."
+      },
+      {
+        "label": "Next Rebirth-Kamma",
+        "description": "Conditions the final 5 javanas before cuti, setting the object for the next paṭisandhi."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Complete 14 Functions (Kicca) of Citta",
+      "caption": "Summary checklist concluding Chapters 13–15.",
+      "headers": [
+        "#",
+        "Function (Pāli)",
+        "English Gloss"
+      ],
+      "rows": [
+        [
+          "1",
+          "Paṭisandhi",
+          "Rebirth / relinking"
+        ],
+        [
+          "2",
+          "Bhavaṅga",
+          "Life-continuum"
+        ],
+        [
+          "3",
+          "Āvajjana",
+          "Adverting (five-door & mind-door)"
+        ],
+        [
+          "4–8",
+          "Dassana, savana, ghāyana, sāyana, phusana",
+          "Seeing, hearing, smelling, tasting, touching"
+        ],
+        [
+          "9",
+          "Sampaṭicchana",
+          "Receiving"
+        ],
+        [
+          "10",
+          "Santīraṇa",
+          "Investigating"
+        ],
+        [
+          "11",
+          "Votthapana",
+          "Determining"
+        ],
+        [
+          "12",
+          "Javana",
+          "Impulsion / running through the object"
+        ],
+        [
+          "13",
+          "Tadārammaṇa (tadālambana)",
+          "Registering / retention"
+        ],
+        [
+          "14",
+          "Cuti",
+          "Dying"
+        ]
+      ]
+    }
+  ]
+}

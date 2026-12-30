@@ -1,0 +1,97 @@
+{
+  "id": "BK-006-ch-47",
+  "order": 47,
+  "headline": "The 11 Tadārammaṇa Types, Cuti (Dying), and the Near-Death Process",
+  "sectionScope": "Chapter 15 (Part 2): 11 vipākacittas performing tadārammaṇa, cuti-citta as the final function, The Barb (Sutta-Nipāta III.8), Three Terrors (AN 3.62), and the 5-javana death process",
+  "content": "Eleven types of *vipākacitta* can perform the function of ***tadārammaṇa***: **three *ahetuka vipākacittas*** and **eight *sahetuka mahā-vipākacittas***. The three rootless types are the familiar *santīraṇa-cittas*—one *akusala vipāka* with *upekkhā*, one *kusala vipāka* with *upekkhā*, and one *kusala vipāka* with *somanassa*. This illustrates how a single *citta* class serves multiple functions on different occasions: *santīraṇa-citta* can perform investigating (*santīraṇa*), registering (*tadārammaṇa*), and—outside a doorway process—rebirth (*paṭisandhi*), life-continuum (*bhavaṅga*), and dying (*cuti*).\n\nThe final function in any lifespan is ***cuti*** (dying). Conventionally saying a person “died” means their last *citta*, the ***cuti-citta***, has fallen away. For everyone who is not an *arahat*, *cuti-citta* is immediately succeeded by the ***paṭisandhi-citta*** of the next existence.\n\nDeath is unavoidable across all planes—unhappy, human, and heavenly. In the teachings, old age is placed right after birth, before sickness, because from the moment we are born we are already aging toward death. *The Barb* (*Sutta-Nipāta* III.8, vv. 574–587) uses vivid similes: ripe fruit always fears falling; every clay vessel crafted by a potter ends in breaking; young and old, foolish and wise, go under death’s power, led away while grieving relatives cannot shield them. Weeping and lamenting bring no peace and harm the mourner without aiding the departed.\n\nSimilarly, *Terror* (*Gradual Sayings*, Book of the Threes, VII.62) names the three terrors that part mother and son: aging, sickness, and death—yet proclaims that the **Noble Eightfold Path** leads beyond these terrors and rejoins them. For the *arahat*, *cuti-citta* arises with no succeeding *paṭisandhi-citta*, ending birth, old age, sickness, and death.\n\nImmediately before *cuti-citta* arises only **five *javana-cittas*** (instead of seven), weaker due to the nearness of death (*Visuddhimagga* XVII, 143). These final *javanas* are conditioned by the *kamma* that will produce the next rebirth: if *akusala kamma* ripens, they are *akusala* experiencing an unpleasant object (leading to an unhappy rebirth); if *kusala kamma* ripens, they are *kusala* experiencing a pleasant object (leading to a happy rebirth). Their object—sensed via any doorway—may be past *kamma*, a sign of past *kamma*, a sign of future destiny, or an ordinary sense-object. *Tadārammaṇa* may or may not follow before *cuti-citta* closes the life, and the next life’s *paṭisandhi-citta* takes that very same object.",
+  "keyTerms": [
+    {
+      "term": "cuti-citta",
+      "meaning": "Dying-consciousness; the final citta of a lifespan, performing only the function of terminating that life."
+    },
+    {
+      "term": "11 tadārammaṇa cittas",
+      "meaning": "3 ahetuka santīraṇa-cittas plus 8 sahetuka mahā-vipākacittas capable of registering an object in the sensuous plane."
+    },
+    {
+      "term": "three terrors",
+      "meaning": "Aging, sickness, and death (AN 3.62), which part mother and son until transcended via the Noble Eightfold Path."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Existential Philosophy",
+      "concept": "Being-toward-death",
+      "relation": "Listing old age directly after birth reflects the view that mortality is not a late external interruption but intrinsic to being born."
+    },
+    {
+      "stream": "Grief Psychology",
+      "concept": "Non-productive rumination vs. acceptance",
+      "relation": "The Barb observes that prolonged lamentation harms the living without altering the departed's fate, pointing toward wisdom over grief."
+    }
+  ],
+  "keyTakeaway": "Tadārammaṇa is performed by 11 vipākacittas (3 santīraṇa + 8 mahā-vipāka), while cuti-citta closes every life after a weakened 5-javana death process whose object—past kamma, kamma-sign, or destiny-sign—becomes the object of the next life's paṭisandhi-citta.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "The Near-Death Process and Transition to Rebirth",
+    "caption": "Weakened 5-javana sequence before cuti-citta hands off the object to the next life.",
+    "nodes": [
+      {
+        "label": "5 Final Javanas",
+        "description": "Weakened near death; experience kamma, sign of kamma, sign of destiny, or sense-object."
+      },
+      {
+        "label": "Tadārammaṇa (Optional)",
+        "description": "May or may not register the object before the current lifespan ends."
+      },
+      {
+        "label": "Cuti-Citta",
+        "description": "Final citta of the ending life (vipāka of the old kamma); closes the lifespan."
+      },
+      {
+        "label": "Paṭisandhi-Citta",
+        "description": "First citta of the next life (absent for arahats); takes the same object as the final 5 javanas."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Multiple Functions of Santīraṇa-Citta",
+      "caption": "One class of ahetuka vipākacitta fulfilling up to five distinct kiccas.",
+      "headers": [
+        "Function (Kicca)",
+        "Inside or Outside Process?",
+        "Role"
+      ],
+      "rows": [
+        [
+          "Santīraṇa (investigating)",
+          "Inside sense-door process",
+          "Follows sampaṭicchana-citta"
+        ],
+        [
+          "Tadārammaṇa (registering)",
+          "Inside sense-/mind-door process",
+          "Hangs on to object after javana (moments 16–17)"
+        ],
+        [
+          "Paṭisandhi (rebirth)",
+          "Outside process",
+          "Starts a new life (in limited cases)"
+        ],
+        [
+          "Bhavaṅga (life-continuum)",
+          "Outside process",
+          "Sustains continuity matching paṭisandhi"
+        ],
+        [
+          "Cuti (dying)",
+          "Outside process",
+          "Closes that same lifespan"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "BK-006-ch-72",
+  "order": 72,
+  "headline": "Rūpāvacara Classifications and the Four Stages of Arūpa-Jhāna",
+  "sectionScope": "Chapter 22 (part 2): Fourth and fifth rūpa-jhāna stages, fourfold vs. fivefold systems, 15 rūpāvacara cittas, and the four immaterial jhānas (arūpa-jhāna)",
+  "content": "Continuing through the stages of *rūpa-jhāna*, after *vitakka* and *vicāra* have been abandoned at the third stage, three factors remain: *pīti* (rapture), *sukha* (happy feeling), and *samādhi* (concentration). At the fourth stage, *pīti* is dropped, leaving a quieter, more refined *jhānacitta* accompanied by *sukha* and *samādhi*. At the fifth stage, *sukha* too is abandoned and replaced by indifferent feeling (*upekkhā vedanā*), freeing the mind from attachment to pleasant feeling while *samādhi* remains.\n\nSome practitioners are able to drop both *vitakka* and *vicāra* together at the second stage, then *pīti* at the third, and *sukha* at the fourth. Consequently, *rūpa-jhāna* is enumerated either as the **fivefold system** (in the Abhidhamma) or the **fourfold system** (commonly cited in the Suttas).\n\nBecause there are up to five stages of *rūpa-jhāna*, there are five *rūpāvacara kusala cittas*. As high-degree *kusala kamma*, these do not yield *vipāka* within the same lifespan; instead, if mastery does not decline and *jhānacittas* occur shortly before the dying-consciousness (*cuti-citta*), they produce rebirth in a corresponding *rūpa-brahma* plane. The *paṭisandhi-citta* of that next life, along with every *bhavaṅga-citta* and the *cuti-citta* of that lifespan, belongs to that same type of *rūpāvacara vipākacitta* and experiences the same meditation subject. For the arahat who attains *rūpa-jhāna*, five *rūpāvacara kiriyacittas* arise instead of *kusala cittas*. Together, there are **15 *rūpāvacara cittas***: 5 *kusala*, 5 *vipāka*, and 5 *kiriya*.\n\nPractitioners who attain the highest *rūpa-jhāna* and perceive the drawbacks of its lingering tie to materiality may cultivate **arūpa-jhāna** (immaterial *jhāna*), whose four progressive stages are each subtler and more peaceful than the last:\n\n1. **Sphere of Boundless Space (*ākāsānañcāyatana*)**: After mastering the highest *rūpa-jhāna* on any *kasiṇa* (except limited space), the meditator extends the *kasiṇa* and \"removes\" it simply through non-attention, attending instead to the mere space it occupied (*Visuddhimagga* X, 6–8).\n2. **Sphere of Boundless Consciousness (*viññāṇañcāyatana*)**: Ending attachment to boundless space, the meditator takes the first *arūpa-jhānacitta*—the consciousness pervading that space—as the new object (*Visuddhimagga* X, 25).\n3. **Sphere of Nothingness (*ākiñcaññāyatana*)**: Turning away from that past consciousness, the meditator attends to its present non-existence (\"There is not,\" \"Void,\" \"Secluded\") until seeing only its departedness in absorption (*Visuddhimagga* X, 32–35).\n4. **Sphere of Neither Perception Nor Non-Perception (*n'eva-saññā-n'āsaññāyatana*)**: Taking the four *nāmakkhandhas* of the third *arūpa-jhāna* as object, perception (along with feeling, contact, and associated *cetasikas*) becomes too subtle to perform its decisive function, yet remains present as a residual formation (*Visuddhimagga* X, 49).",
+  "keyTerms": [
+    {
+      "term": "fourfold vs. fivefold jhāna system",
+      "meaning": "The fivefold Abhidhamma count drops one factor per stage; the fourfold Sutta count reflects practitioners who drop vitakka and vicāra simultaneously at stage two."
+    },
+    {
+      "term": "rūpāvacara vipākacitta",
+      "meaning": "Resultant fine-material jhāna consciousness that yields rebirth in a rūpa-brahma plane and performs only paṭisandhi, bhavaṅga, and cuti functions."
+    },
+    {
+      "term": "arūpa-jhāna",
+      "meaning": "Four stages of immaterial absorption whose objects are entirely independent of materiality: boundless space, boundless consciousness, nothingness, and neither perception nor non-perception."
+    },
+    {
+      "term": "ākāsānañcāyatana",
+      "meaning": "First arūpa-jhāna, attained by removing attention from the expanded kasiṇa materiality and focusing on boundless space."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Phenomenology",
+      "concept": "Progressive bracketing of sensory content",
+      "relation": "Moving from kasiṇa materiality to space, consciousness of space, non-existence, and subtle residual perception mirrors radical successive abstraction of intentional objects."
+    },
+    {
+      "stream": "Systems Theory",
+      "concept": "State-space reduction across levels",
+      "relation": "The fifteen rūpāvacara cittas form a clean 5×3 matrix (five refinement stages × kusala/vipāka/kiriya functional roles) where vipāka locks a brahma lifespan into a fixed baseline state."
+    }
+  ],
+  "keyTakeaway": "Five stages of rūpa-jhāna yield 15 rūpāvacara cittas (5 kusala, 5 vipāka producing rūpa-brahma rebirth, and 5 kiriya for arahats); transcending materiality altogether leads into the four progressively subtler immaterial spheres of arūpa-jhāna.",
+  "exercises": [],
+  "diagram": {
+    "type": "timeline",
+    "title": "The Four Progressive Stages of Arūpa-Jhāna",
+    "caption": "Each immaterial absorption takes a subtler object after seeing the danger in and ending attachment to the previous stage (Visuddhimagga X).",
+    "nodes": [
+      {
+        "label": "1. Boundless Space",
+        "description": "Ākāsānañcāyatana — drops attention to the expanded kasiṇa and focuses solely on the space it occupied."
+      },
+      {
+        "label": "2. Boundless Consciousness",
+        "description": "Viññāṇañcāyatana — attends to the first arūpa-jhānacitta that pervaded boundless space."
+      },
+      {
+        "label": "3. Nothingness",
+        "description": "Ākiñcaññāyatana — attends to the present non-existence/departedness of that past consciousness."
+      },
+      {
+        "label": "4. Neither Perception Nor Non-Perception",
+        "description": "N'eva-saññā-n'āsaññāyatana — takes the third arūpa-jhāna's four nāmakkhandhas as object; perception is residual and subtle."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Fivefold System of Rūpa-Jhāna Factors",
+      "caption": "Successive abandonment of jhāna-factors across the five stages of fine-material absorption.",
+      "headers": [
+        "Stage",
+        "Factors Present",
+        "Factor Abandoned / Changed",
+        "Feeling"
+      ],
+      "rows": [
+        [
+          "1st Jhāna",
+          "vitakka, vicāra, pīti, sukha, samādhi",
+          "None (all five required)",
+          "Sukha (happy)"
+        ],
+        [
+          "2nd Jhāna",
+          "vicāra, pīti, sukha, samādhi",
+          "Vitakka abandoned",
+          "Sukha (happy)"
+        ],
+        [
+          "3rd Jhāna",
+          "pīti, sukha, samādhi",
+          "Vicāra abandoned",
+          "Sukha (happy)"
+        ],
+        [
+          "4th Jhāna",
+          "sukha, samādhi",
+          "Pīti abandoned",
+          "Sukha (happy)"
+        ],
+        [
+          "5th Jhāna",
+          "upekkhā, samādhi",
+          "Sukha replaced by upekkhā",
+          "Upekkhā (indifferent)"
+        ]
+      ]
+    }
+  ]
+}

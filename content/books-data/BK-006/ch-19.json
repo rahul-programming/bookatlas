@@ -1,0 +1,100 @@
+{
+  "id": "BK-006-ch-19",
+  "order": 19,
+  "headline": "Two Types of Dosa-Mūla-Citta, Akusala Vipāka, and Evil Speech",
+  "sectionScope": "Chapter 6: The Characteristic of Dosa (pp. 39–40)",
+  "content": "Growing Dhamma understanding shifts our motive for eradicating *dosa*: not merely to escape unpleasant feeling (*domanassa*), but because we see the harm of *akusala* itself. *Dosa* arises through all six doors—ugly sights, harsh sounds, bad odors, unappetizing tastes, unpleasant touch (even heat or cold), and disagreeable thoughts. Any slight uneasiness signals *dosa*. Attachment to pleasant sense-objects conditions it, and ignorance of *kamma* and *vipāka* multiplies it. An unpleasant sense-experience—such as hearing harsh words—is *akusala vipāka* caused by one's own past unwholesome deed, not by another person. Because *vipāka* falls away immediately, continuing to brood over it with anger only accumulates fresh *dosa*.\n\n*Abhidhamma* classifies **two types of *dosa-mūla-citta***, both accompanied by *domanassa* and *paṭigha* (another term for *dosa*, p. 39 n. 1):\n1. Accompanied by unpleasant feeling, arising with anger, **unprompted** (*Domanassa-sahagataṃ, paṭigha-sampayuttaṃ, asaṅkhārikaṃ ekaṃ*).\n2. Accompanied by unpleasant feeling, arising with anger, **prompted** (*Domanassa-sahagataṃ, paṭigha-sampayuttaṃ, sasaṅkhārikaṃ ekaṃ*)—for example, growing angry after being reminded of someone's disagreeable act.\n\nCoarse *dosa* drives *akusala kamma-patha* through all three doors. Through the **body**, it motivates **killing** and **stealing** (when intending harm or damaging property). Because defilements are *anattā* (not self) and arise by conditions, the Buddha's lay precepts function as training rules to foster wisdom—not rigid commandments. Through **speech**, *dosa* can motivate **lying**, **slandering** (harming someone's reputation), **rude speech**, and **frivolous talk**. People avoid physical weapons yet forget the tongue wounds deeply and breeds discord. The chapter illustrates this via the monk Kokāliya (*Sutta Nipāta* III.10, *Khuddaka Nikāya*), who ignored the Buddha's three warnings and slandered Sāriputta and Moggallāna as having evil desires; erupting boils soon killed him, leading to rebirth in the Paduma hell. As verses 657–658 warn, *\"in the mouth of a man, when born, an axe is born, with which the fool cuts himself\"*—praising the blameworthy and blaming the praiseworthy destroys happiness.\n\nThrough the **mind**, *dosa* drives **ill-will** (intending harm). Because we cannot know how much *dosa* lies accumulated from past lives, no one can guarantee they are incapable of violence. While kind deeds do not eradicate latent *dosa*, they halt further accumulation in the moment—so the Buddha urges cultivating loving-kindness (*mettā*), introducing the *Karaṇīya Mettā-sutta* (*Sutta Nipāta* vv. 143–152, trans. Bhikkhu Ñāṇamoli, Wheel 7).",
+  "keyTerms": [
+    {
+      "term": "Paṭigha",
+      "meaning": "A synonym for dosa (aversion/anger) used in Abhidhamma classifications of dosa-mūla-citta."
+    },
+    {
+      "term": "Asaṅkhārika vs. Sasaṅkhārika",
+      "meaning": "Unprompted (spontaneous) versus prompted (induced, e.g., by being reminded of an offense) types of dosa-mūla-citta."
+    },
+    {
+      "term": "Akusala Vipāka",
+      "meaning": "Unwholesome resultant consciousness—an unpleasant sense-experience caused by one's own past unwholesome kamma rather than by another person."
+    },
+    {
+      "term": "Precepts as Training Rules",
+      "meaning": "Guidelines supporting the development of wisdom rather than absolute commandments, recognizing that defilements are anattā and conditioned."
+    },
+    {
+      "term": "Mettā (Loving-kindness)",
+      "meaning": "Wholesome mental quality cultivated to prevent further accumulation of dosa, though wisdom alone eradicates its latent tendency."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Cognitive Behavioral Therapy",
+      "concept": "Primary stimulus vs. secondary rumination",
+      "relation": "Recognizing unpleasant contact as momentary vipāka prevents secondary brooding—echoing CBT's separation of initial event from reactive interpretation."
+    },
+    {
+      "stream": "Communication Ethics",
+      "concept": "Verbal harm & reputation damage",
+      "relation": "Treating the tongue as an axe underscores how slander and harsh speech inflict lasting social and psychological wounds comparable to physical weapons."
+    },
+    {
+      "stream": "Conflict Studies",
+      "concept": "Latent aggression",
+      "relation": "No one is immune to violence because accumulated tendencies can surface under triggering conditions—paralleling situational aggression research."
+    }
+  ],
+  "keyTakeaway": "Both unprompted and prompted dosa-mūla-cittas react to fleeting unpleasant vipāka with aversion, fueling killing, vandalism, and destructive speech like Kokāliya's slander; training rules and mettā curb accumulation while wisdom uproots the latent tendency.",
+  "diagram": {
+    "type": "comparison",
+    "title": "The Two Types of Dosa-Mūla-Citta",
+    "caption": "Both share unpleasant feeling (domanassa) and aversion (paṭigha), differing only in whether they are prompted.",
+    "comparison": {
+      "sideA": {
+        "title": "1. Asaṅkhārika (Unprompted)",
+        "points": [
+          "Domanassa-sahagataṃ, paṭigha-sampayuttaṃ, asaṅkhārikaṃ ekaṃ",
+          "Arises spontaneously upon unpleasant sense- or mind-door contact",
+          "Requires no external urging or prior reminder"
+        ]
+      },
+      "sideB": {
+        "title": "2. Sasaṅkhārika (Prompted)",
+        "points": [
+          "Domanassa-sahagataṃ, paṭigha-sampayuttaṃ, sasaṅkhārikaṃ ekaṃ",
+          "Arises through urging, deliberation, or provocation",
+          "Example: anger triggered after being reminded of someone's past misdeeds"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Akusala Kamma-Pathas Driven by Dosa-Mūla-Citta",
+      "caption": "Unwholesome courses of action rooted in aversion across body, speech, and mind (pp. 39–40).",
+      "headers": [
+        "Door",
+        "Kamma-Pathas with Dosa",
+        "Specific Intent / Example"
+      ],
+      "rows": [
+        [
+          "Body",
+          "Killing; Stealing",
+          "Taking life; stealing or damaging another's property to cause harm."
+        ],
+        [
+          "Speech",
+          "Lying; Slandering; Rude speech; Frivolous talk",
+          "Slandering to ruin a reputation (e.g., Kokāliya slandering Sāriputta and Moggallāna)."
+        ],
+        [
+          "Mind",
+          "Ill-will",
+          "Mental intention to hurt or harm someone else."
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

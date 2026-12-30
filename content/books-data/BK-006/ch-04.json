@@ -1,0 +1,76 @@
+{
+  "id": "BK-006-ch-04",
+  "order": 4,
+  "headline": "Rūpa, Nibbāna, and Conditioned vs. Unconditioned Realities",
+  "sectionScope": "Chapter 1: The Four Paramattha Dhammas (pages 9–10)",
+  "content": "Because *citta* and *cetasika* always arise and cease together, distinguishing their separate characteristics is extraordinarily difficult. In the *Questions of King Milinda* (Book III, ch. 7, §87), the arahat **Nāgasena** tells King Milinda that the Buddha accomplished something harder than wading into the ocean, tasting a palmful of water, and identifying which water came from the Ganges, Jamunā, Aciravatī, Sarabhū, or Mahī: he distinguished contact, feeling, *saññā*, volition, and *citta* arising together upon a single sense-organ. Yet each remains a **paramattha dhamma** with its own unchangeable characteristic, real regardless of how we name it.\n\n**The Third Paramattha Dhamma: Rūpa (Physical Phenomena).** Altogether there are **twenty-eight classes of rūpa**. The four principal ones—the **Great Elements** (*mahā-bhūta-rūpa*)—are:\n- **Earth (solidity):** experienced as hardness or softness\n- **Water (cohesion)**\n- **Fire (temperature):** experienced as heat or cold\n- **Wind (motion):** experienced as oscillation or pressure\n\nAll remaining physical phenomena are **derived rūpas** (*upādā-rūpa*), such as the physical sense-organs (eyesense, earsense, smelling-sense, tasting-sense, body-sense) and sense-objects (visible object, sound, odor, flavor). *Rūpas* never arise alone; they appear in units of at least eight co-arising *rūpas* (e.g., temperature always arises alongside solidity, cohesion, and motion). Touching a \"body\" or a \"table\" reveals the exact same ultimate characteristic of **hardness**—proving that hardness is a *paramattha dhamma*, whereas \"body\" and \"table\" are conventional concepts that delude us into imagining permanence and selfhood.\n\n**Conditioned Realities vs. Nibbāna.** *Citta*, *cetasika*, and *rūpa* are **conditioned dhammas** (*saṅkhāra* or *saṅkhata dhammas*): they arise only when their conditions exist (e.g., seeing requires eyesense and visible object) and vanish when those conditions cease. What sounds like a single lasting note is actually a rapid succession of distinct *rūpas*. The fourth *paramattha dhamma*, **nibbāna**, is also *nāma* and real—it can be experienced through the mind-door by developing wisdom—yet it is **unconditioned** (*asaṅkhata* or *visaṅkhāra dhamma*). Unlike *citta* and *cetasika*, *nibbāna* does not arise, does not fall away, and does **not** experience an object; rather, it *can be the object* of *citta* and *cetasika*. It is non-self (*anattā*) and marks the end of all conditioned realities: when the arahat passes away, no further rebirth or arising of *nāma-rūpa* occurs. Summarizing the four *paramattha dhammas*—*citta*, *cetasika*, *rūpa*, and *nibbāna*—the section closes by noting that all conditioned *dhammas* (*citta*, *cetasika*, *rūpa*) are impermanent (*anicca*).",
+  "keyTerms": [
+    {
+      "term": "Mahā-bhūta-rūpa",
+      "meaning": "The four Great Elements of matter: Earth (solidity/hardness), Water (cohesion), Fire (temperature), and Wind (motion/pressure)."
+    },
+    {
+      "term": "Upādā-rūpa",
+      "meaning": "Derived rūpas (such as the five physical sense-organs and sense-objects) that always arise in groups alongside the four Great Elements."
+    },
+    {
+      "term": "Saṅkhāra / Saṅkhata Dhamma",
+      "meaning": "Conditioned realities (citta, cetasika, rūpa) formed by combinations of conditions; they must fall away when those conditions cease."
+    },
+    {
+      "term": "Nibbāna (Asaṅkhata Dhamma)",
+      "meaning": "The fourth paramattha dhamma: unconditioned nāma that neither arises nor falls away, does not experience an object, but can be the object of wisdom."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Physics & Phenomenology",
+      "concept": "Continuous perception vs. discrete succession",
+      "relation": "What appears as a 'long, lasting moment of sound' is analyzed as discrete rūpas rapidly succeeding one another as conditions arise and cease."
+    },
+    {
+      "stream": "Classical Philosophy",
+      "concept": "Contingent vs. unconditioned reality",
+      "relation": "The sharp divide between saṅkhata (dependent, composite) and asaṅkhata (unconditioned nibbāna) parallels ontology separating contingent flux from the unconditioned."
+    }
+  ],
+  "keyTakeaway": "All twenty-eight rūpas arise in clusters built on the four Great Elements (solidity, cohesion, temperature, motion), making 'hardness' real while 'body' and 'table' are mere concepts; among the four paramattha dhammas, only nibbāna is unconditioned (asaṅkhata), never arising, ceasing, or experiencing an object.",
+  "diagram": {
+    "type": "matrix",
+    "title": "The Four Paramattha Dhammas",
+    "caption": "Cross-classifying the four ultimate realities by mentality/materiality and conditionality.",
+    "quadrants": [
+      {
+        "label": "Conditioned Nāma — Experiencing",
+        "description": "Citta (chief in knowing/cognizing an ārammaṇa; 89 or 121 types). Arises and falls away by conditions."
+      },
+      {
+        "label": "Conditioned Nāma — Qualifying",
+        "description": "Cetasika (52 mental factors sharing citta's object, e.g., vedanā, phassa, saññā). Arises and falls away with citta."
+      },
+      {
+        "label": "Conditioned Rūpa — Non-Experiencing",
+        "description": "Rūpa (28 classes: 4 Great Elements + derived rūpas arising in groups of ≥8). Experiences nothing; impermanent."
+      },
+      {
+        "label": "Unconditioned Nāma — Object Only",
+        "description": "Nibbāna (asaṅkhata dhamma). Does not arise, fall away, or experience an object; can be experienced via the mind-door; non-self."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Comparison of the Four Paramattha Dhammas",
+      "caption": "Summary of ultimate realities introduced across Chapter 1.",
+      "headers": ["Paramattha Dhamma", "Nāma / Rūpa", "Conditioned?", "Experiences an Object?"],
+      "rows": [
+        ["Citta", "Nāma", "Yes (saṅkhata)", "Yes (chief in knowing)"],
+        ["Cetasika", "Nāma", "Yes (saṅkhata)", "Yes (shares citta's object)"],
+        ["Rūpa", "Rūpa", "Yes (saṅkhata)", "No"],
+        ["Nibbāna", "Nāma", "No (asaṅkhata)", "No (can be the object)"]
+      ]
+    }
+  ],
+  "exercises": []
+}

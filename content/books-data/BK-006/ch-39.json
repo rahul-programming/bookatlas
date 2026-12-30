@@ -1,0 +1,94 @@
+{
+  "id": "BK-006-ch-39",
+  "order": 39,
+  "headline": "The Mind-Door and the Parable of the Lute",
+  "sectionScope": "Chapter 12 (conclusion): Defining the mind-door as bhavaṅgupaccheda, impermanence and anattā, the Lute Sutta (SN 35.205), and Chapter 12 questions",
+  "content": "How does the mind-door (*mano-dvāra*) differ from the five sense-doors? A doorway is the means through which *citta* experiences an object. While the five sense-doors are material realities (*rūpas*)—eye-sense, ear-sense, smelling-sense, tasting-sense, and body-sense distributed across the body—the mind-door is not *rūpa*. It must be *nāma*, a *citta*. Specifically, the mind-door is the *bhavaṅgupaccheda* (arrest-bhavaṅga) immediately preceding the *mano-dvārāvajjana-citta* (mind-door-adverting consciousness). Through that doorway, *mano-dvārāvajjana-citta* adverts to the object and hands it onward to the remaining *cittas* of the mind-door process.\n\nStudying sense-door and mind-door processes reveals realities as conditioned elements devoid of self (*anattā*) and beyond control. When we grow infatuated with a lovely sound, what feels like a single prolonged stretch of listening is actually a rapid torrent of distinct, momentary *cittas* arising and passing away—and the sound itself has already vanished by the time it reaches the mind-door.\n\nTo reinforce this insight, the chapter cites *The Lute* (*Kindred Sayings* IV, *Saḷāyatana-vagga*, paragraph 205). A king who has never heard a lute is captivated by its entrancing sound and demands the sound itself. Told that the sound arises only from compounded parts—belly, parchment, handle, frame, strings, bridge, and the player's effort—he breaks the lute into splinters, burns it, and scatters the ashes. Just so, a monk investigating body, feeling, perception, formations (*saṅkhārakkhandha*), and consciousness finds nothing of \"I,\" \"I am,\" or \"Mine.\"",
+  "keyTerms": [
+    {
+      "term": "mano-dvāra (mind-door)",
+      "meaning": "Not a material organ, but the nāma (citta) called bhavaṅgupaccheda that immediately precedes mano-dvārāvajjana-citta."
+    },
+    {
+      "term": "anattā (not-self)",
+      "meaning": "The absence of any permanent 'I,' 'I am,' or 'Mine' in any conditioned mental or material aggregate."
+    },
+    {
+      "term": "saṅkhārakkhandha",
+      "meaning": "The aggregate of mental formations, one of the five aggregates analyzed in the Lute discourse."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Analytical Philosophy",
+      "concept": "Mereological reductionism",
+      "relation": "The king searching for an essence of 'lute-sound' beyond belly, strings, bridge, and player mirrors philosophical critiques of treating emergent properties as independent substances."
+    },
+    {
+      "stream": "Buddhist Psychology",
+      "concept": "Subjective continuity illusion",
+      "relation": "What feels like a single unbroken hearing is deconstructed into ultra-rapid alternating sense-door and mind-door processes."
+    }
+  ],
+  "keyTakeaway": "Unlike the five material sense-doors, the mind-door is the arrest-bhavaṅga itself (nāma); recognizing how rapidly both sense-objects and cittas arise from compounded parts dissolves the illusion of 'I' and 'Mine,' just as smashing the lute yields no inherent sound.",
+  "exercises": [
+    {
+      "title": "Chapter 12 Review Questions",
+      "fullText": "1. At which moments do bhavaṅga-cittas arise?\n2. When did the first bhavaṅga-citta in life arise?\n3. Can bhavaṅga-citta be ahetuka?\n4. Can bhavaṅga-citta be accompanied by wisdom?"
+    }
+  ],
+  "diagram": {
+    "type": "comparison",
+    "title": "Sense-Doors vs. the Mind-Door",
+    "caption": "Ontological distinction between the five physical doorways and the mental doorway.",
+    "comparison": {
+      "sideA": {
+        "title": "Five Sense-Doors",
+        "items": [
+          "Consist of physical realities (rūpa)",
+          "Eye-, ear-, nose-, tongue-, and body-sense",
+          "Body-sense is distributed across the body",
+          "Gateway for sense-door adverting (pañca-dvārāvajjana)"
+        ]
+      },
+      "sideB": {
+        "title": "Mind-Door (Mano-dvāra)",
+        "items": [
+          "Consists of mental reality (nāma / citta)",
+          "Identified specifically as bhavaṅgupaccheda",
+          "Not located as one of the five sense organs",
+          "Gateway for mind-door adverting (mano-dvārāvajjana)"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Parallel Between the Lute Parable and the Five Aggregates",
+      "caption": "How decomposing a compounded instrument illustrates investigating the aggregates for 'self.'",
+      "headers": [
+        "Lute Parable Element",
+        "Aggregate / Reality Analogy",
+        "Insight Gained"
+      ],
+      "rows": [
+        [
+          "Entrancing sound",
+          "Attractive sense-object (e.g. sound)",
+          "Captivation arises from taking a fleeting event as lasting"
+        ],
+        [
+          "Belly, parchment, strings, bridge, player",
+          "Compounded conditions producing citta",
+          "No single part contains the sound independently"
+        ],
+        [
+          "Splinters, ashes, scattered by wind",
+          "Investigating body, feeling, perception, formations, consciousness",
+          "No 'I,' 'I am,' or 'Mine' can be found anywhere"
+        ]
+      ]
+    }
+  ]
+}

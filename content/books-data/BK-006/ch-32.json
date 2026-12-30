@@ -1,0 +1,87 @@
+{
+  "id": "BK-006-ch-32",
+  "order": 32,
+  "headline": "The Heap of Bones and the Sotāpanna's Limit on Rebirth",
+  "sectionScope": "Chapter 10: The First Citta in Life (pp. 69–70)",
+  "content": "Continuing the *Discourse on Fools and the Wise* (MN 129), the Buddha explains why regaining human status from animal birth is so difficult: in the animal realm there is no *dhamma-faring*, no doing of good, only mutual devouring and feeding on the weak. Even if a fool eventually returns to human existence after an immense span, he is born into dire poverty and low station, afflicted with sickness or deformity, and lacking food, clothing, and shelter. Continuing in wrong conduct of body, speech, and thought, after death he falls back into the sorrowful ways and *Niraya* Hell.\n\nBirth itself is **dukkha** (sorrow), inevitably followed by old age, sickness, and death. Even at the present moment, the body is impermanent, unsatisfactory, and non-self. Clinging to mind and body as \"self\" guarantees that the cycle of birth and death never ends.\n\nTo convey the sheer length of *saṃsāra*, the text cites the *Kindred Sayings* (*Nidāna-vagga*, II, ch. XV, para. 10, \"A Person\"). On Vulture's Peak near Rājagaha, the Buddha declares that the beginning of this \"faring on\" is incalculable: beings wander on \"cloaked in ignorance, tied by craving.\" If all the bones of a single person wandering through just one aeon were collected and not destroyed, the pile would rival **Mount Vepulla** north of Vulture's Peak. Yet there is a decisive escape: when one sees the Four Noble Truths with perfect insight—what *dukkha* is, its origin, its cessation, and the Noble Eightfold Path—every fetter begins to break. Upon attaining the first stage of enlightenment (**sotāpanna**, stream-enterer), one directly understands the Four Noble Truths and will be reborn **at most seven more times**, assured of bringing *dukkha* to an end.",
+  "keyTerms": [
+    {
+      "term": "Dukkha",
+      "meaning": "Suffering or unsatisfactoriness inherent in birth, old age, sickness, death, and all conditioned phenomena."
+    },
+    {
+      "term": "Sotāpanna (Stream-Enterer)",
+      "meaning": "One who has attained the first stage of enlightenment by directly seeing the Four Noble Truths; guaranteed to be reborn at most seven more times."
+    },
+    {
+      "term": "Mount Vepulla",
+      "meaning": "The peak north of Vulture's Peak in Magadha used by the Buddha to visualize the heap of a single being's bones over one aeon."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Sutta Pitaka (SN II, ch. XV.10)",
+      "concept": "Incalculable Beginning of Saṃsāra",
+      "relation": "Reinforces the Abhidhamma analysis of paṭisandhi-citta with an unforgettable image of endless rebirth until the Noble Eightfold Path is realized."
+    }
+  ],
+  "keyTakeaway": "Human birth is a rare opportunity to cultivate insight; attaining the first stage of enlightenment (sotāpanna) caps remaining rebirths at seven and guarantees the final end of dukkha.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Endless Rebirth to Liberation",
+    "caption": "Contrasting the cycle driven by ignorance and craving with the sotāpanna's assured exit.",
+    "nodes": [
+      {
+        "label": "1. Ignorance & Craving",
+        "description": "Beings wander through an incalculable beginning, bones piled high as Mount Vepulla."
+      },
+      {
+        "label": "2. Human Birth Opportunity",
+        "description": "A rare plane where the Four Noble Truths and insight can be cultivated."
+      },
+      {
+        "label": "3. Stage of Sotāpanna",
+        "description": "Direct understanding of the Four Noble Truths breaks the first fetters."
+      },
+      {
+        "label": "4. At Most Seven Rebirths",
+        "description": "Guaranteed cessation of rebirth and the complete end of dukkha."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Contrast: Fool in Saṃsāra vs. Stream-Enterer",
+      "caption": "Outcomes described in MN 129 and SN II.XV.10.",
+      "headers": [
+        "State",
+        "Condition / Action",
+        "Future Course"
+      ],
+      "rows": [
+        [
+          "Fool in Downfall (MN 129)",
+          "No dhamma-faring; wrong conduct in body, speech, and thought",
+          "Rarely regains human life; born impoverished and falls back into Niraya Hell"
+        ],
+        [
+          "Ordinary Being (SN II.XV.10)",
+          "Cloaked in ignorance, tied by craving",
+          "Incalculable rebirths; bones in one aeon equal Mount Vepulla"
+        ],
+        [
+          "Sotāpanna (Stream-Enterer)",
+          "Direct insight into the Four Noble Truths via the Eightfold Path",
+          "Reborn at most seven times; assured end to all dukkha"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chapter 10 Review Questions",
+      "fullText": "1. How many functions of citta are there in all?\n2. The four classes, jātis, of citta are: akusala, kusala, vipāka and kiriya. Of which jāti is the paṭisandhi-citta?\n3. Is birth as a human being always the result of kusala kamma?\n4. When does human life start?\n5. Why is birth sorrow (dukkha)?"
+    }
+  ]
+}

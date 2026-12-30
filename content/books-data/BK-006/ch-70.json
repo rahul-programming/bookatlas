@@ -1,0 +1,75 @@
+{
+  "id": "BK-006-ch-70",
+  "order": 70,
+  "headline": "Eradicating the Hindrances Through Vipassanā",
+  "sectionScope": "Chapter 21 (conclusion): Resolution of Citta Hatthisāriputta's story, successive eradication of the five hindrances across stages of enlightenment, and Chapter 21 questions",
+  "content": "The story of Citta Hatthisāriputta confirms *jhāna*'s limitation: even after attaining the highest stages of *jhāna*, passion can corrupt the heart. He did indeed disavow the training and return to lay life—yet soon afterward ordained again. Living secluded, earnest, and resolved, he realized the \"aim above all of the holy life\" and became an *arahat*, declaring: \"Birth is destroyed, the holy life is lived, done is what was to be done.\" Once arahatship was reached, the hindrances could never arise again.\n\nUnlike *samatha*, *vipassanā* permanently eradicates the hindrances in successive stages of enlightenment:\n- The ***sotāpanna*** (first stage) eradicates doubt (*vicikicchā*).\n- The ***anāgāmī*** (third stage) eradicates sensuous desire (*kāmacchanda*), ill-will (*vyāpāda*), and regret (*kukkucca*).\n- The ***arahat*** (final stage) eradicates sloth and torpor (*thīna* and *middha*), restlessness (*uddhacca*), and all remaining defilements.",
+  "keyTerms": [
+    {
+      "term": "sotāpanna / anāgāmī / arahat",
+      "meaning": "Successive noble stages that permanently eradicate specific hindrances through vipassanā insight, culminating in complete freedom from all defilements."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Classical Virtue Ethics",
+      "concept": "Containment vs. transformation of character",
+      "relation": "Samatha resembles temporary self-control (enkratic restraint) where passions can resurface, whereas vipassanā permanently uproots the dispositions themselves."
+    }
+  ],
+  "keyTakeaway": "Samatha alone leaves the heart vulnerable to falling back; only vipassanā uproots the five hindrances permanently across the stages of sotāpanna, anāgāmī, and arahat.",
+  "exercises": [
+    {
+      "title": "Chapter 21 Review Questions",
+      "fullText": "1. Which paramattha dhamma are the jhāna-factors?\n2. Which khandha is the jhāna-factor which is pīti (rapture)?\n3. Which khandha is the jhāna-factor which is sukha (happy feeling)?\n4. When seeing now, is there ekaggatā cetasika? What is its function?\n5. What is the function of ekaggatā cetasika which arises with the jhāna-citta? What is its object?\n6. Why is mindfulness of breathing one of the most difficult subjects of meditation?\n7. What is the difference between sammā-sati (right mindfulness) in samatha and sammā-sati in vipassanā? What are their respective objects of awareness?\n8. If one only develops samatha and not vipassanā, why can the hindrances not be eradicated?"
+    }
+  ],
+  "diagram": {
+    "type": "timeline",
+    "title": "Permanent Eradication of the Five Hindrances",
+    "caption": "Hindrances uprooted at successive stages of awakening through vipassanā.",
+    "nodes": [
+      {
+        "label": "1. Sotāpanna",
+        "description": "Eradicates doubt (vicikicchā)."
+      },
+      {
+        "label": "2. Anāgāmī",
+        "description": "Eradicates sensuous desire (kāmacchanda), ill-will (vyāpāda), and regret (kukkucca)."
+      },
+      {
+        "label": "3. Arahat",
+        "description": "Eradicates sloth & torpor (thīna-middha), restlessness (uddhacca), and all remaining defilements."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Which Hindrances Are Eradicated at Each Stage",
+      "caption": "Progressive elimination of nīvaraṇa via vipassanā rather than temporary suppression via samatha.",
+      "headers": [
+        "Stage of Enlightenment",
+        "Hindrances Permanently Eradicated",
+        "Pāli Terms"
+      ],
+      "rows": [
+        [
+          "Sotāpanna (Stream-winner)",
+          "Doubt",
+          "Vicikicchā"
+        ],
+        [
+          "Anāgāmī (Non-returner)",
+          "Sensuous desire, ill-will, regret",
+          "Kāmacchanda, vyāpāda, kukkucca"
+        ],
+        [
+          "Arahat (Fully liberated)",
+          "Sloth & torpor, restlessness (+ all defilements)",
+          "Thīna-middha, uddhacca"
+        ]
+      ]
+    }
+  ]
+}

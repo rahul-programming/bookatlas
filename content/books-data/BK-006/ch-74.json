@@ -1,0 +1,99 @@
+{
+  "id": "BK-006-ch-74",
+  "order": 74,
+  "headline": "Abiding in Ease vs. Expunging, Lokuttara Jhānacittas, and Cessation",
+  "sectionScope": "Chapter 22 (part 4): Happy rebirth as still dukkha, Discourse on Expunging (MN 8), lokuttara jhānacittas, nirodha-samāpatti vs. death (MN 43), and Gosiṅga discourse (MN 31)",
+  "content": "Even access-concentration (*upacāra samādhi*) and *jhāna* bring genuine benefits, including happy rebirth (*Visuddhimagga* XI, 123). Yet even rebirth in a heavenly or brahma plane remains *dukkha*, because it can be followed by rebirth in an unhappy plane. No birth at all is preferable to any rebirth—a goal realized solely through wisdom that eradicates defilements.\n\nIn the *Discourse on Expunging* (*Middle Length Sayings* I, no. 8), the Buddha calls *rūpa-jhāna* \"abidings in ease, here, now\" and *arūpa-jhāna* \"abidings that are peaceful.\" When a monk supposes, \"I fare along by expunging,\" the Buddha corrects him: temporary suppression in *jhāna* is **not** expunging (eradication) in the noble discipline.\n\nPractitioners who combine strong *jhāna* skill with *vipassanā* can attain enlightenment via **lokuttara jhānacittas**—supramundane cittas accompanied by the *jhāna*-factors matching their accumulations, taking *nibbāna* rather than a *samatha* subject as object. During enlightenment, the *magga-citta* (path-consciousness, occurring only once per stage) is immediately followed by *phala-citta* (fruition-consciousness, its result). Those who attained awakening with *lokuttara jhānacitta* can subsequently re-enter *phala-citta* with *nibbāna* as object many times in life.\n\nMoreover, *anāgāmīs* and *arahats* who have also mastered the fourth *arūpa-jhāna* can enter **cessation** (*nirodha-samāpatti*), the temporary stopping of perception, feeling, and bodily, vocal, and mental activities. In the *Greater Discourse of the Miscellany* (*Middle Length Sayings* I, no. 43), Mahā-Koṭṭhita asks Sāriputta how a monk in cessation differs from a corpse. When a body loses vitality, heat, and consciousness, it lies like a senseless log: its vitality is destroyed, its heat allayed, and its sense-organs broken asunder. By contrast, although the monk in cessation has also stopped bodily, vocal, and mental activities, **his vitality is not destroyed, his heat is not allayed, and his sense-organs are purified**. Upon emerging, the very first citta to arise is a *phala-citta* taking *nibbāna* as object; as *Middle Length Sayings* I, no. 44 (*Visuddhimagga* XXIII, 50) states, his consciousness \"inclines to seclusion, leans to seclusion, tends to seclusion.\"\n\nIn the *Lesser Discourse in Gosiṅga* (*Middle Length Sayings* I, no. 31), Anuruddha, Nandiya, and Kimbila tell the Buddha that beyond mastering all *rūpa-* and *arūpa-jhānas*, they pass beyond *n'eva-saññā-n'āsaññāyatana* into cessation and, seeing with intuitive wisdom, destroy their cankers—the highest \"abiding in comfort\" there is.",
+  "keyTerms": [
+    {
+      "term": "abiding in ease vs. expunging",
+      "meaning": "MN 8 distinction: jhāna grants peaceful present dwelling, whereas true expunging (eradication) removes defilements permanently through wisdom."
+    },
+    {
+      "term": "lokuttara jhānacitta",
+      "meaning": "Supramundane path or fruition consciousness accompanied by jhāna-factors and taking nibbāna as its object; allows repeated entry into phala-citta."
+    },
+    {
+      "term": "nirodha-samāpatti (cessation)",
+      "meaning": "Temporary stopping of perception and feeling attainable only by anāgāmīs and arahats who have mastered the fourth arūpa-jhāna; emerges directly into phala-citta."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Philosophy of Mind",
+      "concept": "Distinguishing biological suspension from death",
+      "relation": "Sāriputta's triad (vitality, heat, purified sense-organs) distinguishes total biological termination from reversible cessation of conscious mental processes."
+    },
+    {
+      "stream": "Clinical Psychology",
+      "concept": "Symptom relief vs. root resolution",
+      "relation": "Calling jhāna an 'abiding in ease' rather than 'expunging' mirrors the clinical difference between palliative calm and eliminating underlying pathogenic dispositions."
+    }
+  ],
+  "keyTakeaway": "Jhāna provides peaceful 'abidings in ease' rather than eradication of defilements; combined with vipassanā, however, it supports lokuttara jhānacittas and, for anāgāmīs and arahats mastering the fourth arūpa-jhāna, nirodha-samāpatti—distinct from death by preserved vitality, heat, and purified organs.",
+  "exercises": [],
+  "diagram": {
+    "type": "comparison",
+    "title": "A Corpse vs. a Monk in Cessation (Nirodha-Samāpatti)",
+    "caption": "Sāriputta's distinction in the Greater Discourse of the Miscellany (Middle Length Sayings I, no. 43).",
+    "comparison": {
+      "sideA": {
+        "title": "Corpse (Passed Away)",
+        "items": [
+          "Bodily, vocal, and mental activities stopped",
+          "Vitality entirely destroyed",
+          "Heat completely allayed",
+          "Sense-organs broken asunder"
+        ]
+      },
+      "sideB": {
+        "title": "Monk in Cessation",
+        "items": [
+          "Bodily, vocal, and mental activities stopped",
+          "Vitality NOT destroyed",
+          "Heat NOT allayed",
+          "Sense-organs purified; emerges into phala-citta"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Cittas and Objects Across High Attainments",
+      "caption": "Comparing mundane jhāna, lokuttara jhāna, and emergence from cessation.",
+      "headers": [
+        "Attainment",
+        "Who Attains It",
+        "Object",
+        "Effect on Defilements"
+      ],
+      "rows": [
+        [
+          "Mundane rūpa/arūpa-jhāna",
+          "Worldlings & ariyans",
+          "Samatha meditation subject",
+          "Temporarily suppresses hindrances ('abiding in ease')"
+        ],
+        [
+          "Lokuttara magga-citta",
+          "One attaining a path stage",
+          "Nibbāna",
+          "Permanently eradicates stage-specific defilements (once per stage)"
+        ],
+        [
+          "Lokuttara phala-citta",
+          "Ariyans (repeatable via jhāna)",
+          "Nibbāna",
+          "Fruition result; also first citta upon emerging from cessation"
+        ],
+        [
+          "Nirodha-samāpatti",
+          "Anāgāmīs & arahats with 4th arūpa-jhāna",
+          "Cessation of citta & cetasikas",
+          "Temporary stopping of perception and feeling; inclines to nibbāna"
+        ]
+      ]
+    }
+  ]
+}

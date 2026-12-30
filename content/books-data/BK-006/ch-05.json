@@ -1,0 +1,91 @@
+{
+  "id": "BK-006-ch-05",
+  "order": 5,
+  "headline": "The Three Characteristics and Chapter 1 Review Questions",
+  "sectionScope": "Chapter 1: The Four Paramattha Dhammas (page 11 — Conclusion & Questions)",
+  "content": "Chapter 1 concludes with the three universal marks: all conditioned *dhammas* (*citta*, *cetasika*, and *rūpa*) are unsatisfactory (**dukkha**) because they are impermanent (**anicca**), whereas **all** four *paramattha dhammas*—*nibbāna* included—are non-self (**anattā**: *sabbe dhammā anattā*, *Dhammapada* v. 279). Six review questions follow.",
+  "keyTerms": [
+    {
+      "term": "Anicca",
+      "meaning": "Impermanence; applies to all conditioned dhammas (citta, cetasika, rūpa), not to nibbāna."
+    },
+    {
+      "term": "Dukkha",
+      "meaning": "Suffering or unsatisfactoriness inherent in all conditioned dhammas because they are impermanent."
+    },
+    {
+      "term": "Anattā",
+      "meaning": "Non-self; applies universally to all four paramattha dhammas, including nibbāna (Dhammapada v. 279)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Classical Logic & Ontology",
+      "concept": "Scope distinction of universal predicates",
+      "relation": "The text carefully limits 'anicca' and 'dukkha' to the three conditioned realities while applying 'anattā' universally to all four paramattha dhammas."
+    }
+  ],
+  "keyTakeaway": "Conditioned realities (citta, cetasika, rūpa) are anicca, dukkha, and anattā; nibbāna is neither anicca nor dukkha, yet all four paramattha dhammas share the characteristic of anattā (non-self).",
+  "diagram": {
+    "type": "comparison",
+    "title": "Scope of the Three Characteristics (Tilakkhaṇa)",
+    "caption": "Which characteristics apply to conditioned dhammas vs. unconditioned nibbāna.",
+    "comparison": {
+      "sideA": {
+        "title": "Conditioned Dhammas (Citta, Cetasika, Rūpa)",
+        "items": [
+          "Impermanent (anicca) — arise and fall away",
+          "Unsatisfactory / suffering (dukkha) — because impermanent",
+          "Non-self (anattā) — no abiding entity"
+        ]
+      },
+      "sideB": {
+        "title": "Unconditioned Dhamma (Nibbāna)",
+        "items": [
+          "Not impermanent (does not arise or fall away)",
+          "Not dukkha (beyond conditioned instability)",
+          "Non-self (anattā) — sabbe dhammā anattā (Dhp 279)"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Matrix of the Three Characteristics Across Paramattha Dhammas",
+      "caption": "Summary of page 11 before the Chapter 1 review questions.",
+      "headers": ["Characteristic", "Citta / Cetasika / Rūpa", "Nibbāna"],
+      "rows": [
+        ["Anicca (impermanent)", "Yes", "No"],
+        ["Dukkha (unsatisfactory)", "Yes", "No"],
+        ["Anattā (non-self)", "Yes", "Yes"]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Question 1",
+      "fullText": "What is the difference between nāma and rūpa?"
+    },
+    {
+      "title": "Question 2",
+      "fullText": "What is the difference between citta and cetasika?"
+    },
+    {
+      "title": "Question 3",
+      "fullText": "Do cetasikas experience an object?"
+    },
+    {
+      "title": "Question 4",
+      "fullText": "Is there more than one cetasika arising together with the citta?"
+    },
+    {
+      "title": "Question 5",
+      "fullText": "Can nibbāna experience an object?"
+    },
+    {
+      "title": "Question 6",
+      "fullText": "Is nibbāna a “self”?"
+    }
+  ]
+}

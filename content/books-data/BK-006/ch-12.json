@@ -1,0 +1,95 @@
+{
+  "id": "BK-006-ch-12",
+  "order": 12,
+  "headline": "Knowing Wholesome from Unwholesome: The Three Akusala Roots and the Characteristic of Lobha",
+  "sectionScope": "Chapter 4: The Characteristic of Lobha (pp. 25–26) — the four classes of citta, kusala vs. akusala, the three unwholesome roots (lobha, dosa, moha), the Visuddhimagga portrait of lobha, and the five strands of sense-pleasure.",
+  "content": "Every day, four broad classes of citta arise: wholesome (kusala), unwholesome (akusala), resultant (vipāka), and functional (kiriya—neither cause nor result). Yet without studying Abhidhamma, we rarely recognize which type is occurring and may even mistake the unwholesome for the wholesome. Noticing our own akusala cittas—for instance, the aversion that arises when we dislike someone's harsh words—builds both self-knowledge and compassion toward others.\n\nQuoting the Atthasālinī (Book I, Part I, ch. I, §§38–39), the chapter defines kusala as 'of good health,' 'faultless,' 'skillful,' and 'productive of happy results.' Generosity (dāna), moral conduct (sīla), and mental development (bhāvanā)—encompassing appreciation of others' goodness, helping, politeness, respect, observing precepts, studying and teaching Dhamma, samatha, and vipassanā—are all expressions of kusala. By contrast, akusala is 'not kusala,' opposed to wholesomeness as enmity is to friendship, and inevitably yields unhappy results.\n\nAbhidhamma divides akusala cittas into three groups according to their accompanying roots (mūla or hetu): (1) lobha-mūla-cittas, rooted in attachment (two roots: lobha and moha); (2) dosa-mūla-cittas, rooted in aversion (two roots: dosa and moha); and (3) moha-mūla-cittas, rooted in ignorance alone (one root: moha). Ignorance (moha) accompanies every unwholesome citta, making it foundational to all akusala states.\n\nTurning first to lobha-mūla-citta, the author explains that lobha (attachment, greed, or craving) is an actual paramattha dhamma—a cetasika that arises with citta and can be experienced directly. The Visuddhimagga (XIV, 162) describes its four aspects vividly: its characteristic is grasping an object like birdlime ('monkey lime'); its function is sticking like meat in a hot pan; its manifestation is not giving up, like the dye of lampblack; and its proximate cause is seeing enjoyment in things that lead to bondage. Swelling with craving, lobha sweeps beings toward states of loss like a swift river rushing to the ocean.\n\nLobha spans coarse, medium, and subtle degrees. While intense forms—overeating, clinging to alcohol or cigarettes, or grief at losing loved ones—are easy to spot, subtle attachment arises countless times a day whenever a pleasant sight, sound, odour, taste, or touch appears, beyond our control. Citing the Mahā-dukkhakkhandha-sutta ('Greater Discourse on the Stems of Anguish,' MN 13), the chapter introduces the 'five strands of sense-pleasures'—agreeable, enticing visible objects, sounds, smells, tastes, and touches—noting that the satisfaction they produce is not true happiness, even though those unfamiliar with the Dhamma often mistake pleasant attachment for wholesomeness.",
+  "keyTerms": [
+    {
+      "term": "Kusala / Akusala",
+      "meaning": "Wholesome (healthy, faultless, skillful, yielding happy results) versus unwholesome (yielding unhappy results) classes of citta."
+    },
+    {
+      "term": "Dāna, Sīla, Bhāvanā",
+      "meaning": "The three domains of wholesome activity: generosity, moral conduct, and mental development (samatha and vipassanā)."
+    },
+    {
+      "term": "Mūla / Hetu (Roots)",
+      "meaning": "The three unwholesome roots—lobha (attachment), dosa (aversion), and moha (ignorance)—used to classify akusala cittas."
+    },
+    {
+      "term": "Lobha",
+      "meaning": "Attachment, greed, or craving; a cetasika characterized by grasping (like birdlime), sticking (like meat in a hot pan), and not giving up (like lampblack dye)."
+    },
+    {
+      "term": "Five strands of sense-pleasures",
+      "meaning": "Agreeable, enticing visible objects, sounds, smells, tastes, and touches cognizable through the five physical senses (MN 13)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Affective Neuroscience",
+      "concept": "Incentive salience ('wanting') vs. true well-being",
+      "relation": "The text's distinction between fleeting satisfaction in the five strands of sense-pleasure and genuine happiness parallels modern neuroscience's separation of compulsive wanting from lasting eudaimonic well-being."
+    },
+    {
+      "stream": "Virtue Ethics",
+      "concept": "Skillfulness and moral health of the agent",
+      "relation": "Defining kusala as 'of good health,' 'faultless,' and 'skillful' aligns with virtue ethics, where moral quality reflects the flourishing and clarity of the acting mind rather than mere rule compliance."
+    }
+  ],
+  "keyTakeaway": "Because ignorance (moha) accompanies every akusala citta, people easily confuse pleasant attachment (lobha) with wholesomeness—making clear classification of mind essential for recognizing subtle daily clinging.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Three Groups of Akusala Cittas by Root (Mūla)",
+    "caption": "How moha (ignorance) underlies all unwholesome consciousness, joined by lobha or dosa in two-rooted types.",
+    "nodes": [
+      {
+        "label": "Lobha-mūla-citta (2 Roots)",
+        "description": "Rooted in lobha (attachment/greed/craving) plus moha (ignorance). Grasps pleasant objects like birdlime."
+      },
+      {
+        "label": "Dosa-mūla-citta (2 Roots)",
+        "description": "Rooted in dosa (aversion/anger) plus moha (ignorance). Rejects or dislikes disagreeable objects."
+      },
+      {
+        "label": "Moha-mūla-citta (1 Root)",
+        "description": "Rooted in moha (ignorance) alone. Underlying delusion present in every akusala citta."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Visuddhimagga's Fourfold Profile of Lobha (XIV, 162)",
+      "caption": "Classical Abhidhamma definition of attachment using concrete everyday similes.",
+      "headers": [
+        "Aspect",
+        "Definition",
+        "Simile"
+      ],
+      "rows": [
+        [
+          "Characteristic",
+          "Grasping an object",
+          "Birdlime ('monkey lime')"
+        ],
+        [
+          "Function",
+          "Sticking fast to the object",
+          "Meat put in a hot pan"
+        ],
+        [
+          "Manifestation",
+          "Not giving up",
+          "Dye of lampblack"
+        ],
+        [
+          "Proximate cause",
+          "Seeing enjoyment in things leading to bondage",
+          "Swift river carrying beings to the ocean"
+        ]
+      ]
+    }
+  ]
+}

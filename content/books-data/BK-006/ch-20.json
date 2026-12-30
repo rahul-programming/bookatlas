@@ -1,0 +1,97 @@
+{
+  "id": "BK-006-ch-20",
+  "order": 20,
+  "headline": "The Karaṇīya Mettā-Sutta, Non-Enmity, and Eradicating Dosa Stage by Stage",
+  "sectionScope": "Chapter 6: The Characteristic of Dosa (pp. 41–42, incl. Questions)",
+  "content": "Continuing the *Karaṇīya Mettā-sutta* (trans. Bhikkhu Ñāṇamoli), the Buddha outlines the conduct of one skillful in good seeking the State of Peace: upright, gentle, humble, contented, serene, prudent, and blameless. Such a person radiates boundless goodwill to all beings—frail or firm, long, big, middle-sized, short, small, thick, seen or unseen, far or near, existing or seeking rebirth—wishing none harm or slight through provocation or resentment. Like a mother guarding her only child with her life, one should cultivate unbounded loving-kindness (*mettā*) above, below, and all around, untroubled and without foe. Resolved on mindfulness while standing, walking, sitting, or lying down, this *\"Divine Abiding\"*—paired with freedom from wrong view (*\"no trafficking with views\"*, p. 41 n. 3), virtue, perfected seeing, and purged sensual greed—ends rebirth.\n\nNext, *Vinaya* (*Mahāvagga* X, 349) reinforces non-enmity: those who brood, *\"That man has me abused, has hurt, has worsted me, has me despoiled,\"* never allay wrath; those who drop that refrain calm it. *\"Not by wrath are wrathful moods allayed... but by not-wrath are they allayed: this is an ageless endless rule.\"*\n\nThough *mettā* feels impossible when wronged, *dosa* continues arising only while its latent tendency remains. Mindfulness develops the wisdom that removes *dosa* gradually: neither the *sotāpanna* nor the *sakadāgāmī* has fully eradicated it; the ***anāgāmī*** (non-returner, third stage) eliminates *dosa* and its latent tendency completely. Until then, observing *dosa* as a conditioned, fleeting *nāma*—not self—loosens brooding, discourages repeating grievances to others, and fosters compassion for angry people who are actually making themselves unhappy.",
+  "keyTerms": [
+    {
+      "term": "Divine Abiding (Brahmavihāra)",
+      "meaning": "Sustaining unbounded loving-kindness (mettā) and mindfulness toward all beings in every posture without enemy or foe."
+    },
+    {
+      "term": "Not-Wrath (Avera)",
+      "meaning": "The timeless rule from Mahāvagga X, 349: wrath is never calmed by wrath, only by letting go of resentful brooding."
+    },
+    {
+      "term": "Anāgāmī (Non-Returner)",
+      "meaning": "The third stage of enlightenment; completely eradicates dosa and its latent tendency."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Peace & Conflict Resolution",
+      "concept": "De-escalation through non-retaliation",
+      "relation": "The Mahāvagga verse captures the core insight that retaliatory cycles sustain conflict while non-retaliation breaks them."
+    },
+    {
+      "stream": "Compassion Science",
+      "concept": "Perspective-taking & goodwill",
+      "relation": "Viewing harsh actors as tired, unwell, or self-harming mirrors empathy training that reduces reactive anger."
+    },
+    {
+      "stream": "Mindfulness Practice",
+      "concept": "Disidentifying from emotion",
+      "relation": "Seeing dosa as a temporary conditioned nāma rather than 'I am angry' weakens identification and rumination."
+    }
+  ],
+  "keyTakeaway": "Wrath is quelled only by not-wrath and boundless mettā; while dosa is fully uprooted at the anāgāmī stage, mindful awareness of dosa as fleeting nāma reduces brooding and builds compassion.",
+  "diagram": {
+    "type": "cycle",
+    "title": "Breaking the Cycle of Wrath Through Mindfulness and Mettā",
+    "caption": "Rehearsing grievances perpetuates anger, whereas mindful understanding shifts the mind toward non-enmity.",
+    "nodes": [
+      {
+        "label": "Mistreatment / Unpleasant Event",
+        "description": "Someone abuses, hurts, or speaks harshly to us."
+      },
+      {
+        "label": "Rehearsal vs. Release",
+        "description": "Belabouring 'he hurt me' fuels wrath; dropping the refrain begins to allay it."
+      },
+      {
+        "label": "Mindfulness of Dosa as Nāma",
+        "description": "Recognizing aversion as conditioned and impermanent breaks the illusion of self."
+      },
+      {
+        "label": "Compassion & Mettā",
+        "description": "Understanding that angry people harm themselves cultivates boundless goodwill."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "When Dosa Is Eradicated Across Enlightenment Stages",
+      "caption": "Stage-by-stage removal of aversion summarized on p. 42.",
+      "headers": [
+        "Stage of Enlightenment",
+        "Status of Dosa",
+        "Practical Note"
+      ],
+      "rows": [
+        [
+          "Sotāpanna (Streamwinner)",
+          "Not yet eradicated",
+          "Still has conditions for aversion to arise."
+        ],
+        [
+          "Sakadāgāmī (Once-returner)",
+          "Not yet completely eradicated",
+          "Aversion remains present in attenuated form."
+        ],
+        [
+          "Anāgāmī (Non-returner)",
+          "Completely eradicated",
+          "No remaining latent tendency of dosa."
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chapter 6 Review Question (p. 42)",
+      "fullText": "1. Why is lobha a condition for dosa?"
+    }
+  ]
+}

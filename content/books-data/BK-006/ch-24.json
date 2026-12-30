@@ -1,0 +1,77 @@
+{
+  "id": "BK-006-ch-24",
+  "order": 24,
+  "headline": "Rootless Consciousness (Ahetuka Cittas) and the Five Pairs of Sense-Cognitions",
+  "sectionScope": "Chapter 8: Ahetuka Cittas (pp. 53–54) — The six hetus, sahetuka vs. ahetuka cittas, overview of the 18 ahetuka cittas, kamma vs. vipāka, and the dvi-pañca-viññāṇa",
+  "content": "To understand daily experience accurately, one must observe not only wholesome (*kusala*) and unwholesome (*akusala*) moments, but also rootless moments that precede them. When we see something ugly and dislike it, the dislike is an *akusala citta* rooted in *dosa*. Before dislike arises, however, there is a bare moment of merely seeing visible object—a consciousness without any root (*hetu*).\n\nIn Abhidhamma, there are six *cetasikas* that function as *hetu* (root): three unwholesome (*akusala*) roots—*lobha* (attachment), *dosa* (aversion), and *moha* (ignorance)—and three beautiful (*sobhana*) roots—*alobha* (greedlessness/generosity), *adosa* (non-hate/loving-kindness), and *amoha* (*paññā*/wisdom). A *citta* accompanied by roots is *sahetuka* (\"with root\"), whereas a *citta* without roots is *ahetuka* (\"rootless\").\n\nThere are eighteen types of *ahetuka citta* in total: fifteen are *vipākacittas* (results of *kamma*—seven *akusala vipāka* and eight *kusala vipāka*) and three are *kiriyacittas* (inoperative cittas, neither cause nor result). Every time we see, hear, smell, taste, or feel a tangible object, *ahetuka vipākacittas* arise before any *sahetuka* liking, disliking, or wholesome response occurs. The chapter highlights a vital distinction: \"seeing\" in Abhidhamma means merely experiencing visible object (color) through the eye-door. Recognizing shape, form, and concept occurs later through the mind-door via a different *citta* with a different characteristic. Likewise, seeing and hearing never occur simultaneously; the notion of a single \"self\" that sees and hears at once is wrong view (*diṭṭhi*).\n\nSense-cognitions do not arise randomly; they are conditioned by *kamma*. While the five physical sense organs (eye-, ear-, smelling-, tasting-, and body-sense) are *rūpas* produced by *kamma*, only mental results (*citta* and *cetasika*) are technically called *vipāka*. An unpleasant sense object experienced through a sense-door is *akusala vipāka* (result of unwholesome *kamma*); a pleasant sense object is *kusala vipāka* (result of wholesome *kamma*).\n\nTen of the fifteen *ahetuka vipākacittas* form five pairs known in Pāli as the *dvi-pañca-viññāṇa*: seeing-consciousness (*cakkhu-viññāṇa*), hearing-consciousness (*sota-viññāṇa*), smelling-consciousness (*ghāna-viññāṇa*), tasting-consciousness (*jivhā-viññāṇa*), and body-consciousness (*kāya-viññāṇa*). Each pair contains one *akusala vipāka* and one *kusala vipāka*. Crucially, the first four pairs—seeing, hearing, smelling, and tasting—are *invariably* accompanied by indifferent feeling (*upekkhā*), whether the object is pleasant or unpleasant. Only body-consciousness diverges: *akusala vipāka* body-consciousness is accompanied by painful bodily feeling (*dukkha-vedanā*), while *kusala vipāka* body-consciousness is accompanied by pleasant bodily feeling (*sukha-vedanā*). Liking or disliking, with their mental pleasant or unpleasant feelings, come only afterward in separate *sahetuka cittas*, showing that all these realities are distinct, conditioned, and non-self.",
+  "keyTerms": [
+    {
+      "term": "Hetu",
+      "meaning": "Mental root (cetasika) that conditions and stabilizes a citta. There are six: three akusala (lobha, dosa, moha) and three sobhana (alobha, adosa, amoha)."
+    },
+    {
+      "term": "Ahetuka citta",
+      "meaning": "Rootless consciousness arising without any of the six hetus. There are 18 types: 15 vipākacittas (7 akusala vipāka, 8 kusala vipāka) and 3 kiriyacittas."
+    },
+    {
+      "term": "Dvi-pañca-viññāṇa",
+      "meaning": "The 'two times five' (ten) sense-door vipākacittas: paired akusala vipāka and kusala vipāka cittas for seeing, hearing, smelling, tasting, and body-consciousness."
+    },
+    {
+      "term": "Vipāka",
+      "meaning": "The mental result of kamma—exclusively citta and cetasika. Although sense organs (rūpa) are produced by kamma, rūpa itself is never called vipāka."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Perceptual Neuroscience",
+      "concept": "Early sensory transduction vs. affective appraisal",
+      "relation": "Distinguishing bare ahetuka sense-cognition (cakkhu-viññāṇa) from subsequent sahetuka liking/disliking and mind-door concept recognition mirrors separating early visual encoding from semantic and limbic appraisal."
+    },
+    {
+      "stream": "Philosophy of Mind",
+      "concept": "Bundle theory vs. unified observer",
+      "relation": "Rejecting a simultaneous 'self' that both sees and hears echoes arguments that unified conscious experience is constructed from rapid, discrete, conditioned events."
+    }
+  ],
+  "keyTakeaway": "Before liking or disliking ever arises, bare sensory experiences occur as rootless (ahetuka) vipākacittas conditioned by past kamma. Among the five pairs (dvi-pañca-viññāṇa), seeing, hearing, smelling, and tasting always carry indifferent feeling (upekkhā); only body-consciousness carries bodily pain or pleasure.",
+  "diagram": {
+    "type": "matrix",
+    "title": "Classification of Cittas by Roots (Hetu) and Function",
+    "caption": "How the six roots and karmic status organize ahetuka vs. sahetuka consciousness.",
+    "quadrants": [
+      {
+        "label": "Ahetuka + Vipāka (15)",
+        "description": "Rootless karmic results: 7 akusala vipāka and 8 kusala vipāka (including the ten dvi-pañca-viññāṇas)."
+      },
+      {
+        "label": "Ahetuka + Kiriya (3)",
+        "description": "Rootless inoperative cittas that are neither cause (kamma) nor result (vipāka), performing functional roles in processes."
+      },
+      {
+        "label": "Sahetuka + Akusala",
+        "description": "Cittas with unwholesome roots (lobha, dosa, moha) that arise after bare sense-cognition when liking or disliking occurs."
+      },
+      {
+        "label": "Sahetuka + Sobhana",
+        "description": "Cittas with beautiful roots (alobha, adosa, amoha), supporting wholesome responses, generosity, and wisdom."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Five Pairs of Sense-Door Vipākacittas (Dvi-pañca-viññāṇa)",
+      "caption": "Accompanying feelings for each pair of rootless sense-door resultants.",
+      "headers": ["Sense-Cognition (Pāli)", "Akusala Vipāka Feeling", "Kusala Vipāka Feeling"],
+      "rows": [
+        ["Seeing (cakkhu-viññāṇa)", "Indifferent (upekkhā)", "Indifferent (upekkhā)"],
+        ["Hearing (sota-viññāṇa)", "Indifferent (upekkhā)", "Indifferent (upekkhā)"],
+        ["Smelling (ghāna-viññāṇa)", "Indifferent (upekkhā)", "Indifferent (upekkhā)"],
+        ["Tasting (jivhā-viññāṇa)", "Indifferent (upekkhā)", "Indifferent (upekkhā)"],
+        ["Body (kāya-viññāṇa)", "Painful bodily (dukkha-vedanā)", "Pleasant bodily (sukha-vedanā)"]
+      ]
+    }
+  ],
+  "exercises": []
+}

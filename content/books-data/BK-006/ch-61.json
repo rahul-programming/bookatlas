@@ -1,0 +1,82 @@
+{
+  "id": "BK-006-ch-61",
+  "order": 61,
+  "headline": "Mahā-Vipāka, Mahā-Kiriya, and the Fifty-Four Kāmāvacara Cittas",
+  "sectionScope": "Chapter 19 (continued): Eight mahā-vipākacittas (paṭisandhi, bhavaṅga, cuti, tadārammaṇa), eight mahā-kiriyacittas of the arahat, complete count of 54 kāmāvacara cittas (30 asobhana + 24 sobhana), and higher sobhana bhūmis",
+  "content": "*Mahā-kusala cittas* are causal cittas that motivate wholesome *kamma* through body, speech, or mind. Their corresponding results are **mahā-vipākacittas**, which are also *sobhana* (beautiful) and arise with *sobhana cetasikas*. Because human deeds vary widely, rebirth-consciousnesses (*paṭisandhi-cittas*) also differ. As seen in Chapter 11, humans may be born with an *ahetuka kusala vipāka* *paṭisandhi-citta* (handicapped from birth) or with a *sahetuka vipākacitta* accompanied by beautiful roots—which in the sensuous planes is a *mahā-vipākacitta*.\n\nLike *mahā-kusala cittas*, there are **eight types of mahā-vipākacitta**, classified by *somanassa*/*upekkhā*, *paññā*/without *paññā*, and *asaṅkhārika*/*sasaṅkhārika*. When a being's *paṭisandhi-citta* is a *mahā-vipākacitta*, the life-continuum (*bhavaṅga-citta*) and dying-consciousness (*cuti-citta*) of that entire lifespan are the exact same type of *mahā-vipākacitta*. However, *mahā-vipākacittas* cannot perform the five sense-consciousness functions (seeing, hearing, smelling, tasting, touching), nor *sampaṭicchana* (receiving), nor *santīraṇa* (investigating)—those remain strictly *ahetuka vipāka*. Only *tadārammaṇa* (registering/retention) may be either *ahetuka vipāka* or *mahā-vipāka*.\n\nThe third group of *kāmāvacara sobhana cittas* consists of the **eight mahā-kiriyacittas** (inoperative beautiful cittas). Because an *arahat* has no conditions for rebirth, he accumulates no *kamma* and therefore has *mahā-kiriyacittas* instead of *mahā-kusala cittas* performing the *javana* function in sense- and mind-door processes. Free from defilements, he maintains equanimity toward pleasant and unpleasant objects. Remarkably, an *arahat* can still have *ñāṇa-vippayutta* (without wisdom) *mahā-kiriyacittas*—for instance, when not teaching or discussing Dhamma—and he also retains three *asobhana* *ahetuka kiriyacittas*: *pañca-dvārāvajjana*, *mano-dvārāvajjana*, and the smile-producing *hasituppāda-citta*.\n\nTogether, these make **fifty-four kāmāvacara cittas** (*kāma-bhūmi*, the sensuous plane of *citta*): 30 *asobhana* (12 *akusala* + 18 *ahetuka*) and 24 *kāma-sobhana* (8 *mahā-vipāka* + 8 *mahā-kusala* + 8 *mahā-kiriya*). Only *kāmāvacara cittas* include both *asobhana* and *sobhana* types; cittas of the higher planes—*rūpa-bhūmi*, *arūpa-bhūmi*, and *lokuttara bhūmi*—are exclusively *sobhana*. Even without attaining *jhāna* or enlightenment, we can directly verify the Buddha's teaching on the *kāma-bhūmi* by cultivating *dāna*, *sīla*, *bhāvanā*, and *vipassanā* mindfulness of *nāma* and *rūpa* at any moment.",
+  "keyTerms": [
+    {
+      "term": "mahā-vipākacitta",
+      "meaning": "Eight types of sense-sphere resultant sobhana cittas performing paṭisandhi, bhavaṅga, cuti, and (optionally) tadārammaṇa."
+    },
+    {
+      "term": "mahā-kiriyacitta",
+      "meaning": "Eight types of sense-sphere inoperative sobhana cittas replacing mahā-kusala as javana in the arahat."
+    },
+    {
+      "term": "kāmāvacara cittas (54)",
+      "meaning": "All cittas of the sensuous plane of consciousness: 30 asobhana plus 24 kāma-sobhana cittas."
+    },
+    {
+      "term": "bhūmi (plane of citta)",
+      "meaning": "Level of consciousness (kāma, rūpa, arūpa, lokuttara), distinct from plane of existence (discussed in Ch. 20)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Action Theory",
+      "concept": "Karma-free spontaneous action",
+      "relation": "The arahat's mahā-kiriyacittas parallel the ideal of action that is morally luminous and responsive yet produces no karmic residue or binding future consequence."
+    },
+    {
+      "stream": "Systems Classification",
+      "concept": "Complete state-space mapping",
+      "relation": "Grouping all 54 sensuous-plane cittas by moral nature and beauty provides a closed taxonomy for examining ordinary human experience."
+    }
+  ],
+  "keyTakeaway": "The sensuous plane comprises exactly 54 cittas—30 asobhana and 24 kāma-sobhana (8 mahā-kusala, 8 mahā-vipāka, 8 mahā-kiriya)—whereas all higher planes of citta (rūpa, arūpa, lokuttara) are exclusively sobhana.",
+  "exercises": [],
+  "diagram": {
+    "type": "matrix",
+    "title": "The Four Planes of Citta (Bhūmi)",
+    "caption": "Only kāmāvacara cittas span both asobhana and sobhana; all higher planes are purely sobhana.",
+    "quadrants": [
+      {
+        "label": "Kāma-bhūmi (54 Cittas)",
+        "description": "30 asobhana (12 akusala + 18 ahetuka) and 24 kāma-sobhana (8 kusala, 8 vipāka, 8 kiriya)."
+      },
+      {
+        "label": "Rūpa-bhūmi (Exclusively Sobhana)",
+        "description": "Rūpāvacara cittas arising for those who attain fine-material (rūpa) jhāna."
+      },
+      {
+        "label": "Arūpa-bhūmi (Exclusively Sobhana)",
+        "description": "Arūpāvacara cittas arising for those who attain immaterial (arūpa) jhāna."
+      },
+      {
+        "label": "Lokuttara-bhūmi (Exclusively Sobhana)",
+        "description": "Supramundane cittas taking nibbāna as object upon attaining enlightenment."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Complete Taxonomy of the 54 Kāmāvacara Cittas",
+      "caption": "Distribution across asobhana and sobhana groups on the sensuous plane of consciousness.",
+      "headers": [
+        "Quality",
+        "Group",
+        "Count",
+        "Key Functions / Notes"
+      ],
+      "rows": [
+        ["Asobhana (30)", "Akusala cittas", "12", "Javana in ordinary beings; 8 lobha, 2 dosa, 2 moha"],
+        ["Asobhana (30)", "Ahetuka cittas", "18", "5 sense pairs, receiving, investigating, adverting, hasituppāda"],
+        ["Sobhana (24)", "Mahā-kusala cittas", "8", "Javana causing wholesome kamma (dāna, sīla, bhāvanā)"],
+        ["Sobhana (24)", "Mahā-vipākacittas", "8", "Paṭisandhi, bhavaṅga, cuti, and sahetuka tadārammaṇa"],
+        ["Sobhana (24)", "Mahā-kiriyacittas", "8", "Arahat's javana (inoperative; no kamma accumulated)"]
+      ]
+    }
+  ]
+}

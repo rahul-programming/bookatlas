@@ -1,0 +1,100 @@
+{
+  "id": "BK-006-ch-67",
+  "order": 67,
+  "headline": "The Five Jhāna-Factors That Inhibit the Hindrances",
+  "sectionScope": "Chapter 21 (continued): Detailed analysis of vitakka, vicāra, pīti, sukha, and samādhi (ekaggatā) with Visuddhimagga definitions, the pīti vs. sukha distinction (desert-pond simile), and which hindrance each factor opposes",
+  "content": "To suppress the five hindrances in *samatha*, one develops five specific *cetasikas* called the **jhāna-factors**: *vitakka*, *vicāra*, *pīti*, *sukha*, and *samādhi*.\n\n- **Vitakka** (*applied thinking*): According to *Visuddhimagga* IV, 88, it mounts the mind onto its object, striking and threshing it. Although *vitakka* arises with both *kusala* and *akusala* *cittas*, its wholesome form as a *jhāna*-factor keeps the mind directed toward the meditation subject and inhibits *thīna* and *middha* (sloth and torpor).\n- **Vicāra** (*sustained thinking*): Continued pressure on and occupation with the object (*Visuddhimagga* IV, 88), anchoring conascent states there. In *samatha*, continuing to contemplate wholesome subjects such as the Buddha's virtues inhibits *vicikicchā* (doubt).\n- **Pīti** (*rapture*, *enthusiasm*, or *happiness*): Refreshing and endearing (*Visuddhimagga* IV, 94), pervading body and mind as elation. Among its five grades—minor, momentary, showering, uplifting, and pervading happiness—the \"pervading happiness\" is the root of absorption (*Visuddhimagga* IV, 99). Because *pīti* also arises with *lobha-mūla-citta*, keen understanding must discern non-clinging interest in the meditation subject. Wholesome *pīti* refreshes the mind and inhibits *vyāpāda* (ill-will).\n- **Sukha** (*happy mental feeling*, *somanassa*): Not pleasant bodily feeling, but joyful mental feeling about the meditation subject, which inhibits *uddhacca* and *kukkucca* (restlessness and regret). Again, *paññā* must distinguish wholesome *sukha* from joyful *lobha*.\n\n*Pīti* and *sukha* are frequently confused in English translations. Crucially, *pīti* belongs to *saṅkhārakkhandha* (formations), whereas *sukha* is *vedanākkhandha* (feeling). *Visuddhimagga* IV, 100 explains that wherever *pīti* exists, *sukha* is also present, though *sukha* can occur without *pīti*. Like an exhausted desert traveler who rejoices (*pīti*) upon seeing a pond by a wood's edge, and then experiences bliss (*sukha*) when resting in the shade and drinking the water, *pīti* delights in getting the desirable object while *sukha* enjoys it once obtained.\n\n- **Samādhi** (*concentration*): This is *ekaggatā cetasika* (one-pointedness), which arises with every *citta* to focus on its single object. Wholesome *samādhi* collects and steadies the mind evenly on the meditation subject like a lamp flame in a draughtless room (*Visuddhimagga* XIV, 139). Without right understanding, strained effort breeds either attachment to concentration or aversion when concentration fails; with *paññā*, *samādhi* grows and inhibits *kāmacchanda* (sensuous desire).",
+  "keyTerms": [
+    {
+      "term": "jhāna-factors",
+      "meaning": "Five wholesome cetasikas—vitakka, vicāra, pīti, sukha, and samādhi—that oppose and temporarily inhibit the five hindrances."
+    },
+    {
+      "term": "pīti vs. sukha",
+      "meaning": "Pīti (rapture/zest) belongs to saṅkhārakkhandha and delights in obtaining a desirable object; sukha (mental bliss) belongs to vedanākkhandha and experiences it once obtained."
+    },
+    {
+      "term": "ekaggatā cetasika (samādhi)",
+      "meaning": "Universal mental factor that focuses each citta on one object; developed wholesomely with paññā, it becomes the jhāna-factor concentration."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Affective Neuroscience",
+      "concept": "Wanting/anticipatory zest vs. liking/consummatory pleasure",
+      "relation": "The desert-pond simile parallels the distinction between anticipatory exhilaration on discovering a reward (pīti, in saṅkhārakkhandha) and actual hedonic enjoyment of it (sukha, in vedanākkhandha)."
+    }
+  ],
+  "keyTakeaway": "Each of the five jhāna-factors is a specific cetasika that counters a matching hindrance—yet every one can also appear in unwholesome cittas, making paññā indispensable to develop genuine absorption rather than subtle attachment.",
+  "exercises": [],
+  "diagram": {
+    "type": "comparison",
+    "title": "Pīti (Rapture) vs. Sukha (Bliss)",
+    "caption": "Based on Visuddhimagga IV, 100 and the desert-traveler simile.",
+    "comparison": {
+      "sideA": {
+        "title": "Pīti (Rapture / Enthusiasm)",
+        "items": [
+          "Aggregate: saṅkhārakkhandha (formations)",
+          "Contentedness at getting a desirable object",
+          "Simile: traveler seeing/hearing of a pond",
+          "Where pīti is present, sukha is always present"
+        ]
+      },
+      "sideB": {
+        "title": "Sukha (Bliss / Happy Feeling)",
+        "items": [
+          "Aggregate: vedanākkhandha (mental feeling)",
+          "Actual experiencing/enjoyment of the object",
+          "Simile: traveler resting in shade, drinking water",
+          "Can arise without pīti in higher jhānas"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Five Jhāna-Factors and the Hindrances They Inhibit",
+      "caption": "Each wholesome cetasika directly counters a specific nīvaraṇa.",
+      "headers": [
+        "Jhāna-Factor",
+        "Pāli Term",
+        "Function (Visuddhimagga)",
+        "Hindrance Inhibited"
+      ],
+      "rows": [
+        [
+          "Applied thinking",
+          "Vitakka",
+          "Directs/mounts the mind onto the object; strikes and threshes",
+          "Sloth & torpor (thīna-middha)"
+        ],
+        [
+          "Sustained thinking",
+          "Vicāra",
+          "Continued pressure; anchors conascent states on the object",
+          "Doubt (vicikicchā)"
+        ],
+        [
+          "Rapture / zest",
+          "Pīti",
+          "Refreshes and pervades body and mind with non-clinging elation",
+          "Ill-will (vyāpāda)"
+        ],
+        [
+          "Happy mental feeling",
+          "Sukha",
+          "Somanassa; joyful mental experience of the meditation subject",
+          "Restlessness & worry (uddhacca-kukkucca)"
+        ],
+        [
+          "Concentration",
+          "Samādhi (ekaggatā)",
+          "Steadies the mind evenly on one object like an unflickering lamp",
+          "Sensuous desire (kāmacchanda)"
+        ]
+      ]
+    }
+  ]
+}

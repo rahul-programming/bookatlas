@@ -1,0 +1,104 @@
+{
+  "id": "BK-006-ch-64",
+  "order": 64,
+  "headline": "Planes of Citta vs. Planes of Existence, and Comforting the Dying",
+  "sectionScope": "Chapter 20 (continued): The four planes of citta, where kāma-sobhana and asobhana cittas arise across the thirty-one planes of existence, reflecting on rebirth and hell, and the four comfortable assurances in Visiting the Sick (SN 55.54)",
+  "content": "A **plane of existence** is the world or realm into which a being is reborn according to accumulated *kamma*. A **plane of citta**, by contrast, is classified by the *object* (*ārammaṇa*) the consciousness experiences: (1) *kāmāvacara cittas* (sensuous plane of consciousness), (2) *rūpāvacara cittas* (*rūpa-jhānacittas*), (3) *arūpāvacara cittas* (*arūpa-jhānacittas*), and (4) *lokuttara cittas* (supramundane consciousness experiencing *nibbāna*).\n\nBecause the *asaññasatta* plane contains only *rūpa* and no *nāma*, *kāmāvacara cittas*—both *kāma-sobhana* (beautiful) and *asobhana* (non-beautiful)—arise in thirty planes of existence, including even the *rūpa-brahma* and *arūpa-brahma* planes (though not every subtype appears in every realm). Among the *akusala* subtypes, *lobha-mūla-cittas* (attachment) and *moha-mūla-cittas* (ignorance) arise in all thirty planes with *nāma*—only *arahats* are free of *moha*. By contrast, *dosa-mūla-cittas* (aversion) arise strictly in the eleven sensuous planes (four woeful realms, the human realm, and six *deva* heavens), since aversion is conditioned by clinging to sense objects and failing to obtain them; there are no conditions for *dosa* in the *brahma* planes.\n\nAmong *ahetuka* (rootless) *asobhana cittas* in sense-door processes, seeing-consciousness, hearing-consciousness, *pañca-dvārāvajjana-citta*, *sampaṭicchana-citta*, and *santīraṇa-citta* arise in twenty-six planes—the eleven sensuous planes plus fifteen *rūpa-brahma* planes where sense impressions exist, excluding the immaterial *arūpa-brahma* planes and the mindless *asaññasatta* plane. Smelling-, tasting-, and body-consciousness arise only in the eleven sensuous planes. Meanwhile, *mano-dvārāvajjana-citta* (mind-door-adverting-consciousness) arises in all thirty planes where *nāma* exists.\n\nPeople cling to the human realm or wish for heaven without reflecting on the constant *akusala vipāka* in human life—war, hunger, aging, sickness, and death—or on the fact that rebirth is a karmic result beyond conscious control. Non-*ariyans* still carry past deeds capable of conditioning rebirth in hell; as the *Mūga-Pakkha Jātaka* (no. 538) notes, even the Buddha was born in hell in a former life. Contemplating hell with fear is useless, yet remembering its danger motivates developing *kusala* now.\n\nIn *Kindred Sayings* V (*Visiting the Sick*, SN 55.54), Mahānāma asks how one wise lay-disciple should counsel another who is gravely ill. The Buddha advises offering the **four comfortable assurances**—unwavering loyalty to the Buddha, the Dhamma, the Sangha, and the virtues dear to the *ariyans*—and then gently guiding the dying person to relinquish longing for their parents, since death comes regardless of longing.",
+  "keyTerms": [
+    {
+      "term": "plane of citta vs. plane of existence",
+      "meaning": "A plane of existence is the world of rebirth conditioned by kamma; a plane of citta depends on the object (ārammaṇa) experienced—kāmāvacara, rūpāvacara, arūpāvacara, or lokuttara."
+    },
+    {
+      "term": "asobhana cittas",
+      "meaning": "Cittas not accompanied by beautiful (sobhana) cetasikas, comprising both akusala cittas and ahetuka (rootless) cittas."
+    },
+    {
+      "term": "four comfortable assurances",
+      "meaning": "Unwavering loyalty to the Buddha, Dhamma, Sangha, and noble virtues (sīla) offered to comfort a sick lay-disciple facing death."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Phenomenology",
+      "concept": "Intentional object vs. physical location",
+      "relation": "Just as phenomenology distinguishes intentional content from external space, Abhidhamma separates the plane of citta (defined by its object) from the plane of existence (the realm of rebirth)."
+    },
+    {
+      "stream": "Ars Moriendi / Pastoral Care",
+      "concept": "Spiritual consolation before death",
+      "relation": "The Buddha's counsel through Mahānāma mirrors classical deathbed traditions: affirming core faith and virtue before encouraging non-attachment to earthly ties."
+    }
+  ],
+  "keyTakeaway": "Plane of existence is not the same as plane of citta: sensuous-plane cittas operate even in lofty brahma realms, aversion arises only where sense-desire exists, and contemplating the uncertainty of rebirth should turn us toward wholesome development right now.",
+  "exercises": [],
+  "diagram": {
+    "type": "comparison",
+    "title": "Two Ways of Classifying Planes",
+    "caption": "Distinguishing the realm of rebirth from the type of consciousness arising within it.",
+    "comparison": {
+      "sideA": {
+        "title": "Plane of Existence (31 Realms)",
+        "items": [
+          "The world/place into which a being is reborn",
+          "Result conditioned by accumulated past kamma",
+          "11 sensuous + 16 rūpa-brahma + 4 arūpa-brahma",
+          "Includes asaññasatta (rūpa only, no nāma)"
+        ]
+      },
+      "sideB": {
+        "title": "Plane of Citta (4 Levels)",
+        "items": [
+          "Defined by the object (ārammaṇa) experienced",
+          "Kāmāvacara (sensuous) arises in 30 planes",
+          "Rūpāvacara & arūpāvacara (jhāna planes)",
+          "Lokuttara (supramundane, experiencing nibbāna)"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Distribution of Kāmāvacara and Ahetuka Cittas Across Planes of Existence",
+      "caption": "Where specific types of citta can arise across the 31 planes (excluding asaññasatta where there is no nāma).",
+      "headers": [
+        "Citta Group / Type",
+        "Number of Planes",
+        "Included / Excluded Realms"
+      ],
+      "rows": [
+        [
+          "Kāma-sobhana cittas",
+          "30 planes",
+          "All planes with nāma (including woeful, human, deva, rūpa- & arūpa-brahma)"
+        ],
+        [
+          "Lobha-mūla-cittas & moha-mūla-cittas",
+          "30 planes",
+          "All planes with nāma (except asaññasatta; arahats have no moha)"
+        ],
+        [
+          "Dosa-mūla-cittas",
+          "11 planes",
+          "Sensuous planes only (4 woeful, human, 6 deva); absent in brahma planes"
+        ],
+        [
+          "Seeing, hearing, pañca-dvārāvajjana, sampaṭicchana, santīraṇa",
+          "26 planes",
+          "11 sensuous + 15 rūpa-brahma planes; absent in arūpa-brahma & asaññasatta"
+        ],
+        [
+          "Smelling, tasting, body-consciousness",
+          "11 planes",
+          "Sensuous planes only; absent in rūpa-brahma & arūpa-brahma planes"
+        ],
+        [
+          "Mano-dvārāvajjana-citta",
+          "30 planes",
+          "All planes where nāma exists"
+        ]
+      ]
+    }
+  ]
+}

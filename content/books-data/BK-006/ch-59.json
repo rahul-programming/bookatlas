@@ -1,0 +1,83 @@
+{
+  "id": "BK-006-ch-59",
+  "order": 59,
+  "headline": "Sobhana and Asobhana Cittas: Beautiful Consciousness in Daily Life",
+  "sectionScope": "Chapter 19 (opening): Four jātis, sobhana vs. asobhana cittas, 30 asobhana cittas (12 akusala + 18 ahetuka), sobhana hetus, mahā-kusala cittas in daily life vs. higher planes, pure giving, and honoring the Buddha",
+  "content": "Cittas can be classified by their four *jātis* (natures): *kusala* (wholesome), *akusala* (unwholesome), *vipāka* (resultant), and *kiriya* (inoperative—neither cause nor result). They can also be divided into **sobhana cittas** (accompanied by beautiful *cetasikas*) and **asobhana cittas** (without beautiful *cetasikas*).\n\nAll **thirty asobhana cittas** lack beautiful factors. Twelve are *akusala* (8 *lobha-mūla*, 2 *dosa-mūla*, 2 *moha-mūla*). Eighteen are *ahetuka* (rootless): ten *dvi-pañca-viññāṇas* (five pairs of sense-consciousness), two *sampaṭicchana* (receiving), three *santīraṇa* (investigating), one *pañca-dvārāvajjana* (five-door adverting), one *mano-dvārāvajjana* (mind-door adverting), and one *hasituppāda* (the *arahat*'s smile-producing *kiriya-citta*).\n\nBy contrast, **sobhana cittas** are always *sahetuka* (with roots). Three *sobhana cetasikas* serve as roots: *alobha* (non-attachment), *adosa* (non-aversion), and *amoha* or *paññā* (wisdom). *Sobhana cittas* always contain *alobha* and *adosa*, and may or may not include *paññā*. Generosity (*dāna*), morality (*sīla*), and mental development (*bhāvanā*—*samatha*, *vipassanā*, and studying or teaching Dhamma) are performed by *kusala cittas*, which are *sobhana*.\n\nIn daily life amidst sense-impressions, these wholesome states belong to the sense-sphere plane of consciousness (*kāmāvacara*) and are called **mahā-kusala cittas** (\"great\" wholesome consciousness). Higher planes—*rūpa-jhāna*, *arūpa-jhāna*, and *lokuttara* (supramundane) *magga-cittas*—occur without sense-impressions or take *nibbāna* as object, yet even they are preceded and developed through *mahā-kusala cittas*.\n\nIf wholesome moments seem rare, the fault lies not in circumstances or other people, but in our undeveloped conditions for *kusala*. Without Dhamma study, we may mistake *akusala* for *kusala*—for instance, giving a gift while secretly expecting kindness in return, which is *lobha* rather than pure *dāna*. Differing accumulations explain why visitors to a temple react differently when witnessing others offer gifts: appreciating another's good deed is itself a form of *dāna*. As the *Mahā-Parinibbāna-sutta* (DN 16) shows, when out-of-season Sāla blossoms, heavenly Mandārava flowers, sandalwood powder, and celestial music honored the dying Buddha, he reminded Ānanda that true reverence is not external ornament, but living according to the precepts and developing wholesomeness.",
+  "keyTerms": [
+    {
+      "term": "jāti",
+      "meaning": "The 'birth' or fundamental moral/causal nature of a citta: kusala, akusala, vipāka, or kiriya."
+    },
+    {
+      "term": "sobhana / asobhana cittas",
+      "meaning": "Cittas accompanied by beautiful cetasikas (always with alobha and adosa) versus those lacking them (12 akusala + 18 ahetuka = 30)."
+    },
+    {
+      "term": "mahā-kusala citta",
+      "meaning": "Sense-sphere (kāmāvacara) wholesome citta performing dāna, sīla, and bhāvanā in daily life."
+    },
+    {
+      "term": "sobhana hetus",
+      "meaning": "The three beautiful roots: alobha (non-attachment), adosa (non-aversion), and amoha/paññā (wisdom)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Virtue Ethics",
+      "concept": "Purity of motive over outward act",
+      "relation": "Giving while expecting reciprocation is lobha rather than dāna, echoing Aristotle's and Kant's insistence that genuine virtue depends on inner disposition, not outward appearance."
+    },
+    {
+      "stream": "Comparative Religion",
+      "concept": "Ethical conduct as highest devotion",
+      "relation": "The Buddha's statement in DN 16—that fulfilling duties and precepts honors him above heavenly flowers—parallels prophetic critiques privileging righteousness over ritual offerings."
+    }
+  ],
+  "keyTakeaway": "Cittas divide into thirty asobhana (12 akusala + 18 ahetuka) and sobhana types rooted in alobha and adosa (with or without paññā); cultivating mahā-kusala through pure dāna, sīla, and bhāvanā is the truest homage to the Buddha.",
+  "exercises": [],
+  "diagram": {
+    "type": "comparison",
+    "title": "Asobhana vs. Sobhana Cittas (Sensuous Plane)",
+    "caption": "Structural divide between unbeautiful (30) and beautiful consciousness in daily life.",
+    "comparison": {
+      "sideA": {
+        "title": "30 Asobhana Cittas (No Beautiful Cetasikas)",
+        "items": [
+          "12 Akusala: 8 lobha, 2 dosa, 2 moha",
+          "10 Dvi-pañca-viññāṇas (ahetuka vipāka)",
+          "2 Sampaṭicchana & 3 Santīraṇa (ahetuka vipāka)",
+          "3 Ahetuka kiriya: 5-door, mind-door, hasituppāda"
+        ]
+      },
+      "sideB": {
+        "title": "Sobhana Cittas (Beautiful Cetasikas)",
+        "items": [
+          "Always sahetuka: rooted in alobha and adosa",
+          "May or may not include paññā (wisdom)",
+          "Include mahā-kusala for dāna, sīla, bhāvanā",
+          "Precede higher jhāna and lokuttara magga-cittas"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Breakdown of the Thirty Asobhana Cittas",
+      "caption": "All akusala and rootless (ahetuka) cittas lack sobhana cetasikas.",
+      "headers": [
+        "Category",
+        "Jāti (Nature)",
+        "Count",
+        "Constituent Types"
+      ],
+      "rows": [
+        ["Akusala cittas", "Akusala", "12", "8 lobha-mūla, 2 dosa-mūla, 2 moha-mūla"],
+        ["Sense-consciousness", "Ahetuka vipāka", "10", "5 pairs (seeing, hearing, smelling, tasting, touching)"],
+        ["Receiving & Investigating", "Ahetuka vipāka", "5", "2 sampaṭicchana, 3 santīraṇa"],
+        ["Adverting & Smile", "Ahetuka kiriya", "3", "pañca-dvārāvajjana, mano-dvārāvajjana, hasituppāda"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "BK-006-ch-09",
+  "order": 9,
+  "headline": "The Artistic Mind: Citta, Accumulation of Inclinations, Degrees of Defilement, and the Law of Kamma",
+  "sectionScope": "Chapter 3: Different Aspects of Citta (pp. 19–20) — proving citta through daily life and art, the Atthasālinī painter simile, continuity and accumulation, the three degrees of kilesa, and introduction to kamma and vipāka.",
+  "content": "Although the Buddha taught realities verifiable in our own present experience through eyes, ears, nose, tongue, bodysense, and mind, we usually dwell in the past or future and overlook what arises right now. To address doubts about whether consciousness (citta) truly exists alongside physical phenomena, the author points to everyday creations—homes, meals, clothes, and tools. None of these appear by themselves; they are conceived and guided by a thinking mind. Unlike physical phenomena (rūpa), which cannot experience anything, citta is a mental phenomenon that knows or experiences an object. Even the movement of a composer's hand writing musical notes depends on citta.\n\nCitta produces an extraordinary diversity of effects. Quoting the Atthasālinī (Book I, Part II, §64) and the Kindred Sayings (III, 151), the text compares mind to a master painter whose artistic design directs sketching, coloring, touching up, and embellishing. Because every art originates in the mind, the Buddha declared that the mind is even more variegated and artistic than a masterpiece of painting itself. Beyond art, citta accomplishes good deeds such as generosity and bad deeds such as cruelty and deceit, producing correspondingly varied results.\n\nPeople differ sharply in tastes, talents, and reactions—two painters depicting the same tree produce completely different works, and some master study effortlessly while others struggle. These differences show that cittas are beyond control and arise according to their own conditions, shaped by accumulated inclinations. Even though every citta falls away completely the instant it arises, accumulation is possible because life is an uninterrupted series of cittas in which each departing citta conditions the next, carrying past conditioning into the present.\n\nAmong our accumulated inclinations are many defilements (kilesa), such as greed or attachment (lobha), anger or aversion (dosa), and ignorance (moha). The chapter distinguishes three degrees of defilement. Subtle defilements are latent tendencies that do not appear overtly with the citta but lie dormant within it—present even in dreamless sleep and ready to trigger akusala cittas upon waking until eradicated by wisdom. Medium defilements arise together with unwholesome cittas rooted in lobha, dosa, or moha (such as attachment to sights or aversion to discomfort) but do not motivate overt immoral deeds. Gross defilements motivate unwholesome actions (akusala kamma) through body, speech, and mind—killing, slandering, or intending to steal.\n\nFinally, kamma—actually volition or intention—is a mental phenomenon that can be accumulated and later bring forth its own result (vipāka). This law of kamma and vipāka explains why people are born into sharply contrasting circumstances of wealth, poverty, health, or malnutrition. Crucially, vipāka does not mean the external impact of one's deed on others; it refers specifically to a resultant citta that experiences a pleasant or unpleasant object as the consequence of one's own past kamma. There is no permanent self behind these experiences—only cittas acting as causes and cittas occurring as results.",
+  "keyTerms": [
+    {
+      "term": "Citta",
+      "meaning": "Consciousness; a mental reality that knows or experiences an object, distinct from physical phenomena (rūpa)."
+    },
+    {
+      "term": "Kilesa (Defilements)",
+      "meaning": "Impure mental inclinations such as lobha (attachment/greed), dosa (aversion/anger), and moha (ignorance), occurring in subtle, medium, and gross degrees."
+    },
+    {
+      "term": "Kamma",
+      "meaning": "Mental volition or intention that motivates wholesome (kusala) or unwholesome (akusala) deeds and accumulates to condition future results."
+    },
+    {
+      "term": "Vipākacitta",
+      "meaning": "A resultant consciousness that experiences a pleasant or unpleasant object as the fruit of one's own past deed."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Behavioral Psychology & Habit Formation",
+      "concept": "Cumulative reinforcement across sequential states",
+      "relation": "Just as each citta falls away while conditioning the next, momentary psychological choices leave traces that consolidate into durable inclinations and character traits."
+    },
+    {
+      "stream": "Philosophy of Mind",
+      "concept": "Intentionality and mind-body causation",
+      "relation": "The argument that music, painting, and tools require a knowing, designing citta highlights mental intentionality and the distinction between conscious experiencing and non-experiencing matter."
+    }
+  ],
+  "keyTakeaway": "Even though each citta perishes immediately, its uninterrupted succession lets inclinations, defilements (subtle, medium, gross), and kamma accumulate—shaping both our character and the vipāka we experience.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Degrees of Defilement (Kilesa)",
+    "caption": "Escalating intensity from dormant latent tendencies to overt unwholesome action.",
+    "nodes": [
+      {
+        "label": "Subtle Defilements (Latent)",
+        "description": "Dormant tendencies accumulated in the citta stream; present even during dreamless sleep and eradicated only by wisdom."
+      },
+      {
+        "label": "Medium Defilements",
+        "description": "Arise together with akusala cittas (lobha, dosa, moha) in reaction to sense objects, without motivating ill deeds."
+      },
+      {
+        "label": "Gross Defilements",
+        "description": "Motivate overt unwholesome actions (akusala kamma) through body, speech, and mind—such as killing, slandering, or stealing."
+      },
+      {
+        "label": "Accumulated Kamma & Vipāka",
+        "description": "Volition (kamma) accumulates in the citta series and, given the right conditions, ripens as resultant vipākacitta."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Comparison of the Three Levels of Defilement (Kilesa)",
+      "caption": "How impure inclinations manifest and operate across the continuum of cittas.",
+      "headers": [
+        "Degree",
+        "Present With Citta?",
+        "Motivates Overt Deed?",
+        "Example from Text"
+      ],
+      "rows": [
+        [
+          "Subtle (latent tendency)",
+          "No—lies dormant in the citta",
+          "No",
+          "Unwholesome tendencies persisting during dreamless sleep"
+        ],
+        [
+          "Medium",
+          "Yes—arises with akusala citta",
+          "No",
+          "Attachment to pleasant sights/sounds or aversion to discomfort"
+        ],
+        [
+          "Gross",
+          "Yes—arises with akusala citta",
+          "Yes (body, speech, or mind)",
+          "Killing, slandering, or intending to take others' possessions"
+        ]
+      ]
+    }
+  ]
+}

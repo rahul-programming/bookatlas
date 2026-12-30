@@ -1,0 +1,96 @@
+{
+  "id": "BK-006-ch-29",
+  "order": 29,
+  "headline": "Sense-Door Processes, Wise Attention, and Conquering Objects",
+  "sectionScope": "Chapter 9: Ahetuka Cittas which are Unknown in Daily Life (pp. 63–64)",
+  "content": "When an object impinges on one of the five physical senses, a fixed sequence of *ahetuka* (rootless) and moral cittas unfolds rapidly. First, the **pañca-dvārāvajjana-citta** (five-door-adverting consciousness) turns toward the object through that sense-door. It is followed by **pañca-viññāṇa** (one of the ten sense-consciousnesses known as the \"five pairs\") that directly experiences the object, then by **sampaṭicchana-citta** which receives it, **santīraṇa-citta** which investigates it, and **votthapana-citta** which determines it. Only after these rootless functions finish do *akusala* (unwholesome) or *kusala* (wholesome) cittas arise.\n\nOnce the sense-door process falls away, the object is experienced again through the mind-door. There, **mano-dvārāvajjana-citta** adverts to the object and is followed by *akusala* or *kusala* cittas. Whether unwholesome or wholesome cittas follow depends on attention: **ayoniso manasikāra** (unwise attention) produces *akusala* cittas, whereas **yoniso manasikāra** (wise attention) produces *kusala* cittas. For instance, seeing insects may provoke dislike—*dosa-mūla-cittas* rooted in aversion—and if strong enough, even the unwholesome kamma of killing. Recognizing that killing is unwholesome and abstaining yields *kusala* cittas and wise attention. Studying the Dhamma and developing *vipassanā* (insight) conditions wise attention to arise more frequently; being mindful of *nāma* or *rūpa* at any of the six doors is itself a moment of wise attention.\n\nTwo people in the exact same situation may respond with opposite kinds of attention because of their accumulated tendencies. To illustrate this, the text cites *Mahā-Moggallāna*'s discourse in the *Kindred Sayings* (*Saḷāyatana-vagga*, IV.202, \"Lustful\"). A monk who is \"lustful\" feels attachment to charming sense objects and aversion to displeasing ones, neglects mindfulness of the body, harbors mean thoughts, and fails to realize the emancipation of heart and wisdom. In this state, **Māra** (representing everything unwholesome and *dukkha*) gains access through all six doors; objects conquer the monk rather than the monk conquering objects, yielding pain, rebirth, decay, and death. By contrast, a monk free from lust neither clings to charming objects nor resents displeasing ones across all six doors. Establishing mindfulness of the body with boundless thought, he realizes the emancipation of heart and wisdom. Māra finds no opportunity, and the monk stands as \"conqueror of objects, sounds, scents, savours, tangibles and mind-states.\"",
+  "keyTerms": [
+    {
+      "term": "Ayoniso Manasikāra (Unwise Attention)",
+      "meaning": "Attention to a sense or mind object that conditions unwholesome (akusala) cittas such as attachment or aversion to arise."
+    },
+    {
+      "term": "Yoniso Manasikāra (Wise Attention)",
+      "meaning": "Attention to a sense or mind object that conditions wholesome (kusala) cittas, including mindfulness of nāma and rūpa."
+    },
+    {
+      "term": "Māra",
+      "meaning": "Literally the \"Evil One\"; in this discourse, everything unwholesome and associated with dukkha (suffering) that gains access through unguarded sense-doors."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Sutta Pitaka (Saḷāyatana-vagga, SN IV.202)",
+      "concept": "Conqueror vs. Conquered by Sense Objects",
+      "relation": "Mahā-Moggallāna's teaching grounds the Abhidhamma account of wise and unwise attention in the lived spiritual struggle over whether objects dominate the mind or mindfulness masters them."
+    }
+  ],
+  "keyTakeaway": "After a sense-door process's rootless cittas determine an object, whether akusala or kusala cittas follow depends on unwise versus wise attention; mindfulness of nāma and rūpa closes every sense-door to Māra.",
+  "diagram": {
+    "type": "flow",
+    "title": "Sense-Door Process to Wise or Unwise Attention",
+    "caption": "How an impinging sense object moves through rootless cittas before conditioning moral response.",
+    "nodes": [
+      {
+        "label": "1. Pañca-dvārāvajjana",
+        "description": "Adverts to the object impinging on one of the five physical sense-doors."
+      },
+      {
+        "label": "2. Pañca-viññāṇa",
+        "description": "One of the five pairs directly experiences the raw sense object."
+      },
+      {
+        "label": "3. Sampaṭicchana & Santīraṇa",
+        "description": "Receives and investigates the object through rootless vipākacittas."
+      },
+      {
+        "label": "4. Votthapana",
+        "description": "Determines the object before moral javana cittas arise."
+      },
+      {
+        "label": "5. Akusala or Kusala Cittas",
+        "description": "Unwise attention (ayoniso manasikāra) yields akusala; wise attention (yoniso manasikāra) yields kusala."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Lustful vs. Free-from-Lust Response Across Six Doors",
+      "caption": "Summary of Mahā-Moggallāna's contrast in the Kindred Sayings (IV.202).",
+      "headers": [
+        "Aspect",
+        "Lustful Monk (Unwise Attention)",
+        "Monk Free from Lust (Wise Attention)"
+      ],
+      "rows": [
+        [
+          "Reaction to Objects",
+          "Attached to charming objects; averse to displeasing ones",
+          "Neither attached to charming nor averse to displeasing objects"
+        ],
+        [
+          "Mindfulness & Thought",
+          "Lacks mindfulness of body; mean thoughts",
+          "Establishes mindfulness of body; boundless thought"
+        ],
+        [
+          "Access for Māra",
+          "Māra gains access and opportunity at all six doors",
+          "Māra gains no access or opportunity"
+        ],
+        [
+          "Outcome",
+          "Conquered by objects; leads to pain, rebirth, decay, and death",
+          "Conqueror of objects; realizes emancipation of heart and wisdom"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chapter 9 Review Questions",
+      "fullText": "1. What is kiriyacitta?\n2. When we smile, is it always motivated by lobha, attachment?\n3. Can akusala cittas and kusala cittas arise in a sense-door process?"
+    }
+  ]
+}

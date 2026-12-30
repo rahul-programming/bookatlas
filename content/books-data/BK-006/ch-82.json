@@ -1,0 +1,99 @@
+{
+  "id": "BK-006-ch-82",
+  "order": 82,
+  "headline": "Reviewing Enlightenment, Awakening in Daily Life, and the Two Nibbāna States",
+  "sectionScope": "Chapter 24 (continued, pp. 169–170): Reviewing knowledge after lokuttara cittas, enlightenment amidst daily activities (Sāriputta, Dīghanakha, Khemaka), attaining stages in one life (Ānanda), and sa-upādi-sesa vs. an-upādi-sesa nibbāna (Itivuttaka II.7)",
+  "content": "Once the *lokuttara* cittas of enlightenment have fallen away, *nibbāna* can become the object of mundane *kāmāvacara* cittas. While a non-*ariyan* can only speculate about *nibbāna*, an *ariyan* who has directly experienced it reviews five things in subsequent mind-door processes (*Visuddhimagga* XXII, 19): the path (*magga*), fruition (*phala*), defilements abandoned, defilements remaining, and *nibbāna* itself.\n\nContrary to the assumption that enlightenment demands monastic solitude, *vipassanā* cultivates understanding of realities arising in ordinary life—and the breakthrough itself lasts only a few split-second *citta* moments. Thus awakening can happen right in the middle of everyday tasks. In the *Dīghanakha Sutta* (*Middle Length Sayings* II, no. 74), Venerable Sāriputta attained *arahatship* not in retreat, but while standing behind the Buddha fanning him and reflecting on letting go of all views and things; meanwhile the wanderer Dīghanakha attained *sotāpanna* simply by listening. Likewise, in *Khemaka* (*Kindred Sayings* III, SN 22.89), Khemaka—an *anāgāmī*—attained *arahatship* while preaching, along with sixty listening monks. Nor can onlookers detect when someone is mindful or attains *nibbāna*: who can read another's *cittas*?\n\nMultiple stages can occur in one lifetime, though not always simultaneously. Venerable Ānanda, for example, remained a non-*arahat* throughout the Buddha's life and attained *arahatship* only on the evening before the First Great Council (*Maṅgala-sutta* commentary).\n\nAn *arahat* has eradicated all defilements and will never be reborn, yet still dies because birth entailed death and can still undergo unpleasant *vipāka* from past *akusala kamma*. Why then is he truly free from *dukkha*? Because he carries no defilements and generates no fresh *kamma* for future *vipāka*. In *Itivuttaka* (*The Twos*, II.7), the Buddha explains two \"elements\" (*dhātu*) of *nibbāna*:\n- **Sa-upādi-sesa-nibbāna** (with *upādi*, the five *khandhas*, remaining): the living *arahat*, free of all defilements and future becoming, though *citta*, *cetasika*, and *rūpa* still arise and fall away.\n- **An-upādi-sesa-nibbāna** (without the *khandhas* remaining): the *arahat* after final passing away, when *citta*, *cetasika*, and *rūpa* utterly cease.\n\nMeanwhile, the *sotāpanna* has already entered the noble stream and will be reborn at most seven more times—a finite limit contrasting starkly with endless rebirths for those who never develop *vipassanā*.",
+  "keyTerms": [
+    {
+      "term": "reviewing knowledge (paccavekkhaṇa)",
+      "meaning": "Post-enlightenment kāmāvacara mind-door processes in which the ariyan reviews magga, phala, defilements abandoned, defilements remaining, and nibbāna."
+    },
+    {
+      "term": "sa-upādi-sesa-nibbāna",
+      "meaning": "The state of nibbāna with the five khandhas still remaining—a living arahat who has ended all defilements and future rebirth."
+    },
+    {
+      "term": "an-upādi-sesa-nibbāna",
+      "meaning": "Final nibbāna without the five khandhas remaining, at the final death of an arahat when nāma and rūpa cease altogether."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Everyday Contemplative Traditions",
+      "concept": "Awakening in the midst of ordinary action",
+      "relation": "Sāriputta attaining arahatship while fanning the Buddha and Khemaka while preaching parallel Zen and Karma Yoga motifs: insight matures within daily activity rather than depending solely on seclusion."
+    },
+    {
+      "stream": "Philosophy of Mind",
+      "concept": "Third-person opacity of inner states",
+      "relation": "Asking how to 'spot' someone who attained nibbāna runs into the problem of other minds—mindfulness and lokuttara cittas leave no guaranteed external signature."
+    }
+  ],
+  "keyTakeaway": "Enlightenment does not require retreating from ordinary life: Sāriputta awakened while fanning the Buddha and Khemaka while preaching. The living arahat exemplifies sa-upādi-sesa-nibbāna (free of defilements with khandhas still running), while final passing brings an-upādi-sesa-nibbāna (complete cessation of khandhas).",
+  "exercises": [],
+  "diagram": {
+    "type": "comparison",
+    "title": "Two Elements of Nibbāna (Itivuttaka II.7)",
+    "caption": "Distinguishing the living arahat from final passing away.",
+    "comparison": {
+      "sideA": {
+        "title": "Sa-upādi-sesa-nibbāna",
+        "items": [
+          "Attained in this very life while the five khandhas remain",
+          "All defilements eradicated; becoming's stream is cut off",
+          "Citta, cetasika, and rūpa still arise and fall away",
+          "Can still experience residual vipāka from past kamma, yet without sorrow"
+        ]
+      },
+      "sideB": {
+        "title": "An-upādi-sesa-nibbāna",
+        "items": [
+          "Pertains to the arahat after final passing away (parinibbāna)",
+          "No substratum (upādi / five khandhas) remains",
+          "No further citta, cetasika, or rūpa arise",
+          "All becomings utterly come to cease"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Canonical Examples of Awakening in Daily Activity",
+      "caption": "Four figures cited in Chapter 24 (pp. 169–170) showing diverse contexts and timing.",
+      "headers": [
+        "Person",
+        "Context / Activity",
+        "Attainment",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Venerable Sāriputta",
+          "Standing behind the Buddha, fanning him",
+          "Arahatship",
+          "Dīghanakha Sutta (MN 74)"
+        ],
+        [
+          "Wanderer Dīghanakha",
+          "Listening to the Buddha's discourse",
+          "Sotāpanna",
+          "Dīghanakha Sutta (MN 74)"
+        ],
+        [
+          "Khemaka & 60 monks",
+          "Preaching and listening to Dhamma",
+          "Arahatship",
+          "Khemaka Sutta (SN 22.89)"
+        ],
+        [
+          "Venerable Ānanda",
+          "Evening before the First Great Council",
+          "Arahatship",
+          "Maṅgala-sutta Commentary"
+        ]
+      ]
+    }
+  ]
+}

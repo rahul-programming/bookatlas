@@ -1,0 +1,94 @@
+{
+  "id": "BK-006-ch-42",
+  "order": 42,
+  "headline": "Accumulations, Wise Attention, and the Discourse Illustrated by Fire",
+  "sectionScope": "Chapter 13 (conclusion): Different accumulations at the same object, blaming the world vs. defilements in citta, the Fire discourse (SN 35.194/235), and Chapter 13 questions",
+  "content": "No self sits inside the mind choosing whether *kusala* or *akusala cittas* arise next. Instead, when an object appears, the mental response follows each person's **accumulations**. Take smelling delicious food: someone attached to food tends to have *lobha-mūla-cittas*; another with strong accumulations for generosity (*dāna*) may immediately think of offering it to the monks; a third, guided by wisdom (*paññā*), may recognize odor simply as an impermanent, selfless *rūpa*. Through Dhamma study and insight, *votthapana-citta* (in a sense-door process) and *mano-dvārāvajjana-citta* (in a mind-door process) can be followed by *kusala cittas* through \"wise attention,\" regardless of whether the object is pleasant or unpleasant.\n\nWe often blame external objects for provoking our defilements, overlooking that defilements are accumulated inside the *citta*, not lodged in the world around us. One might even wish to be rid of the six doorways to escape defilements, yet eradication comes only from knowing the realities appearing through them.\n\nThis is dramatized in *On Fire* (*Kindred Sayings* IV, *Saḷāyatana-vagga*, paragraph 194). The Buddha declares it would be better for the eye to be seared with a red-hot iron pin—and similarly the ear with an iron spike, nose with a sharp claw, tongue with a razor, body with a sword, or to remain asleep—than to remain bound by delight in the marks and details of sense-objects and face rebirth in hell or the animal womb. Yet the well-taught noble disciple reflects on something far better than physical mutilation: seeing the eye, objects, eye-consciousness, eye-contact, and the resulting feelings as impermanent. Seeing this brings disenchantment, dispassion, freedom, and the knowledge: \"Destroyed is rebirth... there is no hereafter.\"",
+  "keyTerms": [
+    {
+      "term": "accumulations",
+      "meaning": "Latent tendencies built up from prior kusala and akusala moments that condition how cittas respond to the same object."
+    },
+    {
+      "term": "wise attention (yoniso manasikāra)",
+      "meaning": "Condition enabling kusala cittas to follow votthapana or mano-dvārāvajjana regardless of whether the object is pleasant or unpleasant."
+    },
+    {
+      "term": "disenchantment → dispassion → freedom",
+      "meaning": "Progressive liberating sequence in the Fire discourse when impermanence is seen across eye, object, consciousness, contact, and feeling."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Depth Psychology",
+      "concept": "Projection vs. internal dispositions",
+      "relation": "Blaming the external world for defilements parallels psychological projection, whereas Abhidhamma locates latent tendencies inside the citta itself."
+    },
+    {
+      "stream": "Comparative Mysticism",
+      "concept": "Contemplative insight over ascetic self-harm",
+      "relation": "The Fire discourse uses extreme shock imagery only to pivot away from destroying sense organs toward penetrating their impermanence through mindful insight."
+    }
+  ],
+  "keyTakeaway": "Defilements reside in accumulated tendencies within the citta rather than in external objects; rather than destroying the six sense-doors, freedom comes from wisely noticing that every doorway, object, consciousness, contact, and feeling is impermanent.",
+  "exercises": [
+    {
+      "title": "Chapter 13 Review Questions",
+      "fullText": "1. Which citta in a sense-door process determines the object before it is succeeded by akusala cittas or by kusala cittas? Is it accompanied by hetus (roots) or is it ahetuka?\n2. Which citta in the mind-door process precedes the kusala cittas or akusala cittas arising in that process? What is its function?\n3. Is the citta which in the mind-door process precedes the kusala cittas or akusala cittas the first citta in that process experiencing the object?\n4. Can this citta be accompanied by wisdom?\n5. Sound is experienced through the ear-door and through the mind-door. Has the sound fallen away when it is experienced through the mind-door?\n6. How many types of citta can perform the function of adverting to the object, āvajjana?"
+    }
+  ],
+  "diagram": {
+    "type": "comparison",
+    "title": "Escaping Defilements: Shock Imagery vs. Noble Insight",
+    "caption": "Core pedagogical pivot in the Discourse Illustrated by Fire (SN 35.194).",
+    "comparison": {
+      "sideA": {
+        "title": "Hypothetical Destruction of Doors",
+        "items": [
+          "Searing eye with red-hot iron pin",
+          "Piercing ear with iron spike, nose with claw",
+          "Searing tongue with razor, body with sword",
+          "Remaining asleep (barren and fruitless)"
+        ]
+      },
+      "sideB": {
+        "title": "Noble Disciple's Contemplation",
+        "items": [
+          "Ponders impermanence of eye and objects",
+          "Sees impermanence of consciousness and contact",
+          "Knows pleasant, unpleasant, neutral feelings pass",
+          "Grows disenchanted, dispassionate, and freed"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Three Responses to the Same Object (Smelling Delicious Food)",
+      "caption": "How differing accumulations condition divergent cittas without a controlling self.",
+      "headers": [
+        "Accumulated Tendency",
+        "Resulting Citta Type",
+        "Mental Orientation"
+      ],
+      "rows": [
+        [
+          "Attachment to food",
+          "Lobha-mūla-citta (akusala)",
+          "Grasping and craving for the pleasant odor"
+        ],
+        [
+          "Habit of generosity (dāna)",
+          "Kusala citta",
+          "Wish to offer the food to the monks"
+        ],
+        [
+          "Cultivated insight (paññā)",
+          "Kusala citta with paññā",
+          "Knows odor as an impermanent, selfless rūpa"
+        ]
+      ]
+    }
+  ]
+}

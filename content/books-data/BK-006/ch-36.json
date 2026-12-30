@@ -1,0 +1,101 @@
+{
+  "id": "BK-006-ch-36",
+  "order": 36,
+  "headline": "Mindfulness of Death and the End of Rebirth",
+  "sectionScope": "Chapter 11 (conclusion): Ripening of generosity, arahatship, the Brick Hall discourse on mindfulness of death (AN 8.73), and Chapter 11 question",
+  "content": "This concluding segment of Chapter 11 opens with a brief footnote defining *mahā-kusala*, *mahā-vipāka*, and *mahā-kiriya* as terms denoting *kāmāvacara* (sense-sphere) *cittas*, followed by the Buddha's reminder of the ripening of sharing gifts: if beings truly understood that ripening as the Buddha did, they would never consume even their last morsel of food without sharing it, nor allow stinginess to obsess the heart.\n\nAlthough *kusala kamma* brings about a happy rebirth, the author emphasizes that the complete end of birth is preferable to any form of rebirth whatsoever. When one cultivates the Noble Eightfold Path and attains arahatship, no further rebirth follows; the dying-consciousness (*cuti-citta*) of the arahat is not succeeded by a *paṭisandhi-citta* (rebirth-consciousness). To urge monks toward the \"deathless\" (*nibbāna*), the Buddha taught mindfulness of death at the Brick Hall in Nādika (*Gradual Sayings*, Book of the Eights, ch. VIII, §4).\n\nIn that discourse, as day declines or night ends, a monk contemplates the many ways death may strike at any moment—bite of snake, scorpion, or centipede, a fall, bad food, bile, phlegm, cutting winds, or attack by humans or non-humans. He then asks whether any unwholesome states remain unremoved within him that would be a hindrance if he died tonight (or that day). If so, he must exert intense effort, mindfulness, and self-possession—like someone extinguishing a burning turban or hair—to abandon them. If none remain, he dwells in joy and gladness, training day and night in wholesome states.",
+  "keyTerms": [
+    {
+      "term": "cuti-citta",
+      "meaning": "Dying-consciousness; for an arahat, it is not succeeded by a rebirth-consciousness (paṭisandhi-citta)."
+    },
+    {
+      "term": "paṭisandhi-citta",
+      "meaning": "Rebirth-consciousness that arises in a new existence immediately after the preceding life's cuti-citta."
+    },
+    {
+      "term": "maraṇasati (mindfulness of death)",
+      "meaning": "Daily morning and evening reflection on the fragility of life to detect and urgently abandon lingering unwholesome states."
+    },
+    {
+      "term": "mahā-kusala / mahā-vipāka / mahā-kiriya",
+      "meaning": "Terms designating wholesome, resultant, and functional sense-sphere (kāmāvacara) cittas."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Memento mori",
+      "relation": "Both the Brick Hall reflection and Stoic morning/evening reviews use the constant possibility of sudden death to sharpen ethical urgency and shed petty attachments."
+    },
+    {
+      "stream": "Theravāda Ethics",
+      "concept": "Dāna vs. non-return",
+      "relation": "Generosity softens stinginess and produces happy rebirths, yet the ultimate aim remains liberation from the entire cycle of birth and death."
+    }
+  ],
+  "keyTakeaway": "Wholesome deeds like generosity condition happy rebirths, but true urgency arises from mindfulness of death—inspecting the mind morning and evening to abandon unwholesome states and strive for the deathless, where no paṭisandhi-citta succeeds the cuti-citta.",
+  "exercises": [
+    {
+      "title": "Chapter 11 Review Question",
+      "fullText": "1. Can the paṭisandhi-citta be ahetuka?"
+    }
+  ],
+  "diagram": {
+    "type": "flow",
+    "title": "Daily Mindfulness of Death Reflection (Nādika Discourse)",
+    "caption": "Morning and evening self-review taught by the Buddha at the Brick Hall.",
+    "nodes": [
+      {
+        "label": "1. Contemplate Fragility",
+        "description": "Recognize sudden causes of death (bites, falls, illness, winds, attacks) at dusk and dawn."
+      },
+      {
+        "label": "2. Audit the Mind",
+        "description": "Ask: 'Are there any evil and wrong states within me that have not been put away?'"
+      },
+      {
+        "label": "3. Urgent Effort (If Present)",
+        "description": "Strive with full mindfulness and exertion to remove them, like putting out a burning turban or hair."
+      },
+      {
+        "label": "4. Gladness & Training (If Absent)",
+        "description": "Live in joy and gladness, continuing to train day and night in wholesome states toward the deathless."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Conditions of Death vs. Path Response",
+      "caption": "How the Brick Hall discourse pairs reflection on mortality with practical mental training.",
+      "headers": [
+        "Stage",
+        "Contemplation / Action",
+        "Intended Fruit"
+      ],
+      "rows": [
+        [
+          "Generosity (Dāna)",
+          "Sharing even the last morsel when a recipient is present",
+          "Removes taint of stinginess; yields happy rebirth"
+        ],
+        [
+          "Dusk / Dawn Review",
+          "Listing biological, accidental, and external hazards of death",
+          "Breaks complacency and exposes lingering hindrances"
+        ],
+        [
+          "Burning-Turban Effort",
+          "Intense resolution, exertion, mindfulness, and self-possession",
+          "Abandons unwholesome states before death arrives"
+        ],
+        [
+          "Arahatship",
+          "Full cultivation of the Noble Eightfold Path",
+          "Cuti-citta is not followed by paṭisandhi-citta (the deathless)"
+        ]
+      ]
+    }
+  ]
+}

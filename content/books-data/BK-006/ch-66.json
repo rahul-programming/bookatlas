@@ -1,0 +1,94 @@
+{
+  "id": "BK-006-ch-66",
+  "order": 66,
+  "headline": "The Five Hindrances and Wholesome Calm (Samatha)",
+  "sectionScope": "Chapter 21 (beginning): The five hindrances (nīvaraṇa) defined with Visuddhimagga quotes, samatha as temporary freedom from hindrances, why paññā is indispensable to distinguish wholesome calm from indifferent feeling or attachment, and introduction to jhāna",
+  "content": "Although we wish to act, speak, and think wholesomely, accumulated defilements obstruct *kusala*. The teachings group these obstructions as five **hindrances** (*nīvaraṇa*)—*akusala cetasikas* arising with *akusala cittas* throughout daily life:\n\n1. **Sensuous desire (*kāmacchanda*)**: the *cetasika* of *lobha* (attachment) toward objects experienced through the six doors. Material prosperity and comfort never bring contentment; instead, craving fuels restlessness and can taint even apparent good deeds.\n2. **Ill-will (*vyāpāda*)**: the *cetasika* of *dosa* (aversion). Irritation toward people or circumstances blocks loving-kindness and compassion.\n3. **Torpor and languor (*thīna* and *middha*)**: lack of energy for *kusala*. The *Visuddhimagga* (XIV, 167) defines stiffness (*thīna*) by lack of driving power (subsiding) and torpor (*middha*) by unwieldiness (smothering, laziness, nodding), both rooted in unwise attention to boredom or sloth—visible when we feel bored during Dhamma study or too lazy to help someone.\n4. **Restlessness and worry (*uddhacca* and *kukkucca*)**: *uddhacca* accompanies every *akusala citta*, preventing wholesomeness. *Kukkucca* (*Visuddhimagga* XIV, 174) has subsequent regret as its characteristic, sorrowing over what was or was not done, and should be regarded as slavery; dwelling on an unchangeable past binds the mind in *akusala*.\n5. **Doubt (*vicikicchā*)**: uncertainty about the Buddha, Dhamma, Sangha, or the Eightfold Path.\n\n**Samatha** (development of calm) temporarily suppresses these hindrances. True calm must be *wholesome*; it cannot arise with *akusala citta*. Although a degree of calm accompanies every *kusala citta*, *akusala* quickly follows, making it hard to recognize calm's exact characteristic. Therefore right understanding (*paññā*) is indispensable. Unlike *vipassanā*, *samatha*'s *paññā* does not eradicate defilements; it knows the genuine characteristic of calm and how to cultivate it via a suitable meditation subject. Without keen *paññā*, one easily confuses subtle attachment to silence—or *indifferent feeling* (*upekkhā vedanā*)—for wholesome calm. Yet indifferent feeling can accompany *lobha-mūla-citta* and invariably accompanies *moha-mūla-citta*, so feeling neutral does not prove calm is present.\n\nBefore the Buddha's enlightenment, *jhāna* (absorption, not \"trance\") represented the highest *kusala* attainable—freedom from sense-impressions and associated defilements. Attaining *jhāna* is extremely rare and difficult, yet with right understanding there can still be genuine moments of calm in everyday life.",
+  "keyTerms": [
+    {
+      "term": "nīvaraṇa (five hindrances)",
+      "meaning": "Akusala cetasikas obstructing kusala and jhāna: kāmacchanda, vyāpāda, thīna-middha, uddhacca-kukkucca, and vicikicchā."
+    },
+    {
+      "term": "samatha",
+      "meaning": "The development of wholesome calm through a suitable meditation subject to temporarily suppress the five hindrances."
+    },
+    {
+      "term": "jhāna",
+      "meaning": "Absorption—a high degree of wholesome calm free from sense-impressions; distinct from 'trance,' which carries misleading associations."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Clinical Psychology",
+      "concept": "Rumination vs. emotional numbness",
+      "relation": "Kukkucca mirrors unproductive rumination that enslaves the mind to the unchangeable past, while Abhidhamma warns against mistaking flat affect (indifferent feeling with moha) for healthy serenity."
+    }
+  ],
+  "keyTakeaway": "Samatha suppresses the five hindrances only through wholesome calm guided by paññā; without keen discernment, one easily mistakes attachment to quiet or neutral, ignorant feeling for true calm.",
+  "exercises": [],
+  "diagram": {
+    "type": "comparison",
+    "title": "Apparent Calm vs. Genuine Samatha",
+    "caption": "Why paññā is essential to distinguish wholesome calm from subtle akusala states.",
+    "comparison": {
+      "sideA": {
+        "title": "Mistaken 'Calm' (Akusala)",
+        "items": [
+          "Attachment to silence or pleasant isolation (lobha)",
+          "Indifferent feeling with ignorance (moha-mūla-citta)",
+          "Sluggishness or dull nodding (thīna-middha)",
+          "Unexamined concentration without knowing kusala"
+        ]
+      },
+      "sideB": {
+        "title": "Wholesome Calm (Samatha)",
+        "items": [
+          "Arises strictly with kusala citta and paññā",
+          "Temporary freedom from all five hindrances",
+          "Cultivated via an appropriate meditation subject",
+          "Keenly discerns subtle defilements when they intrude"
+        ]
+      }
+    }
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Five Hindrances (Nīvaraṇa)",
+      "caption": "Pāli names, corresponding akusala cetasikas, and how they obstruct wholesomeness.",
+      "headers": [
+        "Hindrance",
+        "Pāli Term",
+        "Key Obstruction in Daily Life"
+      ],
+      "rows": [
+        [
+          "Sensuous desire",
+          "Kāmacchanda",
+          "Lobha craving six-door objects; breeds restlessness and taints good deeds"
+        ],
+        [
+          "Ill-will",
+          "Vyāpāda",
+          "Dosa/irritation blocking loving-kindness and compassion"
+        ],
+        [
+          "Torpor and languor",
+          "Thīna & middha",
+          "Lack of driving power and unwieldiness; boredom, laziness, nodding"
+        ],
+        [
+          "Restlessness and worry",
+          "Uddhacca & kukkucca",
+          "Agitation (in every akusala citta) and remorse enslaving the mind to the past"
+        ],
+        [
+          "Doubt",
+          "Vicikicchā",
+          "Uncertainty about the Triple Gem or the Eightfold Path"
+        ]
+      ]
+    }
+  ]
+}

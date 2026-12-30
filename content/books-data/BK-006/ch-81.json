@@ -1,0 +1,109 @@
+{
+  "id": "BK-006-ch-81",
+  "order": 81,
+  "headline": "Samatha vs. Vipassanā and the Exact Mind-Door Process of Enlightenment",
+  "sectionScope": "Chapter 24 (continued, pp. 167–168): Patience vs. clinging to results, samatha vs. vipassanā aims, the mind-door enlightenment process (mano-dvārāvajjana, parikamma, upacāra, anuloma, gotrabhū, magga, phala), and canonical basis in Paṭṭhāna",
+  "content": "Knowing how difficult the Four Noble Truths are need not discourage anyone who walks the right Path: simply be mindful of the realities appearing right now—seeing, visible object, *lobha*, *dosa*, or whatever arises. Impatience and longing for quick results are themselves *lobha* (*akusala*) that hinder wisdom. Some turn to *samatha* hoping for faster rewards because *jhāna* brings tranquillity and temporarily suppresses *lobha*, *dosa*, and *moha*. Yet *jhāna* is extremely demanding and plagued by the five hindrances until access-concentration or absorption is won. *Vipassanā*, by contrast, aims not at tranquillity but at eradicating wrong view and ultimately all defilements. Even a single brief moment of right awareness of *nāma* and *rūpa* is fruitful: during that *kusala* moment there are no *lobha*, *dosa*, or *moha*, and calm naturally accompanies the wholesome *citta*.\n\nAs *vipassanā* unfolds stage by stage, the arising and falling away of *nāma* and *rūpa* at the six doors becomes directly known as impermanent (*anicca*), unsatisfactory (*dukkha*), and non-self (*anattā*). When *paññā* matures to enlightenment, *nibbāna* is experienced directly—not merely thought about—and exclusively through a **mind-door process** (*mano-dvāra-vīthi*), never through the five physical senses.\n\nAt the opening of this extraordinary mind-door process, the *mano-dvārāvajjana-citta* adverts to **one** of the three characteristics (*anicca*, *dukkha*, or *anattā*). Because all three are aspects of the same conditioned truth, seeing one implies the others, yet *citta* can cognize only a single object at a time; which aspect appears depends on the individual's accumulations. Next follow three or four *mahā-kusala cittas* accompanied by *paññā* (not yet *lokuttara*):\n1. **Parikamma** (preparatory consciousness)—retains the same characteristic as *mano-dvārāvajjana*; omitted by individuals who proceed more rapidly.\n2. **Upacāra** (proximity consciousness)—moves closer to *lokuttara* attainment on that same object.\n3. **Anuloma** (conformity/adaptation)—harmonizes the preceding insight with the supramundane breakthrough on the same object.\n4. **Gotrabhū** (change of lineage)—the final *kāmāvacara* (sense-sphere) *citta* before shifting plane. Unlike *gotrabhū* in *samatha* (which precedes *jhāna*), this *gotrabhū* is the **first citta in the process to take nibbāna as its object**, though it remains mundane, belongs to a non-*ariyan*, and does not eradicate defilements.\n\n*Gotrabhū* is immediately succeeded by **magga-citta**, the first *lokuttara* *citta*, which experiences *nibbāna* and irreversibly eradicates the defilements of that stage (such as wrong view at stream-winning). Because *magga-citta* cannot produce rebirth *vipāka*, it is followed immediately by two *phala-cittas* (or three, for those who skipped *parikamma*) still taking *nibbāna* as object, after which *bhavaṅga-cittas* resume. As footnote 3 notes, this sequence is not merely commentarial invention: the *Paṭṭhāna* (\"Feeling Triplet,\" under Proximity Condition) explicitly names *anuloma*, *gotrabhū*, *magga-citta*, and two *phala-cittas*—showing that the classical seven-*javana* model is anchored in canonical scripture (see also *Visuddhimagga* XXI, 129–136 and *Paṭisambhidāmagga* I, VI–X).",
+  "keyTerms": [
+    {
+      "term": "parikamma, upacāra, anuloma",
+      "meaning": "The preliminary mahā-kusala javana-cittas accompanied by paññā that take one of the three characteristics (anicca, dukkha, or anattā) before gotrabhū."
+    },
+    {
+      "term": "gotrabhū (change of lineage)",
+      "meaning": "The last mundane kāmāvacara citta before a plane shift. In enlightenment it is the first citta to experience nibbāna, yet it does not eradicate defilements."
+    },
+    {
+      "term": "Paṭṭhāna Proximity Condition",
+      "meaning": "Canonical citation ('Feeling Triplet') that names anuloma, gotrabhū, magga-citta, and two phala-cittas, confirming the 7-javana sequence in scripture."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Phase Transitions in Physics",
+      "concept": "Threshold state before symmetry breaking",
+      "relation": "Gotrabhū acts like a critical boundary state: it already contacts the new object (nibbāna) while remaining on the old plane (kāmāvacara), immediately giving way to the irreversible phase shift of magga-citta."
+    },
+    {
+      "stream": "Contemplative Psychology",
+      "concept": "State relief vs. trait transformation",
+      "relation": "Samatha yields temporary suppression of hindrances (state calm), whereas vipassanā targets root beliefs like self-illusion for permanent eradication (trait liberation)."
+    }
+  ],
+  "keyTakeaway": "Enlightenment unfolds inside a single, ultra-brief mind-door process moving from one of the three characteristics (mano-dvārāvajjana → parikamma → upacāra → anuloma) to nibbāna (gotrabhū → magga-citta → 2–3 phala-cittas). Even brief moments of vipassanā mindfulness in daily life build the conditions toward this canonical sequence.",
+  "exercises": [],
+  "diagram": {
+    "type": "flow",
+    "title": "The Mind-Door Process of Enlightenment (7 Javana Moments)",
+    "caption": "Exact sequence of cittas when enlightenment is attained (Visuddhimagga XXI; Paṭṭhāna).",
+    "nodes": [
+      {
+        "label": "Mano-dvārāvajjana",
+        "description": "Adverts to one characteristic: anicca, dukkha, or anattā."
+      },
+      {
+        "label": "Parikamma (optional)",
+        "description": "1st mahā-kusala javana (preparatory); skipped if 3 phala arise."
+      },
+      {
+        "label": "Upacāra",
+        "description": "2nd mahā-kusala javana (proximity) on same characteristic."
+      },
+      {
+        "label": "Anuloma",
+        "description": "3rd mahā-kusala javana (conformity) adapting toward nibbāna."
+      },
+      {
+        "label": "Gotrabhū",
+        "description": "4th javana (change of lineage); 1st to cognize nibbāna, still mundane."
+      },
+      {
+        "label": "Magga-Citta",
+        "description": "5th javana; 1st lokuttara citta, eradicates defilements permanently."
+      },
+      {
+        "label": "Phala-Citta (×2 or ×3)",
+        "description": "Lokuttara vipāka fruition experiencing nibbāna, then bhavaṅga resumes."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Object, Plane, and Function in the Enlightenment Javana Sequence",
+      "caption": "Differentiating mundane preparatory javanas from gotrabhū and the lokuttara pair.",
+      "headers": [
+        "Citta Name",
+        "Plane / Jāti",
+        "Object",
+        "Eradicates Defilements?"
+      ],
+      "rows": [
+        [
+          "Parikamma / Upacāra / Anuloma",
+          "Kāmāvacara mahā-kusala (with paññā)",
+          "Anicca, dukkha, or anattā (one only)",
+          "No"
+        ],
+        [
+          "Gotrabhū",
+          "Kāmāvacara mahā-kusala (last mundane)",
+          "Nibbāna (first to cognize it)",
+          "No (still non-ariyan)"
+        ],
+        [
+          "Magga-citta",
+          "Lokuttara kusala",
+          "Nibbāna",
+          "Yes (once and for all)"
+        ],
+        [
+          "Phala-citta (2–3 moments)",
+          "Lokuttara vipāka",
+          "Nibbāna",
+          "No (result of magga)"
+        ]
+      ]
+    }
+  ]
+}

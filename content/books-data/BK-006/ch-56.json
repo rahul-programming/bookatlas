@@ -1,0 +1,91 @@
+{
+  "id": "BK-006-ch-56",
+  "order": 56,
+  "headline": "The Eighteen Elements (Dhātus) and the Classification of Citta",
+  "sectionScope": "Chapter 18 (start): Meaning of dhātu as bearing intrinsic nature, full list of 18 elements, nāma vs. rūpa breakdown, dhamma-dhātu vs. dhammārammaṇa, and the seven viññāṇa-dhātus",
+  "content": "In Abhidhamma, realities are called **elements** (*dhātus*, derived from *dharati*, \"to hold or bear\"—meaning each bears its own intrinsic characteristic) to dispel the illusion of self. Unlike chemistry or physics, which analyze only matter into elements, Buddhist analysis treats both eyesense (*rūpa*) and seeing (*nāma*) as selfless elements that arise by conditions and pass away.\n\nThe classical **eighteen-element** scheme divides experience into:\n- **Five sense-elements (*rūpa*)**: eye-, ear-, nose-, tongue-, and body-element (the five *pasāda-rūpas*).\n- **Five sense-object elements (*rūpa*)**: visible object, sound, smell, taste, and tangible object (*phoṭṭhabba-dhātu*, comprising earth/solidity, fire/temperature, and wind/motion or pressure).\n- **Five pairs of sense-consciousness (*dvi-pañca-viññāṇas*, *nāma*)**: seeing-, hearing-, smelling-, tasting-, and body-consciousness elements—each pair containing one *kusala vipāka* and one *akusala vipāka* *citta*.\n- **Mind-element (*mano-dhātu*, *nāma*)**: strictly **three** *cittas*—five-door-adverting (*pañca-dvārāvajjana*) and the two receiving-consciousnesses (*sampaṭicchana*, *kusala* and *akusala vipāka*)—all of which experience objects via the five sense-doors.\n- ***Dhamma-dhātu* (*nāma* and *rūpa*)**: *cetasikas*, subtle *rūpas* (*sukhuma-rūpas*), and *nibbāna*. Crucially, *dhamma-dhātu* is **not** identical with *dhammārammaṇa*: *cittas* are excluded because they form their own *dhātus*, and concepts (*paññatti*) are excluded because only *paramattha dhammas* are classified as elements.\n- **Mind-consciousness-element (*mano-viññāṇa-dhātu*, *nāma*)**: all remaining *cittas* outside the ten *dvi-pañca-viññāṇas* and three *mano-dhātu* *cittas*—including investigating (*santīraṇa*), mind-door-adverting (*mano-dvārāvajjana*), *javana* *cittas* like *lobha-mūla-citta*, and process-free *cittas* (*paṭisandhi*, *bhavaṅga*, *cuti*). These experience objects across six doors or with no doorway.\n\nCollectively, all *cittas* form the seven classes of *viññāṇa-dhātu* (five *pañca-viññāṇa-dhātus*, *mano-dhātu*, and *mano-viññāṇa-dhātu*). Remembering these exact boundaries matters because canonical texts and the *Visuddhimagga* routinely refer to *cittas* using element terminology rather than individual function names.",
+  "keyTerms": [
+    {
+      "term": "dhātu (element)",
+      "meaning": "From dharati ('to hold/bear'): a paramattha dhamma bearing its own intrinsic characteristic, devoid of self."
+    },
+    {
+      "term": "mano-dhātu (mind-element)",
+      "meaning": "Collectively designates exactly three cittas operating at the five sense-doors: pañca-dvārāvajjana and the two sampaṭicchana-cittas."
+    },
+    {
+      "term": "mano-viññāṇa-dhātu",
+      "meaning": "Mind-consciousness-element: every citta other than the ten sense-cognitions and three mano-dhātu cittas (includes six-door and door-free cittas)."
+    },
+    {
+      "term": "dhamma-dhātu",
+      "meaning": "Cetasikas, subtle rūpas, and nibbāna—excludes both cittas (counted separately) and concepts (not paramattha dhammas)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Ontology & Taxonomic Science",
+      "concept": "Periodic decomposition of phenomena",
+      "relation": "Just as chemistry reduces complex substances to irreducible elements, Abhidhamma reduces felt selfhood to eighteen irreducible nāma and rūpa elements."
+    }
+  ],
+  "keyTakeaway": "Classifying experience into eighteen elements—including distinguishing mano-dhātu, mano-viññāṇa-dhātu, and dhamma-dhātu (excluding citta and paññatti)—reveals that what feels like a self is only selfless nāma and rūpa elements arising by conditions.",
+  "exercises": [],
+  "diagram": {
+    "type": "matrix",
+    "title": "The Eighteen Elements Grouped by Nature",
+    "caption": "How the 18 dhātus partition ultimate realities without including concepts (paññatti).",
+    "quadrants": [
+      {
+        "label": "10 Rūpa Elements",
+        "description": "5 sense-organ elements (pasāda-rūpas) + 5 sense-object elements (visible, sound, smell, taste, tangible)."
+      },
+      {
+        "label": "5 Pañca-viññāṇa-dhātus (Nāma)",
+        "description": "Five pairs (10 cittas) of kusala/akusala vipāka sense-cognitions matching the five sense-doors."
+      },
+      {
+        "label": "Mano-dhātu & Mano-viññāṇa-dhātu (Nāma)",
+        "description": "Mano-dhātu (3 five-door cittas) + mano-viññāṇa-dhātu (all remaining six-door and door-free cittas)."
+      },
+      {
+        "label": "Dhamma-dhātu (Nāma & Rūpa)",
+        "description": "All 52 cetasikas, 16 subtle rūpas, and nibbāna. Excludes cittas and concepts (paññatti)."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Dhamma-dhātu vs. Dhammārammaṇa",
+      "caption": "Critical taxonomic distinction preventing confusion when reading Abhidhamma texts.",
+      "headers": [
+        "Item",
+        "In Dhammārammaṇa?",
+        "In Dhamma-dhātu?"
+      ],
+      "rows": [
+        [
+          "52 cetasikas, 16 subtle rūpas, nibbāna",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Five pasāda-rūpas",
+          "Yes",
+          "No (listed separately as 5 sense-elements)"
+        ],
+        [
+          "Citta",
+          "Yes",
+          "No (listed as 7 viññāṇa-dhātus)"
+        ],
+        [
+          "Concepts (paññatti)",
+          "Yes",
+          "No (only paramattha dhammas are dhātus)"
+        ]
+      ]
+    }
+  ]
+}

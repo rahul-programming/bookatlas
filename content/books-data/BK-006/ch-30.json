@@ -1,0 +1,91 @@
+{
+  "id": "BK-006-ch-30",
+  "order": 30,
+  "headline": "Paṭisandhi-Citta: How Kamma Initiates Life and Produces the Body",
+  "sectionScope": "Chapter 10: The First Citta in Life (pp. 65–67)",
+  "content": "Every citta performs a specific function (*kicca*), and there are fourteen functions of citta in all. Seeing an object and feeling attachment to it do not occur simultaneously; they arise in order and execute distinct roles. The very first citta of a new lifespan also performs a dedicated function: rebirth-linking. Although conventional speech refers to \"the birth of a child,\" in ultimate reality (*paramattha dhamma*) only *nāma* and *rūpa* are born—and they continue to arise and fall away moment by moment throughout life.\n\nIn planes of existence containing five *khandhas* (four mental aggregates and one material aggregate), *nāma* cannot arise without *rūpa*. This rule holds equally at the first moment of life, when **paṭisandhi-citta** (rebirth-consciousness or relinking-consciousness) arises simultaneously with *rūpa*. Because no citta arises without conditions, *paṭisandhi-citta* must be conditioned by the past. Differences in children's innate characters cannot be explained solely by parents, because \"character\" refers to *nāma*, which falls away as soon as it arises and cannot simply be transferred by parents. Instead, each citta conditions the next: the dying-consciousness (*cuti-citta*) of the previous life is immediately succeeded by the *paṭisandhi-citta* of the present life, carrying forward accumulated tendencies and inclinations.\n\nSimilarly, being born into pleasant or miserable surroundings means, in terms of *paramattha dhammas*, receiving pleasant or unpleasant sense objects—that is, *kusala vipāka* or *akusala vipāka* caused by past deeds (*kamma*). Birth as an animal is *akusala vipāka*, whereas birth as a human being is always *kusala vipāka*, even if one is poor or suffers hardship; the wide variety of human conditions reflects differing degrees of *kusala kamma*. Kamma does not only produce the *paṭisandhi-citta*—it also produces the *rūpa* arising alongside it at conception, explaining why some infants are strong and others weak or handicapped from birth.\n\nAcross a human lifespan, **four factors** produce the *rūpas* of the body: **kamma**, **citta**, **temperature**, and **nutrition**. Kamma produces *rūpa* starting at the *paṭisandhi-citta* and continues throughout life, generating sense-doors such as eye-sense (which is why an eye transplant cannot succeed unless kamma produces eye-sense in the recipient). Temperature also produces *rūpa* continuously; citta begins producing *rūpa* from the moment immediately after the *paṭisandhi-citta* falls away; and nutrition produces *rūpa* so the body can grow. Outside the body, \"dead matter\" and plants are not \"born\" through kamma—their *rūpas* are produced solely by temperature. Finally, the teachings recognize **four modes of birth**: by way of the womb, eggs, moisture, and spontaneous birth. Life in the womb begins at the exact moment *paṭisandhi-citta* and kamma-produced *rūpa* arise together.",
+  "keyTerms": [
+    {
+      "term": "Paṭisandhi-citta (Rebirth-Consciousness)",
+      "meaning": "The first citta of a new lifespan, performing the function of relinking (paṭisandhi) the previous life's cuti-citta to the present life as a vipāka result of past kamma."
+    },
+    {
+      "term": "Kicca (Function of Citta)",
+      "meaning": "The specific role a citta performs in a mental process or life-cycle; there are fourteen functions of citta in all."
+    },
+    {
+      "term": "Four Factors Producing Bodily Rūpa",
+      "meaning": "Kamma, citta, temperature, and nutrition—the four conditions that generate material phenomena inside a living body (whereas external matter and plants arise from temperature alone)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Biology & Genetics",
+      "concept": "Hereditary Traits vs. Karmic Continuity",
+      "relation": "The author questions whether physical parentage alone accounts for a child's innate character, attributing accumulated mental tendencies (nāma) to continuity from past cittas and past kamma."
+    }
+  ],
+  "keyTakeaway": "In five-khandha planes, life starts when kamma produces the paṭisandhi-citta and its co-arising rūpa together; human birth is always kusala vipāka, and four factors—kamma, citta, temperature, and nutrition—sustain bodily rūpa.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Past Life to First Moment of a New Life",
+    "caption": "Causal continuity linking past kamma, the dying-consciousness, and the onset of a new lifespan.",
+    "nodes": [
+      {
+        "label": "1. Past Kamma & Tendencies",
+        "description": "Good or bad deeds and accumulated inclinations from prior lives."
+      },
+      {
+        "label": "2. Previous Cuti-citta",
+        "description": "The dying-consciousness that ends the prior lifespan."
+      },
+      {
+        "label": "3. Paṭisandhi-citta (Vipāka)",
+        "description": "First citta of the new life, carrying forward accumulated tendencies."
+      },
+      {
+        "label": "4. Co-arising Kamma-born Rūpa",
+        "description": "Physical matter produced by kamma at the exact moment of rebirth-linking."
+      },
+      {
+        "label": "5. Four Rūpa Factors Active",
+        "description": "Kamma, temperature, citta (from the second moment onward), and nutrition sustain the body."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Four Factors Producing Rūpa",
+      "caption": "Distinguishing which conditions generate material phenomena inside living beings versus external matter.",
+      "headers": [
+        "Factor",
+        "When It Begins in Life",
+        "Scope of Rūpa Produced"
+      ],
+      "rows": [
+        [
+          "Kamma",
+          "At the moment of paṭisandhi-citta",
+          "Bodily rūpas throughout life, including sense-doors like eye-sense"
+        ],
+        [
+          "Temperature",
+          "At conception (and continuously)",
+          "Both bodily rūpas and all external matter (plants, dead matter)"
+        ],
+        [
+          "Citta",
+          "Immediately after paṭisandhi-citta falls away",
+          "Bodily rūpas conditioned by mind throughout life"
+        ],
+        [
+          "Nutrition",
+          "During bodily development",
+          "Bodily rūpas enabling physical growth and maintenance"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

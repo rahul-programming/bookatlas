@@ -1,0 +1,94 @@
+{
+  "title": "Abhidhamma in Daily Life",
+  "author": "Nina van Gorkom",
+  "onePageSummary": {
+    "elevatorPitch": "An accessible, scripturally grounded introduction to the Theravāda Abhidhamma that translates the Buddhist analysis of mind, matter, and conditional relations into realities experienced directly through the six sense doors of everyday life.",
+    "executiveSummary": "Published in its fourth edition by Zolag (London, 2010; ISBN 978-1897633-27-4), this edition of *Abhidhamma in Daily Life* is authored by Nina van Gorkom (note: the source manifest metadata lists Ashin Janakabhivamsa, while the source text itself bears Nina van Gorkom's name and copyright throughout). Drawing primarily on the seven books of the Abhidhamma Piṭaka alongside Buddhaghosa's *Visuddhimagga* and *Atthasālinī*, Anuruddha's *Abhidhammattha Saṅgaha*, and frequent sutta quotations, the book insists that the Abhidhamma is not abstract scholasticism. Instead, it is the 'higher dhamma' (*dhamma in detail*) whose aim matches the Vinaya and Suttanta: turning theoretical study (*pariyatti*) into practice (*paṭipatti*) and direct realization (*paṭivedha*) to eradicate wrong view and defilements. Across twenty-four chapters spanning the four ultimate realities (*paramattha dhammas*), the five aggregates (*khandhas*), unwholesome and rootless consciousnesses, rebirth, life-continuum, cognitive processes, doors, physical bases, elements, beautiful cittas, planes of existence, *samatha*, *jhāna*, and *lokuttara* enlightenment, the opening seven sections establish the foundational vocabulary and experiential lens: ultimate vs. conventional reality, *nāma* and *rūpa*, the four *jātis* of *citta*, universal and variable *cetasikas*, the four Great Elements and derived *rūpas*, unconditioned *nibbāna*, and the five *khandhas* as impermanent, conditioned aggregates of clinging.",
+    "coreThesis": "Everything that is real in everyday experience can be resolved into four ultimate realities—*citta* (consciousness), *cetasika* (mental factors), *rūpa* (physical phenomena), and *nibbāna* (the unconditioned reality)—and directly observing the conditioned aggregates (*khandhas*) as impermanent, unsatisfactory, and non-self (*anattā*) dismantles the illusion of a permanent 'self' and leads to the end of defilements.",
+    "keyPillars": [
+      {
+        "title": "Unified Aim of the Tipiṭaka",
+        "description": "Vinaya, Suttanta, and Abhidhamma differ in form and granularity, yet all three teach about realities (*dhammas*) to guide practitioners from theory (*pariyatti*) through practice (*paṭipatti*) to direct realization (*paṭivedha*)."
+      },
+      {
+        "title": "Ultimate Realities vs. Conventional Concepts",
+        "description": "Terms like 'body,' 'table,' or 'person' are useful conventions, like the word 'chariot' applied to assembled parts; only the four *paramattha dhammas* (*citta*, *cetasika*, *rūpa*, *nibbāna*) possess unchangeable characteristics that can be directly experienced."
+      },
+      {
+        "title": "Mutual Dependence of Nāma and Rūpa",
+        "description": "Mental phenomena (*nāma*) experience an object while physical phenomena (*rūpa*) do not. Neither has independent efficient power; they depend on each other like passengers and a boat crossing the sea."
+      },
+      {
+        "title": "Precision in Mental Classification",
+        "description": "Distinguishing *citta* by *jāti* (*kusala*, *akusala*, *vipāka*, *kiriya*), plane (*bhūmi*), and accompanying *cetasikas* prevents confusing karmic results (such as hearing harsh words or bodily pain) with unwholesome reactions (aversion)."
+      },
+      {
+        "title": "The Five Khandhas as Realities of the Present Moment",
+        "description": "Reframing conditioned *citta*, *cetasika*, and *rūpa* into the five aggregates—especially separating bodily feeling (*vipāka*) from mental feeling (*akusala/kusala*) and marking *saññā*—reveals their instantaneous arising and vanishing like the sound of a lute."
+      }
+    ],
+    "frameworkName": "The Paramattha–Khandha Lens on Daily Experience",
+    "frameworkSummary": "A progressive analytical framework that moves from everyday conventional experience down to ultimate realities, then reorganizes conditioned realities into the five aggregates to expose impermanence and non-self.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Bridge Study to Awareness",
+        "summary": "Use Abhidhamma theory (*pariyatti*) not to accumulate dry enumerations, but to recognize *nāma* and *rūpa* appearing through the six doors (*paṭipatti*) toward realization (*paṭivedha*)."
+      },
+      {
+        "step": 2,
+        "name": "Separate Nāma from Rūpa",
+        "summary": "Distinguish what experiences an object (e.g., hearing, feeling) from what does not experience anything (e.g., earsense, sound, hardness)."
+      },
+      {
+        "step": 3,
+        "name": "Identify the Four Paramattha Dhammas",
+        "summary": "Classify every ultimate reality as *citta* (chief in knowing), *cetasika* (52 mental factors), *rūpa* (28 classes of matter built on the 4 Great Elements), or *nibbāna* (unconditioned *nāma*)."
+      },
+      {
+        "step": 4,
+        "name": "Discern Jāti and Plane of Citta",
+        "summary": "Tell apart wholesome cause (*kusala*), unwholesome cause (*akusala*), karmic result (*vipāka*), and inoperative (*kiriya*) cittas across sensuous, *jhāna*, and *lokuttara* planes."
+      },
+      {
+        "step": 5,
+        "name": "Map Conditioned Realities to the Five Khandhas",
+        "summary": "Group *rūpa* as *rūpakkhandha*, *vedanā* as *vedanākkhandha*, *saññā* as *saññākkhandha*, the remaining 50 *cetasikas* as *saṅkhārakkhandha*, and all *cittas* as *viññāṇakkhandha*."
+      },
+      {
+        "step": 6,
+        "name": "Contemplate the Three Characteristics",
+        "summary": "See all conditioned *khandhas* as impermanent (*anicca*) and unsatisfactory (*dukkha*), and all four *paramattha dhammas*—including *nibbāna*—as non-self (*anattā*)."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Newcomers orienting to the Tipiṭaka, Pāli terminology, and purpose of Abhidhamma",
+        "recommendedChapters": "Section 1 (Front Matter & Preface)",
+        "rationale": "Clarifies how the seven Abhidhamma books fit alongside Vinaya and Suttanta, explains the reliance on Pāli terms, and connects theory to daily awareness."
+      },
+      {
+        "goalOrAudience": "Readers seeking the core ontology of mind, matter, and ultimate reality",
+        "recommendedChapters": "Sections 2–5 (Chapter 1: The Four Paramattha Dhammas)",
+        "rationale": "Introduces *nāma* vs. *rūpa*, the four *jātis* and planes of *citta*, universal vs. variable *cetasikas*, the four Great Elements, unconditioned *nibbāna*, the three characteristics, and six study questions."
+      },
+      {
+        "goalOrAudience": "Practitioners wanting to apply Abhidhamma to bodily pain, feeling, and memory",
+        "recommendedChapters": "Sections 6–7 (Chapter 2: The Five Khandhas)",
+        "rationale": "Translates the three conditioned *paramattha dhammas* into the five *khandhas*, distinguishes bodily vs. mental feeling, and illustrates non-clinging through the Splinter, Sickness II, and Nakulapitar suttas."
+      }
+    ],
+    "strengths": [
+      "Translates dense Theravāda Abhidhamma taxonomies (89/121 *cittas*, 52 *cetasikas*, 28 *rūpas*) into concrete, relatable moments such as hearing harsh words, feeling hardness, or experiencing bodily pain.",
+      "Retains exact Pāli technical terms while explaining why Western psychological equivalents can mislead.",
+      "Demonstrates continuous harmony between the Abhidhamma, classical commentaries (*Visuddhimagga*, *Atthasālinī*), and the Suttanta through vivid canonical similes (the chariot, the boat and men, ocean waters, the lute, and the sick householder).",
+      "Includes reflective chapter-end questions that prompt readers to verify concepts against direct experience."
+    ],
+    "internalTensionsAndDebates": [
+      "Source attribution discrepancy: the project manifest records Ashin Janakabhivamsa as author, whereas the PDF source text itself is the 4th edition of Nina van Gorkom's *Abhidhamma in Daily Life* (Zolag, 2010).",
+      "Scriptural vs. commentarial elaboration: the author acknowledges that full nomenclature and step-by-step *citta* processes appear primarily in the commentaries, while arguing their essence is already anchored in *Dhammasaṅgaṇī*, *Vibhaṅga*, *Paṭṭhāna*, and *Paṭisambhidāmagga*.",
+      "Pāli precision vs. accessibility: insisting on untranslated Pāli terms protects doctrinal accuracy against Western philosophical baggage, yet can challenge readers new to Buddhism.",
+      "Subtlety of distinguishing co-arising mental phenomena: as Nāgasena notes in the *Milindapañha*, separating co-arising *citta* and *cetasikas* is harder than tasting seawater to distinguish individual rivers, requiring sustained wisdom rather than casual introspection."
+    ]
+  }
+}

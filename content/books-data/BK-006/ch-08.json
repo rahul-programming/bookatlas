@@ -1,0 +1,101 @@
+{
+  "id": "BK-006-ch-08",
+  "order": 8,
+  "headline": "Body Sick, Mind Not Sick: Non-Clinging to the Five Khandhas and the Four Noble Truths",
+  "sectionScope": "Chapter 2 (cont.): The Five Khandhas (pp. 17–18) — freedom from sorrow through not taking the khandhas as self, the Four Noble Truths from the Kindred Sayings (SN III, Khandhavagga), and the fourteen review questions.",
+  "content": "Continuing the discussion of the five khandhas, the author highlights the well-taught ariyan disciple's attitude toward body and mind: he does not regard body (rūpa) as self, self as possessing body, body as in self, or self as in body. Free from thinking 'I am body' or 'body is mine,' he avoids sorrow, grief, lamentation, and despair when the body changes and decays. The same disidentification applies to feeling (vedanā), perception (saññā), mental formations (saṅkhārakkhandha), and consciousness (viññāṇa). Thus, 'body is sick, but mind is not sick.'\n\nSo long as we cling to the khandhas, we remain like sick people, yet healing comes from seeing them as impermanent and therefore dukkha (unsatisfactory). Quoting the Kindred Sayings (III, Khandhavagga, §104), the text frames the Four Noble Truths through the khandhas: dukkha is the five khandhas of grasping; its arising is craving for feeling, rebirth, and no rebirth; its ceasing is the passionless abandonment and release from that craving; and the way to its ceasing is the ariyan eightfold Path.\n\nWhile clinging persists, the khandhas arise at rebirth and bring sorrow. Developing the eightfold Path—right understanding of realities—reveals their true nature and ends birth, aging, sickness, and death. Once their lifespan ends, arahats are completely free from the khandhas.",
+  "keyTerms": [
+    {
+      "term": "Ariyan disciple (ariya-sāvaka)",
+      "meaning": "A well-taught noble disciple who does not regard any of the five khandhas as self, belonging to self, or containing self."
+    },
+    {
+      "term": "Five khandhas of grasping (upādānakkhandha)",
+      "meaning": "The five aggregates—form, feeling, perception, mental formations, and consciousness—identified in the First Noble Truth as dukkha."
+    },
+    {
+      "term": "Dukkha",
+      "meaning": "Unsatisfactoriness, suffering, or ill inherent in conditioned, impermanent phenomena."
+    },
+    {
+      "term": "Arahat",
+      "meaning": "One who has attained the final stage of enlightenment and will be free from the khandhas after their final lifespan."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoic Philosophy",
+      "concept": "Distinction between bodily affliction and mental disturbance",
+      "relation": "The maxim 'body is sick, but mind is not sick' parallels the Stoic insight that physical illness need not harm the inner ruling center when one refuses to add self-referential distress."
+    },
+    {
+      "stream": "Cognitive-Behavioral Therapy",
+      "concept": "Decentering from thoughts, sensations, and emotions",
+      "relation": "Refraining from identifying with the five khandhas ('I am body,' 'body is mine') mirrors therapeutic defusion, where painful experiences are observed without ego-identification."
+    }
+  ],
+  "keyTakeaway": "Freedom from mental sorrow does not require halting bodily decay; it comes from abandoning the view that any of the five impermanent khandhas is 'I' or 'mine' through the Noble Eightfold Path.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Four Noble Truths Through the Five Khandhas",
+    "caption": "How the Buddha frames suffering and liberation directly around the khandhas of grasping (SN III, §104).",
+    "nodes": [
+      {
+        "label": "1. Dukkha",
+        "description": "The five khandhas of grasping: form (rūpa), feeling (vedanā), perception (saññā), mental formations (saṅkhāra), and consciousness (viññāṇa)."
+      },
+      {
+        "label": "2. Arising (Samudaya)",
+        "description": "Craving leading to rebirth—craving for feeling, for rebirth, and for no rebirth—which perpetuates clinging."
+      },
+      {
+        "label": "3. Ceasing (Nirodha)",
+        "description": "Utter passionless cessation, giving up, abandonment, and freedom from attachment to craving."
+      },
+      {
+        "label": "4. Path (Magga)",
+        "description": "The ariyan eightfold Path, developing right understanding of realities until arahatship frees one from further khandhas."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Four Modes of Non-Identification with a Khandha",
+      "caption": "Applied in turn to rūpa, vedanā, saññā, saṅkhārakkhandha, and viññāṇa.",
+      "headers": [
+        "Wrong View Mode",
+        "Example with Body (Rūpa)",
+        "Ariyan Disciple's Attitude"
+      ],
+      "rows": [
+        [
+          "Identity view",
+          "Regards body as the self ('I am body')",
+          "Does not regard body as self"
+        ],
+        [
+          "Possession view",
+          "Regards self as having body ('body is mine')",
+          "Does not regard self as having body"
+        ],
+        [
+          "Container view (body in self)",
+          "Regards body as being in the self",
+          "Does not regard body as in the self"
+        ],
+        [
+          "Container view (self in body)",
+          "Regards self as being in the body",
+          "Does not regard self as in the body"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chapter 2 Review Questions (1–14)",
+      "fullText": "1. Which paramattha dhammas are nāma?\n2. Which paramattha dhammas are saṅkhāra dhamma (conditioned realities)?\n3. Which paramattha dhamma is the unconditioned reality?\n4. Which saṅkhāra dhammas are nāma?\n5. Are all cetasikas saṅkhārakkhandha?\n6. Is vedanā cetasika (feeling) a khandha?\n7. Is saññā cetasika (remembrance or perception) a khandha?\n8. Is painful bodily feeling vipāka?\n9. Is unhappy mental feeling vipāka?\n10. Which khandhas are nāma?\n11. Is seeing-consciousness a khandha?\n12. Is the concept 'human being' a khandha?\n13. Is sound a khandha?\n14. Which paramattha dhammas are khandha?"
+    }
+  ]
+}

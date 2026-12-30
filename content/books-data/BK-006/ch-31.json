@@ -1,0 +1,87 @@
+{
+  "id": "BK-006-ch-31",
+  "order": 31,
+  "headline": "Cuti-Citta, Continuity Without a Self, and the Rarity of Human Birth",
+  "sectionScope": "Chapter 10: The First Citta in Life (pp. 67–69)",
+  "content": "Just as a lifespan begins with the simultaneous arising of **paṭisandhi-citta** and kamma-produced *rūpa*, it ends when the last citta—the dying-consciousness (**cuti-citta**)—falls away. Only a Buddha or someone with special supernormal knowledge of others' minds can pinpoint that exact moment of death. Which kamma will produce the next rebirth cannot be predicted either: both *akusala* and *kusala* deeds accumulated across countless past lives and this life remain capable of ripening. Some produce results in the same life, others condition a future rebirth, and others ripen during a later lifespan.\n\nIf *akusala kamma* produces the next rebirth, the final cittas preceding *cuti-citta* are *akusala* and take an unpleasant object; the succeeding *paṭisandhi-citta* experiences that very same unpleasant object in an unhappy plane. Conversely, if *kusala kamma* ripens, *kusala* cittas precede *cuti-citta* with a pleasant object, which the next *paṭisandhi-citta* also takes. Because we cannot even control our thoughts at this very moment, no one can guarantee a happy rebirth by trying to force wholesome thoughts at the deathbed (such as inviting monks to chant). Until one attains a stage of enlightenment, there is no \"self\" that chooses its next plane.\n\nOnly one *paṭisandhi-citta* occurs per life. No permanent self transmigrates; there is only the causally conditioned arising and falling away of *nāma* and *rūpa*. The *Visuddhimagga* (XVII, 164–168) captures this paradox as **\"neither absolute identity nor absolute otherness\"**—illustrated by an echo, a light, a seal impression, or a mirror image. Each arises from its prior cause without literally traveling over from elsewhere. Likewise, milk turns into curd: if there were absolute identity, no curd could form; if there were absolute otherness, curd could not derive from milk.\n\nFailing to recognize the danger of birth is ignorance. Even good deeds today cannot guarantee we avoid a woeful plane next time, and even a heavenly lifespan eventually ends. To emphasize the rarity of human rebirth, the text quotes the *Discourse on Fools and the Wise* (*Middle Length Sayings* III, 129). The Buddha compares regaining human status from the Downfall to a blind turtle surfacing once every hundred years and chancing to push its neck through the single hole of a yoke tossed across the sea by winds from all four directions.",
+  "keyTerms": [
+    {
+      "term": "Cuti-citta (Dying-Consciousness)",
+      "meaning": "The final citta of a lifespan; immediately after it falls away, the paṭisandhi-citta of the next life arises."
+    },
+    {
+      "term": "Neither Absolute Identity nor Absolute Otherness",
+      "meaning": "The Visuddhimagga's principle of rebirth continuity: the new being is not the same person as before, nor wholly unrelated, because it is causally conditioned by the past."
+    },
+    {
+      "term": "Simile of the Blind Turtle and the Yoke",
+      "meaning": "The Buddha's illustration in MN 129 showing that regaining human rebirth after falling into woeful planes is rarer than a blind sea-turtle thrusting its neck through a drifting yoke once a century."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Visuddhimagga (XVII, 164–168)",
+      "concept": "Causal Continuity Similes",
+      "relation": "Echo, flame, seal impression, looking-glass image, and milk-to-curd explain how rebirth preserves karmic continuity without positing a migrating soul."
+    }
+  ],
+  "keyTakeaway": "Rebirth involves no transmigrating self, only causal continuity linking cuti-citta to paṭisandhi-citta; because past kamma is unpredictable and human birth is extraordinarily rare, only enlightenment removes the danger of woeful rebirth.",
+  "diagram": {
+    "type": "flow",
+    "title": "Dying-Consciousness to Next Rebirth",
+    "caption": "How the object of the final moral cittas carries directly into the succeeding paṭisandhi-citta.",
+    "nodes": [
+      {
+        "label": "1. Ripening Kamma",
+        "description": "An unpredicted kusala or akusala kamma from the present or a past life."
+      },
+      {
+        "label": "2. Last Moral Cittas",
+        "description": "Kusala (pleasant object) or akusala (unpleasant object) arising shortly before death."
+      },
+      {
+        "label": "3. Cuti-citta",
+        "description": "The dying-consciousness terminating the current lifespan."
+      },
+      {
+        "label": "4. Next Paṭisandhi-citta",
+        "description": "Succeeds cuti-citta immediately, experiencing the exact same object—no self migrates."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Visuddhimagga Similes for Rebirth Continuity",
+      "caption": "Illustrations showing how effect arises from cause without physical transmigration (Visuddhimagga XVII, 164–168).",
+      "headers": [
+        "Simile",
+        "Cause",
+        "What It Clarifies"
+      ],
+      "rows": [
+        [
+          "Echo",
+          "Sound",
+          "Arises due to a prior cause without the sound literally moving there"
+        ],
+        [
+          "Seal Impression",
+          "Seal",
+          "Transfers pattern and continuity without the seal becoming the wax"
+        ],
+        [
+          "Mirror Image",
+          "Original form",
+          "Shows likeness conditioned by the prior form with no entity crossing over"
+        ],
+        [
+          "Milk and Curd",
+          "Milk",
+          "Refutes both absolute identity and absolute otherness in a causal stream"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

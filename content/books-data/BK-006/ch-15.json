@@ -1,0 +1,109 @@
+{
+  "id": "BK-006-ch-15",
+  "order": 15,
+  "headline": "Subtle Lobha, Vinaya Discipline, and the Ten Akusala Kamma-Pathas",
+  "sectionScope": "Chapter 5: Different Degrees of Lobha (pp. 31–32)",
+  "content": "Attachment (*lobha*) invariably leads to sorrow, yet recognizing this does not allow us to eliminate it instantly. Though *lobha* may be suppressed temporarily, it resurfaces whenever conditions support its arising. The only path to its complete eradication is wisdom (*paññā*) that sees realities as they truly are. Examining *cittas* in greater detail helps us know ourselves—not just gross greed, but the subtle forms of *lobha* that easily escape notice.\n\nTo illustrate subtle *lobha*, the chapter cites the *Kindred Sayings* (I, *Sagāthā-vagga* IX, Forest Suttas, para. 14). A forest monk returning from alms-round plunged into a lotus-pool and sniffed a red lotus. A compassionate forest *deva*, wishing to stir him, called him a *\"smell-thief\"* for taking an ungiven scent. When the monk protested that he broke and took nothing—asking why people who dig up and eat lotuses are not so named—the *deva* answered that his warning is not for the ruthless and corrupt (*\"foul-flecked as is a handmaid's dirty cloth\"*), but for one pursuing purity: what seems a hair-tip to the wicked appears *\"great as a rain-cloud\"* to the pure. Enjoying a fragrance or music may harm no one, yet even subtle *lobha* is *akusala* and distinct from *kusala* generosity. Rather than forcing *lobha* away, we should learn to recognize its characteristic whenever it arises.\n\nThe *Vinaya* (Book of Discipline) joins the *Suttanta* and *Abhidhamma* in exposing subtle *lobha*—showing that even monks living in contentment carry accumulated tendencies toward attachment. Rules addressing minute daily actions (eating, drinking, robing, walking) foster watchfulness; seemingly innocent pastimes like playing in water (*Pācittiya* 53) or teasing fellow monks arise from *akusala cittas*, not *kusala* ones. Similarly, *Pācittiya* 85 (*Vinaya* III, *Suttavibhaṅga*) forbids monks from entering a village at the wrong time lest they slip into worldly talk—a passage listing idle topics such as kings, thieves, armies, battles, food, drink, clothes, garlands, scents, vehicles, towns, women, strong drink, departed ancestors, and speculation about the world. For laypeople too, everyday chatter that appears harmless is frequently driven by *lobha-mūla-cittas* or *dosa-mūla-cittas* (aversion-rooted *cittas*), making it worthwhile to inspect the *citta* behind our speech.\n\nEvery *lobha-mūla-citta* reinforces the accumulation of *lobha*, which under the right conditions fuels unwholesome deeds (*akusala kamma*) through body, speech, or mind. Technically, *kamma* is the *cetasika* of intention or volition (*cetanā*), though the term—along with *kamma-patha* (*\"course of action\"*)—also refers broadly to deeds driven by *cetanā*. There are ten *akusala kamma-pathas*, conditioned by *lobha*, *dosa*, and *moha*. Because *moha* (ignorance) accompanies every *akusala citta* as the root of all evil, it is present in every *akusala kamma-patha*. Since certain unwholesome deeds can stem from either *lobha-mūla-citta* or *dosa-mūla-citta*, observing someone else's action does not always reveal its exact motivating root.",
+  "keyTerms": [
+    {
+      "term": "Lobha (Attachment)",
+      "meaning": "An unwholesome root ranging from gross greed to subtle enjoyment (e.g., delighting in a lotus scent or music), accumulated with every lobha-mūla-citta and eradicated only by wisdom."
+    },
+    {
+      "term": "Kamma / Cetanā",
+      "meaning": "The mental factor (cetasika) of intention or volition arising with citta; used more broadly for the deeds willed by cetanā."
+    },
+    {
+      "term": "Kamma-patha",
+      "meaning": "Literally 'course of action'—the ten unwholesome (akusala) or wholesome (kusala) deeds accomplished through body, speech, or mind."
+    },
+    {
+      "term": "Moha (Ignorance)",
+      "meaning": "The unwholesome root accompanying every akusala citta and therefore present in all ten akusala kamma-pathas."
+    },
+    {
+      "term": "Vinaya (Pācittiya rules)",
+      "meaning": "Monastic discipline rules—such as Pācittiya 53 and 85—designed to cultivate watchfulness over subtle akusala impulses in daily conduct and speech."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Behavioral Psychology",
+      "concept": "Habit reinforcement & micro-triggers",
+      "relation": "Each arising of lobha-mūla-citta strengthens future tendencies, paralleling how seemingly minor rewards reinforce habitual craving."
+    },
+    {
+      "stream": "Applied Ethics",
+      "concept": "Consequentialist harm vs. motivational purity",
+      "relation": "Even actions that do not visibly harm others (like smelling a lotus or idle chatter) are evaluated as akusala by the underlying mental state."
+    },
+    {
+      "stream": "Organizational Governance",
+      "concept": "Preventive standards of conduct",
+      "relation": "Like Vinaya rules governing minor routines, preventive norms help people catch small lapses before they escalate into major violations."
+    }
+  ],
+  "keyTakeaway": "Attachment operates on both gross and subtle levels, accumulating with every lobha-mūla-citta; the Suttanta, Vinaya, and Abhidhamma together help us observe these subtle motivations before they ripen into the ten akusala kamma-pathas.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Subtle Lobha to Akusala Kamma-Patha",
+    "caption": "How unwholesome roots accumulate through everyday experience and condition unwholesome courses of action.",
+    "nodes": [
+      {
+        "label": "Everyday Sense Contact",
+        "description": "Fragrant scents, music, play, or worldly talk trigger seemingly harmless enjoyment."
+      },
+      {
+        "label": "Subtle Lobha-Mūla-Citta",
+        "description": "Even without harming others, subtle attachment arises accompanied by moha (ignorance)."
+      },
+      {
+        "label": "Accumulation",
+        "description": "Each unwholesome moment reinforces tendencies toward lobha or dosa in the mental stream."
+      },
+      {
+        "label": "Cetanā (Intention / Kamma)",
+        "description": "When conditions align, intention drives deeds through body, speech, or mind."
+      },
+      {
+        "label": "Ten Akusala Kamma-Pathas",
+        "description": "Unwholesome courses of action emerge, rooted in moha alongside lobha and/or dosa."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "How the Three Piṭakas Expose Subtle Lobha",
+      "caption": "Examples cited in Chapter 5 (pp. 31–32) showing how each branch of the teachings aids self-knowledge.",
+      "headers": [
+        "Textual Branch",
+        "Specific Reference",
+        "Subtle Akusala Illustrated"
+      ],
+      "rows": [
+        [
+          "Suttanta",
+          "Kindred Sayings I, Sagāthā-vagga IX, Forest Suttas §14",
+          "Monk sniffing a red lotus called a 'smell-thief' by a compassionate deva—showing subtle attachment matters to one seeking purity."
+        ],
+        [
+          "Vinaya",
+          "Pācittiya 53 (Expiation)",
+          "Seemingly innocent actions like playing in water or teasing other monks, performed with akusala rather than kusala cittas."
+        ],
+        [
+          "Vinaya",
+          "Vinaya III, Suttavibhaṅga, Pācittiya 85",
+          "Entering a village at the wrong time and indulging in worldly talk (kings, armies, food, clothes, scents, speculation)."
+        ],
+        [
+          "Abhidhamma",
+          "Analysis of citta, cetanā, and kamma-patha",
+          "Distinguishes subtle lobha from generosity, identifies cetanā as kamma, and notes moha underlies every akusala citta."
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

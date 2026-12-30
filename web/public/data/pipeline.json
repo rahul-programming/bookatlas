@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:51:57.744637+00:00",
+  "generatedAt": "2026-12-30T05:46:38.791060+00:00",
   "sourceFolder": "/home/antigravity/bookatlas/local-books",
   "quota": {
     "mode": "active",
@@ -24,22 +24,12 @@
   },
   "summary": {
     "totalBooks": 10,
-    "verified": 9,
+    "verified": 10,
     "inProgress": 0,
     "paused": 0,
-    "pending": 1,
-    "chaptersDone": 206,
+    "pending": 0,
+    "chaptersDone": 289,
     "chaptersTotal": 289
   },
-  "queue": [
-    {
-      "id": "BK-006",
-      "title": "Abhidhamma in Daily Life",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 83,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    }
-  ]
+  "queue": []
 }

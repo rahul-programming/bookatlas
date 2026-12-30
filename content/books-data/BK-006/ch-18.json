@@ -1,0 +1,114 @@
+{
+  "id": "BK-006-ch-18",
+  "order": 18,
+  "headline": "The Characteristic of Dosa: Self-Harm, Fear, Sadness, and Companion Cetasikas",
+  "sectionScope": "Chapter 6: The Characteristic of Dosa (pp. 37–38)",
+  "content": "Anger (*dosa*) harms the angry person first. In the *Gradual Sayings* (Book of the Sevens, ch. VI, §10, *Anger*), the Buddha lists the misfortunes a rival wishes upon an enemy—and shows they actually befall anyone overcome by anger. First, though bathed, anointed, groomed, and dressed in spotless linen, the angry person is rendered ugly by wrath. Second, despite lying on a luxurious couch with fleecy covers, white blankets, embroidered coverlets, antelope-skin rugs, awnings, and crimson cushions, the angry person sleeps badly and lies in discomfort. The rival's further wishes likewise rebound: loss of prosperity, wealth, and fame; abandonment by friends, intimates, and kinsmen; and misconduct in deed, word, and thought leading after death to an unhappy rebirth (*\"the untoward way, the ill way, the abyss, hell\"*). Looking at violence and war, the true root is not external people or situations but the accumulated defilements within beings—especially *dosa*.\n\nTo lessen *dosa*, we must recognize its characteristic in both coarse and subtle degrees. *Dosa* is an *akusala cetasika* and unwholesome root (*akusala hetu*) arising with *dosa-mūla-citta*. Unlike *lobha* (which likes its object), *dosa* has aversion toward whatever it experiences. It appears obviously in anger and harsh words, but also subtler forms: **fear** (aversion toward future dangers, disease, accidents, or death) is *dosa*, cured permanently only by wisdom eradicating its latent tendency.\n\nMoreover, *dosa* is conditioned by *lobha*: when we cling to what is dear and lose it, **sadness** arises—which is also *dosa* and *akusala*. Failing to see phenomena as momentary causes us to assume people and things endure, making grief seem reasonable. The chapter cites *Therīgāthā* 33, where Queen Ubbirī wept daily at the cemetery for her dead daughter Jīvā. The Buddha pointed out that eighty-four thousand of her daughters across past lives had been burned in that very ground, all bearing that name—asking *\"Now which of all those Jīvās do you mourn?\"* Reflecting on this Dhamma, Ubbirī developed insight and attained arahatship.\n\nThree additional *akusala cetasikas* can accompany *dosa-mūla-citta*: **regret/worry (*kukkucca*)**, brooding over past misdeeds or omitted good deeds instead of knowing the present; **envy (*issā*)**, disliking another's good fortune; and **stinginess (*macchariya*)**, refusing to share one's own good fortune. Finally, *dosa* invariably arises with **unpleasant feeling (*domanassa vedanā*)**.",
+  "keyTerms": [
+    {
+      "term": "Dosa (Aversion / Anger)",
+      "meaning": "An akusala cetasika and unwholesome root (akusala hetu) characterized by aversion toward the experienced object; encompasses anger, fear, sadness, and slight uneasiness."
+    },
+    {
+      "term": "Kukkucca (Regret / Worry)",
+      "meaning": "An akusala cetasika arising with dosa-mūla-citta when brooding over bad deeds done or good deeds omitted in the past."
+    },
+    {
+      "term": "Issā (Envy)",
+      "meaning": "An akusala cetasika arising with dosa-mūla-citta when disliking another person's enjoyment of pleasant things."
+    },
+    {
+      "term": "Macchariya (Stinginess)",
+      "meaning": "An akusala cetasika arising with dosa-mūla-citta when unwilling for others to share in one's good fortune."
+    },
+    {
+      "term": "Domanassa Vedanā",
+      "meaning": "Unpleasant mental feeling that invariably accompanies every dosa-mūla-citta."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Affective Neuroscience",
+      "concept": "Threat-response spectrum",
+      "relation": "Grouping anger, fear, and grief under aversion (dosa) mirrors findings that fight, flight, and distress share negative-valence threat circuitry."
+    },
+    {
+      "stream": "Psychotherapy",
+      "concept": "Rumination vs. present-moment awareness",
+      "relation": "Regret (kukkucca) traps attention in unchangeable past events rather than allowing clear contact with the present."
+    },
+    {
+      "stream": "Health Psychology",
+      "concept": "Hostility's somatic cost",
+      "relation": "The sutta's depiction of anger ruining appearance, sleep, and social bonds parallels empirical links between chronic hostility, insomnia, and isolation."
+    }
+  ],
+  "keyTakeaway": "Dosa harms the angry person like a rival's curse and spans anger, fear, and grief (conditioned by lobha); recognizing it alongside kukkucca, issā, macchariya, and domanassa vedanā exposes its true root.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Dosa Constellation: Conditioning and Manifestations",
+    "caption": "How attachment and ignorance feed dosa-mūla-citta and its companion mental factors.",
+    "nodes": [
+      {
+        "label": "Lobha & Ignorance",
+        "description": "Attachment to pleasant things and belief that people/objects last set the condition for loss and fear."
+      },
+      {
+        "label": "Dosa-Mūla-Citta",
+        "description": "Aversion arises toward an unpleasant, threatened, or lost object, always paired with domanassa vedanā."
+      },
+      {
+        "label": "Primary Faces of Dosa",
+        "description": "Appears as anger, harsh speech, fear (of future/disease/death), or sadness/grief over loss."
+      },
+      {
+        "label": "Companion Cetasikas",
+        "description": "May arise with kukkucca (regret/worry), issā (envy), or macchariya (stinginess)."
+      },
+      {
+        "label": "Self-Harming Effects",
+        "description": "Degrades appearance, sleep, prosperity, friendships, and conditions unhappy future states."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Accompanying Akusala Cetasikas of Dosa-Mūla-Citta",
+      "caption": "Key mental factors linked with aversion-rooted consciousness (pp. 37–38).",
+      "headers": [
+        "Factor (Pāli)",
+        "English Term",
+        "Defining Moment of Arising"
+      ],
+      "rows": [
+        [
+          "Dosa",
+          "Aversion / Anger / Fear / Sadness",
+          "Citta dislikes or recoils from the present object; conditioned by lobha."
+        ],
+        [
+          "Kukkucca",
+          "Regret / Worry",
+          "Dwelling on bad deeds committed or good deeds omitted in the past."
+        ],
+        [
+          "Issā",
+          "Envy",
+          "Disliking that someone else enjoys pleasant things or success."
+        ],
+        [
+          "Macchariya",
+          "Stinginess",
+          "Not wishing others to share in one's own good fortune."
+        ],
+        [
+          "Domanassa vedanā",
+          "Unpleasant feeling",
+          "Always accompanies every dosa-mūla-citta."
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

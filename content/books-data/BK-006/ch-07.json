@@ -1,0 +1,75 @@
+{
+  "id": "BK-006-ch-07",
+  "order": 7,
+  "headline": "Sixfold Feelings, Impermanence, and the Khandhas of Clinging",
+  "sectionScope": "Chapter 2: The Five Khandhas (pages 15–16)",
+  "content": "Continuing the analysis of **bodily vs. mental feeling**, van Gorkom explains that painful bodily feeling accompanies the *vipākacitta* experiencing an unpleasant tactile object, whereas unpleasant *mental* feeling accompanies an **akusala citta** rooted in accumulated **dosa** (aversion). Although both are *nāma*, they arise from entirely different conditions. An **arahat**, having eradicated all defilements, can still experience *akusala vipāka* (bodily pain) while alive, yet never unpleasant *mental* feeling. The **Splinter Sutta** (*Kindred Sayings* I, *Māra-suttas*, ch. II, §3) illustrates this: when a splinter pierced the Buddha's foot at Rājagaha, the bodily pains were \"keen and sharp, acute, distressing and unwelcome,\" yet he bore them \"mindful and deliberate, nor was he cast down.\"\n\n**Sixfold Feelings and Dependent Contact.** Feelings are also classified **sixfold** by the six sense-doors (eyes, ears, nose, tongue, body-sense, and mind). Because each feeling arises and falls away with its accompanying *citta*, it differs moment by moment. In **Sickness II** (*Kindred Sayings* IV, *Saḷāyatana-vagga*, §8), the Buddha instructs a dying monk to dwell collected and composed: when pleasant, painful, or neutral feeling arises, he sees it depends on **contact**, and since contact is impermanent and compounded, feeling cannot be permanent either. Contemplating this transience, waning, and ceasing abandons the lurking tendency to lust for contact and feeling. Rather than clinging to vanished feelings—which, like the lute's sound (*Visuddhimagga* XX, 96), came from no store and persist nowhere—we are invited to be aware of the reality of the present moment.\n\n**The Remaining Khandhas and Upādānakkhandha.** The text briefly reviews each remaining aggregate as an impermanent reality observable directly: **saññākkhandha** marks every object so it can be recognized (even when we fail to recognize something, *saññā* still marks it); **saṅkhārakkhandha** appears in both beautiful factors (generosity, compassion) and unwholesome ones (anger, stinginess); and **viññāṇakkhandha** (*citta*) appears in seeing, hearing, smelling, tasting, touching, and thinking. For all non-arahats, these five aggregates are **upādānakkhandha**—\"khandhas of clinging\"—because we take body and mind for self, producing sorrow when they change. In the **Nakulapitar Sutta** (*Kindred Sayings* III, *Khandha-vagga*, §1), the Buddha advises the sick, elderly householder Nakulapitar: \"Though my body is sick, my mind shall not be sick.\" **Sāriputta** then explains that \"untaught many-folk\" regard each of the five *khandhas* as self, belonging to self, in self, or containing self—\"I am the body, body is mine\"—so when the *khandhas* alter, sorrow, grief, woe, lamentation, and despair inevitably follow.",
+  "keyTerms": [
+    {
+      "term": "Akusala Vipāka vs. Dosa",
+      "meaning": "Painful bodily feeling is karmic result (vipāka) still felt by arahats; unpleasant mental feeling is unwholesome aversion (dosa), eradicated upon arahatship."
+    },
+    {
+      "term": "Sixfold Feeling",
+      "meaning": "Feelings classified by contact through the six doors: eye, ear, nose, tongue, body-sense, and mind."
+    },
+    {
+      "term": "Upādānakkhandha",
+      "meaning": "'Khandhas of clinging'—the five aggregates regarded as 'I' or 'mine' by non-arahats, resulting in sorrow whenever they change."
+    },
+    {
+      "term": "Nakulapitar Principle",
+      "meaning": "The Buddha's counsel to the elderly householder Nakulapitar: 'Though my body is sick, my mind shall not be sick.'"
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Contemplative Psychology",
+      "concept": "Primary pain vs. secondary suffering ('the two darts')",
+      "relation": "The Splinter Sutta exemplifies experiencing sharp physical pain (vipāka) without adding mental distress or aversion (dosa)."
+    },
+    {
+      "stream": "Existential Phenomenology",
+      "concept": "Identity attachment and vulnerability to change",
+      "relation": "Sāriputta's analysis of Nakulapitar explains grief as the direct consequence of treating changeable aggregates as an owned or permanent self."
+    }
+  ],
+  "keyTakeaway": "All feelings arise from impermanent contact through the six doors and cease without leaving a trace; freeing the mind from taking the five khandhas as 'I' or 'mine' lets one experience bodily sickness without mental sickness.",
+  "diagram": {
+    "type": "cycle",
+    "title": "Clinging vs. Non-Clinging to the Five Khandhas",
+    "caption": "Contrasting Sāriputta's explanation of Nakulapitar's illness with Sickness II contemplation.",
+    "nodes": [
+      {
+        "label": "Contact at Six Doors",
+        "description": "Impermanent, compounded contact occurs through eye, ear, nose, tongue, body-sense, or mind."
+      },
+      {
+        "label": "Feeling Arises",
+        "description": "Pleasant, painful, or neutral feeling arises conditionally with its citta and vanishes immediately."
+      },
+      {
+        "label": "Self-View (Upādāna)",
+        "description": "Without insight, the untaught regard the khandhas as 'I am' or 'mine' (upādānakkhandha)."
+      },
+      {
+        "label": "Sorrow When Change Occurs",
+        "description": "Because conditioned khandhas alter and cease, grief, woe, lamentation, and despair inevitably follow."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Canonical Suttas Quoted in Chapter 2 (Pages 15–16)",
+      "caption": "Three Kindred Sayings discourses illustrating non-clinging to the five khandhas.",
+      "headers": ["Sutta", "Citation", "Core Lesson"],
+      "rows": [
+        ["The Splinter", "SN I, Māra-suttas, ch. II, §3", "Even with a splinter causing acute bodily pain (vipāka), the Buddha remains mindful and uncast-down (no dosa)."],
+        ["Sickness II", "SN IV, Saḷāyatana-vagga, §8", "Because feeling depends on impermanent contact, contemplating its waning abandons lust for pleasant, painful, or neutral feeling."],
+        ["Nakulapitar", "SN III, Khandha-vagga, §1", "'Though my body is sick, my mind shall not be sick' — Sāriputta warns against treating any of the five khandhas as self."]
+      ]
+    }
+  ],
+  "exercises": []
+}

@@ -1,0 +1,97 @@
+{
+  "id": "BK-006-ch-38",
+  "order": 38,
+  "headline": "Interruption of Bhavaṅga and the Seventeen-Moment Duration of Rūpa",
+  "sectionScope": "Chapter 12 (Part 2): Atīta-bhavaṅga, bhavaṅga-calana, bhavaṅgupaccheda, seventeen-moment lifespan of rūpa, incomplete processes, and transition to mind-door processes",
+  "content": "When a sense-object (*rūpa*) impinges on one of the five sense organs, three final *bhavaṅga-cittas* arise before the stream is broken so that the *pañca-dvārāvajjana-citta* (five-door-adverting consciousness) can turn toward the new object:\n\n1. ***Atīta-bhavaṅga* (past bhavaṅga):** the single moment of *bhavaṅga* that elapses right as contact occurs.\n2. ***Bhavaṅga-calana* (vibrating bhavaṅga):** disturbed by the impinging *rūpa*, though still experiencing only its own inherited rebirth object.\n3. ***Bhavaṅgupaccheda* (arrest-bhavaṅga):** the final *bhavaṅga* before the continuum is arrested and a doorway process commences.\n\nThese three names do not indicate distinct functions; every *bhavaṅga-citta* performs the single function of maintaining life-continuity. The labels simply mark their position immediately prior to interruption. Once the sense-door process concludes, the *bhavaṅga* stream resumes.\n\nBecause materiality (*rūpa*) rises and falls away more slowly than mentality (*nāma*), a single sense-object can be experienced by multiple successive *cittas* within one process. Commentaries express the duration of one *rūpa* comparatively as **seventeen moments of citta**—the exact count of a complete sense-door process including the three preceding *bhavaṅgas*. Yet each *citta* lasts shorter than a flash of lightning, far beyond ordinary counting or imagination.\n\nNot every process runs its full seventeen-moment course. If more than one *bhavaṅga* passes before *bhavaṅga-calana*, the *rūpa* expires before the full sequence completes. A process can also break off midway—for example, after *votthapana-citta* (determining-consciousness)—leaving no *kusala* or *akusala cittas* (as when the object is weak). Even earlier, sound may strike the ear-sense, causing *atīta-bhavaṅga* and *bhavaṅga-calana*, yet if *bhavaṅgupaccheda* does not arise, the ear-door process never starts and the sound is not heard.\n\nAfter a sense-door process ends and its *rūpa* has already fallen away, *bhavaṅga-cittas* intervene before a mind-door process swiftly arises to experience that just-vanished *rūpa*. Here only two concluding *bhavaṅgas* are counted—*bhavaṅga-calana* and *bhavaṅgupaccheda* (not *atīta-bhavaṅga*)—followed by *mano-dvārāvajjana-citta* (mind-door-adverting consciousness) and seven *akusala* or *kusala cittas* (or *kiriyacittas* for an arahat). Once the mind-door process ends, *bhavaṅga* resumes again.",
+  "keyTerms": [
+    {
+      "term": "atīta-bhavaṅga",
+      "meaning": "Past bhavaṅga; the single moment elapsing right as a sense-object impinges on a sense-door."
+    },
+    {
+      "term": "bhavaṅga-calana",
+      "meaning": "Vibrating bhavaṅga; disturbed by the new object without experiencing it."
+    },
+    {
+      "term": "bhavaṅgupaccheda",
+      "meaning": "Arrest-bhavaṅga; the last bhavaṅga moment before the stream is interrupted by an adverting citta."
+    },
+    {
+      "term": "votthapana-citta",
+      "meaning": "Determining-consciousness in a sense-door process; weak objects may terminate the process right here without javana."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Signal Processing",
+      "concept": "Threshold gating and refractory decay",
+      "relation": "A weak sense-object that vibrates bhavaṅga without arresting it mirrors a sub-threshold signal that dissipates before triggering a full downstream detection pipeline."
+    },
+    {
+      "stream": "Phenomenology",
+      "concept": "Immediate retention",
+      "relation": "The mind-door process apprehending a rūpa that has just fallen away parallels the retention of a sensory impression immediately after direct sensation ends."
+    }
+  ],
+  "keyTakeaway": "All three named pre-process bhavaṅgas share one continuity function; a rūpa lasts roughly seventeen citta-moments, so processes may complete, truncate after votthapana, or fail to start altogether, before bhavaṅga resumes and bridges into a mind-door process.",
+  "exercises": [],
+  "diagram": {
+    "type": "timeline",
+    "title": "Sense-Door Interruption Bridging to the Mind-Door Process",
+    "caption": "Comparative sequence from impinging rūpa through bhavaṅga arrest to post-sensory mind-door cognition.",
+    "nodes": [
+      {
+        "label": "1. Atīta-bhavaṅga",
+        "description": "One moment of bhavaṅga passes as the sense-object impinges on the sense-door."
+      },
+      {
+        "label": "2. Bhavaṅga-calana",
+        "description": "Bhavaṅga is disturbed ('vibrates') by the object, though still taking its inherited object."
+      },
+      {
+        "label": "3. Bhavaṅgupaccheda",
+        "description": "Stream is arrested so the sense-door-adverting citta can begin the sense-door process."
+      },
+      {
+        "label": "4. Sense-Door Process",
+        "description": "Experiences the rūpa within its comparative 17-moment lifespan (unless truncated early)."
+      },
+      {
+        "label": "5. Intervening Bhavaṅga",
+        "description": "Stream resumes briefly; ends with calana and upaccheda before the mind-door opens."
+      },
+      {
+        "label": "6. Mind-Door Process",
+        "description": "Mano-dvārāvajjana adverts to the just-vanished rūpa, followed by 7 javana cittas."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Pre-Process Bhavaṅga Moments: Sense-Door vs. Mind-Door",
+      "caption": "Structural comparison of the bhavaṅgas preceding each doorway process.",
+      "headers": [
+        "Doorway Type",
+        "Counted Pre-Process Bhavaṅgas",
+        "First Process Citta",
+        "Object Condition"
+      ],
+      "rows": [
+        [
+          "Five Sense-Doors",
+          "atīta-bhavaṅga, bhavaṅga-calana, bhavaṅgupaccheda (3)",
+          "pañca-dvārāvajjana-citta",
+          "Present rūpa lasting up to ~17 citta-moments"
+        ],
+        [
+          "Mind-Door (post-sensory)",
+          "bhavaṅga-calana, bhavaṅgupaccheda (2)",
+          "mano-dvārāvajjana-citta",
+          "Same rūpa, which has already fallen away"
+        ]
+      ]
+    }
+  ]
+}
