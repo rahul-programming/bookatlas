@@ -1,0 +1,123 @@
+{
+  "id": "BK-011-ch-10",
+  "order": 10,
+  "headline": "How to Practise the Bodhipakkhiya Dhammas: A Concise Roadmap Through the Seven Purifications",
+  "sectionScope": "Chapter IX: How to Practise the Bodhipakkhiya Dhammas, mapping the seven purifications (satta visuddhi), five concrete methods of mindful body contemplation, the six elements, and the three characteristics (pp. 99–101)",
+  "content": "Ledi Sayādaw opens Chapter IX with a direct operational rule: anyone who encounters a Buddha Sāsana must first establish purification of virtue (sīla-visuddhi) and then cultivate the requisites of enlightenment (bodhipakkhiya-dhamma) in order to enter the stream of the noble ones (ariya-sota). In practice, cultivating these requisites amounts to traversing the seven purifications (satta visuddhi). Two of the seven are conditional: purification of mind (citta-visuddhi) strictly concerns practitioners taking the tranquillity vehicle (though an editorial note observes that the Visuddhimagga also counts access concentration, upacāra-samādhi, within citta-visuddhi for insight meditation), while purification by knowledge and vision of what is and is not the path (maggāmagga-ñāṇadassana-visuddhi) addresses overly conceited or self-deceiving practitioners (adhimānika) who mistakenly believe they have attained paths and fruits when they have not. The remaining five purifications apply broadly to every type of practitioner.\n\nOf these five, purification of virtue consists in keeping ājīvaṭṭhamaka-sīla—the precepts culminating in right livelihood as the eighth. Purification of mind may be developed through mindful body contemplation using any of five practical entry points: (1) mindfulness of breathing (steady attention on out-and-in-breath at will in any posture); (2) the four postures (iriyāpatha: aware \"I am going\" when going, etc.); (3) clear comprehension (sati-sampajañña) of bodily activities; (4) the thirty-two bodily parts, especially the skin pentad (taca-pañcaka: head hair, body hair, nails, teeth, skin) or bones such as the skull; or (5) analytical discernment of physical and mental processes (nāma-rūpa) connected with the body.\n\nThe remaining four purifications advance progressively through direct insight into the six elements (dhātu). Purification of view (diṭṭhi-visuddhi) is accomplished when the six elements—earth (paṭhavī), water (āpo), fire (tejo), wind (vāyo), space (ākāsa), and consciousness (citta)—are analytically perceived. Purification by overcoming doubt (kaṅkhāvitaraṇa-visuddhi) is accomplished when their causes are clearly seen: kamma, consciousness (citta), temperature (utu), and nutriment (āhāra) for the first five elements, and the six corresponding sense objects for the six types of consciousness. Purification by knowledge and vision of the way (paṭipadā-ñāṇadassana-visuddhi) is attained when impermanence, suffering, and not-self are clearly discerned in those six elements. Finally, supramundane purification by knowledge and vision (lokuttara-ñāṇadassana-visuddhi) consists in the knowledge of the four holy paths (magga-ñāṇa), beginning with stream-entry.",
+  "keyTerms": [
+    {
+      "term": "Satta visuddhi",
+      "meaning": "The seven purifications whose progressive practice constitutes the practical cultivation of the thirty-seven bodhipakkhiya-dhammas."
+    },
+    {
+      "term": "Adhimānika",
+      "meaning": "A self-deceiving or overly conceited practitioner who falsely believes they have attained the holy paths and fruits, requiring maggāmagga-ñāṇadassana-visuddhi."
+    },
+    {
+      "term": "Taca-pañcaka",
+      "meaning": "The 'skin pentad'—the first five of the thirty-two bodily parts: head hair, body hair, nails, teeth, and skin."
+    },
+    {
+      "term": "Six elements (Dhātu)",
+      "meaning": "Earth (paṭhavī), water (āpo), fire (tejo), wind (vāyo), space (ākāsa), and consciousness (citta), used as the analytical focus for insight purifications."
+    },
+    {
+      "term": "Four material causes",
+      "meaning": "Kamma, consciousness (citta), temperature (utu), and nutriment (āhāra)—the conditions producing the first five elements."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Visuddhimagga Scholastic Tradition",
+      "concept": "Access Concentration (Upacāra-samādhi) in Insight",
+      "relation": "Where Ledi Sayādaw restricts citta-visuddhi to tranquillity practitioners in this abridged manual, the BPS editor cross-references the Visuddhimagga, noting that access concentration suffices as citta-visuddhi for dry-insight practice."
+    }
+  ],
+  "keyTakeaway": "Practising the bodhipakkhiya-dhammas means traversing the seven purifications: start with ājīvaṭṭhamaka-sīla, anchor the mind via one of five body-contemplation methods, analyze the six elements and their causes, see the three characteristics within them, and realize the path knowledge of stream-entry.",
+  "exercises": [
+    {
+      "title": "Five Entry Points for Mindful Body Contemplation & Insight Through the Six Elements",
+      "fullText": "1. Establish Virtue: Firmly undertake ājīvaṭṭhamaka-sīla (the precepts culminating in right livelihood as the eighth).\n2. Choose One Method of Mindful Body Contemplation:\n   (a) Mindfulness of breathing — rest attention on the out-and-in-breath whenever you wish, in any posture.\n   (b) Four postures (iriyāpatha) — when going, be aware \"I am going,\" and similarly while standing, sitting, or lying down.\n   (c) Clear comprehension (sati-sampajañña) of bodily activities.\n   (d) Thirty-two parts of the body — focus steadily on the skin pentad (taca-pañcaka: hair of the head, hair of the body, nails, teeth, skin) or on the bones (starting with the skull).\n   (e) Analytical discernment of the physical and mental processes (nāma-rūpa) connected with the body.\n3. Diṭṭhi-visuddhi (Purification of View): Analytically perceive the six elements — paṭhavī (earth), āpo (water), tejo (fire), vāyo (wind), ākāsa (space), and citta (consciousness).\n4. Kaṅkhāvitaraṇa-visuddhi (Overcoming Doubt): Clearly see the causes of the first five elements (kamma, consciousness, temperature, and nutriment) and the causes of the six types of consciousness (the corresponding six objects of perception).\n5. Paṭipadā-ñāṇadassana-visuddhi (Knowledge & Vision of the Way): Clearly perceive the three characteristics — impermanence, suffering, and not-self — operating in the six elements."
+    }
+  ],
+  "diagram": {
+    "type": "flow",
+    "title": "Practical Sequence Through the Seven Purifications (Satta Visuddhi)",
+    "caption": "How Ledi Sayādaw maps Chapter IX into actionable stages leading from virtue to path knowledge.",
+    "nodes": [
+      {
+        "label": "1. Sīla-visuddhi",
+        "description": "Keep ājīvaṭṭhamaka-sīla (precepts ending with right livelihood)."
+      },
+      {
+        "label": "2. Citta-visuddhi / Body Contemplation",
+        "description": "Anchor mindfulness via breath, postures, clear comprehension, 32 parts (taca-pañcaka), or nāma-rūpa."
+      },
+      {
+        "label": "3. Diṭṭhi-visuddhi",
+        "description": "Analytically discern the six elements: paṭhavī, āpo, tejo, vāyo, ākāsa, citta."
+      },
+      {
+        "label": "4. Kaṅkhāvitaraṇa-visuddhi",
+        "description": "See causes: kamma, citta, utu, āhāra (5 elements) and 6 sense objects (consciousness)."
+      },
+      {
+        "label": "5–6. Path vs. Not-Path & Way Knowledge",
+        "description": "Guard against self-deception (adhimānika) and see anicca, dukkha, anattā in the six elements."
+      },
+      {
+        "label": "7. Lokuttara-ñāṇadassana-visuddhi",
+        "description": "Realize supramundane knowledge of the four holy paths (magga-ñāṇa)."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Scope and Completion Criteria of the Seven Purifications",
+      "caption": "Summary of Chapter IX (pp. 99–101).",
+      "headers": [
+        "Purification",
+        "Who It Concerns",
+        "Completion Criterion"
+      ],
+      "rows": [
+        [
+          "Sīla-visuddhi (Virtue)",
+          "All practitioners",
+          "Keeping ājīvaṭṭhamaka-sīla (right livelihood as the 8th)"
+        ],
+        [
+          "Citta-visuddhi (Mind)",
+          "Tranquillity practitioners (or access concentration per Visuddhimagga)",
+          "Steady attention on one of the five body-contemplation objects"
+        ],
+        [
+          "Diṭṭhi-visuddhi (View)",
+          "All practitioners",
+          "Analytically perceiving the six elements (dhātu)"
+        ],
+        [
+          "Kaṅkhāvitaraṇa-visuddhi (Overcoming Doubt)",
+          "All practitioners",
+          "Seeing kamma, citta, utu, āhāra as causes of the 5 elements and 6 objects as causes of consciousness"
+        ],
+        [
+          "Maggāmagga-ñāṇadassana-visuddhi (Path/Not-Path)",
+          "Self-deceiving practitioners (adhimānika)",
+          "Distinguishing genuine path progress from false claims"
+        ],
+        [
+          "Paṭipadā-ñāṇadassana-visuddhi (Way Knowledge)",
+          "All practitioners",
+          "Clearly perceiving impermanence, suffering, and not-self in the six elements"
+        ],
+        [
+          "Lokuttara-ñāṇadassana-visuddhi (Supramundane)",
+          "All practitioners",
+          "Knowledge pertaining to the four holy paths (magga-ñāṇa)"
+        ]
+      ]
+    }
+  ]
+}

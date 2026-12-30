@@ -1,0 +1,663 @@
+{
+  "ideaCards": [
+    {
+      "id": "IC-01",
+      "type": "Principle",
+      "title": "The Thirty-Seven Requisites as One System",
+      "content": "The bodhipakkhiya-dhammas organize into seven progressive groups—4 foundations of mindfulness, 4 right efforts, 4 bases of success, 5 controlling faculties, 5 mental powers, 7 enlightenment factors, and 8 path factors—all built from just fourteen pure mental factors (sobhana-cetasika)."
+    },
+    {
+      "id": "IC-02",
+      "type": "Principle",
+      "title": "Knowledge and Conduct (Vijjā-Caraṇa)",
+      "content": "Morality (sīla) and concentration (samādhi) form conduct (caraṇa), while wisdom (paññā) forms knowledge (vijjā). Both are indispensable: conduct without wisdom is blind, and wisdom without conduct is paralyzed."
+    },
+    {
+      "id": "IC-03",
+      "type": "Practice",
+      "title": "Mindful Body Contemplation as the Anchor",
+      "content": "Kāyagatā-sati establishes the steady foothold needed for both samatha and vipassanā. Five practical entry points are breath (ānāpānasati), four postures (iriyāpatha), clear comprehension (sati-sampajañña), the 32 parts (or taca-pañcaka / skull), and nāma-rūpa analysis."
+    },
+    {
+      "id": "IC-04",
+      "type": "Warning",
+      "title": "Three Layers of Wrong View (Diṭṭhi)",
+      "content": "Wrong view manifests on three depths: coarse transgression in deed and speech (vītikkama), mental obsession during thought contact (pariyuṭṭhāna), and latent proclivity embedded across aeons of rebirth (anusaya). Virtue checks the first, concentration the second, and only insight wisdom uproots the third."
+    },
+    {
+      "id": "IC-05",
+      "type": "Practice",
+      "title": "The Four Bases of Success (Iddhipāda)",
+      "content": "Zeal (chanda), energy (viriya), mind/will (citta), and investigation (vīmaṃsā) empower practitioners to conceive and complete higher training. Without at least one strong iddhipāda, disciples dismiss liberation as impossible and receive at most superficial benefits of the Sāsana."
+    },
+    {
+      "id": "IC-06",
+      "type": "Contrast",
+      "title": "Controlling Faculties (Indriya) vs. Mental Powers (Bala)",
+      "content": "Faith, energy, mindfulness, concentration, and wisdom act as controlling faculties (indriya) when governing the mind in meditative training, and as unshakable powers (bala) when capable of resisting their five unwholesome opposites: craving/faithlessness, laziness, absentmindedness, distraction, and delusion."
+    },
+    {
+      "id": "IC-07",
+      "type": "Principle",
+      "title": "Viveka-nissita vs. Vaṭṭa-nissita Virtue",
+      "content": "Only virtue dependent on detachment (viveka-nissita) and aimed at ending rebirths belongs genuinely to the bodhipakkhiya class. Virtue pursued for worldly honors or celestial rebirths remains vaṭṭa-nissita, tethered to the three rounds of defilement, kamma, and resultants."
+    },
+    {
+      "id": "IC-08",
+      "type": "Practice",
+      "title": "Ājīvaṭṭhamaka-sīla: The Eightfold Morality Baseline",
+      "content": "Morality culminating in right livelihood as the eighth comprises abstention from three bodily and four verbal misdeeds for layfolk (refined by 8 or 10 precepts), and the 227 Vinaya rules for monks. Undertaken to dissolve diṭṭhi-anusaya, it serves as the soil for all later purifications."
+    },
+    {
+      "id": "IC-09",
+      "type": "Contrast",
+      "title": "Pure Insight vs. Tranquillity-Preceded Path",
+      "content": "A suddha-vipassanā-yānika bypasses jhāna absorption and enters insight directly via emptiness, conditionless, and desireless concentration. A samatha-vipassanā-yānika first develops preparatory, access, and attainment concentration (jhāna) before turning to those same three insight concentrations."
+    },
+    {
+      "id": "IC-10",
+      "type": "Principle",
+      "title": "Co-existence vs. Antecedent Purity",
+      "content": "In the five middle mundane purifications, sīla-visuddhi does not blend directly with the meditative factors because its object differs; it supports them as antecedent soil. Only in the seventh, supramundane purification do all eight path factors operate simultaneously (saha-jāta) on one object."
+    },
+    {
+      "id": "IC-11",
+      "type": "Principle",
+      "title": "The Irreversible Stream of Dhamma (Dhamma-sota)",
+      "content": "At stream-entry (sotāpatti-magga), right view replaces personality-belief with constancy of progress (niyāma). From that anchor, right thought, speech, action, livelihood, effort, mindfulness, and concentration grow (pahoti / vaddhati) sequentially across rebirths until Anupādisesa-Nibbāna."
+    },
+    {
+      "id": "IC-12",
+      "type": "Practice",
+      "title": "Insight Through the Six Elements (Dhātu)",
+      "content": "Discerning earth, water, fire, wind, space, and consciousness fulfills purification of view; seeing their causes (kamma, citta, utu, āhāra, and six sense objects) overcomes doubt; perceiving impermanence, suffering, and not-self within them achieves knowledge and vision of the way."
+    },
+    {
+      "id": "IC-13",
+      "type": "Warning",
+      "title": "Guarding Against Self-Deception (Adhimānika)",
+      "content": "Purification by knowledge and vision of what is and is not the path (maggāmagga-ñāṇadassana-visuddhi) exists specifically for overly conceited or self-deceiving practitioners who mistake preliminary insight experiences for actual noble paths and fruits."
+    },
+    {
+      "id": "IC-14",
+      "type": "Contrast",
+      "title": "Worldly Heritage (Āmisa) vs. Dhamma Heritage",
+      "content": "The Buddha's legacy has two forms: material requisites (food, robes, dwelling, medicines) and Dhamma heritage (the 3 trainings, 7 purifications, and 37 requisites). Only the latter liberates heirs from saṃsāra."
+    },
+    {
+      "id": "IC-15",
+      "type": "Contrast",
+      "title": "Stable (Niyata) vs. Unstable (Aniyata) Heirs",
+      "content": "Worldlings (puthujjana) shift refuges and doctrines across lives because their goodness is temporary (tadaṅga) and swallowed by personality-belief. Stream-enterers who see anicca and anattā become stable heirs who never revert to false teachers."
+    },
+    {
+      "id": "IC-16",
+      "type": "Practice",
+      "title": "The Three-Hour Daily Target for Insight",
+      "content": "Ledi Sayādaw advises wise practitioners seeking to become stable \"Bon-sin-san\" heirs to maintain ājīvaṭṭhamaka-sīla, anchor mindful body contemplation, and devote at least three hours daily to perceiving impermanence, suffering, or not-self in the five aggregates."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Eyes and Limbs / Eyes and Wings (Ch. I / Introduction)",
+      "explanation": "Knowledge (vijjā / paññā) resembles a person's eyes or a bird's eyes, while conduct (caraṇa / sīla and samādhi) resembles limbs or wings. Virtue and concentration without wisdom leave one strong-limbed but blind; wisdom without conduct leaves one sharp-eyed but crippled."
+    },
+    {
+      "title": "Training the Young Calf (Ch. II)",
+      "explanation": "Purification of virtue (sīla-visuddhi) resembles herding and penning a young calf so it cannot trample others' property and incur liability; likewise, virtue reins in unwholesome bodily, verbal, and mental kamma, while kāyagatā-sati ties the calf securely to a post."
+    },
+    {
+      "title": "The Three Fires of a Matchbox (Ch. III)",
+      "explanation": "The transferred flame burning another object resembles coarse wrong view in deed and speech (vītikkama-diṭṭhi); the flame burning the matchstick itself resembles mental obsession (pariyuṭṭhāna-diṭṭhi); and the latent fire inside the matchbox resembles deep-seated proclivity (anusaya-diṭṭhi) across saṃsāra."
+    },
+    {
+      "title": "Country Ruled by a Just and Lawful King (Ch. V)",
+      "explanation": "A practitioner who cultivates the five controlling faculties (indriya) resembles a well-governed kingdom of the central region: calm, orderly, undisturbed by competing theories, and firmly grounded in the Buddha's single path."
+    },
+    {
+      "title": "Milling and Carding Cotton Seeds (Ch. VII)",
+      "explanation": "Just as cotton seeds are milled and carded repeatedly to yield pure cotton wool, repeatedly examining the five aggregates under vipassanā insight develops dhammavicaya-sambojjhaṅga, the enlightenment factor of investigation of Dhamma."
+    },
+    {
+      "title": "Prisoner, Besieged Town, Trapped Fish, Caged Bird (Ch. VIII)",
+      "explanation": "Like a prisoner in jail, someone encircled by enemy troops or forest fire, a fish in a net, or a bird in a cage—unable to eat or sleep for thinking solely of escape—the earnest practitioner generates thoughts of renunciation (nekkhamma-saṅkappa) to break free from past and future unwholesome kamma."
+    },
+    {
+      "title": "Trees Growing in Soil (Ch. VIII)",
+      "explanation": "Just as trees draw their support from the earth, the six subsequent purifications—beginning with purification of mind—grow out of the soil of purification of virtue (sīla-visuddhi) as antecedent purity."
+    },
+    {
+      "title": "Five Great Himalayan Rivers Flowing to the Ocean (Ch. VIII)",
+      "explanation": "Just as the great rivers issuing from the Himalayas never flow uphill backward but descend continuously to the ocean, noble stream-enterers (sotāpannas) never regress to worldlinghood; they flow steadily along the dhamma-sota toward Anupādisesa-Nibbāna."
+    },
+    {
+      "title": "Sunrise Dispelling Night & Cataract Surgery (Ch. VIII)",
+      "explanation": "The arising of right view at stream-entry resembles both the rising sun permanently ending darkness and a blind person cured of cataracts who suddenly sees earth, mountains, sky, sun, moon, and stars clearly for life."
+    },
+    {
+      "title": "Raindrops on Red-Hot Embers vs. Raindrops in a Great Lake (Ch. X)",
+      "explanation": "A worldling's occasional virtue, concentration, and wisdom fall like raindrops into an ocean of burning embers (personality-belief) and vanish. A stream-enterer's trainings fall like raindrops into a great lake, enduring steadily across future rebirths."
+    },
+    {
+      "title": "Wishing Tree vs. Tree of Misery (Ch. X)",
+      "explanation": "Rare human rebirth (manussatta-dullābha) becomes a tree bearing bitter fruits of lower worlds when worldlings chase false teachers and wrong doctrines, instead of a great wishing tree yielding fortunate rebirths and liberation."
+    }
+  ],
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "Complete Book Synthesis: Sections 01–11 (Full Arc)",
+      "caption": "End-to-end overview of every section in The Requisites of Enlightenment by Ledi Sayādaw.",
+      "headers": [
+        "Section",
+        "Headline & Focus",
+        "Key Concepts & Terms",
+        "Core Takeaway"
+      ],
+      "rows": [
+        [
+          "Sec. 01",
+          "Front Matter, Prefaces, and Introduction: Capacity, Vijjā–Caraṇa, and the Urgency of Practice",
+          "Bodhipakkhiya-dhamma, Niyata-vyākaraṇa, Vijjā and Caraṇa, Dhammantarāya / Puññantarāya",
+          "Because the present age belongs to neyya and padaparama individuals without sure predictions, passive waiting wastes a rare Buddha Sāsana; practitioners must reject defeatist dhammantarāya views, gather both conduct (caraṇa) and the rare Sāsana-exclusive seeds of paramattha wisdom (vijjā), and cultivate mature, genuine samatha and vipassanā seeds rather than hollow imitations."
+        ],
+        [
+          "Sec. 02",
+          "Chapter I: The Requisites of Enlightenment (Bodhipakkhiya-dhamma)",
+          "Bodhipakkhiya-dhamma, Padaṭṭhāna, Sambhāra, Upanissaya",
+          "The thirty-seven bodhipakkhiya-dhammas are not passive virtues but active mental phenomena arranged in seven groups that serve as the proximate causes, requisite ingredients, and sufficient conditions for supramundane path-knowledge (magga-ñāṇa)."
+        ],
+        [
+          "Sec. 03",
+          "Chapter II: The Foundations of Mindfulness (Satipaṭṭhāna)",
+          "Satipaṭṭhāna, Kāyagatāsati, Taca-pañcaka, Paṭikkūla-manasikāra / Vaṇṇa-manasikāra",
+          "Because the untrained mind naturally drifts toward evil like water downhill, body contemplation (kāyagatāsati) is the indispensable first stage of mind mastery—anchoring attention for one or two hours at will so practitioners gain rudder control over their saṃsāric drift, taste the cooling peace of the Deathless (amata), and prepare for samatha or pure vipassanā."
+        ],
+        [
+          "Sec. 04",
+          "Chapter III: The Four Right Efforts (Sammāpadhāna)",
+          "Sammāpadhāna / Ātāpaviriya, Pahitatta, Vītikkama / Pariyuṭṭhāna / Anusaya, Anattā-bhāvanā",
+          "Both past unpaid unwholesome debts (uppanna) and infinite future evil deeds (anuppanna) spring from sakkāya-diṭṭhi; therefore, the true task of the Four Right Efforts (sammāpadhāna) is to exert unyielding ātāpaviriya through anattā-bhāvanā to eradicate wrong view on its latent (anusaya) plane, turning unstable mundane virtues into permanent supramundane stability (niyāma)."
+        ],
+        [
+          "Sec. 05",
+          "The Four Bases of Success (Iddhipāda): Zeal, Energy, Ardour, and Investigation",
+          "Iddhi / Siddhi, Iddhipāda, Abhiññā-siddhi, Pariññā-siddhi",
+          "Spiritual stagnation stems not from hopeless inability but from lacking any of the four iddhipādas—zeal, energy, ardent absorption, or investigation; once even one basis is deliberately cultivated, steady progress toward the five completions (iddhis) becomes assured."
+        ],
+        [
+          "Sec. 06",
+          "The Five Controlling Faculties (Indriya): Sovereign Mastery Over the Mind",
+          "Indriya, Pakati- vs. Bhāvanā-saddhā, Kāyika- & Cetasika-viriya, Aveccappasāda",
+          "True spiritual sovereignty requires elevating faith, energy, mindfulness, concentration, and wisdom from their ordinary (pakati) level to meditatively developed (bhāvanā) controlling faculties, each verified by its unmistakable dominance over its canonical testing ground."
+        ],
+        [
+          "Sec. 07",
+          "The Five Mental Powers (Bala): Five Commanders Against Their Opposing Forces",
+          "Bala, Ariya-vaṃsa, Paṭipakkha-akusala-dhamma, Pariyatti-paññā vs. Bhāvanā-paññā",
+          "The five mental powers must be cultivated as an integrated team to defeat craving, laziness, absent-mindedness, distraction, and delusion; blaming unfavourable times or weak pāramī merely masks a failure to forge the builder's tools through satipaṭṭhāna."
+        ],
+        [
+          "Sec. 08",
+          "The Seven Factors of Enlightenment (Bojjhaṅga): Maturing Into Supramundane Awakening",
+          "Sambojjhaṅga, Dhammavicaya, Tatramajjhattatā, Suññatā / Animitta / Appaṇihita Samādhi",
+          "The seven bojjhaṅgas unify mindfulness, wisdom, and energy—already developed in earlier groups—with joy, tranquillity, concentration, and equanimity; cultivated toward detachment, dispassion, cessation, and relinquishment of the four upadhis, they fledge the practitioner for supramundane flight."
+        ],
+        [
+          "Sec. 09",
+          "The Eight Path Factors (Maggaṅga): From Virtue and Concentration to the Unreversible Stream of Dhamma",
+          "Maggaṅga, Viveka-nissita vs. Vaṭṭa-nissita sīla, Virati-cetasikā, Sammā-saṅkappa (Vitakka)",
+          "All eight path factors converge simultaneously only in supramundane insight, anchored in detachment-oriented virtue (ājīvaṭṭhamaka-sīla) and culminating at stream-entry (sotāpatti-magga)—the irreversible dhamma-sota leading from right view through right concentration to Anupādisesa-Nibbāna."
+        ],
+        [
+          "Sec. 10",
+          "How to Practise the Bodhipakkhiya Dhammas: A Concise Roadmap Through the Seven Purifications",
+          "Satta visuddhi, Adhimānika, Taca-pañcaka, Six elements (Dhātu)",
+          "Practising the bodhipakkhiya-dhammas means traversing the seven purifications: start with ājīvaṭṭhamaka-sīla, anchor the mind via one of five body-contemplation methods, analyze the six elements and their causes, see the three characteristics within them, and realize the path knowledge of stream-entry."
+        ],
+        [
+          "Sec. 11",
+          "The Heritage of the Sāsana: Worldly vs. Dhamma Legacies, Stable Heirs, and the Reference Apparatus",
+          "Sāsana-dāyajja / Buddha-dāyajja, Vaṭṭa-nissita vs. Vivaṭṭa-nissita, Niyata vs. Aniyata (Stable vs. Unstable), Puthujjana (Worldling)",
+          "The thirty-seven requisites of enlightenment are the Buddha's true heritage—far surpassing material requisites—and anyone with wisdom can become a stable, irreversible heir by grounding themselves in ājīvaṭṭhamaka-sīla, mindful body contemplation, and at least three hours of daily insight into impermanence, suffering, and not-self."
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "label": "The Requisites of Enlightenment",
+    "description": "Complete concept map covering all 11 sections, 37 requisites of enlightenment, Pāli terms, practices, and structural models.",
+    "children": [
+      {
+        "label": "Sec. 01: Front Matter, Prefaces, and Introduction: Capacity, Vijjā–Caraṇa, and the Urgency of Practice",
+        "description": "Publication Data (BPS BP412S), Table of Contents, Editor's & Translator's Prefaces, and Full Introduction (Four Classes of Individuals, Three Patients, Age of Ariyas, Vijjā & Caraṇa, Order of Practice, Adhikāra, and Wrong Teachings)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Because the present age belongs to neyya and padaparama individuals without sure predictions, passive waiting wastes a rare Buddha Sāsana; practitioners must reject defeatist dhammantarāya views, gather both conduct (caraṇa) and the rare Sāsana-exclusive seeds of paramattha wisdom (vijjā), and cultivate mature, genuine samatha and vipassanā seeds rather than hollow imitations."
+          },
+          {
+            "label": "Bodhipakkhiya-dhamma",
+            "description": "Literally 'requisites' or qualities forming part of enlightenment (bodhi); the seven groups totaling thirty-seven practices that constitute the distilled essence of the Tipiṭaka."
+          },
+          {
+            "label": "Niyata-vyākaraṇa",
+            "description": "A 'sure prediction' made by a Buddha guaranteeing future attainment of liberation; without it (aniyata), even ripe pāramīs do not guarantee release without active effort."
+          },
+          {
+            "label": "Vijjā and Caraṇa",
+            "description": "Knowledge (paññā into paramattha realities like nāma, rūpa, and the four great primaries) and conduct (sīla and samādhi). Like eyes and limbs, both are required to meet a future Buddha and awaken."
+          },
+          {
+            "label": "Dhammantarāya / Puññantarāya",
+            "description": "Obstruction to the Dhamma (discouraging sīla, samādhi, or paññā, or declaring liberation impossible today) and obstruction to merit (discouraging dāna)."
+          },
+          {
+            "label": "Adhikāra",
+            "description": "Assiduous, successful practice generating mature seeds of samatha (nimittas) and vipassanā (nāma-rūpa insight, sammasana-ñāṇa, udayabbaya-ñāṇa), as opposed to mere imitation recitation."
+          },
+          {
+            "label": "Dvi-hetuka / Ti-hetuka / Ahetuka",
+            "description": "Rebirth conditions possessing two good roots (alobha, adosa — unable to awaken in this life), three good roots (adding amoha — capable of awakening), or zero good roots."
+          },
+          {
+            "label": "Practice: Minimum Essential Practice for Padaparama and Busy Lay Practitioners",
+            "description": "Full technique / practice instruction included in chapter."
+          },
+          {
+            "label": "Model: The Four Classes of Individuals Encountering a Buddha Sāsana",
+            "description": "Adapted from Puggalapaññatti (p. 160) and Aṅguttara Nikāya (AN 4:133) as presented in the Introduction."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 02: Chapter I: The Requisites of Enlightenment (Bodhipakkhiya-dhamma)",
+        "description": "Chapter I (Enumeration and Definition of the Seven Groups Totaling Thirty-Seven Requisites)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The thirty-seven bodhipakkhiya-dhammas are not passive virtues but active mental phenomena arranged in seven groups that serve as the proximate causes, requisite ingredients, and sufficient conditions for supramundane path-knowledge (magga-ñāṇa)."
+          },
+          {
+            "label": "Bodhipakkhiya-dhamma",
+            "description": "Mental phenomena forming part (pakkhiya) of awakening (bodhi, specifically magga-ñāṇa), totaling thirty-seven factors across seven groups."
+          },
+          {
+            "label": "Padaṭṭhāna",
+            "description": "Proximate cause—the immediate supporting condition enabling path-knowledge (magga-ñāṇa) to arise."
+          },
+          {
+            "label": "Sambhāra",
+            "description": "Requisite ingredients accumulated toward enlightenment."
+          },
+          {
+            "label": "Upanissaya",
+            "description": "Bases or sufficient conditions for the realization of path-knowledge (magga-ñāṇa)."
+          },
+          {
+            "label": "Model: Architecture of the Requisites of Enlightenment",
+            "description": "How the seven groups of bodhipakkhiya-dhammas converge upon magga-ñāṇa."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 03: Chapter II: The Foundations of Mindfulness (Satipaṭṭhāna)",
+        "description": "Chapter II (Definition of Satipaṭṭhāna, the Four Foundations, the Problem of the Untrained Mind, Four Similes, Kāyagatāsati Methods, and the Flavour of Amata)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Because the untrained mind naturally drifts toward evil like water downhill, body contemplation (kāyagatāsati) is the indispensable first stage of mind mastery—anchoring attention for one or two hours at will so practitioners gain rudder control over their saṃsāric drift, taste the cooling peace of the Deathless (amata), and prepare for samatha or pure vipassanā."
+          },
+          {
+            "label": "Satipaṭṭhāna",
+            "description": "Firmly established mindfulness (bhusaṃ tiṭṭhati'ti paṭṭhānaṃ), cultivated across four domains: body (kāya), feelings (vedanā), mind (citta), and mind-objects (dhamma)."
+          },
+          {
+            "label": "Kāyagatāsati",
+            "description": "Mindful contemplation directed at the body (breath, postures, clear comprehension, elements, bones, or thirty-two parts), functioning as the first stage of mastery over the mind."
+          },
+          {
+            "label": "Taca-pañcaka",
+            "description": "The 'group ending with skin as the fifth'—kesā (head hair), lomā (body hair), nakhā (nails), dantā (teeth), and taco (skin)—whose firm contemplation accomplishes kāyagatāsati."
+          },
+          {
+            "label": "Paṭikkūla-manasikāra / Vaṇṇa-manasikāra",
+            "description": "Two modes of attending to the thirty-two body parts: contemplating loathsomeness (leading to 1st jhāna) vs. contemplating colour/appearance (leading up to all eight samāpattis)."
+          },
+          {
+            "label": "Amata",
+            "description": "The 'Deathless'—a term for Nibbāna (here referencing the cool peacefulness of kilesa-nibbāna experienced in preliminary degree when kāyagatāsati cools the fever of an unsettled mind)."
+          },
+          {
+            "label": "Practice: Establishing Kāyagatāsati (Body Contemplation) — First Stage of Mind Mastery",
+            "description": "Full technique / practice instruction included in chapter."
+          },
+          {
+            "label": "Model: The Untamed Mind vs. The Mind Anchored by Kāyagatāsati",
+            "description": "Contrasting the two states across Ledi Sayādaw's four core similes in Chapter II."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 04: Chapter III: The Four Right Efforts (Sammāpadhāna)",
+        "description": "Chapter III (Definition of Ātāpaviriya & Pahitatta, Four Right Efforts, Uppanna/Anuppanna Akusala Kamma, Three Layers of Diṭṭhi, Match-Box Simile, and Arisen/Not-Arisen & Stable/Unstable Sīla, Samādhi, and Paññā)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Both past unpaid unwholesome debts (uppanna) and infinite future evil deeds (anuppanna) spring from sakkāya-diṭṭhi; therefore, the true task of the Four Right Efforts (sammāpadhāna) is to exert unyielding ātāpaviriya through anattā-bhāvanā to eradicate wrong view on its latent (anusaya) plane, turning unstable mundane virtues into permanent supramundane stability (niyāma)."
+          },
+          {
+            "label": "Sammāpadhāna / Ātāpaviriya",
+            "description": "Right Effort—intensive, zealous energy without unwillingness, expressed by the vow to let skin, sinews, and bones remain and flesh and blood dry up until the attainable goal is won (AN 2:1.5)."
+          },
+          {
+            "label": "Pahitatta",
+            "description": "Dedicated intention or resolution to adhere to meditative effort throughout one's life and die, if need be, while striving."
+          },
+          {
+            "label": "Vītikkama / Pariyuṭṭhāna / Anusaya",
+            "description": "The three layers of defilement and wrong view: overt transgression in deed/speech (vītikkama), mental obsession in thought (pariyuṭṭhāna), and latent disposition across saṃsāra (anusaya)."
+          },
+          {
+            "label": "Anattā-bhāvanā",
+            "description": "Meditation on non-self—unique to a Buddha Sāsana—which alone destroys sakkāya-diṭṭhi on the anusaya plane, eradicating both old and future akusala kammas."
+          },
+          {
+            "label": "Niyāma vs. Aniyāma",
+            "description": "Stability (unchangeable plane of ariyas) vs. instability (temporary, changeable plane of puthujjanas) across sīla, samādhi, and paññā."
+          },
+          {
+            "label": "Samuccheda-pahāna",
+            "description": "Abandonment by eradication—permanent uprooting of defilements by supramundane path-knowledge, never to arise again."
+          },
+          {
+            "label": "Practice: The Ātāpaviriya Resolution (Four Characteristics of Right Effort, AN 2:1.5)",
+            "description": "Full technique / practice instruction included in chapter."
+          },
+          {
+            "label": "Model: The Four Right Efforts (Sammāpadhāna)",
+            "description": "Fourfold exertion targeting unwholesome (akusala) and wholesome (kusala) dhammas across arisen and not-arisen states."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 05: The Four Bases of Success (Iddhipāda): Zeal, Energy, Ardour, and Investigation",
+        "description": "CHAPTER IV: The Bases of Success (Iddhipāda), pp. 58–65",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Spiritual stagnation stems not from hopeless inability but from lacking any of the four iddhipādas—zeal, energy, ardent absorption, or investigation; once even one basis is deliberately cultivated, steady progress toward the five completions (iddhis) becomes assured."
+          },
+          {
+            "label": "Iddhi / Siddhi",
+            "description": "Success, completion, or perfection (ijjhanaṃ iddhi). Within the Buddha Sāsana it denotes accomplishment across five domains of Dhamma-practice, not merely supernormal powers."
+          },
+          {
+            "label": "Iddhipāda",
+            "description": "Root or basis of success (iddhiyā pādo): the four foundational qualities—chanda (zeal), viriya (energy), citta (ardent mental absorption), and vīmaṃsā (investigation)—that propel a practitioner to supramundane attainment."
+          },
+          {
+            "label": "Abhiññā-siddhi",
+            "description": "Completion of acquiring special knowledge regarding ultimate realities (paramattha-dhammas), exemplified by thorough mastery of the Abhidhammattha-saṅgaha."
+          },
+          {
+            "label": "Pariññā-siddhi",
+            "description": "Completion of fully understanding dukkha-sacca through either the fourfold analysis (lakkhaṇa, rasa, paccupaṭṭhāna, padaṭṭhāna) or the three characteristics (anicca, dukkha, anattā)."
+          },
+          {
+            "label": "Saṃvega",
+            "description": "Spiritual urgency—a stirring up of the mind induced by contemplating the dangers and miseries of saṃsāra and the lower worlds."
+          },
+          {
+            "label": "Chandiddhipāda",
+            "description": "Zeal or overwhelming desire for the Dhamma so intense that no inner or outer obstacle can deter the practitioner, illustrated by King Dhammasoṇḍa."
+          },
+          {
+            "label": "Model: From the Four Bases of Success to the Five Completions",
+            "description": "How cultivating even one iddhipāda establishes the footing needed to achieve the five essential iddhis within the Buddha Sāsana."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 06: The Five Controlling Faculties (Indriya): Sovereign Mastery Over the Mind",
+        "description": "CHAPTER V: The Five Controlling Faculties (Indriya), pp. 65–76",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "True spiritual sovereignty requires elevating faith, energy, mindfulness, concentration, and wisdom from their ordinary (pakati) level to meditatively developed (bhāvanā) controlling faculties, each verified by its unmistakable dominance over its canonical testing ground."
+          },
+          {
+            "label": "Indriya",
+            "description": "Controlling faculty (indassa kammaṃ indriyaṃ—the act of ruling by rulers). The five faculties—saddhā, viriya, sati, samādhi, paññā—exercise sovereign control over mental instability."
+          },
+          {
+            "label": "Pakati- vs. Bhāvanā-saddhā",
+            "description": "Ordinary faith (pakati-saddhā) supports dāna, sīla, and rudimentary contemplation; developed faith (bhāvanā-saddhā) stabilizes attention in meditation and belongs to the bodhipakkhiya-dhammas."
+          },
+          {
+            "label": "Kāyika- & Cetasika-viriya",
+            "description": "Bodily energy (e.g., ascetic observances and reduced sleep) paired with mental energy (enthusiasm in bhāvanā-manasikāra); both are required for quick mastery over meditation."
+          },
+          {
+            "label": "Aveccappasāda",
+            "description": "Unshakeable faith grounded in access concentration (upacāra-samādhi) while reflecting on the noble qualities of the Buddha, Dhamma, and Sangha."
+          },
+          {
+            "label": "Ājīvaṭṭhamaka-nicca-sīla",
+            "description": "Permanent morality ending with right livelihood as the eighth precept—the unbroken, pure ethical foundation required for supramundane concentration."
+          },
+          {
+            "label": "Anubodha vs. Paṭivedha",
+            "description": "Theoretical knowledge of the Four Noble Truths (seeing reflected firelight at night) versus penetrative understanding realized by the Noble Ones (seeing the fire directly)."
+          },
+          {
+            "label": "Model: Cooperation and Bifurcation of the Five Controlling Faculties",
+            "description": "Faith, energy, and mindfulness act as kingmakers raising concentration and wisdom along either the samatha or vipassanā road (p. 69)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 07: The Five Mental Powers (Bala): Five Commanders Against Their Opposing Forces",
+        "description": "CHAPTER VI: The Five Mental Powers (Bala), pp. 76–85",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The five mental powers must be cultivated as an integrated team to defeat craving, laziness, absent-mindedness, distraction, and delusion; blaming unfavourable times or weak pāramī merely masks a failure to forge the builder's tools through satipaṭṭhāna."
+          },
+          {
+            "label": "Bala",
+            "description": "Mental power—unshaken (akampanaṭṭhena) by opposition and able to overpower its specific unwholesome opposite (paṭipakkha-akusala-dhamma)."
+          },
+          {
+            "label": "Ariya-vaṃsa",
+            "description": "The four traditional practices of the Noble Ones: contentment with any food, clothing, and dwelling, plus delight in meditation (bhāvanā)."
+          },
+          {
+            "label": "Paṭipakkha-akusala-dhamma",
+            "description": "The five unwholesome opposing forces paired against the powers: taṇhā (craving), kosajja (laziness), muṭṭhasacca (absent-mindedness), vikkhepa (distraction), and sammoha (delusion)."
+          },
+          {
+            "label": "Pariyatti-paññā vs. Bhāvanā-paññā",
+            "description": "Scriptural erudition (even knowledge of the entire Tipiṭaka) versus wisdom developed through meditation; only the latter dispels delusion (sammoha)."
+          },
+          {
+            "label": "Usabha Bull",
+            "description": "Commentarial simile for the five powers in neyya individuals: immensely potent if reared with meditative practice, dormant and wasted if treated like an ordinary animal."
+          },
+          {
+            "label": "Dvihetuka",
+            "description": "A being reborn with only two root-conditions (non-greed and non-hatred, lacking non-delusion), often used as an excuse by modern people to defer meditative effort."
+          },
+          {
+            "label": "Model: The Five Mental Powers Overcoming Their Five Opposites",
+            "description": "Sequential progression showing how deficiency in any single power halts neyya practitioners at the boundary of its opposing defilement (pp. 80–81)."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 08: The Seven Factors of Enlightenment (Bojjhaṅga): Maturing Into Supramundane Awakening",
+        "description": "CHAPTER VII: The Seven Factors of Enlightenment (Bojjhaṅga), pp. 85–90",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The seven bojjhaṅgas unify mindfulness, wisdom, and energy—already developed in earlier groups—with joy, tranquillity, concentration, and equanimity; cultivated toward detachment, dispassion, cessation, and relinquishment of the four upadhis, they fledge the practitioner for supramundane flight."
+          },
+          {
+            "label": "Sambojjhaṅga",
+            "description": "A constituent factor of sambodhi—supramundane path knowledge (lokuttara-magga-ñāṇa) that fully awakens to the Four Noble Truths."
+          },
+          {
+            "label": "Dhammavicaya",
+            "description": "Investigation of Dhamma (paññā-cetasika); repeatedly analysing the five aggregates under vipassanā-ñāṇa like cotton seeds being milled and carded."
+          },
+          {
+            "label": "Tatramajjhattatā",
+            "description": "The mental factor of equipoise manifesting as upekkhā-sambojjhaṅga once meditative practice becomes methodical and freed from anxious straining."
+          },
+          {
+            "label": "Suññatā / Animitta / Appaṇihita Samādhi",
+            "description": "Voidness, conditionless, and desireless concentration—the samādhi accompanying vipassanā-ñāṇa and the supramundane paths and fruitions."
+          },
+          {
+            "label": "Upadhi",
+            "description": "The four substrata of existence relinquished in higher bojjhaṅga cultivation: sense pleasures (kāmūpadhi), defilements (kilesūpadhi), kamma (kammūpadhi), and the five aggregates (khandhūpadhi)."
+          },
+          {
+            "label": "Model: Balanced Synergy of the Seven Factors of Enlightenment",
+            "description": "How the three active factors (sati, dhammavicaya, viriya) give rise to the three calming factors (passaddhi, samādhi, upekkhā) bridged by joy (pīti), culminating in sambodhi."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 09: The Eight Path Factors (Maggaṅga): From Virtue and Concentration to the Unreversible Stream of Dhamma",
+        "description": "Chapter VIII: The Eight Path Factors (Maggaṅga), covering the three path categories (sīla, samādhi, paññā), right thought, pure-insight vs. tranquillity-plus-insight vehicles, stream-entry (sotāpatti), and the eightfold dhamma-sota (pp. 90–98)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "All eight path factors converge simultaneously only in supramundane insight, anchored in detachment-oriented virtue (ājīvaṭṭhamaka-sīla) and culminating at stream-entry (sotāpatti-magga)—the irreversible dhamma-sota leading from right view through right concentration to Anupādisesa-Nibbāna."
+          },
+          {
+            "label": "Maggaṅga",
+            "description": "The eight factors of the Noble Eightfold Path grouped into wisdom (right view, right thought), morality (right speech, right action, right livelihood), and concentration (right effort, right mindfulness, right concentration)."
+          },
+          {
+            "label": "Viveka-nissita vs. Vaṭṭa-nissita sīla",
+            "description": "Virtue dependent on detachment and directed toward liberation (genuine bodhipakkhiya virtue) versus virtue seeking happy worldly or celestial rebirths within the round."
+          },
+          {
+            "label": "Virati-cetasikā",
+            "description": "The three mental factors of vocal and bodily abstention corresponding to right speech, right action, and right livelihood."
+          },
+          {
+            "label": "Sammā-saṅkappa (Vitakka)",
+            "description": "Right thought, the harbinger of wisdom included in the paññā group: thoughts of renunciation (nekkhamma), non-hate (abyāpāda), and non-harming (avihiṃsā)."
+          },
+          {
+            "label": "Ājīvaṭṭhamaka-sīla",
+            "description": "The eightfold morality culminating in right livelihood—observed as 3 bodily + 4 verbal abstentions by layfolk, or 227 Vinaya rules by monks—aimed at eroding wrong-view proclivity."
+          },
+          {
+            "label": "Suddha-vipassanā-yānika vs. Samatha-vipassanā-yānika",
+            "description": "The pure-insight practitioner who bypasses jhāna absorption versus the tranquillity-and-insight practitioner who attains jhāna before taking up vipassanā."
+          },
+          {
+            "label": "Dhamma-sota / Sotāpanna",
+            "description": "The irreversible stream of Dhamma entered at stream-entry (sotāpatti-magga), where niyāma (constancy of progress) ensures continuous ascent to Anupādisesa-Nibbāna."
+          },
+          {
+            "label": "Tihetuka vs. Ahetuka",
+            "description": "Rebirth consciousness endowed with all three wholesome roots (non-greed, non-hate, non-delusion) versus rebirth consciousness lacking all wholesome roots (e.g., animals in unhappy planes)."
+          },
+          {
+            "label": "Model: The Irreversible Stream of Dhamma (Dhamma-sota) from Magga Saṃyutta 1.1",
+            "description": "How each path factor grows (pahoti / vaddhati) sequentially once right view replaces personality-belief at stream-entry."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 10: How to Practise the Bodhipakkhiya Dhammas: A Concise Roadmap Through the Seven Purifications",
+        "description": "Chapter IX: How to Practise the Bodhipakkhiya Dhammas, mapping the seven purifications (satta visuddhi), five concrete methods of mindful body contemplation, the six elements, and the three characteristics (pp. 99–101)",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "Practising the bodhipakkhiya-dhammas means traversing the seven purifications: start with ājīvaṭṭhamaka-sīla, anchor the mind via one of five body-contemplation methods, analyze the six elements and their causes, see the three characteristics within them, and realize the path knowledge of stream-entry."
+          },
+          {
+            "label": "Satta visuddhi",
+            "description": "The seven purifications whose progressive practice constitutes the practical cultivation of the thirty-seven bodhipakkhiya-dhammas."
+          },
+          {
+            "label": "Adhimānika",
+            "description": "A self-deceiving or overly conceited practitioner who falsely believes they have attained the holy paths and fruits, requiring maggāmagga-ñāṇadassana-visuddhi."
+          },
+          {
+            "label": "Taca-pañcaka",
+            "description": "The 'skin pentad'—the first five of the thirty-two bodily parts: head hair, body hair, nails, teeth, and skin."
+          },
+          {
+            "label": "Six elements (Dhātu)",
+            "description": "Earth (paṭhavī), water (āpo), fire (tejo), wind (vāyo), space (ākāsa), and consciousness (citta), used as the analytical focus for insight purifications."
+          },
+          {
+            "label": "Four material causes",
+            "description": "Kamma, consciousness (citta), temperature (utu), and nutriment (āhāra)—the conditions producing the first five elements."
+          },
+          {
+            "label": "Practice: Five Entry Points for Mindful Body Contemplation & Insight Through the Six Elements",
+            "description": "Full technique / practice instruction included in chapter."
+          },
+          {
+            "label": "Model: Practical Sequence Through the Seven Purifications (Satta Visuddhi)",
+            "description": "How Ledi Sayādaw maps Chapter IX into actionable stages leading from virtue to path knowledge."
+          }
+        ]
+      },
+      {
+        "label": "Sec. 11: The Heritage of the Sāsana: Worldly vs. Dhamma Legacies, Stable Heirs, and the Reference Apparatus",
+        "description": "Chapter X: The Heritage of the Sāsana (abridged, pp. 102–107), followed by the book's Index (pp. 109–115), Pāli–English & English–Pāli Glossary (pp. 116–122), and BPS companion bibliography & publisher notes",
+        "children": [
+          {
+            "label": "Core Idea",
+            "description": "The thirty-seven requisites of enlightenment are the Buddha's true heritage—far surpassing material requisites—and anyone with wisdom can become a stable, irreversible heir by grounding themselves in ājīvaṭṭhamaka-sīla, mindful body contemplation, and at least three hours of daily insight into impermanence, suffering, and not-self."
+          },
+          {
+            "label": "Sāsana-dāyajja / Buddha-dāyajja",
+            "description": "The heritage of the Buddha's dispensation, divided into worldly heritage (āmisa: food, robes, dwelling, medicine) and Dhamma heritage (the 3 trainings, 7 purifications, and 37 requisites)."
+          },
+          {
+            "label": "Vaṭṭa-nissita vs. Vivaṭṭa-nissita",
+            "description": "Mundane Dhamma heritage aimed at worldly prestige or fortunate rebirths inside the three rounds (kilesa-, kamma-, vipāka-vaṭṭa) versus heritage directed toward Nibbāna (ending the rounds)."
+          },
+          {
+            "label": "Niyata vs. Aniyata (Stable vs. Unstable)",
+            "description": "Heritage that persists irreversibly across rebirths (in sotāpannas and higher ariyas) versus temporary (tadaṅga) heritage in worldlings that is absorbed by personality-belief."
+          },
+          {
+            "label": "Puthujjana (Worldling)",
+            "description": "Traditionally glossed as one who looks up to the faces of various teachers—wandering through saṃsāra changing refuges and doctrines without direct insight into anicca and anattā."
+          },
+          {
+            "label": "Manussatta-dullābha",
+            "description": "The rare and precious attainment of rebirth as a human being—either a wishing tree yielding good rebirths or, under false teachers, a tree bearing fruits of misery."
+          },
+          {
+            "label": "Bon-sin-san",
+            "description": "The Burmese term used by Ledi Sayādaw for a stream-enterer (sotāpanna) who ascends progressively through noble stages across rebirths as a stable heir of the Sāsana."
+          },
+          {
+            "label": "Uttamapurisa / Vipassanā / Paṭṭhāna Dīpanī",
+            "description": "Companion manuals by Ledi Sayādaw listed in the BPS back matter, contextualizing the Bodhipakkhiya Dīpanī within his wider exposition of insight and Abhidhamma."
+          },
+          {
+            "label": "Practice: Daily Minimum Practice to Become a Stable Heir of the Sāsana",
+            "description": "Full technique / practice instruction included in chapter."
+          },
+          {
+            "label": "Model: Taxonomy of the Heritage of the Sāsana (Sāsana-dāyajja)",
+            "description": "Complete classification of worldly vs. Dhamma heritage and stable vs. unstable heirs (pp. 102–107)."
+          }
+        ]
+      }
+    ]
+  }
+}

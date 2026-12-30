@@ -8,7 +8,7 @@
       "actual_chars": 346646,
       "pct_of_original": 37.2,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.127486+00:00"
+      "updatedAt": "2026-12-30T05:56:28.823010+00:00"
     },
     "BK-002": {
       "status": "verified",
@@ -18,7 +18,7 @@
       "actual_chars": 280061,
       "pct_of_original": 36.0,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.151961+00:00"
+      "updatedAt": "2026-12-30T05:56:28.839220+00:00"
     },
     "BK-003": {
       "status": "verified",
@@ -28,7 +28,7 @@
       "actual_chars": 196321,
       "pct_of_original": 36.2,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.168703+00:00"
+      "updatedAt": "2026-12-30T05:56:28.850458+00:00"
     },
     "BK-004": {
       "status": "verified",
@@ -38,7 +38,7 @@
       "actual_chars": 272077,
       "pct_of_original": 36.1,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.187531+00:00"
+      "updatedAt": "2026-12-30T05:56:28.865059+00:00"
     },
     "BK-005": {
       "status": "verified",
@@ -48,7 +48,7 @@
       "actual_chars": 155379,
       "pct_of_original": 38.2,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.200831+00:00"
+      "updatedAt": "2026-12-30T05:56:28.873519+00:00"
     },
     "BK-006": {
       "status": "verified",
@@ -58,7 +58,7 @@
       "actual_chars": 564470,
       "pct_of_original": 39.1,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.274360+00:00"
+      "updatedAt": "2026-12-30T05:56:28.918730+00:00"
     },
     "BK-007": {
       "status": "verified",
@@ -68,7 +68,7 @@
       "actual_chars": 559323,
       "pct_of_original": 37.0,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.311002+00:00"
+      "updatedAt": "2026-12-30T05:56:28.950194+00:00"
     },
     "BK-008": {
       "status": "verified",
@@ -78,7 +78,7 @@
       "actual_chars": 335566,
       "pct_of_original": 39.0,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.344127+00:00"
+      "updatedAt": "2026-12-30T05:56:28.975574+00:00"
     },
     "BK-009": {
       "status": "verified",
@@ -88,7 +88,7 @@
       "actual_chars": 228693,
       "pct_of_original": 36.8,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.363653+00:00"
+      "updatedAt": "2026-12-30T05:56:28.988941+00:00"
     },
     "BK-010": {
       "status": "verified",
@@ -98,7 +98,17 @@
       "actual_chars": 130923,
       "pct_of_original": 38.6,
       "errors": [],
-      "updatedAt": "2026-12-30T05:46:38.374993+00:00"
+      "updatedAt": "2026-12-30T05:56:28.996564+00:00"
+    },
+    "BK-011": {
+      "status": "verified",
+      "chapters_done": 11,
+      "target_chapters": 11,
+      "content_chars": 90214,
+      "actual_chars": 188626,
+      "pct_of_original": 38.2,
+      "errors": [],
+      "updatedAt": "2026-12-30T05:56:29.007985+00:00"
     }
   }
 }

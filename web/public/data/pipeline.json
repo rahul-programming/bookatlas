@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:46:38.791060+00:00",
+  "generatedAt": "2026-12-30T05:56:29.395984+00:00",
   "sourceFolder": "/home/antigravity/bookatlas/local-books",
   "quota": {
     "mode": "active",
@@ -23,13 +23,13 @@
     ]
   },
   "summary": {
-    "totalBooks": 10,
-    "verified": 10,
+    "totalBooks": 11,
+    "verified": 11,
     "inProgress": 0,
     "paused": 0,
     "pending": 0,
-    "chaptersDone": 289,
-    "chaptersTotal": 289
+    "chaptersDone": 300,
+    "chaptersTotal": 300
   },
   "queue": []
 }

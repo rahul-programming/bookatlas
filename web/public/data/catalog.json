@@ -1,6 +1,6 @@
 {
-  "totalBooks": 10,
-  "verifiedBooks": 10,
+  "totalBooks": 11,
+  "verifiedBooks": 11,
   "sourceFolder": "/home/antigravity/bookatlas/local-books",
   "books": [
     {
@@ -31,7 +31,7 @@
       "pctOfOriginal": 37.2,
       "targetChapters": 26,
       "chaptersDone": 26,
-      "contentHash": "bcf78ea938ea42c6"
+      "contentHash": "b4b7c1f08de1ba3a"
     },
     {
       "id": "BK-002",
@@ -61,7 +61,7 @@
       "pctOfOriginal": 36.0,
       "targetChapters": 21,
       "chaptersDone": 21,
-      "contentHash": "9dbf04642d90b482"
+      "contentHash": "330fe873d090c70b"
     },
     {
       "id": "BK-003",
@@ -91,7 +91,7 @@
       "pctOfOriginal": 36.2,
       "targetChapters": 17,
       "chaptersDone": 17,
-      "contentHash": "84f87ad47ecde6d3"
+      "contentHash": "04009e7d119f1420"
     },
     {
       "id": "BK-004",
@@ -121,7 +121,7 @@
       "pctOfOriginal": 36.1,
       "targetChapters": 18,
       "chaptersDone": 18,
-      "contentHash": "36151f221c4afa29"
+      "contentHash": "599fc3b3e7adb449"
     },
     {
       "id": "BK-005",
@@ -151,7 +151,7 @@
       "pctOfOriginal": 38.2,
       "targetChapters": 10,
       "chaptersDone": 10,
-      "contentHash": "6aef2b1f3aec4bba"
+      "contentHash": "c3afdbb48d8046b3"
     },
     {
       "id": "BK-006",
@@ -181,7 +181,7 @@
       "pctOfOriginal": 39.1,
       "targetChapters": 83,
       "chaptersDone": 83,
-      "contentHash": "144cb7da3ab9a66c"
+      "contentHash": "dec75dacb9b5984f"
     },
     {
       "id": "BK-007",
@@ -211,7 +211,7 @@
       "pctOfOriginal": 37.0,
       "targetChapters": 43,
       "chaptersDone": 43,
-      "contentHash": "f63a354dcfa04295"
+      "contentHash": "4cb12913c1463ea4"
     },
     {
       "id": "BK-008",
@@ -241,7 +241,7 @@
       "pctOfOriginal": 39.0,
       "targetChapters": 48,
       "chaptersDone": 48,
-      "contentHash": "ef92d1c8475998d3"
+      "contentHash": "a42a2129d2a68b78"
     },
     {
       "id": "BK-009",
@@ -271,7 +271,7 @@
       "pctOfOriginal": 36.8,
       "targetChapters": 15,
       "chaptersDone": 15,
-      "contentHash": "fc206c42688425e4"
+      "contentHash": "cb9a8de6aefe5f49"
     },
     {
       "id": "BK-010",
@@ -301,7 +301,37 @@
       "pctOfOriginal": 38.6,
       "targetChapters": 8,
       "chaptersDone": 8,
-      "contentHash": "0821de60f12d2c7e"
+      "contentHash": "1335d18490f7181a"
+    },
+    {
+      "id": "BK-011",
+      "slug": "the-requisites-of-enlightenment",
+      "stream": "philosophy-contemplative",
+      "streamName": "Philosophy & Contemplative",
+      "subtheme": "Core Doctrine & Liberation Path",
+      "tags": [
+        "bodhipakkhiya-dhamma",
+        "ledi-sayadaw",
+        "vipassana",
+        "enlightenment-factors"
+      ],
+      "tier": 1,
+      "priorityRank": 11,
+      "title": "The Requisites of Enlightenment",
+      "author": "Ledi Sayadaw",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (11 chapters).",
+      "bookClass": "local_book",
+      "status": "verified",
+      "sourceMode": "local_file",
+      "sourceFile": "/home/antigravity/bookatlas/local-books/Ledi Sayadaw - The Requisites of Enlightenment.pdf",
+      "estimatedOrigChars": 236377,
+      "minTargetChars": 70914,
+      "contentChars": 90214,
+      "actualChars": 188626,
+      "pctOfOriginal": 38.2,
+      "targetChapters": 11,
+      "chaptersDone": 11,
+      "contentHash": "9c608d351f104b55"
     }
   ]
 }

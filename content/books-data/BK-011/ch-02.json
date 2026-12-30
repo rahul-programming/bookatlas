@@ -1,0 +1,81 @@
+{
+  "id": "BK-011-ch-02",
+  "order": 2,
+  "headline": "Chapter I: The Requisites of Enlightenment (Bodhipakkhiya-dhamma)",
+  "sectionScope": "Chapter I (Enumeration and Definition of the Seven Groups Totaling Thirty-Seven Requisites)",
+  "content": "Ledi Sayādaw enumerates the thirty-seven **bodhipakkhiya-dhammas** (requisites of enlightenment) for cultivating tranquillity (*samatha*) and insight (*vipassanā*) in this Buddha Sāsana: (1) *satipaṭṭhāna* (4), (2) *sammāpadhāna* (4), (3) *iddhipāda* (4), (4) *indriya* (5), (5) *bala* (5), (6) *bojjhaṅga* (7), and (7) *maggaṅga* (8). Forming part (*pakkhiya*) of *bodhi* (*magga-ñāṇa*), they act as its proximate causes (*padaṭṭhāna*), requisites (*sambhāra*), and sufficient conditions (*upanissaya*).",
+  "keyTerms": [
+    {
+      "term": "Bodhipakkhiya-dhamma",
+      "meaning": "Mental phenomena forming part (pakkhiya) of awakening (bodhi, specifically magga-ñāṇa), totaling thirty-seven factors across seven groups."
+    },
+    {
+      "term": "Padaṭṭhāna",
+      "meaning": "Proximate cause—the immediate supporting condition enabling path-knowledge (magga-ñāṇa) to arise."
+    },
+    {
+      "term": "Sambhāra",
+      "meaning": "Requisite ingredients accumulated toward enlightenment."
+    },
+    {
+      "term": "Upanissaya",
+      "meaning": "Bases or sufficient conditions for the realization of path-knowledge (magga-ñāṇa)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Systems Engineering",
+      "concept": "Layered enabling dependencies",
+      "relation": "Defining the 37 factors as proximate causes, ingredients, and sufficient conditions treats awakening as an emergent outcome of structured, composable mental subsystems."
+    },
+    {
+      "stream": "Comparative Taxonomy",
+      "concept": "Overlapping functional lenses",
+      "relation": "Rather than thirty-seven unrelated traits, the seven groups reorganize overlapping qualities (like mindfulness, energy, and concentration) into progressive operational configurations."
+    }
+  ],
+  "keyTakeaway": "The thirty-seven bodhipakkhiya-dhammas are not passive virtues but active mental phenomena arranged in seven groups that serve as the proximate causes, requisite ingredients, and sufficient conditions for supramundane path-knowledge (magga-ñāṇa).",
+  "diagram": {
+    "type": "flow",
+    "title": "Architecture of the Requisites of Enlightenment",
+    "caption": "How the seven groups of bodhipakkhiya-dhammas converge upon magga-ñāṇa.",
+    "nodes": [
+      {
+        "label": "7 Groups (37 Factors)",
+        "description": "Satipaṭṭhāna (4), Sammāpadhāna (4), Iddhipāda (4), Indriya (5), Bala (5), Bojjhaṅga (7), Maggaṅga (8)."
+      },
+      {
+        "label": "Three Causal Roles",
+        "description": "Function as proximate causes (padaṭṭhāna), requisite ingredients (sambhāra), and sufficient conditions (upanissaya)."
+      },
+      {
+        "label": "Bodhi / Magga-ñāṇa",
+        "description": "Knowledge of the noble supramundane paths culminating in liberation from worldly ills."
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Seven Groups of Bodhipakkhiya-Dhammas",
+      "caption": "Complete enumeration of the thirty-seven requisites of enlightenment as presented in Chapter I.",
+      "headers": [
+        "#",
+        "Pāli Term",
+        "English Translation",
+        "Factors"
+      ],
+      "rows": [
+        ["1", "Satipaṭṭhāna", "Foundations of mindfulness", "4"],
+        ["2", "Sammāpadhāna", "Right efforts", "4"],
+        ["3", "Iddhipāda", "Bases of success", "4"],
+        ["4", "Indriya", "Controlling faculties", "5"],
+        ["5", "Bala", "Mental powers", "5"],
+        ["6", "Bojjhaṅga", "Factors of enlightenment", "7"],
+        ["7", "Maggaṅga", "Path factors", "8"],
+        ["Total", "Bodhipakkhiya-dhammā", "Requisites of enlightenment", "37"]
+      ]
+    }
+  ],
+  "exercises": []
+}

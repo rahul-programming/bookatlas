@@ -323,6 +323,32 @@
       "estimated_orig_chars": 137567,
       "min_target_chars": 41271,
       "target_chapters": 8
+    },
+    {
+      "id": "BK-011",
+      "slug": "the-requisites-of-enlightenment",
+      "stream": "philosophy-contemplative",
+      "stream_name": "Philosophy & Contemplative",
+      "subtheme": "Core Doctrine & Liberation Path",
+      "tags": [
+        "bodhipakkhiya-dhamma",
+        "ledi-sayadaw",
+        "vipassana",
+        "enlightenment-factors"
+      ],
+      "cross_links": [],
+      "tier": 1,
+      "priority_rank": 11,
+      "title": "The Requisites of Enlightenment",
+      "author": "Ledi Sayadaw",
+      "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (11 chapters).",
+      "book_class": "local_book",
+      "source_mode": "local_file",
+      "source_file": "/home/antigravity/bookatlas/local-books/Ledi Sayadaw - The Requisites of Enlightenment.pdf",
+      "source_sha256": "84c4d37896da5092c8236e08620e01ea33f35de82088b14c85ab819b0b84f2fd",
+      "estimated_orig_chars": 236377,
+      "min_target_chars": 70914,
+      "target_chapters": 11
     }
   ]
 }

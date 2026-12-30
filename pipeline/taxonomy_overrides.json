@@ -58,5 +58,11 @@
     "domainName": "Philosophy & Contemplative",
     "subtopic": "Core Doctrine & Liberation Path",
     "tags": ["nyanatiloka", "four-noble-truths", "eightfold-path", "pali-canon"]
+  },
+  "BK-011": {
+    "domain": "philosophy-contemplative",
+    "domainName": "Philosophy & Contemplative",
+    "subtopic": "Core Doctrine & Liberation Path",
+    "tags": ["bodhipakkhiya-dhamma", "ledi-sayadaw", "vipassana", "enlightenment-factors"]
   }
 }

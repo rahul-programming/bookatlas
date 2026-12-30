@@ -1,13 +1,34 @@
 {
-  "generatedAt": "2026-12-30T05:46:38.739313+00:00",
-  "totalBooks": 10,
+  "generatedAt": "2026-12-30T05:56:29.370697+00:00",
+  "totalBooks": 11,
   "domains": [
     {
       "slug": "philosophy-contemplative",
       "name": "Philosophy & Contemplative",
       "description": "Classical and modern philosophy, ethics, epistemology, and contemplative traditions.",
-      "bookCount": 10,
+      "bookCount": 11,
       "subtopics": [
+        {
+          "name": "Core Doctrine & Liberation Path",
+          "count": 3,
+          "books": [
+            {
+              "id": "BK-005",
+              "title": "Road to Liberation",
+              "author": "Anson"
+            },
+            {
+              "id": "BK-010",
+              "title": "The Word of the Buddha",
+              "author": "Nyanatiloka"
+            },
+            {
+              "id": "BK-011",
+              "title": "The Requisites of Enlightenment",
+              "author": "Ledi Sayadaw"
+            }
+          ]
+        },
         {
           "name": "Abhidhamma & Buddhist Psychology",
           "count": 2,
@@ -21,22 +42,6 @@
               "id": "BK-009",
               "title": "Abhidhamma Studies",
               "author": "Nyanaponika Thera"
-            }
-          ]
-        },
-        {
-          "name": "Core Doctrine & Liberation Path",
-          "count": 2,
-          "books": [
-            {
-              "id": "BK-005",
-              "title": "Road to Liberation",
-              "author": "Anson"
-            },
-            {
-              "id": "BK-010",
-              "title": "The Word of the Buddha",
-              "author": "Nyanatiloka"
             }
           ]
         },
@@ -98,6 +103,11 @@
     }
   ],
   "tagIndex": {
+    "vipassana": [
+      "BK-003",
+      "BK-008",
+      "BK-011"
+    ],
     "abhidhamma": [
       "BK-006",
       "BK-009"
@@ -114,10 +124,6 @@
       "BK-007",
       "BK-010"
     ],
-    "vipassana": [
-      "BK-003",
-      "BK-008"
-    ],
     "asavas": [
       "BK-002"
     ],
@@ -126,6 +132,9 @@
     ],
     "biography": [
       "BK-007"
+    ],
+    "bodhipakkhiya-dhamma": [
+      "BK-011"
     ],
     "buddhasasana": [
       "BK-005"
@@ -154,6 +163,9 @@
     "eightfold-path": [
       "BK-010"
     ],
+    "enlightenment-factors": [
+      "BK-011"
+    ],
     "forest-tradition": [
       "BK-003"
     ],
@@ -168,6 +180,9 @@
     ],
     "insight": [
       "BK-004"
+    ],
+    "ledi-sayadaw": [
+      "BK-011"
     ],
     "letting-go": [
       "BK-003"
