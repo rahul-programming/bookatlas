@@ -1,0 +1,51 @@
+{
+  "id": "BK-025-ch-02",
+  "order": 2,
+  "headline": "A Monk, a Psychologist, a Husband, and a Father",
+  "sectionScope": "About the Author — Jack Kornfield's Background",
+  "content": "### Bridging East and West\n\nJack Kornfield brings together two worlds that do not always sit at the same table. He trained as a Buddhist monk in Thailand, Burma, and India, and has taught meditation around the world since 1974. Over the decades, he became one of the key voices introducing Theravada Buddhist practice to the West.\n\n==His lifelong work has focused on making great Eastern teachings feel alive, warm, and genuinely usable in Western daily life.== Rather than leaving meditation inside distant monasteries, he helped translate its quiet wisdom into language everyday people can recognize and practice.\n\n### Grounded in Ordinary Life\n\nWhat gives Kornfield's voice its easy warmth is that he does not speak only as a monk or scholar. He holds a Ph.D. in clinical psychology, is a husband and father, and helped found two widely loved meditation communities: the Insight Meditation Society and Spirit Rock Center.\n\nReaders who wish to explore his earlier work can look to several well-known books:\n\n- Seeking the Heart of Wisdom\n- A Still Forest Pool\n- Stories of the Spirit, Stories of the Heart\n- Buddha's Little Instruction Book\n- A Path with Heart\n- Teachings of the Buddha\n\n==Because he knows both the monastery floor and family kitchen table, his guidance never forgets how human we are.==",
+  "keyTerms": [
+    {
+      "term": "Theravada Buddhism",
+      "meaning": "An ancient Buddhist tradition practiced widely in Thailand, Burma, and Sri Lanka, emphasizing mindfulness, ethical living, and direct insight."
+    },
+    {
+      "term": "Spirit Rock Center & IMS",
+      "meaning": "Two major Western insight meditation centers co-founded by Jack Kornfield to make contemplative practice accessible to everyday people."
+    }
+  ],
+  "crossStreamParallels": [
+    "Combining clinical psychology with monastic training echoes the modern dialogue between mental health care and mindfulness-based stress reduction."
+  ],
+  "keyTakeaway": "Jack Kornfield writes from lived experience across cultures and roles—monk, psychologist, parent, and community builder—which keeps his spiritual guidance down to earth.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Jack Kornfield's Path to This Book",
+    "caption": "Key threads woven together in the author's background.",
+    "nodes": [
+      {
+        "label": "Monastic Training",
+        "description": "Trained as a Buddhist monk in Thailand, Burma, and India.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Teaching Since 1974",
+        "description": "Introduced Theravada practice to students around the world.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Psychology & Family",
+        "description": "Earned a Ph.D. in clinical psychology while living as a husband and father.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Centers & Books",
+        "description": "Co-founded IMS and Spirit Rock Center and wrote widely read guides to the heart.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

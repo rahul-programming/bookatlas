@@ -1,0 +1,92 @@
+{
+  "id": "BK-025-ch-28",
+  "order": 28,
+  "headline": "Voices Along the Path: Credits, Teachers, and Study Resources",
+  "sectionScope": "Permissions & Reading Guide — Poets, Mystics, and Teachers Behind the Book",
+  "content": "### A Chorus of Wise Companions\n\nNo spiritual journey happens in isolation, and *After the Ecstasy, the Laundry* closes by thanking the poets, mystics, storytellers, and teachers whose words run like quiet threads throughout every chapter. Organized with gratitude to Sarah Wellinghoff, this closing section reads less like dry paperwork and more like a bookshelf full of trusted friends.\n\n> ==If anyone knows the author of 'Reverse Living,' please contact Jack Kornfield so that proper acknowledgment may be made.==\n\nThat humble note—about a playful poem slipped to Kornfield anonymously by a retreat student—sums up the whole spirit of the book. ==Wisdom rarely belongs to one person; it moves freely from mouth to ear, from monastery to living room, and from ancient verse to a folded slip of paper passed during a quiet break.==\n\n### Poets and Mystics to Keep Nearby\n\nFor readers who want to linger with the verse that gives this book its warmth and wonder, Kornfield's sources offer a rich cross-tradition reading list:\n\n- Classical mystics and Eastern poets: Rumi (translated by Coleman Barks), Kabir (Robert Bly), Zen poet Ryokan (John Stevens), Symeon the New Theologian, and Angelus Silesius (Stephen Mitchell)\n- Modern poets of everyday sacredness: Rainer Maria Rilke, Emily Dickinson, Mary Oliver, Sharon Olds, T. S. Eliot (*Four Quartets*), Galway Kinnell, Eduardo Galeano, and Alison Luterman\n- Classic foundational wisdom: *Tao Te Ching* (translated by Stephen Mitchell) and *Teachings of the Buddha* edited by Jack Kornfield\n\n### Contemplative Teachers and Storytellers\n\nKornfield also draws from grounded, candid guides who bring realization straight into ordinary chores, grief, community, and humor:\n\n- Buddhist and hospice voices: Pema Chödrön (*The Wisdom of No Escape*), Ajahn Sumedho (*Cittaviveka*), Lama Surya Das (*Natural Great Perfection*), Stephen Batchelor (*The Jewel in the Lotus*), Edward Espe Brown (*Tomato Blessings and Radish Teachings*), Wendy Johnson, and Frank Ostaseski\n- Christian, interfaith, and humorous storytellers: Bernadette Roberts (*The Experience of No Self*), Anthony de Mello (*Heart of the Enlightened*), and Theophane the Monk (*Tales of a Magic Monastery*)\n- Psychology, service, and everyday life: Joanna Macy and Molly Young Brown (*Coming Back to Life*), Robert H. Hopcke, Wilson Van Dusen, Robert Fulghum, and Eugene O'Neill\n\n### Oral Tales and Living Traditions\n\nAlongside published books, Kornfield honors living oral transmission—crediting Robert Bly and Michael Meade for traditional tales such as Baba Yaga and Princess Aris, as well as Coleman Barks for passing along Rumi's imagery of the camel, the lion, and the child. ==Even the highest teachings survive best as stories we can tell around a table, laugh over, and carry back into ordinary life.==\n\n### Closing Reflection for Your Shelf\n\nTreat this reading list not as homework to finish, but as a garden to wander through whenever your heart needs company. Pick up a poem when life feels flat, a hospice talk when grief visits, or a playful Zen story when you start taking your own spiritual path too seriously. ==The best study resource is always the book that sends you back to your own life with a softer heart.==",
+  "keyTerms": [
+    {
+      "term": "Oral Transmission",
+      "meaning": "Wisdom, myths, and teaching stories passed down aloud from person to person—keeping ancient insights fresh and human."
+    },
+    {
+      "term": "Cross-Tradition Companionship",
+      "meaning": "Reading poets and teachers from Buddhist, Christian, Sufi, Taoist, and modern literary streams together so they illuminate one shared heart."
+    }
+  ],
+  "crossStreamParallels": [
+    "Shared Literary Sanctuary: Placing Rumi, Dickinson, Ajahn Sumedho, Bernadette Roberts, and Mary Oliver side by side shows that no single tradition owns honesty, humor, or awe.",
+    "Anonymous Wisdom: Leaving room for an unattributed retreat poem ('Reverse Living') mirrors the folk humility of Zen and Sufi tales whose real author is simply the human heart."
+  ],
+  "keyTakeaway": "Spiritual books are best read as companions rather than assignments—keep a few honest poets, storytellers, and grounded teachers nearby to remind you to return softly to your own life.",
+  "diagram": {
+    "type": "flow",
+    "title": "Streams Feeding the Book",
+    "caption": "How diverse voices come together to support everyday spiritual maturity.",
+    "nodes": [
+      {
+        "label": "Ancient Mystics",
+        "description": "Rumi, Kabir, Ryokan, the Tao Te Ching, and early Buddhist scriptures.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Modern Poets",
+        "description": "Emily Dickinson, Mary Oliver, Rilke, T. S. Eliot, and Galway Kinnell.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Living Teachers",
+        "description": "Pema Chödrön, Ajahn Sumedho, Bernadette Roberts, and Frank Ostaseski.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Your Daily Life",
+        "description": "Carrying stories, poems, and humor straight back into ordinary chores and love.",
+        "color": "#64748b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Selected Companion Reads by Mood",
+      "headers": [
+        "When You Need...",
+        "Try Turning To",
+        "Author / Editor"
+      ],
+      "rows": [
+        [
+          "Gentle honesty in tough times",
+          "The Wisdom of No Escape",
+          "Pema Chödrön"
+        ],
+        [
+          "Poetic awe for the ordinary",
+          "New and Selected Poems",
+          "Mary Oliver"
+        ],
+        [
+          "Warmth and playful stories",
+          "Heart of the Enlightened",
+          "Anthony de Mello"
+        ],
+        [
+          "Kitchen-sink Zen grounding",
+          "Tomato Blessings and Radish Teachings",
+          "Edward Espe Brown"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Build a Three-Book Bedside Shelf",
+      "steps": [
+        "Pick one voice from the list above you have never read—one poet, one contemplative teacher, and one storyteller.",
+        "Read just a single page or poem at a time, letting it sit with you through your ordinary day rather than rushing to finish.",
+        "Notice which single line returns to mind while doing dishes, walking, or listening to someone you love."
+      ]
+    }
+  ]
+}

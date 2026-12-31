@@ -1,0 +1,83 @@
+{
+  "id": "BK-025-ch-07",
+  "order": 7,
+  "headline": "The Roadmap Ahead: Four Seasons of an Opening Heart",
+  "sectionScope": "Book Structure & Table of Contents Overview",
+  "content": "### Starting with a Bow and Honest Questions\n\nBefore diving into the main chapters, the book invites us to pause at the doorway with two gentle openings: An Opening Bow and an Introduction titled Some Honest Questions. ==From there, the journey unfolds across four parts that mirror the real arc of spiritual growth—from longing, through opening, into the humbling return to everyday chores.==\n\n### Part One: Preparation for Ecstasy\n\nThe first three chapters explore what pulls us toward the sacred and what tests us along the way:\n\n- Chapter 1: Baba Yaga and Our Sacred Longing\n- Chapter 2: The Guardians of the Heart: Angels of Light, Ocean of Tears\n- Chapter 3: The Fires of Initiation\n\n### Part Two: The Gates of Awakening\n\nChapters 4 through 7 step through four classic doorways of deep opening:\n\n- Chapter 4: The Heart as Mother of the World: The Gate of Sorrow\n- Chapter 5: Nothing and Everything: The Gate of Emptiness\n- Chapter 6: Who Are You Really, Wanderer? Satori and the Gate of Oneness\n- Chapter 7: The Gateless Gate: The Gate of the Eternal Present\n\n### Part Three: No Enlightened Retirement\n\nRight where fairy tales would stop, the book turns candidly toward what comes next:\n\n- Chapter 8: Beyond Satori: The Maps of Awakening\n- Chapter 9: No Enlightened Retirement\n- Chapter 10: The Dirty Laundry\n\n### Part Four: Awakening in the Laundry\n\nThe final seven chapters show how wisdom ripens inside body, emotion, family, community, and humor:\n\n- Chapter 11: The Mandala of Awakening: What Am I Leaving Out?\n- Chapter 12: This Very Body, the Buddha\n- Chapter 13: Awakened Emotions and Ordinary Perfection\n- Chapter 14: Honoring Family Karma\n- Chapter 15: Many Brothers and Sisters: The Gifts of Community\n- Chapter 16: Awakening with All Beings\n- Chapter 17: The Laughter of the Wise\n\n==Notice where the journey ends: not in solemn detachment, but in community, care for all beings, and the laughter of the wise.==",
+  "keyTerms": [
+    {
+      "term": "The Gates of Awakening",
+      "meaning": "Part Two's four doorways into deep spiritual insight: sorrow, emptiness, oneness, and the eternal present."
+    },
+    {
+      "term": "No enlightened retirement",
+      "meaning": "The humorous reminder in Part Three that spiritual breakthroughs do not exempt anyone from ordinary life, chores, or ongoing growth."
+    }
+  ],
+  "crossStreamParallels": [
+    "In classic myth studies (such as the hero's journey), crossing a threshold is only half the story; returning home to live the insight with your community completes the arc."
+  ],
+  "keyTakeaway": "The book moves through four natural phases—preparation, breakthrough, honest return to the laundry, and mature awakening woven into body, family, community, and laughter.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Four Parts of After the Ecstasy, the Laundry",
+    "caption": "The overall roadmap of the book from longing to everyday laughter.",
+    "nodes": [
+      {
+        "label": "Part 1: Preparation",
+        "description": "Sacred longing, guardians of the heart, and the fires of initiation (Ch. 1–3).",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Part 2: Gates",
+        "description": "Sorrow, emptiness, oneness, and the eternal present (Ch. 4–7).",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Part 3: No Retirement",
+        "description": "Maps of awakening and meeting the dirty laundry afterward (Ch. 8–10).",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Part 4: In the Laundry",
+        "description": "Body, emotions, family, community, and wise laughter (Ch. 11–17).",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Four-Part Reading Map",
+      "caption": "A quick glance at how the seventeen chapters fit together.",
+      "headers": [
+        "Part",
+        "Chapters",
+        "Central Theme"
+      ],
+      "rows": [
+        [
+          "Part One",
+          "Chapters 1–3",
+          "Longing, testing, and preparation for deep opening."
+        ],
+        [
+          "Part Two",
+          "Chapters 4–7",
+          "Passing through the four gates of awakening."
+        ],
+        [
+          "Part Three",
+          "Chapters 8–10",
+          "Discovering there is no enlightened retirement from chores and ego."
+        ],
+        [
+          "Part Four",
+          "Chapters 11–17",
+          "Living wisdom inside body, emotions, family, community, and humor."
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

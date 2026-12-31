@@ -1,0 +1,46 @@
+{
+  "id": "BK-025-ch-01",
+  "order": 1,
+  "headline": "What Happens After the Ecstasy?",
+  "sectionScope": "About the Book — Opening Premise",
+  "content": "### The Question Most Spiritual Books Skip\n\nMost stories of enlightenment stop at the best part. Someone meditates for years, a great light breaks through, the clouds part, and the curtain drops. It is a lovely ending, except for one small problem: the next morning still arrives.\n\n==This book begins where most enlightenment stories end.== Instead of treating awakening as a distant mountaintop, Jack Kornfield asks the quiet, honest questions we all wonder about once the retreat glows fade:\n\n- What actually happens after a moment of deep illumination?\n- What does ordinary life feel like after the ecstasy?\n- How do we live our understanding with a full, steady heart?\n\n### Practical Wisdom from Real Teachers\n\nBuilding on his earlier bestseller A Path with Heart, Kornfield brings together practical guidance and spiritual depth. Rather than offering polished myths, he sits down with abbots, lamas, and Western meditation masters and invites them to speak candidly about what their path has really looked like.\n\nThose conversations reveal that even seasoned teachers face messy, tender human moments after great breakthroughs. ==By listening to their honesty, we learn what it takes to carry wisdom down into everyday compassion on earth.==",
+  "keyTerms": [
+    {
+      "term": "After the ecstasy",
+      "meaning": "The ongoing, ordinary life that unfolds after a peak spiritual experience or moment of insight fades."
+    },
+    {
+      "term": "Path of compassion",
+      "meaning": "Bringing spiritual understanding into daily kindness, honesty, and care for others rather than keeping it as a private experience."
+    }
+  ],
+  "crossStreamParallels": [
+    "In developmental psychology, peak experiences are seen as openings that still require everyday integration to become lasting maturity."
+  ],
+  "keyTakeaway": "Spiritual breakthroughs are not the end of the story; the real heart of the path is learning how to live with wisdom and compassion after the glow settles.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Peak Moment to Lived Compassion",
+    "caption": "The core arc introduced at the opening of the book.",
+    "nodes": [
+      {
+        "label": "Illumination",
+        "description": "A powerful moment of insight or spiritual ecstasy opens the heart.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Honest Questions",
+        "description": "Teachers and students ask what remains when ordinary life returns.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Full-Hearted Living",
+        "description": "Wisdom matures into grounded compassion in daily relationships and chores.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

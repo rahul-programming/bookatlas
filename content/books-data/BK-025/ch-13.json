@@ -1,0 +1,64 @@
+{
+  "id": "BK-025-ch-13",
+  "order": 13,
+  "headline": "Part Two: The Gates of Awakening",
+  "sectionScope": "Opening Introduction to the Four Doorways of Wisdom",
+  "content": "### Truth Right Where You Are\n\nEvery tradition tells of people waking from daily habit into a sacred way of being. Zen master Dogen put it simply: if you cannot find the truth right where you are, where else do you expect to find it? My teacher Ajahn Chah called this quiet center of wisdom \"the One Who Knows.\"\n\n> ==There is a part of each of us that knows eternity as surely as we know our own name.==\n\n### Four Open Doorways\n\nOne American study found most people had experienced a mystical moment, yet would not want it again—without words for the sacred, it startled them like old maps warning, \"Here there be dragons.\"\n\n==Still, the sage inside us can awaken right in our own lives.== Next, we walk through four gates of awakening:\n\n- Sorrow and shared tenderness\n- Emptiness and selflessness\n- Love and devotion\n- Presence in ordinary life\n\n==Each gate is a doorway back to yourself.==",
+  "keyTerms": [
+    {
+      "term": "The One Who Knows",
+      "meaning": "Ajahn Chah's name for the quiet, timeless center of wisdom and awareness present inside every person."
+    },
+    {
+      "term": "Gates of Awakening",
+      "meaning": "The natural entry points—such as sorrow, emptiness, and surrender—through which the heart opens to deeper truth."
+    },
+    {
+      "term": "Here There Be Dragons",
+      "meaning": "The warning ancient mapmakers wrote on unknown territory, echoing how people fear mystical experiences they cannot name."
+    }
+  ],
+  "crossStreamParallels": [
+    "Universal Mirror of Wisdom: Just as Dogen points to absolute freedom in the Zen cushion and the Upanishads tell of Nachiketa finding truth in a mirror, traditions everywhere agree the sacred is hidden right inside our own present awareness."
+  ],
+  "keyTakeaway": "Awakening is not a rare privilege reserved for distant saints—even if the unknown feels startling at first, the One Who Knows already lives inside us, waiting behind the natural doorways of our own lives.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Daily Fog to Open Doorway",
+    "caption": "How ordinary human life becomes a map back to the One Who Knows.",
+    "nodes": [
+      {
+        "label": "Dreamlike Habit",
+        "description": "Living on autopilot while forgetting the deeper stillness inside us.",
+        "color": "#64748b"
+      },
+      {
+        "label": "Unexpected Glimpse",
+        "description": "Stumbling onto a sacred moment that feels startling without familiar words.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Gates of Awakening",
+        "description": "Stepping honestly through sorrow, emptiness, and the other doorways of the heart.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "The One Who Knows",
+        "description": "Recognizing the timeless, steady wisdom that was right here all along.",
+        "color": "#4f86c6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Noticing Your Own Dragons",
+      "steps": [
+        "Recall one moment in your life that felt unusually still, vast, or deeply real—even if it lasted only a few seconds.",
+        "Notice what story or feeling followed: curiosity, peace, confusion, or a gentle urge to rush back to normal life.",
+        "Rest a hand on your chest and whisper, 'It is safe to meet what is true right where I am.'"
+      ]
+    }
+  ]
+}

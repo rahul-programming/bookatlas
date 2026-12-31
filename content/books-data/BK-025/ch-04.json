@@ -1,0 +1,46 @@
+{
+  "id": "BK-025-ch-04",
+  "order": 4,
+  "headline": "Companions for the Journey: Further Books and Communities",
+  "sectionScope": "Author's Reading List & Meditation Communities",
+  "content": "### Books That Walk Beside This One\n\nSpiritual practice is rarely a solo affair. Along the way, good books act like quiet friends sitting beside us on the couch, reminding us that others have asked the same questions before us. Here is a gentle shelf of Jack Kornfield's other works, several written in warm collaboration with fellow teachers:\n\n- Living Buddhist Masters (also published as Living Dharma)\n- A Still Forest Pool (with Paul Breiter)\n- Seeking the Heart of Wisdom (with Joseph Goldstein)\n- Stories of the Spirit, Stories of the Heart / Soul Food (with Christina Feldman)\n- Buddha's Little Instruction Book\n- Teachings of the Buddha\n- A Path with Heart\n\n==Each of these books reflects the same impulse: sharing wise teachings in plain, friendly language that meets life as it actually is.== Both Buddha's Little Instruction Book and A Path with Heart are also noted as companion titles from Rider.\n\n### Finding a Living Circle of Practice\n\nReading is a wonderful spark, yet practice deepens most when we sit and listen alongside others. Two longstanding resources are shared for readers who want to take the next step:\n\n- Spirit Rock Center in Woodacre, California (spiritrock.org), a community home for learning insight meditation.\n- Dharma Seed Tape Library in Wendell Depot, Massachusetts (dharma.org), a listening library offering recorded lectures and guided meditations.\n\n==You do not have to figure out the path alone; both books and real communities are waiting to keep you company.==",
+  "keyTerms": [
+    {
+      "term": "Insight meditation",
+      "meaning": "A practice of calm, clear mindfulness that helps us observe our thoughts, feelings, and body sensations with kindness and honesty."
+    },
+    {
+      "term": "Dharma talks",
+      "meaning": "Recorded or live reflections by meditation teachers that apply timeless spiritual principles to everyday life."
+    }
+  ],
+  "crossStreamParallels": [
+    "In adult learning and habit building, combining written guides with peer communities and audio coaching greatly improves long-term follow-through."
+  ],
+  "keyTakeaway": "Books can open a doorway, and listening communities like Spirit Rock and Dharma Seed help turn quiet curiosity into a steady, shared practice.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Ways to Stay Supported",
+    "caption": "Simple companions offered to readers exploring insight meditation.",
+    "nodes": [
+      {
+        "label": "Read",
+        "description": "Explore Kornfield's companion books and collaborative stories.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Listen",
+        "description": "Hear talks and guided meditations through Dharma Seed.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Practice Together",
+        "description": "Connect with retreats and community at Spirit Rock Center.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,46 @@
+{
+  "id": "BK-025-ch-05",
+  "order": 5,
+  "headline": "Turning the First Page: When This Book Entered the World",
+  "sectionScope": "Publication Context & Turn-of-the-Millennium Setting",
+  "content": "### A Book Born at the Turn of a Century\n\nAfter the Ecstasy, the Laundry first arrived in the year 2000—a symbolic moment when many people were pausing to look ahead at a brand-new century and ask what truly mattered. First published in the United States by Bantam Books and in the United Kingdom by Rider (an imprint of Ebury Press, Random House), the book stepped right into a growing Western conversation about bringing honest spirituality into ordinary daily life.\n\n==Its arrival in 2000 gave seekers a grounded gift for the new millennium: permission to be both spiritually awake and thoroughly human.==\n\n### Care Behind the Printed Page\n\nEven the quiet, unglamorous details behind a book reflect real human care. Book design by Carol Malcolm Russo helped shape a calm, welcoming reading experience. Behind every printed and digital edition stands a simple agreement of respect between author, publisher, and reader—honoring the creative labor that goes into gathering and sharing these stories cleanly.\n\nWhen we open a book like this, we are stepping into a chain of quiet stewardship:\n\n- The author who gathers, shapes, and stands behind the stories.\n- The designers and editors who make the pages clear and inviting.\n- The publishers who carry the work across borders and into digital readers.\n\n==With those quiet foundations in place, the stage is set for the real heart of the book: the candid voices of the teachers themselves.==",
+  "keyTerms": [
+    {
+      "term": "Turn-of-the-millennium context",
+      "meaning": "The year 2000 setting in which the book first appeared, reflecting a widespread longing to integrate wisdom traditions into modern Western life."
+    },
+    {
+      "term": "Editorial stewardship",
+      "meaning": "The care taken by publishers, designers, and editors to preserve an author's voice and share it respectfully with readers."
+    }
+  ],
+  "crossStreamParallels": [
+    "In craft traditions, honoring the people who build the frame—designers, editors, and stewards—reminds us that every finished work is a quiet collaboration."
+  ],
+  "keyTakeaway": "Published at the threshold of 2000 in both the US and UK, this book arrived through the quiet stewardship of publishers and designers eager to share honest spiritual wisdom with a new century.",
+  "diagram": {
+    "type": "timeline",
+    "title": "How the Edition Reached Readers",
+    "caption": "From Jack Kornfield's manuscript to readers in print and digital form.",
+    "nodes": [
+      {
+        "label": "Written in 2000",
+        "description": "Jack Kornfield completes the manuscript at the turn of the millennium.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Shaped & Designed",
+        "description": "Bantam Books (US) and Rider (UK) publish the book with design by Carol Malcolm Russo.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Shared Digitally",
+        "description": "Later digital editions carry the same warm conversations to readers everywhere.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}
