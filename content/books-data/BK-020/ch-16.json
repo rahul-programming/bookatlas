@@ -1,0 +1,51 @@
+{
+  "id": "BK-020-ch-16",
+  "order": 16,
+  "headline": "About Shinzen Young: A Bridge Between East and West",
+  "sectionScope": "About the Author — Shinzen Young's Background, Training, and Mission",
+  "content": "### From Curious Teenager to Seasoned Guide\n\nShinzen Young's story began far from remote mountain monasteries—it started in Los Angeles, where he became fascinated with Asian culture as a teenager. That early curiosity led him into a PhD program in Buddhist Studies at the University of Wisconsin, and eventually across Asia for deep, hands-on training.\n\n> ==Shinzen trained extensively in all three major Buddhist traditions—Vajrayana, Zen, and Vipassana—before returning home with a bold goal: translating ancient practice into clear, testable modern language.==\n\n### Bringing Contemplation and Science Together\n\nBack in the United States, Shinzen's academic focus shifted to the growing conversation between Eastern meditation and Western science. Over decades of teaching and consulting, he became known for an innovative, interactive, and algorithmic approach to mindfulness.\n\n- Practical applications: His system is specifically built to support pain management, recovery programs, and psychotherapy alongside everyday spiritual growth.\n- Retreats and community: He leads meditation retreats across North America and has helped launch numerous mindfulness centers and training programs.\n- Scientific collaboration: He consults widely with researchers in both clinical settings and basic brain science, helping turn vague meditative reports into clear concepts scientists can study.\n\n### One Guiding Passion\n\nShinzen sums up his life's work simply: exploring what grows when you cross-fertilize the best of the East with the best of the West. ==That blend of scholarly depth, monastic grit, and friendly scientific curiosity is what gives The Science of Enlightenment its unmistakable voice.==",
+  "keyTerms": [
+    {
+      "term": "Algorithmic Approach",
+      "meaning": "Shinzen's step-by-step way of teaching mindfulness—breaking awareness into clear, repeatable operations anyone can learn and adapt."
+    },
+    {
+      "term": "Vajrayana, Zen, and Vipassana",
+      "meaning": "The three major Buddhist lineages Shinzen trained in across Asia, each contributing distinct strengths to his unified teaching style."
+    }
+  ],
+  "crossStreamParallels": [
+    "Interdisciplinary Translators: Like a physicist who also plays in a symphony orchestra, Shinzen stands comfortably inside two worlds—traditional monastic training and modern scientific inquiry—so each side can sharpen the other."
+  ],
+  "keyTakeaway": "Shinzen Young's decades of training across Vajrayana, Zen, and Vipassana—paired with his work in Buddhist Studies and clinical research—position him as a rare bridge between ancient wisdom and modern science.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Shinzen Young's Path",
+    "caption": "From early curiosity in Los Angeles to building a bridge between meditation and science.",
+    "nodes": [
+      {
+        "label": "Early Curiosity",
+        "description": "Teenage fascination with Asian culture in Los Angeles.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Academic Study",
+        "description": "PhD program in Buddhist Studies at the University of Wisconsin.",
+        "color": "#6a994e"
+      },
+      {
+        "label": "Training in Asia",
+        "description": "Deep practice across Vajrayana, Zen, and Vipassana traditions.",
+        "color": "#9b5de5"
+      },
+      {
+        "label": "East Meets West",
+        "description": "Algorithmic mindfulness, retreats, pain and recovery work, and science consulting.",
+        "color": "#f4a261"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

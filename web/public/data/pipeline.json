@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:02:45.666123+00:00",
+  "generatedAt": "2026-12-31T13:31:35.158210+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 19,
+    "verified": 20,
     "inProgress": 0,
     "paused": 0,
-    "pending": 32,
-    "chaptersDone": 570,
+    "pending": 31,
+    "chaptersDone": 590,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-020",
-      "title": "The Science of Enlightenment",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 20,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-021",
       "title": "7 Treasures of Awakening: The Benefits of Mindfulness",

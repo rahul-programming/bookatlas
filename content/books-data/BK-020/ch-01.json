@@ -1,0 +1,95 @@
+{
+  "id": "BK-020-ch-01",
+  "order": 1,
+  "headline": "Roadmap of the Book: From First Curiosity to Return to the Source",
+  "sectionScope": "Book Overview & Table of Contents — Mapping the Journey of The Science of Enlightenment",
+  "content": "### Welcome to a Different Kind of Meditation Book\n\nBefore diving into the first stories and techniques, it helps to see the whole landscape. The Science of Enlightenment is not a random collection of inspiring essays. It is laid out brick by brick—starting with how Shinzen Young stumbled onto this path, clarifying the core skills that make meditation work, and gradually guiding you into the deepest territory of human awareness.\n\n> ==Think of this book as a friendly field map: each chapter builds on the one before it, turning mysterious-sounding ideas into clear, everyday experience.==\n\n### The Four Movements of the Journey\n\nRather than memorizing chapter titles, notice the natural arc that unfolds from start to finish:\n\n- Opening voices: The Editor's Foreword and Author's Preface introduce Shinzen's unusual blend of monk, scientist, and storyteller, along with the quirky capitalized terms (like See, Hear, Feel, and Gone) you will meet along the way.\n- Foundations and world context (Chapters 1–3): Shinzen shares his personal journey, defines the most fundamental skill of meditation, and shows how contemplative traditions across cultures point toward the same core mechanics.\n- Core tools of transformation (Chapters 4–6): You explore calming and clarifying, how deep insight purifies old emotional habits, and the surprising, liberating faces of impermanence.\n- Deep awakening and everyday joy (Chapters 7–11): The later chapters venture into the realm of power, the real meaning of no self, the breakthrough power of Gone, returning to the Source, and finally Shinzen's happiest thought.\n\n### Resources Waiting at the Back\n\nOnce the main arc wraps up, the closing sections offer a quick index for returning to favorite ideas, short notes about Shinzen Young, Unified Mindfulness, and publisher Sounds True, plus endorsements from fellow teachers and readers.\n\n==Whether you read straight through or revisit a single chapter when your practice feels stuck, this roadmap keeps the bigger picture in view.==",
+  "keyTerms": [
+    {
+      "term": "Unified Mindfulness",
+      "meaning": "The structured meditation framework Shinzen Young developed to make core attention skills clear, teachable, and science-friendly."
+    },
+    {
+      "term": "See / Hear / Feel",
+      "meaning": "Shinzen's everyday shorthand for the three sensory channels—visual experience, auditory experience, and physical or emotional body sensations."
+    },
+    {
+      "term": "Gone",
+      "meaning": "Shinzen's capitalized term for the exact instant a sensory experience vanishes—a simple doorway into clarity and freedom."
+    }
+  ],
+  "crossStreamParallels": [
+    "Scientific Textbooks & Lab Manuals: Like a well-ordered science course, the book introduces shared vocabulary and basic measurement skills before tackling advanced phenomena."
+  ],
+  "keyTakeaway": "The book moves intentionally from Shinzen's story and basic attention skills into cross-cultural mysticism, deep purification, impermanence, no self, and the joy of returning to the Source.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Four-Stage Arc of The Science of Enlightenment",
+    "caption": "How the book builds step by step from orientation to the deepest insights of practice.",
+    "nodes": [
+      {
+        "label": "Opening Voices",
+        "description": "Editor's Foreword and Author's Preface set the tone, history, and shared vocabulary.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Foundations (Ch. 1–3)",
+        "description": "Personal journey, the most fundamental skill, and mysticism across world cultures.",
+        "color": "#6a994e"
+      },
+      {
+        "label": "Core Mechanics (Ch. 4–6)",
+        "description": "Calming and clarifying, insight and purification, and the many faces of impermanence.",
+        "color": "#9b5de5"
+      },
+      {
+        "label": "Deep Awakening (Ch. 7–11)",
+        "description": "Power, real no self, the power of Gone, return to the Source, and Shinzen's happiest thought.",
+        "color": "#f4a261"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Roadmap at a Glance",
+      "caption": "A clean overview of how the main chapters group into a progressive learning arc.",
+      "headers": [
+        "Stage",
+        "Chapters",
+        "Core Question"
+      ],
+      "rows": [
+        [
+          "Opening",
+          "Foreword & Preface",
+          "Who is speaking, and what do the special terms mean?"
+        ],
+        [
+          "Foundations",
+          "Chapters 1–3",
+          "What is the basic skill shared by world contemplative paths?"
+        ],
+        [
+          "Core Practice",
+          "Chapters 4–6",
+          "How do calm, clarity, purification, and change work together?"
+        ],
+        [
+          "Deep Territory",
+          "Chapters 7–11",
+          "What opens up when self, vanishing, and Source are seen directly?"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Set Your Compass Before Reading",
+      "steps": [
+        "Glance at the four stages in the roadmap above and notice which question sparks the most curiosity in you right now.",
+        "Keep a small sticky note or bookmark handy to jot down one term or metaphor per chapter that feels immediately useful in daily life."
+      ]
+    }
+  ]
+}

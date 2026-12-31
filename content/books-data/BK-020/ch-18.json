@@ -1,0 +1,42 @@
+{
+  "id": "BK-020-ch-18",
+  "order": 18,
+  "headline": "About Sounds True: Preserving Living Wisdom",
+  "sectionScope": "About the Publisher — Sounds True's Mission and Learning Resources",
+  "content": "### A Home for Voices of Transformation\n\nEvery book lives inside a wider community of storytellers and listeners. Sounds True, the publisher behind The Science of Enlightenment, is a multimedia company founded in 1985 in Boulder, Colorado, with one clear mission: inspiring personal transformation and spiritual awakening.\n\n> ==Rather than treating spiritual books as dry information, Sounds True aims to preserve what it calls living wisdom—the warmth, presence, and direct insight of the teacher behind the words.==\n\n### Supporting Learners Beyond the Page\n\nOver the decades, Sounds True has worked with leading spiritual teachers, thinkers, healers, and artists to make transformative teachings easy to reach. Alongside books and audio programs, their platform offers ongoing resources for curious students:\n\n- Weekly audio interviews featuring conversations with teachers and researchers.\n- Free downloadable learning guides and talks.\n- Interactive tools designed to turn big ideas into everyday practice.\n\n==It is a fitting home for Shinzen Young's work, since The Science of Enlightenment itself grew out of spoken teachings meant to be heard, tested, and lived rather than merely shelved.==",
+  "keyTerms": [
+    {
+      "term": "Living Wisdom",
+      "meaning": "Sounds True's phrase for teachings that carry the direct warmth, energy, and practical presence of the teacher—not just abstract facts."
+    }
+  ],
+  "crossStreamParallels": [
+    "Oral Storytelling & Modern Audio: Just as ancient wisdom traditions were passed voice to voice before being written down, multimedia publishers keep spoken warmth alive alongside printed books."
+  ],
+  "keyTakeaway": "Founded in 1985 in Boulder, Colorado, Sounds True specializes in sharing living wisdom through books, audio, and free community learning resources.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Sounds True Shares Living Wisdom",
+    "caption": "From teacher insight to everyday tools for readers and listeners.",
+    "nodes": [
+      {
+        "label": "Teachers & Thinkers",
+        "description": "Spiritual guides, healers, and artists share direct experience.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Multimedia Craft",
+        "description": "Preserving living wisdom across print, audio, and digital formats.",
+        "color": "#6a994e"
+      },
+      {
+        "label": "Everyday Access",
+        "description": "Weekly interviews, free downloads, and interactive learning tools.",
+        "color": "#f4a261"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}
