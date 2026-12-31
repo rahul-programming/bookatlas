@@ -1,0 +1,45 @@
+{
+  "id": "BK-017-ch-62",
+  "order": 62,
+  "headline": "Sharing the Dharma Without Pushing",
+  "sectionScope": "Sharing the Dharma",
+  "content": "### Balancing Enthusiasm With Wisdom\n\nSharing meditation and Dharma with family and friends is its own delicate art. Fresh from a retreat, our enthusiasm can run ahead of our sensitivity. When someone politely asks, \"How was the retreat?\" they may simply be saying hello—not requesting a three-hour talk on emptiness.\n\nListening carefully reveals whether someone is truly curious or just being warm. Even when interest is real, we need to let go of our own agenda and meet the person where they actually are.\n\n### The Hologram of Dharma\n\nEvery piece of the Dharma contains the whole, like a hologram. You never have to force a specific starting point or use special vocabulary. Instead, stay curious about the person in front of you:\n- What are their real concerns right now?\n- Where are they feeling pain or stress?\n- What genuinely sparks their interest?\n\n> ==The deepest communication is always in the way we are with people, not in what we say.==\n\nWords may miss the mark, yet the quality of your presence—more loving, less judgmental, more accepting—always gets through. ==As one student famously wrote to Ram Dass about her skeptical family, \"My parents hate me when I'm a Buddhist, and they love me when I'm a Buddha.\"==",
+  "keyTerms": [
+    {
+      "term": "Skillful Means",
+      "meaning": "Adapting how we communicate to fit the listener's real needs, readiness, and situation."
+    },
+    {
+      "term": "Hologram of Dharma",
+      "meaning": "The idea that any single aspect of the teaching, genuinely explored, opens out to reveal the whole."
+    }
+  ],
+  "crossStreamParallels": [
+    "Echoes the familiar adage attributed to St. Francis of Assisi: share your values by how you live first, and use words only when needed."
+  ],
+  "keyTakeaway": "The most persuasive way to share the Dharma is not through speeches or labels, but by embodying calm, loving presence and meeting people right where they are.",
+  "diagram": {
+    "type": "flow",
+    "title": "Meeting People Where They Are",
+    "nodes": [
+      {
+        "label": "Drop the Agenda",
+        "description": "Release the urge to teach or explain everything at once.",
+        "color": "#5C7C8A"
+      },
+      {
+        "label": "Listen for Interest",
+        "description": "Hear whether someone is saying hello or truly asking.",
+        "color": "#7B9E87"
+      },
+      {
+        "label": "Start With Presence",
+        "description": "Let warmth, patience, and nonjudgment speak louder than words.",
+        "color": "#C99A5B"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

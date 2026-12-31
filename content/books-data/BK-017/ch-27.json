@@ -1,0 +1,51 @@
+{
+  "id": "BK-017-ch-27",
+  "order": 27,
+  "headline": "Hindrances: Seeing Stains on a Cleaner Cloth",
+  "sectionScope": "Chapter 34 — Hindrances: A Dirty Cloth",
+  "content": "### Remember the Goodness Already in You\n\nNearly everyone on this path has moments of feeling knocked flat by restlessness, anger, doubt, laziness, craving, or envy. When a mental storm hits, Goldstein offers two grounded reminders to keep your balance.\n\nFirst, remember the quiet strength and purity you have already built. Simply being born human—and even more, being drawn to practice—shows real wholesome momentum. Quoting Dilgo Khyentse Rinpoche, Goldstein invites us to appreciate how rare it is to have a human life, to care about awakening, and to keep practicing once we start. Remembering that rare gift brings joy and confidence.\n\n### Why Everything Looks Messier at First\n\nSecond, when practice deepens, it can suddenly seem like your mind is flooded with hindrances:\n\n- Restlessness and laziness.\n- Anger, greed, and doubt.\n- Conceit, envy, and all the rest.\n\n==The unwholesome forces are not actually getting stronger—your awareness is simply getting clearer.==\n\n> ==On a cloth full of grime, no single spot stands out. As the cloth gets cleaner, every stain becomes easy to see.==\n\nThat traditional Buddhist image turns discouragement into encouragement. Seeing your hindrances so plainly is not proof that you are getting worse; it is proof that your consciousness is growing brighter and cleaner.",
+  "keyTerms": [
+    {
+      "term": "Hindrances",
+      "meaning": "Unwholesome mental forces—such as craving, anger, laziness, restlessness, and doubt—that cloud clarity and peace."
+    },
+    {
+      "term": "Dirty Cloth Analogy",
+      "meaning": "A classic image showing that as the mind becomes cleaner and clearer, lingering stains simply stand out more visibly."
+    }
+  ],
+  "crossStreamParallels": [
+    "In any home renovation or deep cleaning, turning on brighter lights makes dust obvious—not because the room just got dirtier, but because you can finally see it."
+  ],
+  "keyTakeaway": "Spotting more greed, anger, or doubt during meditation does not mean you are regressing; it means your growing clarity is finally revealing stains you used to miss.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Cleaner Cloth Perspective",
+    "caption": "Why noticing hindrances clearly is a sign of real progress.",
+    "nodes": [
+      {
+        "label": "1. Grimy Cloth",
+        "description": "When the mind is cloudy, stains blend in and go unnoticed.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Steady Practice",
+        "description": "Mindfulness washes away dullness and brings sharper light.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "3. Stains Stand Out",
+        "description": "Anger, craving, doubt, and envy suddenly look much louder.",
+        "color": "#d97706"
+      },
+      {
+        "label": "4. Keep Balance",
+        "description": "Trust your growing clarity instead of feeling defeated.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

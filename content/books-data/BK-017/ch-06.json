@@ -1,0 +1,85 @@
+{
+  "id": "BK-017-ch-06",
+  "order": 6,
+  "headline": "The Dharma: A Lawful Map to Freedom",
+  "sectionScope": "Part 1 — What Is the Path? (The Dharma)",
+  "content": "### A Song We Can All Sing\n\nAncient Buddhist texts often end enlightenment stories with one joyful line: \"Done is what had to be done.\" Goldstein loves that line because it reminds us that awakening is not a myth meant only for a distant Buddha. It is a real possibility for ordinary people like us—if we understand the way.\n\n### What Dharma Means\n\nThe word Dharma (or Dhamma in Pali) is a wide umbrella. It points to several connected truths at once:\n- The truth of the way things actually are\n- The elements of moment-to-moment experience and the natural laws governing them\n- The teachings of the Buddha and the practical paths that lead to awakening\n\nBecause life unfolds lawfully rather than randomly, we are not helpless. Unwholesome states of mind—like greed, anger, and jealousy—naturally bring suffering. Wholesome states bring peace and freedom. ==The Buddha did not hand down commandments; he offered a clear map so we can freely choose the causes of happiness.==\n\n### Freedom Belongs to Everyone\n\nWhen Goldstein walked with his teacher Munindra-ji through the Indian village of Bodh Gaya, he was struck by the students Munindra-ji pointed out. They looked like ordinary villagers going about their day, yet many had reached deep stages of insight. Realization never depends on wealth, status, or fancy degrees.\n\n> ==Freedom lies in the wisdom to choose what awakens the heart instead of what harms it.==\n\nHolding that context turns every ordinary moment into practice. Before any word or action, we can quietly ask: ==Does this help me awaken, or does it hold me back?==",
+  "keyTerms": [
+    {
+      "term": "Dharma / Dhamma",
+      "meaning": "The truth of how things are, the natural laws of mind, and the teachings that lead to freedom."
+    },
+    {
+      "term": "Unwholesome Mind States",
+      "meaning": "Habits such as greed, hatred, ignorance, fear, and envy that naturally create suffering."
+    },
+    {
+      "term": "Munindra-ji",
+      "meaning": "Anagarika Sri Munindra, Joseph Goldstein's influential meditation teacher in Bodh Gaya, India."
+    }
+  ],
+  "crossStreamParallels": [
+    "Echoes the Stoic and scientific conviction that cause and effect govern inner life, making self-transformation lawful and learnable."
+  ],
+  "keyTakeaway": "Because the mind follows natural laws, anyone—regardless of background—can learn which actions create suffering and which ones bring lasting peace.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Lawful Choice Leads to Freedom",
+    "nodes": [
+      {
+        "label": "Observe the Mind",
+        "description": "Notice thoughts and emotions clearly as they arise.",
+        "color": "#5C7C8A"
+      },
+      {
+        "label": "See the Law",
+        "description": "Recognize which states bring suffering and which bring peace.",
+        "color": "#7B9E87"
+      },
+      {
+        "label": "Choose Wisely",
+        "description": "Let go of harmful habits and cultivate kindness and clarity.",
+        "color": "#C99A5B"
+      },
+      {
+        "label": "Awaken",
+        "description": "Experience the joy of 'Done is what had to be done.'",
+        "color": "#59A14F"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Measuring Our Actions",
+      "headers": [
+        "Mind State",
+        "Natural Result",
+        "Wise Response"
+      ],
+      "rows": [
+        [
+          "Greed, anger, jealousy",
+          "Tension, confusion, and suffering",
+          "See it clearly and let it soften"
+        ],
+        [
+          "Awareness, kindness, clarity",
+          "Ease, connectedness, and freedom",
+          "Nourish and trust it in daily life"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "The One-Question Check",
+      "duration": "1 minute",
+      "steps": [
+        "Pause before one small action or conversation today.",
+        "Quietly ask: Does this help me awaken, or does it hinder me?",
+        "Act from whatever clarity you notice, without harsh self-judgment."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "BK-017-ch-26",
+  "order": 26,
+  "headline": "Insight: Seeing Directly vs. Thinking About It",
+  "sectionScope": "Chapter 32 — Insight",
+  "content": "### What Intuitive Insight Actually Is\n\nThe insights of insight meditation are intuitive, not conceptual. That does not mean a vague hunch—it means seeing and knowing something straight from direct experience.\n\nImagine sitting with your breath when, for a few moments, the struggle stops and your mind rests in effortless peace. You do not need to analyze calm to know it is real. ==You know daffodils are yellow because you have seen them; you know calm because you have felt it in your heart.==\n\n### When Dharma Thoughts Get in the Way\n\nWhenever a clear, genuine insight happens, our thinking mind loves to jump in right behind it:\n\n- \"Look at that—I'm so calm!\"\n- \"This is going great!\"\n- Spinning long, fascinating reflections about impermanence or suffering.\n\nGoldstein warns us to handle these reflections with care. Even brilliant thoughts about the Dharma become a hindrance if we get lost in them instead of simply noticing them.\n\n> ==Do not worry about finding words for your insights later—the mind rarely struggles to invent words. Just stay present with what arises next.==",
+  "keyTerms": [
+    {
+      "term": "Intuitive Insight",
+      "meaning": "Direct, firsthand knowing of how things really are—like seeing the color of a flower—rather than a mental theory."
+    },
+    {
+      "term": "Dharma Reflections",
+      "meaning": "Thinking about spiritual teachings or past insights; inspiring at times, yet a distraction when it pulls us out of present awareness."
+    }
+  ],
+  "crossStreamParallels": [
+    "In everyday skill learning, there is a big gap between reading a book about balance and actually feeling your balance lock in on a bicycle."
+  ],
+  "keyTakeaway": "Real insight is direct, felt seeing rather than clever analysis; notice exciting thoughts about your insights so they do not interrupt the next moment of presence.",
+  "diagram": {
+    "type": "flow",
+    "title": "Keeping Insight Direct",
+    "caption": "Separating firsthand seeing from commentary about it.",
+    "nodes": [
+      {
+        "label": "1. Direct Experience",
+        "description": "Mind rests effortlessly with the breath or a shifting sensation.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "2. Intuitive Knowing",
+        "description": "Feeling calm, impermanence, or peace directly in the heart.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "3. Commentary Arises",
+        "description": "The mind gets excited and starts explaining or analyzing it.",
+        "color": "#d97706"
+      },
+      {
+        "label": "4. Note and Return",
+        "description": "Label the thinking lightly and stay open to what arises next.",
+        "color": "#16a34a"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

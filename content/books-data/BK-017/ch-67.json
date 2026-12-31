@@ -1,0 +1,60 @@
+{
+  "id": "BK-017-ch-67",
+  "order": 67,
+  "headline": "Training for Death: Learning to Open at Every Edge",
+  "sectionScope": "Training for Death (Ch. 78 in EPUB)",
+  "content": "### Imagine This Is Your Dying Moment\n\nGoldstein opens with a direct question you can try the very next time life gets hard: imagine you are facing your dying moment right now. How do you want to meet this difficulty?\n\n- Do you want to stay lost in confusion and automatic reaction?\n- Do you want to push the moment away and hide from it?\n- Or do you want to meet it with acceptance, presence, and alertness?\n\nMany spiritual traditions encourage us to remember our own death—not to make us gloomy, but to wake us up. ==Recollecting death pulls us out of the small movies of our mind and drops our troubles into a much wider sky.== When we hold that bigger perspective, ordinary irritations lose their sharp edge, and we live with far more ease.\n\n### Every Discomfort Is Practice\n\nViewing meditation as training for dying gives Goldstein quiet courage during physical pain and emotional storms. Sitting still for fifteen or twenty minutes, an ache creeps into the knee or restlessness rises in the mind. Right there we feel how stubbornly we fight discomfort—and right there we can practice softening toward it.\n\n> ==Can I open to this? Can I accept this?==\n\nWhen the time to die arrives, there will likely be physical pain and intense feelings as we step into the unknown. Will we meet them with panic, or with calm openness? ==Every sitting and walking step stretches the edges of what we are willing to be with, so we can cross life's final boundary with confidence.==",
+  "keyTerms": [
+    {
+      "term": "Recollection of death",
+      "meaning": "A mindful awareness of mortality that clears away trivial dramas and brings gratitude and perspective."
+    },
+    {
+      "term": "Edges of practice",
+      "meaning": "The boundaries of pain, fear, or discomfort where we usually pull back, which widen through patient mindfulness."
+    }
+  ],
+  "crossStreamParallels": [
+    "Stoic thinkers practiced memento mori (remembering mortality) for the same reason: to shed petty distractions and act with clarity, presence, and courage right now."
+  ],
+  "keyTakeaway": "You do not have to wait for the end of life to prepare for it. Every painful knee, stressful moment, and difficult emotion is gentle training for meeting death with peace.",
+  "diagram": {
+    "type": "flow",
+    "title": "Meditation as Training for Dying",
+    "caption": "How daily moments of opening build confidence for life's biggest transition.",
+    "nodes": [
+      {
+        "label": "1. Discomfort Arises",
+        "description": "Pain in the body or a storm in the mind tests our balance.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Pause & Remember",
+        "description": "Ask how you would meet this moment if it were your last.",
+        "color": "#d97706"
+      },
+      {
+        "label": "3. Open Instead of Fight",
+        "description": "Practice staying alert, soft, and accepting inside the feeling.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "4. Boundaries Expand",
+        "description": "Repeated trust turns fear of the unknown into quiet confidence.",
+        "color": "#4f46e5"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "The Dying-Moment Check-In",
+      "steps": [
+        "The next time you feel stuck in irritation, pain, or worry, pause for ten seconds.",
+        "Quietly imagine: 'If this were my dying moment, how would I want to relate to this feeling?'",
+        "Choose the steadier response—soften your jaw, drop the story, and simply be present."
+      ]
+    }
+  ]
+}

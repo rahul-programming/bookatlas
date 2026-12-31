@@ -1,0 +1,62 @@
+{
+  "id": "BK-017-ch-22",
+  "order": 22,
+  "headline": "Feeling Good, Feeling Bad: Real Progress in Meditation",
+  "sectionScope": "Chapter 28 — Feeling Good, Feeling Bad: Progress in Meditation",
+  "content": "### Pleasure Is Not the Scorecard\n\nOne of our deepest habits is measuring meditation by how it feels. If a sitting feels light, peaceful, and tingly, we assume we are doing great. If it feels heavy or painful, we assume we are failing.\n\nGoldstein clears this up directly: ==progress in meditation has nothing to do with how pleasant or unpleasant a sitting feels—it is measured by how open we are to whatever is here.== As insight matures, the mind naturally moves through cycles. Some stages bring bliss, calm, and lightness; others bring discomfort, tension, and pain. You could easily be in a deeper, more mature stage of pain than an earlier stage of bliss.\n\n### Don't Drag a Corpse Around\n\nTo make this lesson unforgettable, Goldstein shares a painful two-year detour from his own practice. During an intensive retreat in India, his body dissolved into radiant vibrations of light every time he closed his eyes. He felt wonderful and thought, \"Ah! I got it!\"\n\nAfter a trip home to America, he returned to India expecting that glowing body of light to come right back. Instead, his body felt like a tight, painful mass of twisted steel. For two frustrating years, he thought he was practicing mindfulness with the pain—yet secretly he was only trying to get back that old, pleasant experience.\n\n> ==What we experienced in the past is gone—it is a corpse. We do not have to drag it along with us.==\n\n### What Real Practice Seeks\n\nThe moment he realized he was chasing a memory, his practice began to open again. The goal is never some permanent tingle; it is wisdom and compassion:\n\n- Light and pleasant feelings are fine—just notice them without grabbing.\n- Tight \"twisted steel\" feelings are fine—just notice them without pushing away.\n- Past peak experiences belong to the past—keep returning to this present moment.",
+  "keyTerms": [
+    {
+      "term": "Stages of Insight",
+      "meaning": "Natural cycles in deep practice where serene, rapturous experiences and difficult, painful experiences take turns arising."
+    },
+    {
+      "term": "Chasing a Past State",
+      "meaning": "Subtly meditating to recreate an old pleasant feeling instead of staying open to what is actually present now."
+    }
+  ],
+  "crossStreamParallels": [
+    "Athletes and creatives face the same trap when trying to force yesterday's 'flow state' instead of responding freshly to today's conditions."
+  ],
+  "keyTakeaway": "Good feelings do not prove progress and bad feelings do not prove failure; true progress is simply openness, wisdom, and compassion right now.",
+  "diagram": {
+    "type": "flow",
+    "title": "Chasing Feelings vs. True Practice",
+    "caption": "Why letting go of past peak states unlocks real growth.",
+    "nodes": [
+      {
+        "label": "1. Peak Experience",
+        "description": "A blissful or light sitting happens naturally during practice.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "2. Hidden Expectation",
+        "description": "The mind quietly wants to recreate that feeling again tomorrow.",
+        "color": "#d97706"
+      },
+      {
+        "label": "3. Frustrating Trap",
+        "description": "When discomfort returns, practice turns into a tense struggle.",
+        "color": "#dc2626"
+      },
+      {
+        "label": "4. Drop the Corpse",
+        "description": "Release the past memory and meet whatever is actually here today.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Measuring Meditation Progress",
+      "caption": "A quick reality check when you wonder how your practice is going.",
+      "headers": ["Habitual Scorecard", "Mindful Scorecard"],
+      "rows": [
+        ["Did it feel light, calm, or tingly?", "Was I open to whatever showed up?"],
+        ["Can I recreate yesterday's great sit?", "Am I willing to meet today's fresh moment?"],
+        ["Pain means I am failing as a meditator.", "Pain is one natural stage along the path."]
+      ]
+    }
+  ],
+  "exercises": []
+}

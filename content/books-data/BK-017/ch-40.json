@@ -1,0 +1,90 @@
+{
+  "id": "BK-017-ch-40",
+  "order": 40,
+  "headline": "Desire: Watching the Wanting Mind Come and Go",
+  "sectionScope": "Desire (Ch. 47 in EPUB)",
+  "content": "### Two Kinds of Desire: Craving vs. Wholesome Motivation\n\nEveryday life surrounds us with appealing sights, sounds, tastes, and ideas. In English we lump every kind of wanting under the single word 'desire,' which creates confusion. Pali, the language of the Buddha, splits it cleanly into two:\n\n- Tanha: grasping, thirsting, addictive craving—the driving force of samsara.\n- Chanda: the wholesome energy of motivation, such as the Buddha's steady wish for awakening guided by faith, wisdom, and compassion.\n\nWhen tanha takes over, it feels like wandering inside an enchanted maze. We weave fantasies around pleasant experiences and expect them to fill us up. Yet pleasant feelings fade so quickly that we stay stuck on a treadmill—scratching an itch that only gets itchier, or drinking salt water to cure our thirst.\n\n### Renunciation as Freedom, Not Punishment\n\nMany of us picture renunciation as living in a bare cave and giving up everything enjoyable. Saint Augustine captured that hesitation well: 'Dear God, make me chaste . . . but not yet.' Goldstein flips that picture upside down:\n\n> ==Addiction is the burden; not buying into it is the freedom.==\n\nImagine watching endless television commercials and feeling compelled to buy everything on screen. Letting go of those ads brings instant relief. Letting go of the endless commercials playing in our own mind is harder, yet it opens the very same door to peace.\n\n### The Liberating Secret: Desire Leaves on Its Own\n\nOne of the biggest surprises in meditation is discovering that desires do not have to be fed in order to end. When we stay present instead of acting right away, we learn a simple, life-changing truth: ==desire is impermanent, just like everything else.==\n\nWatch closely the exact moment a strong craving loosens and dissolves:\n\n- First, notice the pull of wanting without labeling yourself as bad or jumping to satisfy it.\n- Stay steady with the sensations and restlessness in the body and mind.\n- Pay special attention to the transition when craving vanishes and cool non-wanting flows in.\n\nOnce you taste that relief—seeing that you do not have to obey every craving that dangles its bait—compulsion loses its grip. You become free to ask with love and wisdom whether acting on a wish is skillful, appropriate, and timely. ==Freedom means keeping your balance whether you act on a desire or let it pass.==",
+  "keyTerms": [
+    {
+      "term": "Tanha",
+      "meaning": "The grasping, addictive thirst of craving that keeps us chasing the next pleasant feeling without ever feeling complete."
+    },
+    {
+      "term": "Chanda",
+      "meaning": "Wholesome desire to act—the steady motivation behind learning, compassion, and spiritual practice."
+    },
+    {
+      "term": "Renunciation",
+      "meaning": "Letting go of the burden of compulsive wanting so the mind can enjoy simplicity, relief, and balance."
+    }
+  ],
+  "crossStreamParallels": [
+    "Behavioral addiction programs use 'urge surfing'—riding out cravings with calm observation until they peak and fade—mirroring Goldstein's advice to watch desire dissolve on its own."
+  ],
+  "keyTakeaway": "You do not have to fulfill a craving to be free of it—watch desire steadily and feel the cool relief when it passes away by itself.",
+  "diagram": {
+    "type": "cycle",
+    "title": "Breaking the Craving Loop",
+    "caption": "Mindful observation replaces automatic gratification with freedom of choice.",
+    "nodes": [
+      {
+        "label": "1. Pleasant Contact",
+        "description": "A sight, sound, taste, or thought sparks a pull to want more.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Notice the Wanting",
+        "description": "Recognize tanha right away instead of getting lost in fantasies.",
+        "color": "#d97706"
+      },
+      {
+        "label": "3. Don't Feed It",
+        "description": "Stay mindful with the physical pull and let the urge unfold on its own.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "4. Cool Non-Wanting",
+        "description": "Feel the relief and space as the craving fades by itself.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Two Kinds of Desire",
+      "headers": [
+        "Aspect",
+        "Tanha (Craving)",
+        "Chanda (Motivation)"
+      ],
+      "rows": [
+        [
+          "Core energy",
+          "Grasping thirst, feeling incomplete",
+          "Clear willingness and steady energy to do"
+        ],
+        [
+          "Mind state",
+          "Bound up with greed and fantasy",
+          "Can pair with faith, wisdom, and compassion"
+        ],
+        [
+          "Result",
+          "Endless treadmill, dissatisfaction",
+          "Purposeful, balanced effort"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Surfing a Small Craving",
+      "steps": [
+        "Pick one mild urge today—checking your phone, grabbing a snack, or speaking out of turn.",
+        "Pause for three minutes and observe where the wanting lives in your body without acting on it.",
+        "Notice the exact moment the urge softens and cool non-wanting slips into its place."
+      ]
+    }
+  ]
+}

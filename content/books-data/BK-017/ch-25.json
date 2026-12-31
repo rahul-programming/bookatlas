@@ -1,0 +1,55 @@
+{
+  "id": "BK-017-ch-25",
+  "order": 25,
+  "headline": "Energy: Seeing the Body as a Changing Field",
+  "sectionScope": "Chapter 31 — Energy",
+  "content": "### From Solid Body to Flowing Energy\n\nEarly in meditation, the body feels heavy and solid. As concentration deepens, perception sharpens and that feeling of solidity quietly fades. ==We begin to experience the mind-body as an energy system—a continuous stream of changing sensations.==\n\nGoldstein noticed that this same stream tastes slightly different depending on where you place your attention. Resting awareness at the heart center, the throat, the brow, the crown of the head, or the sexual center produces distinct energetic \"flavors.\" It surprised him to realize they are all the very same energy flow, simply felt differently in different regions.\n\n### Finer and Finer Frequencies\n\nEnergy does not only vary by location; it also shifts in frequency. As concentration grows stronger, the vibration of sensations becomes smoother and more refined—almost like turning up the frequency of an oscillator. Eventually, sensations can become so subtle that they seem to disappear, leaving only the clear flow of consciousness.\n\n### The Surprise of Neutral Feelings\n\nThis refinement reveals a quiet secret of the path. Beginners naturally notice strong pleasant and unpleasant feelings first—like desire, excitement, or rapture. Yet as vibrations grow subtler, neutral feelings become more and more prominent.\n\n> ==Neutral feelings are not boring at all—as awareness gets subtler, we discover they are calmer and more deeply enjoyable than high-energy pleasure.==\n\nYou can see the exact same progression in the Four Divine Abodes:\n\n- Lovingkindness:\n  - Opens the heart into warm, joyful goodwill.\n- Compassion:\n  - Meets suffering with gentle, caring presence.\n- Sympathetic joy:\n  - Celebrates the happiness of others with brightness.\n- Equanimity:\n  - Settles into neutral, steady balance—often felt as an even deeper place of well-being.",
+  "keyTerms": [
+    {
+      "term": "Energy System",
+      "meaning": "Experiencing the body not as a solid lump, but as a living, shifting stream of subtle sensations."
+    },
+    {
+      "term": "Neutral Feelings",
+      "meaning": "Quiet sensations that are neither strongly pleasant nor unpleasant; easily overlooked at first, yet deeply peaceful in refined practice."
+    },
+    {
+      "term": "Four Divine Abodes",
+      "meaning": "The classical heart practices of lovingkindness, compassion, sympathetic joy, and equanimity."
+    }
+  ],
+  "crossStreamParallels": [
+    "In nervous-system regulation, moving from high-arousal excitement down to quiet, settled calm mirrors the shift from strong pleasant thrills to peaceful neutral feeling."
+  ],
+  "keyTakeaway": "As concentration refines, the solid body reveals itself as shifting energy, and quiet neutral feelings turn out to be deeper and more satisfying than intense thrills.",
+  "diagram": {
+    "type": "flow",
+    "title": "Refining Our Experience of Energy",
+    "caption": "How deepening concentration changes what we feel in the body.",
+    "nodes": [
+      {
+        "label": "1. Solid Body",
+        "description": "Strong, obvious pleasant and unpleasant feelings stand out first.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Energy Field",
+        "description": "Solidity softens into a flowing stream with different local flavors.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "3. Higher Frequency",
+        "description": "Vibrations become smoother, subtler, and more refined.",
+        "color": "#7c3aed"
+      },
+      {
+        "label": "4. Peaceful Neutrality",
+        "description": "Quiet equanimity feels deeper and steadier than passing rapture.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

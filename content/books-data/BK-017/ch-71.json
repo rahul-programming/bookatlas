@@ -1,0 +1,46 @@
+{
+  "id": "BK-017-ch-71",
+  "order": 71,
+  "headline": "For More Information: Staying Connected With Practice",
+  "sectionScope": "For More Information (Ch. 82 in EPUB)",
+  "content": "### Where to Go Next\n\nThis closing note offers two simple doorways if you want to explore Insight Meditation beyond the page:\n\n- Insight Meditation Society (IMS): 1230 Pleasant Street, Barre, Massachusetts 01005, or online at www.dharma.org for details on retreats and teachings around the world.\n- Dharma Seed: www.dharmaseed.org for audio and video recordings of Insight Meditation talks.\n\n==A book can spark your curiosity, and a living community of teachers and recordings helps keep the practice warm and steady.== ==Whether you join a retreat or simply listen to a talk at home, support is always close at hand.==",
+  "keyTerms": [
+    {
+      "term": "Insight Meditation Society",
+      "meaning": "The retreat center in Barre, Massachusetts offering residential Insight Meditation courses and global teaching information."
+    },
+    {
+      "term": "Dharma Seed",
+      "meaning": "An online archive providing audio and video recordings of Insight Meditation teachings."
+    }
+  ],
+  "crossStreamParallels": [
+    "Every enduring skill—from music to athletics to mindfulness—grows faster when solitary study is paired with accessible teachers and recorded examples."
+  ],
+  "keyTakeaway": "Practice does not have to be solitary; use the Insight Meditation Society for retreats and Dharma Seed for talks whenever you want ongoing support.",
+  "diagram": {
+    "type": "flow",
+    "title": "Continuing Your Practice",
+    "caption": "Simple next steps from reading to ongoing community support.",
+    "nodes": [
+      {
+        "label": "1. Finish the Book",
+        "description": "Carry a few core practices into your ordinary daily routine.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Listen on Dharma Seed",
+        "description": "Explore audio and video talks whenever you need fresh inspiration.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "3. Connect With IMS",
+        "description": "Find retreats and worldwide teaching opportunities at dharma.org.",
+        "color": "#4f46e5"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

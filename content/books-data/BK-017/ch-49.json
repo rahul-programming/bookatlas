@@ -1,0 +1,51 @@
+{
+  "id": "BK-017-ch-49",
+  "order": 49,
+  "headline": "Ecstasy and Emptiness: Until Only the Mountain Remains",
+  "sectionScope": "Ecstasy and Emptiness (Ch. 58 in EPUB)",
+  "content": "### Two Kinds of Ecstasy\n\nWhen the mind grows pure and bright in meditation, waves of intense joy often flood our awareness. Those feelings are lovely, yet ==they still depend on temporary conditions and will eventually fade.==\n\nThere is a quieter, deeper ecstasy born from the wisdom of emptiness—seeing that nothing lasts, with zero clinging and zero fear. We simply become one with life as it unfolds, like becoming zero.\n\n> ==We sit together, the mountain and me, until only the mountain remains.== — Li Po",
+  "keyTerms": [
+    {
+      "term": "Conditioned ecstasy",
+      "meaning": "Bright, blissful meditation states that feel wonderful but arise from temporary causes and pass away."
+    },
+    {
+      "term": "Ecstasy of emptiness",
+      "meaning": "Quiet joy born of non-clinging and fearlessness, where the separate observer dissolves into the moment."
+    }
+  ],
+  "crossStreamParallels": [
+    "Peak-experience research often distinguishes intense emotional highs from calm, egoless awe in which self-consciousness simply fades away."
+  ],
+  "keyTakeaway": "Blissful meditation highs are pleasant visitors, not the destination. Deeper joy arrives when clinging and fear drop away until only the living moment remains.",
+  "diagram": {
+    "type": "flow",
+    "title": "Two Flavors of Meditative Joy",
+    "caption": "Moving from temporary blissful highs to the steady joy of emptiness.",
+    "nodes": [
+      {
+        "label": "1. Bright Mind",
+        "description": "Calm, steady practice brings waves of radiant, pleasant feeling.",
+        "color": "#d97706"
+      },
+      {
+        "label": "2. Passing Nature",
+        "description": "Even peak joy depends on conditions and cannot be kept forever.",
+        "color": "#64748b"
+      },
+      {
+        "label": "3. Wisdom of Emptiness",
+        "description": "Seeing things as changing removes clinging, attachment, and fear.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "4. Only the Mountain",
+        "description": "The separate self softens into quiet oneness with what is unfolding.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

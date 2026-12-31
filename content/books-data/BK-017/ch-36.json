@@ -1,0 +1,60 @@
+{
+  "id": "BK-017-ch-36",
+  "order": 36,
+  "headline": "Thank You, Boredom: A Friendly Signal to Pay Closer Attention",
+  "sectionScope": "Thank You, Boredom (Ch. 43 in EPUB)",
+  "content": "### Boredom Is About Attention\n\nLike anger, boredom tricks us into blaming something outside ourselves. We chase something newer and more exciting, only to find it quickly turns dull too.\n\n> ==Boredom is lack of attention.==\n\nQuoting Fritz Perls, Goldstein shares a quiet game-changer: ==boredom never comes from the object; it comes from the quality of our attention.== Seen that way, boredom becomes friendly feedback whispering, 'Pay more attention. Get closer. Listen more carefully.'\n\n### Moving Like a Mime\n\nClose attention sparks instant curiosity. French mime Marcel Marceau could shift from standing to sitting so slowly you never saw him stir—try it yourself and boredom vanishes, because every millimeter needs full presence.\n\n- Talking to someone and feeling bored? Drop your inner commentary and listen more closely.\n- Sitting and feeling flat? Come closer to the breath with gentleness and care.\n- Would a single breath feel boring if your head were held underwater?\n\n==Every breath sustains your life—when we stop fighting boredom, it becomes a call to wake up.==",
+  "keyTerms": [
+    {
+      "term": "Quality of attention",
+      "meaning": "The depth and care we bring to an experience, which determines whether a moment feels dull or vividly alive."
+    },
+    {
+      "term": "Restlessness loop",
+      "meaning": "The habit of blaming boredom on outer things and constantly chasing stimulation that quickly goes flat again."
+    }
+  ],
+  "crossStreamParallels": [
+    "In flow research, curiosity and energy surge not when tasks become loud or chaotic, but when our attention matches the subtle details right in front of us."
+  ],
+  "keyTakeaway": "When boredom shows up, don't reach for a new distraction—thank it for the nudge and bring gentler, closer attention to what is already here.",
+  "diagram": {
+    "type": "flow",
+    "title": "Turning Boredom Into Awakening",
+    "caption": "How shifting attention transforms dull moments into vivid presence.",
+    "nodes": [
+      {
+        "label": "1. Boredom Appears",
+        "description": "The mind feels flat and wants to blame the task, person, or breath.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Catch the Signal",
+        "description": "Recognize it as friendly feedback: 'My attention is halfhearted.'",
+        "color": "#d97706"
+      },
+      {
+        "label": "3. Move Closer",
+        "description": "Listen more carefully or feel the tiny details of the breath or body.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "4. Alive Interest",
+        "description": "Sharp, gentle attention naturally sparks energy and wakefulness.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "The Slow-Motion Stand-to-Sit Test",
+      "steps": [
+        "Stand up calmly and try lowering yourself into a chair as slowly as you possibly can, like a mime.",
+        "Notice every micro-shift in balance, muscle effort, and gravity without rushing.",
+        "Bring that exact same close curiosity to your next ordinary breath or conversation."
+      ]
+    }
+  ]
+}

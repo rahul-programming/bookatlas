@@ -1,0 +1,64 @@
+{
+  "id": "BK-017-ch-65",
+  "order": 65,
+  "headline": "On Reading Texts: Fingers Pointing Straight at the Moon",
+  "sectionScope": "On Reading Texts (Ch. 76 in EPUB)",
+  "content": "### Do You Need to Read to Awaken?\n\nSince insight meditation focuses on direct, first-hand experience, students often wonder whether reading Dharma texts is even necessary. Goldstein answers warmly and clearly: no, it is not required. Over the centuries, many great sages—some with little study or even unable to read—came to deep realization. Still, for many people, reading can be a genuine help.\n\n### Look at the Moon, Not the Finger\n\nTraditional texts are not meant to be swallowed as blind belief or treated as dry academic theory. They are practical maps pointing to how the mind works, why we suffer, and how clarity grows.\n\n> ==When someone points a finger at the moon, the value of the pointing is in looking at the moon, not in staring at the finger.==\n\nUsed that way, reading becomes a living mirror for our own direct experience.\n\n### When Reading Comes Alive\n\nGoldstein notes two moments when studying original teachings helps most:\n\n- Before you begin meditating, texts can clarify the path and give you the confidence to take your first steps.\n- After you have practiced for a while, returning to the original words with a calm, quiet mind lets them open brand-new doors of insight.\n\nHe adds a gentle, practical warning about translations and style. Because many sutras were memorized and passed down aloud for centuries, they repeat themselves a lot, and some English translations feel clunky. ==If you read the sutras looking for fast entertainment, a thriller novel will do a better job.== Read slowly instead, while settled and attentive, tasting each teaching in your own experience. ==That quiet, patient reading turns ancient words into a direct flashlight for your practice.==",
+  "keyTerms": [
+    {
+      "term": "Finger pointing at the moon",
+      "meaning": "The classic image reminding us that teachings point toward direct experience rather than replacing it."
+    },
+    {
+      "term": "Sutras",
+      "meaning": "Early discourses of the Buddha, originally preserved orally through repetition before being written down."
+    },
+    {
+      "term": "Direct investigation",
+      "meaning": "Testing what you read against what is actually happening in your own mind and body."
+    }
+  ],
+  "crossStreamParallels": [
+    "In contemplative learning traditions worldwide, 'slow reading' treats a wisdom text not as information to finish quickly, but as a prompt to pause, reflect, and observe life."
+  ],
+  "keyTakeaway": "You do not have to read Dharma books to wake up, yet reading them slowly with a quiet mind turns ancient words into arrows pointing back to your own experience.",
+  "diagram": {
+    "type": "flow",
+    "title": "How to Read Wisdom Texts",
+    "caption": "Moving from printed words to lived understanding.",
+    "nodes": [
+      {
+        "label": "1. Settle the Mind",
+        "description": "Find a quiet setting and let attention slow down before reading.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Read Slowly",
+        "description": "Be patient with repetition and read for insight, not entertainment.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "3. Look at the Moon",
+        "description": "Shift attention from the words to your own mind and feelings.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "4. Taste Reality",
+        "description": "Let direct experience confirm and deepen what the text pointed out.",
+        "color": "#d97706"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "One-Paragraph Slow Read",
+      "steps": [
+        "After a few minutes of quiet breathing, read just one short paragraph from a meditation teaching.",
+        "Pause, close your eyes, and ask: 'Where can I see this exact thing in my own experience right now?'",
+        "Put the book down once a single living insight lands, rather than rushing to finish the chapter."
+      ]
+    }
+  ]
+}

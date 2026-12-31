@@ -1,0 +1,51 @@
+{
+  "id": "BK-017-ch-29",
+  "order": 29,
+  "headline": "Views and Opinions: Spotting the Moment the Mind Tightens",
+  "sectionScope": "Views and Opinions (Ch. 36 in EPUB)",
+  "content": "### Having Opinions Versus Clinging\n\nAs we watch our thoughts, we spot a strong habit: identifying with views and opinions. Seeing how opinions spark conflict, some conclude they should stop having them—an impossible bind. ==We do not need to erase our opinions; we only need to loosen our grip on them.==\n\n### Your Early-Warning System\n\nNotice your feeling state when an opinion pops up during the day. If you treat it as solid truth instead of a passing thought, watch for:\n\n- A tightening in the mind and body around the idea.\n- An emotional charge or spike of tension.\n- A sense of being right that shrinks us into separation.\n\nThat tightening is a gift—a quiet radar blip showing you crossed from holding a view to clinging to it. Pause and unhook right there.\n\n### Moment-by-Moment Freedom\n\n> ==Liberation is not always dramatic fireworks. It can be the step-by-step, moment-by-moment freeing of our mind.==\n\nWhen we loosen our attachment, we become freer to hold views calmly, hear other perspectives with respect, and stay open.",
+  "keyTerms": [
+    {
+      "term": "Attachment to views",
+      "meaning": "Identifying so tightly with an opinion that the mind contracts around being right and separates from others."
+    },
+    {
+      "term": "Psychic early-warning system",
+      "meaning": "Using mindfulness to detect the subtle mental and physical tightening that signals we are getting hooked by a view."
+    }
+  ],
+  "crossStreamParallels": [
+    "In conflict resolution and active listening, noticing bodily tension when triggered is often the exact cue needed to stay open to another person's perspective."
+  ],
+  "keyTakeaway": "Watch for the subtle tightening of being right—that feeling is your cue to pause, unhook from attachment, and meet other views with openness.",
+  "diagram": {
+    "type": "flow",
+    "title": "Unhooking From Opinions",
+    "caption": "How noticing mental tightening turns reactivity into open communication.",
+    "nodes": [
+      {
+        "label": "1. Opinion Arises",
+        "description": "A thought about a person or situation appears naturally.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "2. Notice the Charge",
+        "description": "Mindfulness spots the tightening, solidity, or urge to be right.",
+        "color": "#d97706"
+      },
+      {
+        "label": "3. Pause and Unhook",
+        "description": "We see the opinion as just a thought rather than who we are.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "4. Openness",
+        "description": "We consider the whole situation calmly and respect other views.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

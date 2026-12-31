@@ -1,0 +1,55 @@
+{
+  "id": "BK-017-ch-18",
+  "order": 18,
+  "headline": "Nintendo Dharma: Why Being Absorbed Is Not the Same as Being Mindful",
+  "sectionScope": "Nintendo Dharma (Concentration, Perception, and Mindfulness)",
+  "content": "### The Puzzle of Easy Focus\n\nWhy is it effortless to stay completely absorbed in a favorite sport, a gripping movie, a good book, or a video game like Nintendo—yet so hard to sit still with our breath for five minutes? That everyday question opens a surprisingly deep door into understanding freedom.\n\n### Knowing Plus Mental Factors\n\nMind itself is pure, clear knowing—what some Tibetan texts call \"the cognizing power of emptiness.\" Yet every moment of knowing arrives accompanied by mental factors that color it, such as greed, love, anger, mindfulness, concentration, or wisdom.\n\nWhen you play Nintendo, two mental factors work hard together:\n\n- Concentration keeps your attention steady and one-pointed so you do not lose the game.\n- Perception recognizes, names, and remembers distinguishing marks—telling a pine tree from a car, a friend from a stranger, or a threat on the screen.\n\n### The Missing Ingredient: Mindfulness\n\nConcentration and perception can keep us glued to a movie or game for hours, yet they never show us the changing, empty nature of experience. Even when we get lost in a daydream, perception still recognizes what we are thinking about—it wraps us deeper inside the story.\n\n> ==Perception knows what we are thinking; only mindfulness reveals that we are thinking.==\n\nThat single shift changes everything. Instead of getting absorbed in content and drama, mindfulness steps back and watches the moment-to-moment arising and passing of sensations, thoughts, and knowing itself. ==When concentration, perception, and mindfulness come into balance, that meeting place becomes the field of freedom.==",
+  "keyTerms": [
+    {
+      "term": "Concentration",
+      "meaning": "The mental factor that steadies attention and keeps the mind one-pointed on an object."
+    },
+    {
+      "term": "Perception",
+      "meaning": "The mental factor that recognizes, labels, and remembers distinguishing marks—engaging us in the content of experience."
+    },
+    {
+      "term": "Mindfulness",
+      "meaning": "The observing factor that steps out of the story and sees the impermanent, selfless arising and passing of each moment."
+    }
+  ],
+  "crossStreamParallels": [
+    "In psychology, psychologists distinguish 'flow absorption' in a gripping task from 'metacognitive awareness'—the ability to observe your own thinking process while it happens."
+  ],
+  "keyTakeaway": "Being glued to a game or story uses concentration and perception, not insight; adding mindfulness lets you step out of the plot and see thoughts and sensations simply arising and passing.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Mental Factors Working Together",
+    "caption": "How mindfulness turns ordinary focus into liberating insight.",
+    "nodes": [
+      {
+        "label": "Concentration",
+        "description": "Holds attention steady on whatever is right in front of you.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "Perception",
+        "description": "Recognizes and names the content, pulling you inside the story.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "Mindfulness",
+        "description": "Steps back to notice that a thought or sensation is simply arising and passing.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "Field of Freedom",
+        "description": "All three in balance reveal impermanence, insubstantiality, and ease.",
+        "color": "#d97706"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

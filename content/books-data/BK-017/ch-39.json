@@ -1,0 +1,51 @@
+{
+  "id": "BK-017-ch-39",
+  "order": 39,
+  "headline": "Jealousy: Looking Underneath the Fiery Knot",
+  "sectionScope": "Jealousy (Ch. 46 in EPUB)",
+  "content": "### Acceptance Before Investigation\n\nJealousy can burn like a fire in the mind. Our first impulse is usually to judge ourselves for feeling it—yet condemning jealousy only piles on more shame and tightens the knot. ==The real starting point is simply making room for jealousy without judgment.==\n\n### Feeling the Energy and Looking Deeper\n\nOnce you stop fighting the emotion, curiosity can step in. Instead of replaying the painful story in your head, drop down into the raw experience:\n\n- Ask gently, 'What is this? What is the nature of this energy?'\n- Feel the physical sensations of jealousy directly in the body and heart.\n- Look underneath for hidden allies—such as unworthiness or a lack of lovingkindness (metta) toward yourself.\n\n> ==Touch it, get underneath it, and through understanding, overcome it.==\n\nWhen those deeper roots are finally seen with spacious awareness, even a fiery state like jealousy becomes workable and starts to cool.",
+  "keyTerms": [
+    {
+      "term": "Metta",
+      "meaning": "Lovingkindness—the warm goodwill toward yourself and others whose absence often fuels jealousy."
+    },
+    {
+      "term": "Content level",
+      "meaning": "The surface story about who has what, as opposed to the raw feeling and energy moving in your body."
+    }
+  ],
+  "crossStreamParallels": [
+    "In emotion-focused therapy, secondary emotions like jealousy or anger often soften quickly once we acknowledge the softer, vulnerable feeling underneath—like feeling unworthy or unloved."
+  ],
+  "keyTakeaway": "Do not judge yourself for feeling jealous; make space for it, feel it in the body, and look underneath for unworthiness or missing self-kindness.",
+  "diagram": {
+    "type": "flow",
+    "title": "Unknotting Jealousy",
+    "caption": "Moving from self-judgment down to the root feeling that fuels jealousy.",
+    "nodes": [
+      {
+        "label": "1. Allow It",
+        "description": "Recognize jealousy without adding self-condemnation or shame.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Feel the Body",
+        "description": "Step out of the story and notice the raw heat or tightness inside.",
+        "color": "#d97706"
+      },
+      {
+        "label": "3. Look Underneath",
+        "description": "Check for unworthiness or missing metta fueling the fire.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "4. Spacious Relief",
+        "description": "Understanding cools the knot and makes jealousy workable.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

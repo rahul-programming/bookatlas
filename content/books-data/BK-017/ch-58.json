@@ -1,0 +1,50 @@
+{
+  "id": "BK-017-ch-58",
+  "order": 58,
+  "headline": "Wisdom and Love: The Two Wings of Practice",
+  "sectionScope": "Wisdom and Love",
+  "content": "### A Clear Mind and an Open Heart\n\nWisdom and love are the two great wings of the Dharma. Whether we sit in deep retreat silence or navigate the swirl of busy life, a clear mind and an open heart serve as both the path and the destination. They do not belong only to monks in distant monasteries; in many ways, an active layperson's life offers constant chances to grow and express them.\n\n### The Example of Dipa Ma\n\nJoseph Goldstein's teacher Dipa Ma lived this union in an unforgettable way. Married around age fourteen in Calcutta, she lost her husband and two of her three children while living in Burma. Grief left her bedridden and frail for years. Knowing she would die unless she healed her mind and heart, she entered a monastery to meditate. Despite her small, weakened body, her spirit was fierce, and she quickly realized deep concentration and high stages of awakening.\n\nWhat shone most in Dipa Ma afterward was her profound simplicity. Asked once what filled her mind, she replied, \"Concentration, lovingkindness, and peace. That is all.\"\n\n> ==Inside her, love and wisdom fed each other in one seamless circle.==\n\nIn her life as a practice, each quality strengthened the next:\n- Lovingkindness deepened her concentration\n- Deep concentration sharpened her mindfulness and insight\n- Insight uprooted greed, hatred, and ignorance, bringing lasting peace\n- Peace freed her heart for even stronger lovingkindness\n\nDipa Ma carried out this powerful path as a householder, mother, and grandmother. ==Whenever work, parenting, or a tangled relationship feels like an obstacle to practice, remember Dipa Ma and let that very life become your practice.==",
+  "keyTerms": [
+    {
+      "term": "Dipa Ma",
+      "meaning": "A revered Bengali meditation master and householder who embodied the union of wisdom, lovingkindness, and peace."
+    },
+    {
+      "term": "Defilements",
+      "meaning": "Habits of greed, hatred, and ignorance that agitate the mind and cause suffering."
+    }
+  ],
+  "crossStreamParallels": [
+    "Mirrors the Christian contemplative ideal of uniting contemplation and action in ordinary household life."
+  ],
+  "keyTakeaway": "Wisdom and love are inseparable wings of awakening, and an ordinary, messy lay life is fertile ground for uniting them.",
+  "diagram": {
+    "type": "cycle",
+    "title": "Dipa Ma's Integrated Circle",
+    "nodes": [
+      {
+        "label": "Lovingkindness",
+        "description": "An open, gentle heart gathers and steadies the mind.",
+        "color": "#C99A5B"
+      },
+      {
+        "label": "Concentration",
+        "description": "Deep stillness stabilizes attention without agitation.",
+        "color": "#5C7C8A"
+      },
+      {
+        "label": "Mindful Insight",
+        "description": "Clear seeing uproots greed, hatred, and ignorance.",
+        "color": "#7B9E87"
+      },
+      {
+        "label": "Peace",
+        "description": "Unshakable calm deepens the heart's capacity to love.",
+        "color": "#8A7CA8"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

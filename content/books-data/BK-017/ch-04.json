@@ -1,0 +1,45 @@
+{
+  "id": "BK-017-ch-04",
+  "order": 4,
+  "headline": "A Generation of Dharma: From Thailand to Barre",
+  "sectionScope": "Preface",
+  "content": "### Three Moments in Time\n\nGoldstein opens the book like a traveler recalling three snapshots from a single long journey:\n- May 1965 — A young Peace Corps volunteer flies toward Thailand knowing almost nothing about Buddhism beyond a vague image of a smiling belly and calm breathing.\n- July 1974 — At the Naropa Institute in Boulder, Colorado, he steps into his role as a Dharma teacher in America as East meets West with bright energy.\n- January 1993 — A full generation later, the eighteenth three-month retreat at IMS comes to a close, and a hundred students step back into daily life carrying deep, honest questions.\n\n### Putting Discovery into Practice\n\nThe Buddha's Lion Roar invites each of us to look closely and discover the wisdom and compassion already inside our own mind. Discovery is a wonderful start, yet it is never the finish line. Goldstein quotes the Sixteenth Karmapa's plain reminder:\n\n> ==We have to do what we know.==\n\nPeople come to insight meditation in many ways—a few minutes each day, a weekend course, nine-day retreats, or months of silent sitting. ==Whatever rhythm fits your life, real freedom begins when we turn insight into patient, lived practice.==",
+  "keyTerms": [
+    {
+      "term": "Lion Roar",
+      "meaning": "A traditional Buddhist image for the bold, fearless call to awaken to truth."
+    },
+    {
+      "term": "Three-Month Retreat",
+      "meaning": "An intensive silent meditation period held each autumn at the Insight Meditation Society."
+    }
+  ],
+  "crossStreamParallels": [
+    "Captures the same shift found in Western contemplative history: moving from curiosity and peak experience to steady daily discipline."
+  ],
+  "keyTakeaway": "Seeing the truth is only the first step; lasting transformation comes from patiently practicing what we already know.",
+  "diagram": {
+    "type": "timeline",
+    "title": "From First Spark to Mature Community",
+    "nodes": [
+      {
+        "label": "May 1965",
+        "description": "Flying to Thailand with the Peace Corps, nearly empty-handed in Dharma.",
+        "color": "#5B84B1"
+      },
+      {
+        "label": "July 1974",
+        "description": "Teaching at Naropa as Buddhist practice takes root in America.",
+        "color": "#8E7CC3"
+      },
+      {
+        "label": "January 1993",
+        "description": "Eighteenth three-month retreat ends; students' questions shape this book.",
+        "color": "#5F9E7E"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

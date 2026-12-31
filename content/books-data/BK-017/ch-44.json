@@ -1,0 +1,51 @@
+{
+  "id": "BK-017-ch-44",
+  "order": 44,
+  "headline": "Yogi Mind: Spotting Obsessive Thinking Before It Traps You",
+  "sectionScope": "Yogi Mind (Ch. 52 in EPUB)",
+  "content": "### Mental Illness Isn't Just 'Out There'\n\nWatching the mind closely on retreat teaches a humbling truth: what we call mental illness is often just a louder version of what happens in every human mind. Goldstein shares his own unforgettable brush with this during a month-long retreat. Alone in his room, he became convinced he heard voices traveling up through the heating pipes from the kitchen—whispering that a friend had murdered his wife and nobody wanted to disturb his meditation by telling him. It felt so real he walked downstairs to confront the kitchen staff.\n\nHis colleague Steven Smith saw the same pattern on another retreat. Steven casually asked his wife, Michele, 'Why did you use that door?' A passing retreatant overheard those five words at ten at night, obsessed over them nonstop, and woke Steven at four in the morning demanding to know why he had been scolded about which door he chose.\n\n### Naming the Vortex\n\nTeachers playfully call this delusive spiral 'yogi mind.' ==It happens whenever we fuse so tightly with a thought or emotion that we lose all perspective.== The exact same trap appears in daily life, whenever we:\n\n- Replay a tiny remark until it snowballs into a catastrophe.\n- Argue defensively because we identify completely with one opinion.\n- Feel swept into a vortex of obsession with no place to rest.\n\n> ==Understanding how we have become stuck can make the difference between mental imprisonment and mental freedom.==\n\nSimply recognizing 'Oh, this is yogi mind!' gives mindfulness just enough breathing room to step back. ==Meditation becomes the gentle tool that keeps us grounded and sane==—turning obsessive friction back into clear, flexible awareness.",
+  "keyTerms": [
+    {
+      "term": "Yogi mind",
+      "meaning": "A state of intense, obsessive identification with thoughts or assumptions that distorts reality and blows tiny moments out of proportion."
+    },
+    {
+      "term": "Disidentification",
+      "meaning": "The protective ability to see a thought as just a thought rather than treating it as absolute truth or personal reality."
+    }
+  ],
+  "crossStreamParallels": [
+    "In cognitive behavioral therapy, catching 'mind reading' and catastrophizing early stops small misinterpretations from spiraling into distressing anxiety or conflict."
+  ],
+  "keyTakeaway": "Whenever a small thought feels urgent, obsessive, and totally consuming, label it 'yogi mind' and step back—perspective returns the moment identification loosens.",
+  "diagram": {
+    "type": "flow",
+    "title": "Stepping Out of Yogi Mind",
+    "caption": "How naming obsessive identification restores calm perspective.",
+    "nodes": [
+      {
+        "label": "1. Tiny Trigger",
+        "description": "A stray sound, glance, or casual remark lands in a tired or intense mind.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Obsessive Loop",
+        "description": "Strong identification spins the cue into an urgent, painful story.",
+        "color": "#d97706"
+      },
+      {
+        "label": "3. Name 'Yogi Mind'",
+        "description": "Pause and laugh softly: 'My mind is locked in one of its projections.'",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "4. Sanity Returns",
+        "description": "Perspective widens, defensiveness softens, and ease comes back.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

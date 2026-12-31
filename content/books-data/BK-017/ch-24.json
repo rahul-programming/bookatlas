@@ -1,0 +1,51 @@
+{
+  "id": "BK-017-ch-24",
+  "order": 24,
+  "headline": "Coming Home: Shifting from Content to Process",
+  "sectionScope": "Chapter 30 — Coming Home",
+  "content": "### Caught in the Story\n\nIn everyday life, our attention is usually glued to the specific contents of our minds. Each person has their own cast of recurring themes:\n\n- Parents think about their children.\n- Students worry about the next exam.\n- Artists focus on their creative vision.\n\nGoldstein noticed this vividly while building a house. One week, as he drove around town, he noticed only rooflines on every house he passed; another week, only doors or windows. In the same way, we constantly get absorbed in our personal stories, memories, and details.\n\n### Dropping Into the Flow\n\nAs meditation practice deepens, a natural shift takes place. By watching thoughts, emotions, and sensations arise and vanish moment after moment, our attention shifts from the content to the process itself. ==What specifically changes matters less than feeling the sheer momentariness of everything from the inside.==\n\n> ==Dropping out of our personal stories and into the living process of change feels like coming home.==\n\n### A Sense of Oneness\n\nBecause content is shaped by our individual past, it often makes us feel separate. The process of change, however, is completely universal. When you directly feel thoughts and sensations arising and passing inside yourself, you understand the very same flow inside every other being. Coming home brings a quiet sense of shared life and interconnectedness.",
+  "keyTerms": [
+    {
+      "term": "Content of Experience",
+      "meaning": "The particular thoughts, stories, plans, and emotions shaped by each person's individual life."
+    },
+    {
+      "term": "Process of Experience",
+      "meaning": "The universal rhythm of arising, changing, and passing away that underlies every thought, feeling, and sensation."
+    }
+  ],
+  "crossStreamParallels": [
+    "In cognitive science, 'decentering' describes the same relief of stepping back from the content of a thought to watch it simply as a passing mental event."
+  ],
+  "keyTakeaway": "When attention shifts from personal stories (content) to the universal rhythm of change (process), we feel both at home in ourselves and connected to everyone.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Personal Story to Shared Flow",
+    "caption": "How watching change closely brings a feeling of coming home.",
+    "nodes": [
+      {
+        "label": "1. Personal Content",
+        "description": "Caught up in individual stories, plans, and worries.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Moment-by-Moment Watch",
+        "description": "Noticing how each thought and sensation behaves over time.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "3. Universal Process",
+        "description": "Feeling the constant arising and passing from the inside.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "4. Coming Home",
+        "description": "Resting in interconnectedness with all living beings.",
+        "color": "#16a34a"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

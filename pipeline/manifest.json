@@ -485,7 +485,7 @@
     },
     {
       "id": "BK-017",
-      "slug": "insight-meditation",
+      "slug": "insight-meditation-the-practice-of-freedom",
       "stream": "philosophy-contemplative",
       "stream_name": "Philosophy & Contemplative",
       "subtheme": "Mental Cultivation & Practice",
@@ -498,7 +498,7 @@
       "cross_links": [],
       "tier": 1,
       "priority_rank": 17,
-      "title": "Insight Meditation",
+      "title": "Insight Meditation: The Practice of Freedom",
       "author": "Joseph Goldstein",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local EPUB (72 chapters).",
       "book_class": "local_book",

@@ -1,0 +1,81 @@
+{
+  "id": "BK-017-ch-72",
+  "order": 72,
+  "headline": "Index & Theme Map: Finding Your Way Back Into the Book",
+  "sectionScope": "Index (Ch. 83 in EPUB)",
+  "content": "### Using the Index as a Practice Companion\n\nThe back of the book closes with the print-edition index—reprinted so readers can search directly inside the e-book—followed by a short Shambhala Publications newsletter note (shambhala.com/eshambhala). Rather than a dry word list, ==the index reads like a bird's-eye map of Joseph Goldstein's entire teaching on freedom.== It shows how simple daily experiences sit right beside timeless Buddhist principles.\n\n### Core Pillars You Will Find Throughout the Index\n\nScanning the entries reveals five main threads woven through the book:\n\n- Foundations of the Path:\n  - Four Noble Truths (first, second, third, and fourth), Eightfold Noble Path, three trainings, and the Four Divine Abodes.\n  - Core Pali concepts such as dukkha (suffering), tanha (craving), anatta (selflessness or no-self), karma (cause and effect), dana (generosity), metta (lovingkindness), karuna (compassion), and kalyana-mitta (spiritual friend).\n  - Classic texts and psychology including Abhidharma, the Fire Sermon, and Visuddhimagga (Path of Purification).\n- Everyday Practice Tools:\n  - Meditation instructions, breath awareness, walking practice, mental noting, the 'not now' technique, and working with pain or pleasant and unpleasant feelings.\n  - Handling inner weather like anger, boredom, fear, jealousy, guilt, conceit, comparing, unworthiness, and opinions.\n  - Balancing effort and surrender, spontaneity, humor, humility, gratitude, and 'soft mind' acceptance.\n- Difficult Edges and Relationships:\n  - Death and rebirth, training for death, metta and death, and vipassana and death.\n  - Daily life, right livelihood, right speech, precepts, nonharming, communication, parents, community (sangha), and the student-teacher relationship.\n  - Modern bridges including psychotherapy, abuse survivors, and how meditation differs from simply analyzing personality.\n- Voices and Teachers Referenced:\n  - Buddhist masters such as Dipa Ma, Mahasi Sayadaw, U Pandita Sayadaw, Taungpulu Sayadaw, Munindra-ji, Dilgo Khyentse Rinpoche, Nyoshul Khen Rinpoche, Kalu Rinpoche, Padmasambhava, Milarepa, Thich Nhat Hanh, the Dalai Lama, Sharon Salzberg, and Ram Dass.\n  - Poets, thinkers, and writers from outside the monastery walls including Issa, Li Po, Ryokan, Dylan Thomas, Galway Kinnell, Samuel Taylor Coleridge, Saint Augustine, Oscar Wilde, Fritz Perls, Irwin Yalom, and Franklin Delano Roosevelt.\n- Memorable Stories and Images:\n  - Classic parables like Angulimala, Mara, the monkey, the tiger, the dullard, the criminal, and the dirty cloth.\n  - Playful everyday metaphors including the color of apples, Nintendo Dharma, the mosquito, the parachute, the umbrella, and wagging the finger at Mara.\n\n### Returning Whenever a Question Arises\n\n> ==You do not need to memorize every concept at once—let your present struggle pick the next door to open.==\n\nFeeling angry? Look up anger and acceptance. Worried about work? Turn to right livelihood. Facing loss? Revisit metta and death. ==Treated as a search compass, this index keeps the whole book alive long after the first read.==",
+  "keyTerms": [
+    {
+      "term": "Four Divine Abodes",
+      "meaning": "The classical heart qualities indexed across the book, including lovingkindness (metta), compassion (karuna), and equanimity."
+    },
+    {
+      "term": "Kilesas",
+      "meaning": "Afflictive emotions such as greed, anger, fear, and jealousy that cloud clarity until met with mindfulness."
+    },
+    {
+      "term": "Kalyana-mitta",
+      "meaning": "A spiritual friend whose company and example encourage steady practice."
+    }
+  ],
+  "crossStreamParallels": [
+    "Good reference indexes work like spaced-repetition cues: returning to a single topic right when life puts it in front of you makes insight stick far better than reading cover to cover once."
+  ],
+  "keyTakeaway": "Think of the index not as fine print, but as a lifelong compass—search for the exact emotion, habit, or story showing up today, and jump straight back into what helps.",
+  "diagram": {
+    "type": "flow",
+    "title": "Navigating the Book by Theme",
+    "caption": "How to turn the index into a quick guide whenever a real-life question shows up.",
+    "nodes": [
+      {
+        "label": "1. Notice What Is Up",
+        "description": "Name today's challenge—fear, boredom, pain, work, or grief.",
+        "color": "#64748b"
+      },
+      {
+        "label": "2. Search the Index",
+        "description": "Jump directly to matching concepts, stories, or teachers.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "3. Pair Concept & Tool",
+        "description": "Read a guiding truth alongside a concrete practice like noting or metta.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "4. Bring It Back to Life",
+        "description": "Test one simple insight in your next sit or conversation.",
+        "color": "#d97706"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Quick Index Cluster Guide",
+      "headers": [
+        "If You Are Facing...",
+        "Key Index Terms to Search"
+      ],
+      "rows": [
+        [
+          "Restlessness or dull sitting",
+          "Boredom, breath, noting, effort, walking practice, yogi mind"
+        ],
+        [
+          "Strong emotions or self-judgment",
+          "Anger, fear, guilt, conceit, comparing, acceptance, self-acceptance"
+        ],
+        [
+          "Everyday life and relationships",
+          "Right livelihood, right speech, communication, parents, community (sangha)"
+        ],
+        [
+          "Mortality and deep transition",
+          "Death, training for death, metta and death, vipassana and death, impermanence"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

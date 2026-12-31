@@ -1,0 +1,45 @@
+{
+  "id": "BK-017-ch-02",
+  "order": 2,
+  "headline": "A Living Tradition of Story and Song",
+  "sectionScope": "Origins, Lineage, and Poetic Context",
+  "content": "### Published in a Quiet Season of Awakening\n\nFirst released in 1993, Insight Meditation arrived at a moment when Eastern contemplative practice was putting down gentle, lasting roots in the West. Even the book's artistic framing carries that sense of calm continuity: the cover features a twelfth-century Khmer head of the Buddha from Cambodia, a quiet reminder of centuries of patient practice.\n\n### Voices That Keep the Heart Open\n\nThroughout these pages, Goldstein weaves Buddhist teaching together with poetry from different times and cultures. A teaching about meditation does not have to feel dry or technical. Poets often point to the same awake, tender quality of mind in a single image:\n- Galway Kinnell celebrating ordinary goodness in Saint Francis and the Sow\n- Li Po resting in stillness on the mountain in Zazen on the Mountain\n- Ryokan offering plain, joyful simplicity in his Zen haiku\n\n> ==Wisdom speaks in many voices—in ancient sutras, in quiet sitting, and in a single honest line of poetry.==\n\n==The Dharma is never just a theory on paper; it is a living stream handed down through art, friendship, and steady attention.==",
+  "keyTerms": [
+    {
+      "term": "Khmer Buddha Image",
+      "meaning": "A classical twelfth-century Cambodian sculpture symbolizing serene, grounded awakening."
+    },
+    {
+      "term": "Lineage",
+      "meaning": "The continuous passing of teachings and lived wisdom from one generation to the next."
+    }
+  ],
+  "crossStreamParallels": [
+    "Shows how Buddhist insight blends naturally with Western lyric poetry and classical East Asian mountain verse."
+  ],
+  "keyTakeaway": "The book sits inside a long, warm human lineage where meditation, visual art, and poetry all point toward the same awake heart.",
+  "diagram": {
+    "type": "flow",
+    "title": "Streams Meeting in This Book",
+    "nodes": [
+      {
+        "label": "Ancient Roots",
+        "description": "Classical Buddhist teachings and timeless symbols of calm.",
+        "color": "#6E7F80"
+      },
+      {
+        "label": "Poetic Voices",
+        "description": "Chinese, Japanese, and modern Western poems of presence.",
+        "color": "#8C6D8A"
+      },
+      {
+        "label": "Modern Practice",
+        "description": "A 1993 guide written for contemporary everyday readers.",
+        "color": "#5E8C6A"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

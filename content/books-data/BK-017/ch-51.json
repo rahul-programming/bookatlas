@@ -1,0 +1,55 @@
+{
+  "id": "BK-017-ch-51",
+  "order": 51,
+  "headline": "Obvious Karma: Everyday Proof of Cause and Effect",
+  "sectionScope": "Obvious Karma (Ch. 61 in EPUB)",
+  "content": "### Don't Overthink the Cosmic Math\n\nThe Buddha warned bluntly that if you try to puzzle out every thread of karma across lifetimes, you'll drive yourself crazy. The web of causes and effects is simply too vast for the thinking mind to trace.\n\nStill, we don't need mystical vision to see karma at work. ==Cause and effect isn't just a spiritual idea—it shows up right here in everyday life.==\n\n### Three Everyday Ways We Feel Karma\n\n- Immediate mind states: notice how it feels to be soaked in joy versus burning with rage. That emotional weather is instant karmic feedback.\n- Actions and reactions: kick a sleeping grizzly bear, and you'll meet the law of karma right away. Kindness, clarity, and honesty invite very different responses than rudeness, blame, or deceit.\n- Reliving past deeds: we replay regrettable choices with vivid pain and wish we could rewind time. On the flip side, we savor memories of showing up with love—like telling someone we loved them while we still could.\n\n> ==No mental event or outward action ends in itself; it leaves an impact or imprint in the mind.==\n\nBy noticing these quiet imprints, ==we begin to feel how deeply cause and effect shapes who we are, moment after moment.==",
+  "keyTerms": [
+    {
+      "term": "Immediate karmic feedback",
+      "meaning": "The direct feeling of ease or pain that accompanies a present wholesome or unwholesome mind state."
+    },
+    {
+      "term": "Mental imprint",
+      "meaning": "The lasting trace a thought, word, or action leaves behind in our heart and memory."
+    }
+  ],
+  "crossStreamParallels": [
+    "Psychology's study of emotional memory confirms that regrets and acts of kindness leave durable traces, coloring how we feel long after the event ends."
+  ],
+  "keyTakeaway": "Forget trying to calculate past-life math. Watch the immediate feel of your mind states, the responses your speech invites, and the imprints your choices leave behind.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Everyday Mirrors of Karma",
+    "caption": "Simple, observable ways cause and effect shows up without any guesswork.",
+    "nodes": [
+      {
+        "label": "1. Inner Feeling Now",
+        "description": "Joy feels bright and open; rage burns right away inside the body.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "2. World's Response",
+        "description": "Honesty and kindness echo back differently than rudeness or blame.",
+        "color": "#d97706"
+      },
+      {
+        "label": "3. Memory Imprints",
+        "description": "Regrets sting when replayed; acts of love keep bringing gratitude.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Evening Imprint Check",
+      "steps": [
+        "Before bed, recall one moment today when your mind felt tight or unkind, and notice the imprint it left.",
+        "Recall one moment of kindness, honesty, or stillness, and feel the warmth it leaves behind.",
+        "Let both moments teach you gently without guilt or bragging."
+      ]
+    }
+  ]
+}

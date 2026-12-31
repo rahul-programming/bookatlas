@@ -1,0 +1,54 @@
+{
+  "id": "BK-017-ch-03",
+  "order": 3,
+  "headline": "A Roadmap for the Journey Within",
+  "sectionScope": "Overview of the Seven Parts",
+  "content": "### How the Book Unfolds\n\nThink of this book not as a rigid ladder to climb, but as a gentle trail map with seven clear clearings. After a warm preface and thank-yous, Goldstein moves naturally from first principles to everyday living:\n- What Is the Path? — The Dharma, the Four Noble Truths, fear of awakening, teachers, and the one taste of freedom\n- How to Practice — Effort and surrender, simple instructions, acceptance, pain, energy, and insight\n- Freeing the Mind — Working with thoughts, opinions, judgment, fear, boredom, guilt, jealousy, and desire\n- Psychology and Dharma — Ego, personality, psychotherapy, and developing a steady yogi mind\n- Selflessness — Letting go of fixed identity and tasting openness and emptiness\n- Karma — Understanding how our choices, ignorance, and mindfulness shape suffering and happiness\n- Practice in the World — Lovingkindness, compassion, communication, work, parents, humor, and facing death\n\n> ==You can read straight through or open to the exact question your heart is carrying today.==\n\n==Every section circles back to one simple promise: freedom grows when we meet this very moment with clear, loving awareness.==",
+  "keyTerms": [
+    {
+      "term": "Four Noble Truths",
+      "meaning": "The core Buddhist map explaining suffering, its cause, its end, and the path to freedom."
+    },
+    {
+      "term": "Selflessness",
+      "meaning": "Seeing directly that there is no fixed, separate ego-core at the center of changing experience."
+    },
+    {
+      "term": "Karma",
+      "meaning": "The natural law of cause and effect in our intentions, words, and actions."
+    }
+  ],
+  "crossStreamParallels": [
+    "Mirrors the classic progression from foundational understanding to inner transformation and compassionate service."
+  ],
+  "keyTakeaway": "The seven parts move gently from understanding the path, to sitting with the mind, to carrying wisdom and love into the world.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Seven-Part Arc",
+    "nodes": [
+      {
+        "label": "See the Path",
+        "description": "What Is the Path? and How to Practice.",
+        "color": "#4E79A7"
+      },
+      {
+        "label": "Free the Mind",
+        "description": "Working skillfully with thoughts, moods, and hindrances.",
+        "color": "#76B7B2"
+      },
+      {
+        "label": "See Deeper",
+        "description": "Psychology, Dharma, selflessness, and karma.",
+        "color": "#9C755F"
+      },
+      {
+        "label": "Live in the World",
+        "description": "Love, speech, livelihood, humor, and meeting death.",
+        "color": "#59A14F"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

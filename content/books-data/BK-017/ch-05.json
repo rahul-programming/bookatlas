@@ -1,0 +1,45 @@
+{
+  "id": "BK-017-ch-05",
+  "order": 5,
+  "headline": "The Community Behind the Teachings",
+  "sectionScope": "Acknowledgments",
+  "content": "### No One Walks Alone\n\nA book of Dharma reflections may carry one author's name on the cover, yet it is always woven by a whole circle of friends, teachers, editors, and students. Goldstein pauses to thank the quiet community that brought these pages to life:\n- Fellow three-month-retreat teachers including Sharon Salzberg, Michele McDonald Smith, Steven Smith, Carol Wilson, and Steve Armstrong\n- Editors, transcribers, and literary friends such as Eric Kolvig, Tara Bennett-Goleman, and Anasuya Weil\n- Dear friends like Ram Dass, who modeled compassionate service, and Kedar, who offered lively Dharma debate and humor\n- The dedicated staff at IMS and every student whose honest questions sparked the chapters ahead\n\n> ==Gratitude reminds us that insight is never a solo trophy—it ripens inside friendship, kindness, and shared service.==\n\n### A Simple Dedication\n\nGoldstein closes with the classic Buddhist wish: ==May the merit of this book be dedicated to the happiness and liberation of all beings.==",
+  "keyTerms": [
+    {
+      "term": "Sangha",
+      "meaning": "The spiritual community of fellow practitioners who support one another on the path."
+    },
+    {
+      "term": "Dedication of Merit",
+      "meaning": "Offering the goodness of one's effort or study for the well-being and freedom of all beings."
+    }
+  ],
+  "crossStreamParallels": [
+    "Echoes the timeless monastic practice of sharing credit generously and closing every effort with goodwill for others."
+  ],
+  "keyTakeaway": "Spiritual wisdom is nourished by community—grateful recognition of the many hands and hearts that help us awaken.",
+  "diagram": {
+    "type": "flow",
+    "title": "Circles of Support",
+    "nodes": [
+      {
+        "label": "Students",
+        "description": "Honest questions from retreats give birth to the book.",
+        "color": "#6BA292"
+      },
+      {
+        "label": "Co-Teachers & Friends",
+        "description": "Shared wisdom, humor, editing, and steady companionship.",
+        "color": "#7E8AA2"
+      },
+      {
+        "label": "All Beings",
+        "description": "Every effort is dedicated to the happiness and freedom of all.",
+        "color": "#D4A359"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

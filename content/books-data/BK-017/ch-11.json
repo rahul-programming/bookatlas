@@ -1,0 +1,51 @@
+{
+  "id": "BK-017-ch-11",
+  "order": 11,
+  "headline": "Signposts Along the Path: From Steadiness to Deep Balance",
+  "sectionScope": "Signposts (Conditioned Path, Unconditioned Freedom, and Stages of Insight)",
+  "content": "### Walking to a Mountain We Did Not Build\n\nEverything inside our body and mind is conditioned—it arises because of causes, stays for a little while, and passes away. What we call the unconditioned (nirvana, the unborn, ultimate reality) is completely different. It is not built by effort or created in time; it has simply always been there.\n\n> ==Just as a trail leading to a mountain does not create the mountain, meditation does not manufacture freedom—it prepares the ground for the mind to open to it.==\n\n### Common Signposts on the Way\n\nEvery practitioner's journey unfolds in its own rhythm, yet a few familiar landmarks appear for many people:\n\n- Steady concentration: by gently connecting with an anchor like the breath and staying with it, effort gradually turns into ease. Attention still wanders at times, but it begins to rebound naturally to calm awareness.\n- Waves of joy and brightness: periods of deep clarity, happiness, and luminous seeing arrive—and eventually fade.\n- Honest contact with suffering: the mind then meets pain, restlessness, and unsatisfactoriness not as theories, but directly in lived experience.\n- Mature equanimity: after moving through both high joy and deep discomfort, the heart settles like a calm, deep-flowing river. It stops lunging toward pleasant moments and pushing away unpleasant ones.\n\n==Out of that quiet, unshakable balance, the conditions ripen for the mind to open suddenly to what lies beyond body and mind.== Our job is simply to keep walking, noticing the signposts without turning any of them into a permanent home.",
+  "keyTerms": [
+    {
+      "term": "The unconditioned",
+      "meaning": "Uncaused, unborn reality—often called nirvana or ultimate freedom—that lies beyond all arising and passing."
+    },
+    {
+      "term": "Equanimity",
+      "meaning": "A deep, settled balance of mind that neither grasps at pleasant experiences nor pushes away unpleasant ones."
+    }
+  ],
+  "crossStreamParallels": [
+    "Long-distance hikers learn to read trail markers without mistaking a scenic lookout for the summit—just as meditators notice bright or difficult stages without stopping there."
+  ],
+  "keyTakeaway": "Meditation practice does not build freedom from scratch; it steadies the mind through joy, suffering, and deep balance until awareness opens to what has always been free.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Common Signposts on the Insight Path",
+    "caption": "How steady attention matures into the equanimity that opens to freedom.",
+    "nodes": [
+      {
+        "label": "Concentration",
+        "description": "Attention steadies on the breath and naturally rebounds to calm presence.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "Joy & Clarity",
+        "description": "Periods of bright happiness and vivid seeing arise and pass away.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "Deepening Truth of Suffering",
+        "description": "Unsatisfactoriness is felt directly, not just understood in theory.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "Profound Equanimity",
+        "description": "The mind rests like a deep river, opening conditions for liberation.",
+        "color": "#d97706"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

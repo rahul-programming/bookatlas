@@ -1,0 +1,59 @@
+{
+  "id": "BK-017-ch-01",
+  "order": 1,
+  "headline": "Welcome to the Practice of Freedom",
+  "sectionScope": "Book Overview and Author Introduction",
+  "content": "### An Invitation to Clarity and Ease\n\nInsight Meditation: The Practice of Freedom grows out of twenty years of leading silent retreats and listening closely to real people's questions. Rather than a dense textbook, it is a warm companion filled with favorite stories, clear teachings, and practical answers to the doubts meditators meet again and again.\n\n> ==This book is born from real questions asked on the cushion and in everyday life.==\n\n### The Voice Behind the Book\n\nJoseph Goldstein first met meditation as a young Peace Corps volunteer in Thailand. He spent years practicing in India and Burma with respected teachers, including Anagarika Sri Munindra, before cofounding the Insight Meditation Society in Barre, Massachusetts.\n\nReaders and fellow teachers praise the book for a few simple qualities:\n- A clear, steady look at Western vipassana practice and Buddhist wisdom\n- Practical guidance that stays rooted in kindness and real life\n- An honest, welcoming tone for both beginners and longtime practitioners\n\n==Freedom of mind is not reserved for distant monasteries; it begins with simple, steady mindfulness right where you are.==",
+  "keyTerms": [
+    {
+      "term": "Vipassana",
+      "meaning": "Insight meditation, the practice of seeing things clearly as they actually are."
+    },
+    {
+      "term": "Insight Meditation Society (IMS)",
+      "meaning": "The retreat center in Barre, Massachusetts, cofounded by Joseph Goldstein and colleagues."
+    },
+    {
+      "term": "Mindfulness",
+      "meaning": "Calm, steady awareness of present-moment experience without judging or clinging."
+    }
+  ],
+  "crossStreamParallels": [
+    "Echoes the practical, heart-centered spirit of Jon Kabat-Zinn's mindfulness work and Daniel Goleman's focus on emotional clarity."
+  ],
+  "keyTakeaway": "This book turns decades of retreat wisdom into gentle, everyday guidance for freeing the mind through awareness.",
+  "diagram": {
+    "type": "flow",
+    "title": "From First Steps to a Living Book",
+    "nodes": [
+      {
+        "label": "Early Training",
+        "description": "Years of practice in Thailand, India, and Burma.",
+        "color": "#5C7C8A"
+      },
+      {
+        "label": "Retreat Teaching",
+        "description": "Twenty years guiding students and hearing real questions.",
+        "color": "#7B9E87"
+      },
+      {
+        "label": "Shared Wisdom",
+        "description": "Stories, teachings, and practical answers gathered for readers.",
+        "color": "#C99A5B"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Set a Simple Reading Intention",
+      "duration": "2 minutes",
+      "steps": [
+        "Pause for one quiet breath before beginning the book.",
+        "Ask yourself: What question or longing brought me here today?",
+        "Hold that question lightly as you read, without forcing an immediate answer."
+      ]
+    }
+  ]
+}

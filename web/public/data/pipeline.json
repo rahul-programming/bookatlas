@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:34:58.143856+00:00",
+  "generatedAt": "2026-12-31T08:39:35.157452+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 16,
+    "verified": 17,
     "inProgress": 0,
     "paused": 0,
-    "pending": 35,
-    "chaptersDone": 468,
+    "pending": 34,
+    "chaptersDone": 540,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-017",
-      "title": "Insight Meditation",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 72,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-018",
       "title": "Right Concentration A Practical Guide to the Jhanas (Leigh Brasington)",

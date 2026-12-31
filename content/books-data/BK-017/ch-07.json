@@ -1,0 +1,55 @@
+{
+  "id": "BK-017-ch-07",
+  "order": 7,
+  "headline": "Fear of Enlightenment: Dropping the Hot Coal",
+  "sectionScope": "Part 1 — What Is the Path? (Fear of Enlightenment)",
+  "content": "### We Are Not Afraid of Freedom\n\nSome meditators worry that fear of enlightenment is keeping them stuck. As practice deepens and the ground feels unfamiliar, the mind hesitates. Goldstein gently reframes that fear: ==We are rarely afraid of liberation itself—we are afraid of our ideas about it.==\n\nThe ego likes dramatic stories: vanishing in a cosmic flash, becoming strange, or watching itself die. No wonder we pull back. Yet real liberation is remarkably down-to-earth. Ask yourself honestly:\n- Are you afraid of being free from greed?\n- Are you afraid of being free from anger?\n- Are you afraid of being free from confusion and delusion?\n\nAlmost never. Awakening simply means purifying the mind and laying down what hurts.\n\n### Recognizing the Hot Coal\n\nImagine gripping a burning coal in your bare hand. Once you realize what you are holding, you do not debate or fear letting go—you drop it right away. In daily life, we often fail to notice how tightly we cling to painful habits; it feels as though suffering is holding us.\n\n> ==The Buddha said he taught one thing only: suffering and the end of suffering.==\n\nPractice is simply watching that clinging again and again until we see clearly enough to let go. ==Freedom does not make us weird or distant; it frees our energy for compassionate life in the world.==",
+  "keyTerms": [
+    {
+      "term": "Liberation",
+      "meaning": "Letting go of greed, hatred, and delusion—the habits of mind that torment and limit us."
+    },
+    {
+      "term": "Identification",
+      "meaning": "Mistaking a passing thought or painful emotion for who we truly are."
+    }
+  ],
+  "crossStreamParallels": [
+    "Parallels modern exposure and acceptance approaches: fear fades when we inspect the actual experience rather than the mind's dramatic story."
+  ],
+  "keyTakeaway": "Enlightenment is not a scary disappearance; it is simply noticing we are holding a burning coal of suffering and finally letting it drop.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Fear to Letting Go",
+    "nodes": [
+      {
+        "label": "Dramatic Ideas",
+        "description": "Mind invents frightening images of losing control or vanishing.",
+        "color": "#B07AA1"
+      },
+      {
+        "label": "Direct Seeing",
+        "description": "Notice suffering simply as a hot coal we are gripping.",
+        "color": "#E15759"
+      },
+      {
+        "label": "Natural Release",
+        "description": "Drop greed, anger, and delusion with relief, not fear.",
+        "color": "#59A14F"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Spot the Hot Coal",
+      "duration": "3 minutes",
+      "steps": [
+        "Notice one worry, irritation, or grudge you are carrying right now.",
+        "Ask gently: What part of this am I actively gripping?",
+        "Exhale slowly and feel what softens when you loosen your grip by even ten percent."
+      ]
+    }
+  ]
+}

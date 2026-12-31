@@ -1,6 +1,6 @@
 {
   "totalBooks": 51,
-  "verifiedBooks": 16,
+  "verifiedBooks": 17,
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "books": [
     {
@@ -488,7 +488,7 @@
     },
     {
       "id": "BK-017",
-      "slug": "insight-meditation",
+      "slug": "insight-meditation-the-practice-of-freedom",
       "stream": "philosophy-contemplative",
       "streamName": "Philosophy & Contemplative",
       "subtheme": "Mental Cultivation & Practice",
@@ -500,21 +500,21 @@
       ],
       "tier": 1,
       "priorityRank": 17,
-      "title": "Insight Meditation",
+      "title": "Insight Meditation: The Practice of Freedom",
       "author": "Joseph Goldstein",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local EPUB (72 chapters).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/3. Insight Meditation (Joseph Goldstein).epub",
       "estimatedOrigChars": 298694,
       "minTargetChars": 89609,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 134112,
+      "actualChars": 231896,
+      "pctOfOriginal": 44.9,
       "targetChapters": 72,
-      "chaptersDone": 0,
-      "contentHash": ""
+      "chaptersDone": 72,
+      "contentHash": "e53327dd288d6e21"
     },
     {
       "id": "BK-018",
