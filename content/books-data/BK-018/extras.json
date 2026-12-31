@@ -1,0 +1,103 @@
+{
+  "ideaCards": [
+    {
+      "title": "Access Concentration",
+      "category": "Foundation",
+      "front": "What happens right before entering the first jhana?",
+      "back": "The mind stays steadily with the meditation object (often the breath or metta) without wandering off into long trains of thought—the five hindrances temporarily drop away."
+    },
+    {
+      "title": "Shifting to Pleasantness",
+      "category": "First Jhana",
+      "front": "What is the key move into the first jhana in Brasington's approach?",
+      "back": "Once access concentration is steady, shift attention gently from the breath to a subtle pleasant physical sensation (often a smile or warmth in the hands/heart) and let piti arise naturally."
+    },
+    {
+      "title": "The Ladder of Letting Go",
+      "category": "Progression",
+      "front": "How do you move from jhana 1 to jhana 4?",
+      "back": "Each step lets go of a coarser feeling: from electric rapture (1) to calm happiness (2), to quiet contentment (3), to bright, balanced equanimity (4)."
+    },
+    {
+      "title": "Concentration Serves Insight",
+      "category": "Purpose",
+      "front": "Why bother learning jhana at all?",
+      "back": "Because coming out of deep calm leaves the mind extraordinarily clear, steady, and malleable—ideal for seeing impermanence, clinging, and not-self directly."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Bath Powder & Water",
+      "source": "Early Buddhist Suttas",
+      "summary": "First jhana is like kneading bath powder with water so moisture spreads everywhere; second jhana is a cool spring welling up from within a pond."
+    },
+    {
+      "title": "Cleaning the Telescope",
+      "source": "Practice Reflections",
+      "summary": "Deep concentration doesn't invent wisdom—it steadies and sharpens the mind's lens so insight sees clearly without shaking."
+    }
+  ],
+  "mindMap": {
+    "label": "Right Concentration",
+    "children": [
+      {
+        "label": "Preparation",
+        "children": [
+          {"label": "Ethics & Kindness"},
+          {"label": "Breath & Body Calm"},
+          {"label": "Access Concentration"}
+        ]
+      },
+      {
+        "label": "Material Jhanas (1–4)",
+        "children": [
+          {"label": "1st: Piti & Sukha"},
+          {"label": "2nd: Calm Happiness"},
+          {"label": "3rd & 4th: Contentment & Equanimity"}
+        ]
+      },
+      {
+        "label": "Immaterial Jhanas (5–8)",
+        "children": [
+          {"label": "Infinite Space"},
+          {"label": "Infinite Consciousness"},
+          {"label": "Nothingness & Subtlety"}
+        ]
+      },
+      {
+        "label": "Integration",
+        "children": [
+          {"label": "Troubleshooting"},
+          {"label": "Vipassana Insight"},
+          {"label": "Everyday Balance"}
+        ]
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "bar",
+      "title": "Progression of the Four Material Jhanas",
+      "caption": "Relative intensity of coarse excitement (piti) vs. quiet equanimity across jhanas 1–4.",
+      "data": [
+        {"label": "Jhana 1 (Piti)", "value": 95, "color": "amber"},
+        {"label": "Jhana 2 (Sukha)", "value": 70, "color": "emerald"},
+        {"label": "Jhana 3 (Content)", "value": 40, "color": "teal"},
+        {"label": "Jhana 4 (Equanimous)", "value": 15, "color": "blue"}
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "The First Four Jhanas at a Glance",
+      "caption": "Simple map of the dominant mood and what is let go at each step.",
+      "headers": ["Jhana", "Dominant Quality", "What Softens / Drops"],
+      "rows": [
+        ["First", "Joyful rapture (piti) & pleasure", "The five hindrances"],
+        ["Second", "Warm, inward happiness (sukha)", "Thinking & directed effort"],
+        ["Third", "Quiet, peaceful contentment", "Buzzy excitement / rapture"],
+        ["Fourth", "Bright, balanced equanimity", "Even pleasure and displeasure"]
+      ]
+    }
+  ]
+}

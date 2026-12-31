@@ -176,11 +176,15 @@
       "updatedAt": "2026-12-31T08:39:33.593262+00:00"
     },
     "BK-018": {
-      "status": "pending",
-      "chapters_done": 0,
-      "content_chars": 0,
-      "actual_chars": 0,
-      "pct_of_original": 0.0
+      "status": "verified",
+      "chapters_done": 21,
+      "target_chapters": 21,
+      "content_chars": 154830,
+      "actual_chars": 220479,
+      "pct_of_original": 38.7,
+      "errors": [],
+      "warnings": [],
+      "updatedAt": "2026-12-31T12:44:39.061056+00:00"
     },
     "BK-019": {
       "status": "pending",
