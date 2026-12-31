@@ -1,0 +1,103 @@
+{
+  "ideaCards": [
+    {
+      "title": "Bare Attention",
+      "category": "Core Practice",
+      "front": "What is the simplest starting point of insight meditation?",
+      "back": "Noticing what is happening right now—breath, sound, sensation, or thought—without immediately judging, grabbing, or pushing it away."
+    },
+    {
+      "title": "The Second Arrow of Pain",
+      "category": "Working with Difficulty",
+      "front": "Why does discomfort feel so heavy?",
+      "back": "Alongside the physical sensation (the first arrow), the mind adds fear, anger, and 'why me?' stories (the second arrow). Mindfulness softens that second layer."
+    },
+    {
+      "title": "Hindrances as Practice",
+      "category": "Mindfulness",
+      "front": "Are desire, anger, sleepiness, restlessness, and doubt signs of failure?",
+      "back": "No—they are normal visitors in every human mind. Naming and watching them gently turns obstacles into clear teachers."
+    },
+    {
+      "title": "Heart & Wisdom Together",
+      "category": "Balance",
+      "front": "Why do vipassana and metta belong side by side?",
+      "back": "Wisdom sees clearly that everything changes; lovingkindness keeps that clarity warm, forgiving, and connected to others."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Two Wings of a Bird",
+      "source": "Traditional Insight Teaching",
+      "summary": "Wisdom and compassion are like the two wings of a bird—neither can lift the mind into lasting freedom on its own."
+    },
+    {
+      "title": "Watching Clouds Pass",
+      "source": "Daily Practice",
+      "summary": "Thoughts and moods move across awareness like weather across the sky; you don't have to fight every cloud to notice the open sky."
+    }
+  ],
+  "mindMap": {
+    "label": "The Path of Insight Meditation",
+    "children": [
+      {
+        "label": "Foundations",
+        "children": [
+          {"label": "Breath & Body"},
+          {"label": "Walking & Daily Life"},
+          {"label": "Bare Attention"}
+        ]
+      },
+      {
+        "label": "Working with Difficulty",
+        "children": [
+          {"label": "Physical Pain"},
+          {"label": "Difficult Emotions"},
+          {"label": "Five Hindrances"}
+        ]
+      },
+      {
+        "label": "Opening the Heart",
+        "children": [
+          {"label": "Lovingkindness (Metta)"},
+          {"label": "Compassion & Forgiveness"},
+          {"label": "Equanimity"}
+        ]
+      },
+      {
+        "label": "Wisdom in Action",
+        "children": [
+          {"label": "Impermanence & Letting Go"},
+          {"label": "Karma & Integrity"},
+          {"label": "Service & Freedom"}
+        ]
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "donut",
+      "title": "Core Balance of The Path of Insight Meditation",
+      "caption": "Approximate share of themes across Goldstein & Kornfield's foundational chapters.",
+      "data": [
+        {"label": "Core Practice", "value": 35, "color": "blue"},
+        {"label": "Heart & Metta", "value": 25, "color": "emerald"},
+        {"label": "Difficult Moments", "value": 20, "color": "amber"},
+        {"label": "Daily Integration", "value": 20, "color": "teal"}
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "Core Practices in Everyday Life",
+      "caption": "Simple ways to bring insight off the cushion.",
+      "headers": ["Situation", "Mindful Pause", "Gentle Shift"],
+      "rows": [
+        ["Strong emotion", "Name it silently ('anger,' 'fear')", "Space replaces immediate reaction"],
+        ["Physical discomfort", "Feel raw sensation without story", "Tension and resistance soften"],
+        ["Restless mind", "Anchor on breath or footsteps", "Attention steadies and clears"],
+        ["Hard relationship", "Offer a quiet wish of metta", "Heart softens without denying truth"]
+      ]
+    }
+  ]
+}
