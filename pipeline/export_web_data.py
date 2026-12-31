@@ -30,6 +30,42 @@ def write_json(path: Path, payload: dict) -> str:
     return sha256_bytes(raw)
 
 
+def sync_blinks_from_chapters(payload: dict) -> bool:
+    """Keep book.blinks (rendered by BookReader) aligned with book.chapters."""
+    chapters = payload.get("chapters")
+    if not isinstance(chapters, list):
+        return False
+    old_blinks = payload.get("blinks") if isinstance(payload.get("blinks"), list) else []
+    old_by_id = {b.get("id"): b for b in old_blinks if isinstance(b, dict) and b.get("id")}
+    needs_sync = len(old_blinks) != len(chapters)
+    new_blinks: list[dict] = []
+    for idx, ch in enumerate(chapters, 1):
+        nb = dict(ch)
+        nb["order"] = idx
+        ob = old_by_id.get(ch.get("id"))
+        if ob:
+            for k in ("origChars", "minTargetChars", "pctOfOriginal"):
+                if k in ob:
+                    nb[k] = ob[k]
+            if (
+                ob.get("content") != ch.get("content")
+                or ob.get("headline") != ch.get("headline")
+                or ob.get("sectionScope") != ch.get("sectionScope")
+                or ob.get("order") != idx
+            ):
+                needs_sync = True
+        else:
+            needs_sync = True
+        nb["generatedContentChars"] = len(ch.get("content", "") or "")
+        if nb.get("origChars", 0) > 0:
+            nb["pctOfOriginal"] = round(100.0 * nb["generatedContentChars"] / nb["origChars"], 1)
+        new_blinks.append(nb)
+    if needs_sync:
+        payload["blinks"] = new_blinks
+        return True
+    return False
+
+
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     BOOKS_OUT.mkdir(parents=True, exist_ok=True)
@@ -51,7 +87,12 @@ def main() -> None:
         assembled_path = ASSEMBLED_DIR / f"{bid}.json"
         content_hash = ""
         if assembled_path.exists():
-            raw = assembled_path.read_bytes()
+            payload = json.loads(assembled_path.read_text(encoding="utf-8"))
+            if sync_blinks_from_chapters(payload):
+                raw = json.dumps(payload, indent=2, ensure_ascii=False).encode("utf-8")
+                assembled_path.write_bytes(raw)
+            else:
+                raw = assembled_path.read_bytes()
             content_hash = sha256_bytes(raw)
             (BOOKS_OUT / f"{bid}.json").write_bytes(raw)
             file_hashes[f"books/{bid}.json"] = content_hash
