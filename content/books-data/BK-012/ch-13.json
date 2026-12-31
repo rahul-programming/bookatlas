@@ -1,81 +1,90 @@
 {
   "id": "BK-012-ch-13",
   "order": 13,
-  "headline": "Endnotes to Chapter III: Clarifications on Feeling, Roots, Javana, and Matter",
-  "sectionScope": "Notes 1–13 to Chapter III (Compendium of the Miscellaneous).",
-  "content": "Thirteen compact endnotes refine Chapter III's six cross-cutting axes (*feeling, roots, functions, doors, objects, bases*):\n\n- Feeling & Sense Sensitivity (nn. 1, 3–4): Tranquillity is the nearest support only for meditative joyful feeling. The five feeling definitions follow *Vism XIV.128*. The five physical sensitivities and first four sense objects are derived matter (*upādā-rūpa*), whereas the tangible object consists of three primary elements (earth, fire, air; *Asl. 263*).\n- Roots & *Javana* (nn. 5–6, 9–10): Mental pleasure can precede *javana* inside the joyful investigating consciousness for an exceptionally pleasant object. Roots (*hetu*) establish firm grounding (*suppatiṭṭhitabhāvasādhana*, *Vibhv.*). *Javana* is ethically indeterminate for Arahants. Stream-enterers and once-returners no longer experience the 4 greed-rooted cittas with wrong view or the doubt-rooted citta; non-returners no longer experience the 2 hatred-rooted cittas.\n- Two Meanings of *Rūpa* (n. 11): *Rūpa* designates both the generic category *matter/materiality* and the specific species *visible form* (the eye's object).",
+  "headline": "Endnotes to Chapters IV–VIII: Technical Debates, Commentarial Sources & Ledi Sayādaw",
+  "sectionScope": "Endnotes for Chapters IV (nn. 1–6), V (nn. 1–4), VI (nn. 1–5), VII (nn. 1–7), and VIII (nn. 1–6).",
+  "content": "==This slice consolidates 28 technical endnotes across Chapters IV–VIII, pinpointing key textual authorities and classic commentarial debates:==\n\n- Chapter IV — Cognitive Process (nn. 1–6): The heart-base (*hadayavatthu*) is required for mind-door processes only in realms containing matter. While standard matter lasts 17 mind-moments, bodily and verbal intimation last 1 mind-moment, and among the 4 material characteristics, production/continuity = 1 arising sub-moment, impermanence = 1 dissolution sub-moment, and decay = 49 sub-moments (*n. 2*). The famous mango simile originates in *Asl. 271–72* (later expanded by *Vibhāvinī-Ṭīkā* to cover registration and falling back to sleep/*bhavaṅga*). Note 6 clarifies that if aversion arises toward an extremely desirable object, registration cittas switch from joy to equanimity.\n- Chapter V — Process-Freed (nn. 1–4): Explains why Mahā Brahmās live at most one *asaṅkheyyakappa* (periodic world-destruction by fire sweeps up through their realm; *DN 1, DN 27*). Cross-references *Asl. 97–102* on the ten courses of action and *DN 2 / MN 60 / MN 76* on the three wrong views.\n- Chapter VI — Matter & Nibbāna (nn. 1–5): Cites *Mahāniddesa* etymologies for *rūpa* (*ruppati, kuppati, ghaṭṭīyati, pīḷīyati, bhijjati* — oppressed/changed/broken by cold, heat, etc.), *Vism XI.93/109* for great essentials, and clarifies *sa-* in *sāsava* (tainted) means *capable of being an object of taints*, not associated with them.\n- Chapter VII — Categories (nn. 1–7): Links the 62 wrong views of *Brahmajāla Sutta* (*DN 1*) to eternalism and annihilationism; cites Ledi Sayādaw (*Requisites of Enlightenment*) to correct earlier editions' claim that *iddhipādas* are solely supramundane (*n. 4*); references Soma Thera, Nyanaponika, and U Sīlānanda on *Satipaṭṭhāna*.\n- Chapter VIII — Conditionality (nn. 1–6): Highlights Ledi Sayādaw's *Paramatthadīpanī* rejecting a narrow restriction on the heart-base at the 17th moment before death (*n. 3*); notes the untranslatable Pali pun deriving *nāma* ('mind/name') from *nam* ('to bend', *Asl. 392*); and cites *Vism VIII n. 11* on the Abhidhamma theory of concepts (*paññatti*).",
   "keyTerms": [
     {
-      "term": "Rūpa (dual meaning)",
-      "meaning": "Generic materiality (all 28 phenomena) vs. specific visible form (eye-object)."
+      "term": "49 Sub-moments (decay)",
+      "meaning": "Duration of material decay (jaratā) inside the 17-moment (51 sub-moment) lifespan of produced matter."
     },
     {
-      "term": "Suppatiṭṭhitabhāva",
-      "meaning": "Vibhāvinī-Ṭīkā gloss of hetu (root): establishing firm grounding for associated mental states."
+      "term": "Asaṅkheyyakappa",
+      "meaning": "An incalculable aeon; maximum lifespan of Mahā Brahmās before periodic fire destroys lower realms."
+    },
+    {
+      "term": "Sāsava (prefix sa-)",
+      "meaning": "Means 'capable of being made an object of the taints,' rather than 'associated with' them."
+    },
+    {
+      "term": "Nāma (from nam)",
+      "meaning": "Classical Pali word-play: 'mind/name' bends (namati) toward objects."
     }
   ],
   "crossStreamParallels": [
     {
-      "stream": "Formal Semantics",
-      "concept": "Polysemy of technical terms",
-      "relation": "Note 11 warns readers to track context when 'rūpa' refers to the genus (matter) vs. the species (visible form)."
+      "stream": "Textual Criticism & Hermeneutics",
+      "concept": "Living commentarial debate",
+      "relation": "Notes on Ledi Sayādaw (Ch. VII n. 4, Ch. VIII n. 3) show Abhidhamma as a rigorously debated living tradition correcting prior interpretations."
     }
   ],
-  "keyTakeaway": "Chapter III's endnotes prevent frequent errors around tangible objects (three primaries), Arahant indeterminate javanas, noble ones' missing unwholesome cittas, and the dual meaning of rūpa.",
+  "keyTakeaway": "Across Chapters IV–VIII, the endnotes preserve vital timing exceptions (1-moment intimations, 49-sub-moment decay), cosmological constraints, semantic cautions (sāsava), and Ledi Sayādaw's major commentarial corrections.",
   "exercises": [],
   "diagram": {
     "type": "flow",
-    "title": "Unwholesome Cittas Eliminated Across Noble Stages (n. 10)",
-    "caption": "Which of the 12 akusala cittas cease permanently at each stage.",
+    "title": "Exact Sub-Moment Breakdown of a 17-Moment Material Lifespan",
+    "caption": "51 sub-moments (17 × 3) refined by Chapter IV note 2.",
     "nodes": [
       {
-        "label": "Worldling (12 active)",
-        "description": "All 8 greed, 2 hate, and 2 delusion cittas remain possible."
+        "label": "Arising (1 sub-moment)",
+        "description": "Corresponds to production / continuity characteristics."
       },
       {
-        "label": "Stream-Enterer & Once-Returner",
-        "description": "Lose 4 view-associated greed cittas + 1 doubt citta (7 remain)."
+        "label": "Presence / Decay (49 sub-moments)",
+        "description": "Extended ageing phase (jaratā) between birth and breakup."
       },
       {
-        "label": "Non-Returner",
-        "description": "Also loses both hatred-rooted cittas (5 remain)."
-      },
-      {
-        "label": "Arahant",
-        "description": "All 12 akusala cittas eradicated; javanas are indeterminate."
+        "label": "Dissolution (1 sub-moment)",
+        "description": "Corresponds to impermanence (aniccatā) characteristic."
       }
     ]
   },
   "charts": [],
   "tables": [
     {
-      "title": "Key Chapter III Endnote Points",
-      "caption": "Condensed reference from notes 1–13.",
+      "title": "Key Commentarial Notes (Chapters IV–VIII)",
+      "caption": "Summary of high-impact clarifications.",
       "headers": [
-        "Note",
-        "Concept",
-        "Distinction"
+        "Chapter / Note",
+        "Topic",
+        "Clarification"
       ],
       "rows": [
         [
-          "n. 4",
-          "Tangible object",
-          "Consists of 3 primary elements (not derived matter)"
+          "IV, n. 2",
+          "Intimation duration",
+          "Lasts 1 mind-moment (not 17); decay = 49 sub-moments"
         ],
         [
-          "n. 9",
-          "Arahant javana",
-          "Ethically indeterminate (functional, not wholesome)"
+          "IV, n. 6",
+          "Aversion at vivid object",
+          "Registration shifts from joy to equanimity"
         ],
         [
-          "n. 10",
-          "Missing akusala cittas",
-          "5 absent in SE/OR; +2 hate absent in NR"
+          "V, n. 1",
+          "Mahā Brahmā lifespan",
+          "Capped at 1 asaṅkheyyakappa by cosmic fire"
         ],
         [
-          "n. 11",
-          "Rūpa",
-          "Generic matter vs. specific visible form"
+          "VII, n. 4",
+          "Iddhipādas",
+          "Ledi Sayādaw: both mundane and supramundane"
+        ],
+        [
+          "VIII, n. 3",
+          "Pre-death heart-base",
+          "Ledi Sayādaw rejects narrow 17th-moment limit"
         ]
       ]
     }

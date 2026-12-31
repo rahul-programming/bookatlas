@@ -1,113 +1,76 @@
 {
   "id": "BK-012-ch-06",
   "order": 6,
-  "headline": "Chapter IV: The Cognitive Process (Vīthisaṅgahavibhāga) — Six Sixes & the 17-Moment Eye-Door Sequence",
-  "sectionScope": "Chapter IV (§§1–6): introductory verse, the 'Six Sixes', essential conditions for all 6 cognitive doors, sixfold object presentation, and the complete 17-moment very-great-object five-door process.",
-  "content": "Chapter IV (*Vīthisaṅgahavibhāga*, §§1–6) shifts from static classification (Ch. III) to the live dynamics of consciousness (*cittavīthi*)—how discrete *cittas* arise in an ordered sequence determined by natural law (*cittaniyāma*: *pubbāparaniyāmitaṃ*, 'determined by what precedes and follows'), contrasting with Chapter V's process-freed (*vīthimutta*) states of rebirth, *bhavaṅga*, and death.\n\n§2 — The 'Six Sixes' (*cha chakkāni*): Cognitive analysis operates across six categories of six members each: (1) six bases (*vatthu*), (2) six doors (*dvāra*), (3) six objects (*ārammaṇa*), (4) six types of consciousness (*viññāṇa*: eye, ear, nose, tongue, body, mind), (5) six cognitive processes (*vīthi*: named either by door or by consciousness), and (6) sixfold presentation of objects (*visayappavatti*). In contrast, process-freed consciousness takes only threefold objects: *kamma*, sign of *kamma* (*kamma-nimitta*), and sign of destiny (*gati-nimitta*).\n\n§4 — Essential Conditions for Each Process: *Vīthi* literally means 'street'—a uniform sequence of cognitive events requiring four conditions per door: eye-door (*eye-sensitivity, visible form, light, attention*); ear-door (*ear-sensitivity, sound, space, attention*); nose-door (*nose-sensitivity, smell, air element, attention*); tongue-door (*tongue-sensitivity, taste, water element, attention*); body-door (*body-sensitivity, tangible object, earth element, attention*); and mind-door (*heart-base [hadayavatthu], mental object, bhavaṅga, attention*). The five physical sense-door processes are called mixed-door processes (*missaka-dvāravīthi*) because they emerge from *bhavaṅga* (the mind door) alongside a physical door; those arising solely from *bhavaṅga* are bare mind-door processes (*suddha-manodvāravīthi*).\n\n§5 — Sixfold Presentation of Objects: Intensity (*mahā* 'great' vs. *paritta* 'slight') refers not to physical object size, but to the force of impact and number of *vīthicittas* generated before the object expires. Weak sensitivity, dim light, or an object past its prime yields a slight presentation even for a large object.\n\nThus five-door objects divide into four grades—(i) very great (*atimahanta*), (ii) great (*mahanta*), (iii) slight (*paritta*), (iv) very slight (*atiparitta*)—and mind-door objects into two: (v) clear (*vibhūta*) and (vi) obscure (*avibhūta*).\n\n§6 — The 17-Moment Duration of Matter & Very Great Object: Every single mind-moment (*ekacittakkhaṇa*) contains three sub-moments: arising (*uppāda*), presence (*ṭhiti*), and dissolution (*bhaṅga*). Matter lasts exactly 17 mind-moments.\n\nWhen a visible form enters the eye-door avenue after 1 past *bhavaṅga* moment (i), the complete 17-moment *atimahanta* sequence unfolds: (ii) vibrational *bhavaṅga* (*bhavaṅga-calana*); (iii) arrest *bhavaṅga* (*bhavaṅgupaccheda*); (iv) five-door adverting (*pañcadvārāvajjana*); (v) eye-consciousness seeing (*cakkhuviññāṇa*); (vi) receiving (*sampaṭicchana*); (vii) investigating (*santīraṇa*); (viii) determining (*voṭṭhapana*); (ix–xv) seven *javana* moments (drawn from 29 sense-sphere *javanas*); and (xvi–xvii) two registration resultants (*tadārammaṇa*), followed by subsidence back into the *bhavaṅga* stream.\n\nThat totals 14 active *vīthicittas* + 2 *bhavaṅga* vibrations + 1 past *bhavaṅga* = 17 mind-moments, matching the exact lifespan of the impinging material object.",
+  "headline": "Chapter V Opening: Process-Freed Consciousness (Vīthimuttasaṅgahavibhāga)",
+  "sectionScope": "Chapter V (§§1–2): introductory verse bridging from active cognitive processes to passive process-freed consciousness, and the four sets of four categories.",
+  "content": "Chapter V (*Vīthimuttasaṅgahavibhāga*, §§1–2) transitions from the *active* flow of consciousness inside cognitive processes (Ch. IV) to passive, process-freed consciousness (*vīthimutta*)—which operates outside the six doors across three decisive existential functions: rebirth-linking (*paṭisandhi*), life-continuum (*bhavaṅga*), and death (*cuti*). ==Though Anuruddha's opening verse specifies 'at rebirth' (*sandhiyaṃ*), the chapter systematically covers all three roles.==\n\n§2 — Four Sets of Four (*cattāri catukkāni*): The entire compendium of process-freed existence is framed under four quartets: (i) four planes of existence (*catasso bhūmiyo*: woeful, sensuous blissful, fine-material, immaterial); (ii) four modes of rebirth-linking (*catubbidhā paṭisandhi*); (iii) four kinds of *kamma* (*cattāri kammāni*—by function, order of ripening, time of ripening, and place of ripening); and (iv) fourfold advent of death (*catudhá maraṇ'uppatti*).",
   "keyTerms": [
     {
-      "term": "Cittaniyāma",
-      "meaning": "The fixed natural law governing the uniform sequence of discrete cittas inside and across cognitive processes."
+      "term": "Vīthimutta",
+      "meaning": "Process-freed consciousness operating outside the six cognitive doors: paṭisandhi (rebirth-linking), bhavaṅga (life-continuum), and cuti (death)."
     },
     {
-      "term": "Cha Chakkāni (Six Sixes)",
-      "meaning": "Six bases, six doors, six objects, six consciousnesses, six processes, and sixfold object presentation."
-    },
-    {
-      "term": "17 Mind-Moments",
-      "meaning": "The lifespan of material phenomena (each mind-moment = arising, presence, dissolution); defines the max length of a very-great-object sense-door process."
-    },
-    {
-      "term": "Atimahanta (Very Great Object)",
-      "meaning": "Highest-impact sense-door presentation completing all 14 vīthicittas including 7 javanas and 2 registration moments."
+      "term": "Cattāri Catukkāni",
+      "meaning": "The four quartets organizing Chapter V: 4 planes, 4 rebirth-linking modes, 4 kinds of kamma, and 4 causes of death."
     }
   ],
   "crossStreamParallels": [
     {
-      "stream": "Signal Processing & Neuroscience",
-      "concept": "Discrete packet pipeline with fixed frame window",
-      "relation": "Every sense-door event executes within a strict 17-tick material lifespan window: earlier arrival leaves room for 7 active javanas and 2 registration frames."
+      "stream": "Systems Lifecycle Design",
+      "concept": "Background state vs. event-driven loop",
+      "relation": "Ch. IV models event-driven cognitive interrupts; Ch. V models the underlying lifecycle (initialization/rebirth, idle continuum, termination/death)."
     }
   ],
-  "keyTakeaway": "Cognitive processing obeys fixed natural law (cittaniyāma) within the 17-moment lifespan of material objects: a vivid eye-door event runs 1 past bhavaṅga, 2 vibrating/arrest moments, 5 passive stages, 7 active javanas, and 2 registration moments.",
+  "keyTakeaway": "Process-freed consciousness sustains the baseline stream of existence across rebirth-linking, bhavaṅga, and death—organized around four planes, four rebirth modes, four kamma classifications, and four causes of death.",
   "exercises": [],
   "diagram": {
-    "type": "timeline",
-    "title": "Complete 17-Moment Eye-Door Process (Atimahanta)",
-    "caption": "Exact sequence of Table 4.1 in Chapter IV §6 (pp. 154–155).",
+    "type": "flow",
+    "title": "The Four Quartets of Process-Freed Consciousness (Ch. V §2)",
+    "caption": "Structural outline introduced in §2.",
     "nodes": [
       {
-        "label": "Moments 1–3: Bhavaṅga",
-        "description": "Past (1), vibrational (2), and arrest bhavaṅga (3)."
+        "label": "1. Four Planes",
+        "description": "Woeful, sensuous blissful, fine-material, and immaterial realms."
       },
       {
-        "label": "Moments 4–8: Passive Gate",
-        "description": "5-door adverting (4), eye-cons. (5), receiving (6), investigating (7), determining (8)."
+        "label": "2. Four Rebirth Modes",
+        "description": "Four corresponding types of paṭisandhi rebirth-linking."
       },
       {
-        "label": "Moments 9–15: Javana (×7)",
-        "description": "Active ethical impulsion drawn from 29 sense-sphere javanas."
+        "label": "3. Four Kamma Sets",
+        "description": "By function, order of ripening, time, and place."
       },
       {
-        "label": "Moments 16–17: Registration",
-        "description": "Two tadārammaṇa resultants before subsiding back to bhavaṅga."
+        "label": "4. Four Causes of Death",
+        "description": "Fourfold advent of death (maraṇ'uppatti)."
       }
     ]
   },
   "charts": [],
   "tables": [
     {
-      "title": "Four Essential Conditions per Cognitive Door (§4)",
-      "caption": "Commentarial prerequisites for each vīthi process.",
+      "title": "Cognitive Process vs. Process-Freed Consciousness",
+      "caption": "Transition between Chapters IV and V.",
       "headers": [
-        "Door",
-        "Sensitivity / Base",
-        "Object",
-        "Medium / Support",
-        "4th Condition"
+        "Dimension",
+        "Ch. IV (Vīthi)",
+        "Ch. V (Vīthimutta)"
       ],
       "rows": [
         [
-          "Eye",
-          "eye-sensitivity",
-          "visible form",
-          "light (āloka)",
-          "attention"
+          "Mode",
+          "Active event-driven cognition",
+          "Passive baseline continuum"
         ],
         [
-          "Ear",
-          "ear-sensitivity",
-          "sound",
-          "space (ākāsa)",
-          "attention"
+          "Roles",
+          "Adverting, seeing, javana, registration",
+          "Rebirth-linking, bhavaṅga, death"
         ],
         [
-          "Nose",
-          "nose-sensitivity",
-          "smell",
-          "air element",
-          "attention"
-        ],
-        [
-          "Tongue",
-          "tongue-sensitivity",
-          "taste",
-          "water element",
-          "attention"
-        ],
-        [
-          "Body",
-          "body-sensitivity",
-          "tangible",
-          "earth element",
-          "attention"
-        ],
-        [
-          "Mind",
-          "heart-base",
-          "mental object",
-          "bhavaṅga",
-          "attention"
+          "Object Presentation",
+          "Sixfold (4 sense-door + 2 mind-door)",
+          "Threefold (kamma, kamma-nimitta, gati-nimitta)"
         ]
       ]
     }

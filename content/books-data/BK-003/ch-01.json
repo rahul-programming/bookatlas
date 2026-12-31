@@ -1,95 +1,92 @@
 {
   "id": "BK-003-ch-01",
   "order": 1,
-  "headline": "Publication Details & Edition Record: A Still Forest Pool",
-  "sectionScope": "Title/Copyright Page & Library of Congress Cataloging Data",
-  "content": "A Still Forest Pool (copyright 1985 by Jack Kornfield and Paul Breiter) is published by Quest Books, Theosophical Publishing House (Wheaton, Illinois). This edition is the tenth printing (2012) of the First Quest Edition (1985), noting jackkornfield.com and questbooks.net.\n\nStandard notices prohibit unauthorized reproduction, scanning, or digital distribution and disclaim liability for external websites. Library of Congress cataloging lists Chah, Achaan (BQ5650.C45, 294.3'444, LCCN 85-40411), Bhikkhu Sunno (1945–), and Paul Breiter. Print ISBN: 978-0-8356-0597-7; e-pub: 978-0-8356-2047-5.",
+  "headline": "The Central Metaphor: Mind Like a Still Forest Pool",
+  "sectionScope": "Opening Epigraph by Achaan Chah",
+  "content": "Be mindful and let things unfold naturally. ==Your mind becomes still like a clear forest pool, where rare things come and go while you stay calm—the Buddha's happiness.==",
   "keyTerms": [
     {
-      "term": "Quest Books",
-      "meaning": "Imprint of the Theosophical Publishing House in Wheaton, Illinois, publisher of A Still Forest Pool since 1985."
+      "term": "Natural Course",
+      "meaning": "Allowing thoughts, feelings, and circumstances to unfold without forcing or clinging to them."
     },
     {
-      "term": "Bhikkhu Sunno",
-      "meaning": "Monastic name listed in the Library of Congress cataloging record (born 1945) associated with Jack Kornfield."
+      "term": "Clear Forest Pool",
+      "meaning": "Metaphor for a settled, observant mind that reflects passing experiences clearly while remaining undisturbed."
     },
     {
-      "term": "BQ5650.C45",
-      "meaning": "Library of Congress call number placing the book under Buddhist spiritual life and meditation teachings."
+      "term": "Happiness of the Buddha",
+      "meaning": "Unshakeable stillness that clearly witnesses strange and wonderful phenomena come and go."
     }
   ],
   "crossStreamParallels": [
     {
-      "stream": "Publishing & Archival History",
-      "concept": "Long-running print lineage (1985–2012)",
-      "relation": "Ten printings over twenty-seven years plus an electronic edition indicate sustained readership in Western Buddhism."
+      "stream": "Taoist Philosophy",
+      "concept": "Wu wei (effortless non-forcing)",
+      "relation": "Letting things take their natural course mirrors Taoism's harmony with unfolding reality rather than striving to control it."
     },
     {
-      "stream": "Library Science",
-      "concept": "Subject classification (294.3'444)",
-      "relation": "Dewey Decimal and LC cataloging situate Ajahn Chah's oral talks formally within comparative studies of Buddhist spiritual life."
+      "stream": "Clinical Mindfulness",
+      "concept": "Decentered observation",
+      "relation": "Watching rare animals drink without chasing or fleeing parallels observing thoughts and emotions as transient mental events."
     }
   ],
-  "keyTakeaway": "First published in 1985 by Quest Books and still in print through its 2012 tenth printing and e-book edition, A Still Forest Pool is formally preserved by compilers Jack Kornfield and Paul Breiter as a classic text of Buddhist spiritual life.",
+  "keyTakeaway": "Stillness is not the absence of activity; when mindfulness allows experience to unfold naturally, the mind becomes a clear pool capable of seeing all things come and go without being swept away.",
   "diagram": {
-    "type": "timeline",
-    "title": "Publication Milestones of A Still Forest Pool",
-    "caption": "Key bibliographic dates recorded on the copyright and cataloging page.",
+    "type": "flow",
+    "title": "From Mindfulness to the Happiness of the Buddha",
+    "caption": "Progression captured in the opening epigraph.",
     "nodes": [
       {
-        "label": "1985 — Copyright & First Edition",
-        "description": "Copyrighted by Jack Kornfield and Paul Breiter; released as the First Quest Edition (ISBN 978-0-8356-0597-7)."
+        "label": "Be Mindful",
+        "description": "Cultivate steady, attentive awareness right where you are."
       },
       {
-        "label": "1985 — LC Cataloging",
-        "description": "Cataloged under Chah, Achaan (BQ5650.C45, 294.3'444, LCCN 85-40411) citing Bhikkhu Sunno and Paul Breiter."
+        "label": "Let Things Unfold",
+        "description": "Allow conditions and inner states to take their natural course without interference."
       },
       {
-        "label": "2012 — Tenth Printing",
-        "description": "Quest Books / Theosophical Publishing House issues the tenth printing, reflecting enduring demand."
+        "label": "Mind Grows Still",
+        "description": "In any surroundings, awareness settles like a clear forest pool."
       },
       {
-        "label": "Digital Era — E-Pub Edition",
-        "description": "Electronic edition released under ISBN 978-0-8356-2047-5 with reader links to jackkornfield.com and questbooks.net."
+        "label": "See Clearly in Stillness",
+        "description": "Strange and wonderful things come and go like rare animals, while you remain still."
       }
     ]
   },
   "charts": [],
   "tables": [
     {
-      "title": "Bibliographic Metadata Summary",
-      "caption": "Core publication and cataloging identifiers from the copyright page.",
+      "title": "Elements of the Forest Pool Metaphor",
+      "caption": "Symbolic correspondence between the image and meditative experience.",
       "headers": [
-        "Field",
-        "Recorded Value"
+        "Image",
+        "Contemplative Meaning"
       ],
       "rows": [
         [
-          "Title / Author Entry",
-          "A Still Forest Pool / Chah, Achaan"
+          "Clear forest pool",
+          "A still, unobstructed, mindful heart in any surroundings"
         ],
         [
-          "Copyright Holders",
-          "Jack Kornfield and Paul Breiter (© 1985)"
+          "Wonderful, rare animals coming to drink",
+          "Insights, moods, and unusual experiences appearing in awareness"
         ],
         [
-          "Publisher",
-          "Quest Books, Theosophical Publishing House, Wheaton, IL 60187-0270"
+          "Things coming and going",
+          "Impermanence of all inner and outer phenomena"
         ],
         [
-          "Edition / Printing",
-          "First Quest Edition (1985); Tenth printing (2012)"
-        ],
-        [
-          "Print / E-pub ISBN",
-          "978-0-8356-0597-7 / 978-0-8356-2047-5"
-        ],
-        [
-          "Classification",
-          "BQ5650.C45 | Dewey 294.3'444 | LCCN 85-40411"
+          "Remaining still",
+          "Equanimity and the happiness of the Buddha"
         ]
       ]
     }
   ],
-  "exercises": []
+  "exercises": [
+    {
+      "title": "Practicing Mindfulness Like a Still Forest Pool",
+      "fullText": "Try to be mindful, and let things take their natural course. Then your mind will become still in any surroundings, like a clear forest pool. All kinds of wonderful, rare animals will come to drink at the pool, and you will clearly see the nature of all things. You will see many strange and wonderful things come and go, but you will be still. This is the happiness of the Buddha."
+    }
+  ]
 }

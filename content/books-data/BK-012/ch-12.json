@@ -1,85 +1,81 @@
 {
   "id": "BK-012-ch-12",
   "order": 12,
-  "headline": "Endnotes to Chapter II: Technical Refinements on Mental Factors (Cetasikas)",
-  "sectionScope": "Notes 1–21 to Chapter II (Compendium of Mental Factors), citing Atthasālinī, Visuddhimagga, Milindapañha, and canonical Suttas.",
-  "content": "This endnote section gathers 21 concise technical clarifications supporting Chapter II's analysis of the 52 mental factors (*cetasika*), drawing on the *Atthasālinī* (*Expositor*), *Visuddhimagga* (Chs. IV, IX, XIV), *Milindapañha*, and *Dīgha Nikāya*.\n\n- Feeling & One-Pointedness (nn. 6–7): Commentarial claims that tranquillity (*passaddhi*) is the nearest support of feeling (*vedanā*) apply in particular to joyful meditative feeling; the universal nearest support is contact (*phassa*). Likewise, certain profound descriptions of one-pointedness (*ekaggatā*) apply only to deep concentration.\n- Applied & Sustained Thought (nn. 9–10): Alternate definitions clarify *vitakka* as mounting the mind onto the object (*ārammaṇe cittassa abhiniropana*) and *vicāra* as continued stroking of the object (*ārammaṇ'ānumajjana*).\n- Desire (*chanda*, n. 11): Though often synonymous with greed (*lobha/rāga*) in the Suttas, *chanda* is an ethically variable factor—also naming wholesome aspiration for abandoning unwholesome states and cultivating wholesome ones (*DN 22* / *MN 141*).\n- Unwholesome Nuances (nn. 12–16): Shamelessness and fearlessness of wrongdoing invert shame and moral dread; conceit (*māna*) arises only in greed-rooted cittas dissociated from wrong views; *ketukamyatā* denotes wanting to 'fly one's banner' (self-advertisement); and the nine grounds for annoyance (*āghātavatthu*) cite *DN 33*.\n- Mindfulness & Illimitables (nn. 18, 20–21): Mindfulness (*sati*) carries the sense of *apilāpana* ('not wobbling'—anchoring the mind steady like a stone rather than letting it bob like a pumpkin in water). Compassion (*karuṇā*) involves empathy for suffering yet is never accompanied by sadness or sorrow (which belong strictly to unwholesome cittas). Finally, non-hatred and mental neutrality exist in supramundane cittas, though not as the illimitables directed toward beings.",
+  "headline": "Endnotes to Chapter III: Clarifications on Feeling, Roots, Javana, and Matter",
+  "sectionScope": "Notes 1–13 to Chapter III (Compendium of the Miscellaneous).",
+  "content": "==Thirteen compact endnotes refine Chapter III's six cross-cutting axes (*feeling, roots, functions, doors, objects, bases*):==\n\n- Feeling & Sense Sensitivity (nn. 1, 3–4): Tranquillity is the nearest support only for meditative joyful feeling. The five feeling definitions follow *Vism XIV.128*. The five physical sensitivities and first four sense objects are derived matter (*upādā-rūpa*), whereas the tangible object consists of three primary elements (earth, fire, air; *Asl. 263*).\n- Roots & *Javana* (nn. 5–6, 9–10): Mental pleasure can precede *javana* inside the joyful investigating consciousness for an exceptionally pleasant object. Roots (*hetu*) establish firm grounding (*suppatiṭṭhitabhāvasādhana*, *Vibhv.*). *Javana* is ethically indeterminate for Arahants. Stream-enterers and once-returners no longer experience the 4 greed-rooted cittas with wrong view or the doubt-rooted citta; non-returners no longer experience the 2 hatred-rooted cittas.\n- Two Meanings of *Rūpa* (n. 11): *Rūpa* designates both the generic category *matter/materiality* and the specific species *visible form* (the eye's object).",
   "keyTerms": [
     {
-      "term": "Chanda",
-      "meaning": "Ethically variable desire-to-act; either unwholesome (when tied to greed) or wholesome aspiration for right effort."
+      "term": "Rūpa (dual meaning)",
+      "meaning": "Generic materiality (all 28 phenomena) vs. specific visible form (eye-object)."
     },
     {
-      "term": "Apilāpana",
-      "meaning": "Unwobbling mindfulness—holding the mind steady like a stone rather than a bobbing pumpkin."
-    },
-    {
-      "term": "Karuṇā vs. Sorrow",
-      "meaning": "True compassion empathizes with suffering without ever mixing with sadness (domanassa)."
+      "term": "Suppatiṭṭhitabhāva",
+      "meaning": "Vibhāvinī-Ṭīkā gloss of hetu (root): establishing firm grounding for associated mental states."
     }
   ],
   "crossStreamParallels": [
     {
-      "stream": "Affective Neuroscience",
-      "concept": "Empathic concern vs. empathic distress",
-      "relation": "Directly parallels note 20's sharp boundary separating calm compassion (karuṇā) from unwholesome sorrow/distress."
+      "stream": "Formal Semantics",
+      "concept": "Polysemy of technical terms",
+      "relation": "Note 11 warns readers to track context when 'rūpa' refers to the genus (matter) vs. the species (visible form)."
     }
   ],
-  "keyTakeaway": "Chapter II's notes sharpen key Abhidhamma distinctions—especially separating neutral chanda from greed, unwobbling sati from forgetfulness, and serene compassion from personal sorrow.",
+  "keyTakeaway": "Chapter III's endnotes prevent frequent errors around tangible objects (three primaries), Arahant indeterminate javanas, noble ones' missing unwholesome cittas, and the dual meaning of rūpa.",
   "exercises": [],
   "diagram": {
-    "type": "comparison",
-    "title": "Common Misreadings Clarified in Chapter II Notes",
-    "caption": "Contrasting everyday senses with precise Abhidhamma definitions.",
-    "comparison": {
-      "sideA": {
-        "title": "Everyday / Loose Sense",
-        "points": [
-          "Desire (chanda) always equals craving",
-          "Compassion feels sad/distressed",
-          "Tranquillity causes all feeling"
-        ]
+    "type": "flow",
+    "title": "Unwholesome Cittas Eliminated Across Noble Stages (n. 10)",
+    "caption": "Which of the 12 akusala cittas cease permanently at each stage.",
+    "nodes": [
+      {
+        "label": "Worldling (12 active)",
+        "description": "All 8 greed, 2 hate, and 2 delusion cittas remain possible."
       },
-      "sideB": {
-        "title": "Precise Abhidhamma Sense",
-        "points": [
-          "Chanda is neutral; fuels right effort too",
-          "Karuṇā is calm, never mixed with sorrow",
-          "Contact causes feeling; tranquillity only meditative joy"
-        ]
+      {
+        "label": "Stream-Enterer & Once-Returner",
+        "description": "Lose 4 view-associated greed cittas + 1 doubt citta (7 remain)."
+      },
+      {
+        "label": "Non-Returner",
+        "description": "Also loses both hatred-rooted cittas (5 remain)."
+      },
+      {
+        "label": "Arahant",
+        "description": "All 12 akusala cittas eradicated; javanas are indeterminate."
       }
-    }
+    ]
   },
   "charts": [],
   "tables": [
     {
-      "title": "Selected Chapter II Endnotes",
-      "caption": "High-value textual cross-references.",
+      "title": "Key Chapter III Endnote Points",
+      "caption": "Condensed reference from notes 1–13.",
       "headers": [
         "Note",
-        "Topic",
-        "Source / Key Clarification"
+        "Concept",
+        "Distinction"
       ],
       "rows": [
         [
-          "n. 6",
-          "Feeling (vedanā)",
-          "General nearest support is contact, not tranquillity"
+          "n. 4",
+          "Tangible object",
+          "Consists of 3 primary elements (not derived matter)"
+        ],
+        [
+          "n. 9",
+          "Arahant javana",
+          "Ethically indeterminate (functional, not wholesome)"
+        ],
+        [
+          "n. 10",
+          "Missing akusala cittas",
+          "5 absent in SE/OR; +2 hate absent in NR"
         ],
         [
           "n. 11",
-          "Desire (chanda)",
-          "Ethically variable; wholesome in right effort (DN 22)"
-        ],
-        [
-          "n. 18",
-          "Mindfulness (sati)",
-          "Apilāpana: stone steady vs. bobbing pumpkin"
-        ],
-        [
-          "n. 20",
-          "Compassion (karuṇā)",
-          "Never accompanied by sadness/sorrow"
+          "Rūpa",
+          "Generic matter vs. specific visible form"
         ]
       ]
     }
