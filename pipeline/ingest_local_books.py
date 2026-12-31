@@ -35,7 +35,7 @@ MANIFEST_PATH = ROOT / "pipeline" / "manifest.json"
 STATE_PATH = ROOT / "pipeline" / "state.json"
 EXCLUSIONS_PATH = ROOT / "pipeline" / "getenlightened_exclusions.json"
 
-SUPPORTED_EXTS = {".epub", ".pdf", ".txt", ".md", ".mht", ".mhtml"}
+SUPPORTED_EXTS = {".epub", ".pdf", ".mobi", ".txt", ".md", ".mht", ".mhtml"}
 CHAPTER_SPLIT_RE = re.compile(
     r"(?im)^(?:#{1,2}\s+.+|(?:chapter|part)\s+(?:\d+|[ivxlcdm]+)\s*(?:[:.\-—\n]|$).*)$"
 )
@@ -105,6 +105,160 @@ def extract_epub(path: Path) -> tuple[str, str, list[tuple[str, str]]]:
         if not chapters:
             raise ValueError("EPUB yielded no readable chapters >= 400 chars")
         return title, author, chapters
+
+
+def _palmdoc_decompress(data: bytes) -> bytes:
+    """Decompress PalmDOC (LZ77) byte stream (zero external deps)."""
+    out = bytearray()
+    i = 0
+    n = len(data)
+    while i < n:
+        c = data[i]
+        i += 1
+        if 1 <= c <= 8:
+            out.extend(data[i:i + c])
+            i += c
+        elif c <= 0x7F:
+            out.append(c)
+        elif c >= 0xC0:
+            out.append(0x20)
+            out.append(c ^ 0x80)
+        else:
+            if i >= n:
+                break
+            c2 = data[i]
+            i += 1
+            pair = (c << 8) | c2
+            dist = (pair >> 3) & 0x07FF
+            length = (pair & 0x07) + 3
+            if dist == 0 or dist > len(out):
+                continue
+            for _ in range(length):
+                out.append(out[-dist])
+    return bytes(out)
+
+
+def _strip_mobi_trailing_bytes(rec: bytes, extra_flags: int) -> bytes:
+    """Strip MOBI trailing record data entries indicated by extra_data_flags."""
+    def _varlen_trailing(buf: bytes) -> int:
+        val = 0
+        shift = 0
+        pos = len(buf) - 1
+        while pos >= 0 and shift < 28:
+            b = buf[pos]
+            val |= (b & 0x7F) << shift
+            shift += 7
+            pos -= 1
+            if b & 0x80:
+                break
+        return val
+
+    if not extra_flags:
+        return rec
+    end = len(rec)
+    flags = extra_flags >> 1
+    while flags:
+        if flags & 1:
+            if end <= 0:
+                break
+            size = _varlen_trailing(rec[:end])
+            if 0 < size <= end:
+                end -= size
+        flags >>= 1
+    if extra_flags & 1 and end > 0:
+        mb = (rec[end - 1] & 0x03) + 1
+        if mb <= end:
+            end -= mb
+    return rec[:end]
+
+
+def _extract_mobi_exth_authors(rec0: bytes, mobi_hdr_len: int, enc: str) -> list[str]:
+    exth_off = 16 + mobi_hdr_len
+    if exth_off + 12 > len(rec0) or rec0[exth_off:exth_off + 4] != b"EXTH":
+        return []
+    count = int.from_bytes(rec0[exth_off + 8:exth_off + 12], "big")
+    pos = exth_off + 12
+    authors: list[str] = []
+    for _ in range(count):
+        if pos + 8 > len(rec0):
+            break
+        rtype = int.from_bytes(rec0[pos:pos + 4], "big")
+        rlen = int.from_bytes(rec0[pos + 4:pos + 8], "big")
+        if rlen < 8 or pos + rlen > len(rec0):
+            break
+        if rtype == 100:  # author
+            val = rec0[pos + 8:pos + rlen].decode(enc, errors="ignore").strip()
+            if val:
+                authors.append(val)
+        pos += rlen
+    return authors
+
+
+def extract_mobi(path: Path) -> tuple[str, str, list[tuple[str, str]]]:
+    """Parse unencrypted MOBI / PalmDOC ebook (zero external deps)."""
+    data = path.read_bytes()
+    if len(data) < 78:
+        raise ValueError("MOBI file too short")
+    ident = data[60:68]
+    if ident not in (b"BOOKMOBI", b"TEXtREAd"):
+        raise ValueError(f"Unsupported PalmDB ident: {ident!r}")
+    num_rec = int.from_bytes(data[76:78], "big")
+    if num_rec < 2 or 78 + num_rec * 8 > len(data):
+        raise ValueError("Invalid MOBI record table")
+
+    offsets = [int.from_bytes(data[78 + i * 8:82 + i * 8], "big") for i in range(num_rec)]
+    offsets.append(len(data))
+
+    r0 = data[offsets[0]:offsets[1]]
+    if len(r0) < 16:
+        raise ValueError("MOBI record 0 too short")
+    comp = int.from_bytes(r0[0:2], "big")
+    text_rec_cnt = int.from_bytes(r0[8:10], "big")
+    enc_type = int.from_bytes(r0[10:12], "big")
+    if enc_type not in (0, 4096) and int.from_bytes(r0[12:14], "big") != 0:
+        raise ValueError("MOBI file appears DRM-encrypted")
+    if comp not in (1, 2):
+        raise ValueError(f"Unsupported MOBI compression: {comp} (only uncompressed=1 and PalmDOC=2 supported)")
+
+    enc = "cp1252"
+    extra_flags = 0
+    title = ""
+    authors: list[str] = []
+    if len(r0) >= 32 and r0[16:20] == b"MOBI":
+        mobi_hdr_len = int.from_bytes(r0[20:24], "big")
+        text_enc = int.from_bytes(r0[28:32], "big")
+        if text_enc == 65001:
+            enc = "utf-8"
+        if len(r0) >= 92:
+            fn_off = int.from_bytes(r0[84:88], "big")
+            fn_len = int.from_bytes(r0[88:92], "big")
+            if fn_off > 0 and fn_off + fn_len <= len(r0):
+                title = r0[fn_off:fn_off + fn_len].decode(enc, errors="ignore").strip()
+        if mobi_hdr_len >= 228 and len(r0) >= 244:
+            extra_flags = int.from_bytes(r0[242:244], "big")
+        if len(r0) >= 16 + mobi_hdr_len + 12:
+            authors = _extract_mobi_exth_authors(r0, mobi_hdr_len, enc)
+
+    raw_chunks = bytearray()
+    last_idx = min(1 + text_rec_cnt, num_rec)
+    for idx in range(1, last_idx):
+        rec = data[offsets[idx]:offsets[idx + 1]]
+        rec = _strip_mobi_trailing_bytes(rec, extra_flags)
+        if comp == 2:
+            raw_chunks.extend(_palmdoc_decompress(rec))
+        else:
+            raw_chunks.extend(rec)
+
+    raw_html = raw_chunks.decode(enc, errors="ignore")
+    plain = strip_html(raw_html)
+    if len(plain) < 400:
+        raise ValueError("MOBI yielded insufficient readable text")
+
+    fb_title, fb_author = infer_title_author(path)
+    final_title = title.strip() if title else fb_title
+    final_author = ", ".join(authors) if authors else fb_author
+    chapters = split_plain_text_into_chapters(plain)
+    return final_title, final_author, chapters
 
 
 def extract_pdf_text(path: Path) -> str:
@@ -241,8 +395,8 @@ def slugify(text: str) -> str:
 
 
 def strip_number_prefix(text: str) -> str:
-    """Strip leading numeric prefixes like '14. ', '03 - ', '16) ' from book names/authors."""
-    cleaned = re.sub(r"^\s*\d{1,4}[\.\)\-_:\s]+\s*", "", text or "")
+    """Strip leading numeric list prefixes like '14. ', '03 - ', '16) ', '02_' (preserving titles like '7 Treasures')."""
+    cleaned = re.sub(r"^\s*\d{1,4}\s*[\.\)\-_:]+[\s_]*", "", text or "")
     return re.sub(r"\s+", " ", cleaned).strip()
 
 
@@ -335,6 +489,8 @@ def ingest_folder(folder: Path, force: bool = False) -> dict:
             ext = fpath.suffix.lower()
             if ext == ".epub":
                 title, author, chapters = extract_epub(fpath)
+            elif ext == ".mobi":
+                title, author, chapters = extract_mobi(fpath)
             elif ext == ".pdf":
                 title, author = infer_title_author(fpath)
                 match_early = find_getenlightened_match(title, author, exclusions)

@@ -106,8 +106,8 @@ def main() -> None:
 
         raw_title = assembled_title or b["title"]
         raw_author = assembled_author or b.get("author", "Unknown")
-        clean_title = re.sub(r"^\s*\d{1,4}[\.\)\-_:\s]+\s*", "", raw_title).strip() or raw_title
-        clean_author = re.sub(r"^\s*\d{1,4}[\.\)\-_:\s]+\s*", "", raw_author).strip() or raw_author
+        clean_title = re.sub(r"^\s*\d{1,4}\s*[\.\)\-_:]+[\s_]*", "", raw_title).strip() or raw_title
+        clean_author = re.sub(r"^\s*\d{1,4}\s*[\.\)\-_:]+[\s_]*", "", raw_author).strip() or raw_author
 
         row = {
             "id": bid,
