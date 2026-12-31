@@ -1,0 +1,51 @@
+{
+  "id": "BK-024-ch-31",
+  "order": 31,
+  "headline": "A Chorus of Voices: Literary Sources & Credits",
+  "sectionScope": "Permissions Summary and Quoted Authors",
+  "content": "### A Book Built in Conversation\n\nOne of the reasons *A Path with Heart* feels so warm and alive is that Jack Kornfield never speaks alone. Alongside his own stories, he weaves in poets, novelists, Zen monks, mystics, and psychologists from across the globe. ==The permissions page quietly reveals the rich lineage of voices that shaped this book—a tapestry where ancient mystics sit comfortably beside modern poets and storytellers.==\n\n### Voices Woven Through the Chapters\n\nInstead of listing dry copyright notices, here is a welcoming look at the kinds of literary and spiritual companions whose words enrich these pages:\n\n- Mystic poetry and timeless verse: Rumi (translated by Coleman Barks), Kabir (translated by Robert Bly), the Zen monk Ryokan (translated by John Stevens), Ghalib (translated by Jane Hirshfield), and the *Tao Te Ching* (translated by Stephen Mitchell)\n- Modern poets of presence and the natural world: W. B. Yeats, Mary Oliver, May Sarton, Wendell Berry, and Lynn Park\n- Beloved fiction and philosophical voices: Nikos Kazantzakis (*Zorba the Greek*), Kurt Vonnegut (*Slaughterhouse-Five*), Hermann Hesse (*Siddhartha*), and Alan Watts (*The Essential Alan Watts*)\n- Contemporary teachers and psychology guides: Thich Nhat Hanh (*Being Peace*), Chogyam Trungpa (*The Sacred Path of the Warrior*), Lama Yeshe, Edward Espe Brown (*The Tassajara Recipe Book*), and Drs. Jordan and Margaret Paul (*Do I Have to Give Up Me to Be Loved by You*)\n\n### Why So Many Different Voices Matter\n\n==Spiritual wisdom belongs to everyone, not just one tradition, era, or shelf in the library.== When a line from Wendell Berry about sitting quietly among trees rests near a poem by Rumi or a teaching from Thich Nhat Hanh, readers feel the shared heartbeat beneath all sincere human longing. Whenever a quoted line stayed with you while reading this book, returning to these original authors is a wonderful way to let their full work keep nourishing you.",
+  "keyTerms": [
+    {
+      "term": "Literary Lineage",
+      "meaning": "The circle of poets, novelists, teachers, and translators whose quoted words stand alongside Jack Kornfield's own voice."
+    },
+    {
+      "term": "Shared Heartbeat",
+      "meaning": "The common recognition of presence, love, and honesty echoed across very different cultures and eras."
+    }
+  ],
+  "crossStreamParallels": [
+    "Interfaith & Poetic Dialogue: Much like great anthologies of world wisdom, quoting novelists, nature poets, and mystics side by side softens rigid boundaries and honors truth wherever it speaks clearly."
+  ],
+  "keyTakeaway": "The voices credited here show that a path with heart draws strength from poets, storytellers, psychologists, and sages alike—inviting you to explore their original books whenever a single quoted line wakes something up in you.",
+  "diagram": {
+    "type": "flow",
+    "title": "Four Streams of Quoted Voices",
+    "caption": "The creative and contemplative sources thanked in the book's permissions.",
+    "nodes": [
+      {
+        "label": "Ancient Mystics",
+        "description": "Rumi, Kabir, Ryokan, Ghalib, and the Tao Te Ching.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Modern Poets",
+        "description": "Yeats, Mary Oliver, May Sarton, Wendell Berry, and Lynn Park.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Storytellers & Thinkers",
+        "description": "Kazantzakis, Vonnegut, Hermann Hesse, and Alan Watts.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Spiritual Teachers",
+        "description": "Thich Nhat Hanh, Chogyam Trungpa, Lama Yeshe, and modern counselors.",
+        "color": "#9b5de5"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

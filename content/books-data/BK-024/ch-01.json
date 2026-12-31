@@ -1,0 +1,64 @@
+{
+  "id": "BK-024-ch-01",
+  "order": 1,
+  "headline": "Welcome to A Path with Heart",
+  "sectionScope": "Opening Praise and What Makes This Guide Unique",
+  "content": "### A Warm Companion for the Spiritual Journey\n\nBefore the first chapter even begins, friends, teachers, and psychologists welcome us into this book with a shared sense of relief and gratitude. Spiritual books can sometimes feel distant or impossibly pure, as if awakening belonged only to monks on faraway mountaintops. *A Path with Heart* takes a different road. It speaks directly to real human beings trying to live with kindness, honesty, and courage inside ordinary days.\n\nDrawing on his years as both a Buddhist monk and a trained clinical psychologist, Jack Kornfield brings together two worlds that are too often kept apart. Readers and colleagues celebrate the rare blend waiting inside these pages:\n\n- Warmth, humor, and ordinary stories that feel close to home\n- Honest, exact advice for the confusing and difficult moments of meditation\n- Deep Buddhist philosophy and psychology translated into clear, everyday English\n- A gentle bridge between inner spiritual practice and emotional healing\n\n==This book offers an open-hearted travelogue for the whole journey—not just the peaceful peaks, but the messy valleys too.==\n\n### Putting the Whole Person Back Together\n\nAs Ram Dass notes in his opening praise, our psychological life and our spiritual life are too often treated as separate compartments. Many people meditate for years while leaving old grief, family wounds, or everyday fears untouched. Kornfield invites us to bring everything along for the walk. What happens on the meditation cushion becomes a mirror for how we love, work, argue, forgive, and start over.\n\n==The promise of this guide is simple and deeply comforting: deep wisdom does not ask you to leave your humanity behind, only to meet it with a happier, braver, and more compassionate heart.==\n\n### How to Read These Pages\n\nYou do not need to be a monk or a long-time meditator to feel at home here. Read this book slowly, as you would visit a wise, funny friend over tea. Notice the stories that make you smile, pause over the practical meditations, and let the honesty of the voices inside remind you that you are never walking alone.",
+  "keyTerms": [
+    {
+      "term": "Mindscape and Heart Rhythm",
+      "meaning": "The natural ups and downs of thoughts, feelings, and openings that unfold over a long spiritual journey."
+    },
+    {
+      "term": "Psychological and Spiritual Integration",
+      "meaning": "Treating emotional healing and spiritual awakening as one connected path rather than two separate lives."
+    },
+    {
+      "term": "Meditation as a Paradigm for Life",
+      "meaning": "Seeing the habits we notice while sitting quietly as reflections of how we meet everyday relationships and challenges."
+    }
+  ],
+  "crossStreamParallels": [
+    "Whole-Person Traditions: Just as modern depth psychology and contemplative traditions across the world aim to heal the split between mind, body, and spirit, Kornfield unites Buddhist mindfulness with compassionate Western psychology."
+  ],
+  "keyTakeaway": "A Path with Heart welcomes us with warmth, humor, and rare honesty—reminding us that meditation and psychology belong together, and that spiritual life is meant to be lived inside our real, imperfect human story.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Spirit of This Guide",
+    "caption": "How Kornfield brings together wisdom, psychology, and everyday warmth for the reader.",
+    "nodes": [
+      {
+        "label": "Ancient Wisdom",
+        "description": "Deep Buddhist teachings drawn from years of monastic training and study.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Human Psychology",
+        "description": "Honest insight into feelings, habits, and emotional healing from clinical training.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Warm Storytelling",
+        "description": "Humor, poetry, and ordinary anecdotes that make deep truths easy to feel.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Everyday Freedom",
+        "description": "Practical guidance you can carry directly into home, work, and love.",
+        "color": "#9b5de5"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Arriving with an Open Question",
+      "steps": [
+        "Take one slow breath and notice what brought you to this book today—curiosity, stress, longing, or the wish to feel more alive.",
+        "Write down a single honest sentence beginning with: 'What I most hope to find on my path right now is...'",
+        "Place that sentence near your reading spot as a gentle companion while you explore the chapters ahead."
+      ]
+    }
+  ]
+}

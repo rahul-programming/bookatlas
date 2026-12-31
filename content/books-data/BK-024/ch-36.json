@@ -1,0 +1,51 @@
+{
+  "id": "BK-024-ch-36",
+  "order": 36,
+  "headline": "Next on the Path: After the Ecstasy, the Laundry",
+  "sectionScope": "Preview Summary of Kornfield's Follow-Up Book",
+  "content": "### What Happens After Awakening?\n\nMany spiritual books stop right at the mountaintop moment—the flash of insight, the deep peace, the shining experience of oneness. In this closing note, Jack Kornfield introduces his follow-up book, *After the Ecstasy, the Laundry: How the Heart Grows Wise on the Spiritual Path*, which asks a much more grounded question. ==What happens after the bliss fades—when the Zen master goes home to a partner and children, or the mystic heads to the grocery store?==\n\n### Wisdom Born from Real Life\n\nTo explore how the modern spiritual journey really unfolds over time, Kornfield draws from living and teaching alongside voices from many traditions:\n\n- Christian nuns and abbots\n- Jewish mystics and Hindu saints\n- Sufi teachers\n- Leaders of transpersonal psychology\n\nWith warmth, compassion, and humor, the book looks honestly at the ordinary struggles even deeply dedicated practitioners face—regardless of faith or background. ==Instead of promising permanent perfection, it celebrates how ordinary chores, relationships, and setbacks polish the heart into genuine wisdom.== Readers who loved the honesty of *A Path with Heart* will find *After the Ecstasy, the Laundry* a natural next companion for walking the long, human road home.",
+  "keyTerms": [
+    {
+      "term": "After the Ecstasy, the Laundry",
+      "meaning": "Jack Kornfield's follow-up book exploring how genuine spiritual insight gets tested, deepened, and lived in ordinary daily life after peak experiences pass."
+    },
+    {
+      "term": "Cross-Faith Perspective",
+      "meaning": "Drawing honest stories from Christian, Jewish, Hindu, Sufi, Buddhist, and psychological teachers to show shared human challenges on the path."
+    }
+  ],
+  "crossStreamParallels": [
+    "Chop Wood, Carry Water: Echoing the classic Zen saying about ordinary chores before and after enlightenment, this follow-up book reminds us that real awakening shows up in daily kindness and patience."
+  ],
+  "keyTakeaway": "Peak experiences are only the beginning; Kornfield's next book follows the real adventure—bringing awakened compassion home into chores, relationships, and everyday life across every faith.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Arc Beyond Peak Experience",
+    "caption": "The core question behind After the Ecstasy, the Laundry.",
+    "nodes": [
+      {
+        "label": "Peak Insight",
+        "description": "Moments of deep illumination, peace, or spiritual opening.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Return Home",
+        "description": "Stepping back into family, errands, work, and ordinary habits.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Honest Struggles",
+        "description": "Meeting the human difficulties every tradition quietly faces.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Wise Heart",
+        "description": "Growing steady compassion and humor right inside daily life.",
+        "color": "#e76f51"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,91 @@
+{
+  "id": "BK-024-ch-30",
+  "order": 30,
+  "headline": "Plain-Language Glossary of Spiritual Terms",
+  "sectionScope": "Glossary of Key Eastern and Contemplative Terms",
+  "content": "### Everyday Meanings for Ancient Words\n\nThroughout *A Path with Heart*, Jack Kornfield borrows words from Pali, Sanskrit, Japanese, Tibetan, Chinese, and modern psychology. None of them are meant to feel intimidating or exclusive. ==Each term is simply a handy nickname for an experience that human beings have been discovering inside their own hearts and bodies for thousands of years.==\n\n### Core Terms for the Path and Awakening\n\n- bodhisattva: A being committed to awakening, a Buddha-to-be, or an enlightened figure who serves all beings\n- Buddha nature: The bright, pure, awakened quality already resting inside every being\n- dharma: Ultimate truth and universal law, the Buddha's teachings, all physical and mental elements, or our own spiritual path\n- nirvana: The end of suffering, the deepest peace, and freedom beyond changing conditions\n- nondual: Seeing and sensing the fundamental unity and oneness of all things\n- samsara: The ongoing cycle of birth and death, and the constant turning of all things in the universe\n- Tao: The universal law, the force of all life, and the natural way of things\n- transpersonal: The spiritual dimension of human life that reaches beyond the small personal self\n\n### Terms for Practice, States, and Energy\n\n- jhana: Refined states of deep, steady meditative absorption born from concentration\n- karma: The universal law of cause and effect—the intention behind each action that shapes what grows next\n- kensho / satori: A powerful, sudden moment of awakening or clear seeing\n- koan: A Zen question or riddle that cannot be solved by the ordinary thinking mind\n- kriyas: Spontaneous movements or sounds that can happen as pent-up energy releases during meditation\n- chakras: Subtle body-mind energy centers described in Eastern contemplative maps\n- makyo: Unreal visions, images, or illusions that pass through the mind in meditation\n- pseudo-nirvana: An early, blissful meditation stage that feels so good it is easy to mistake for final freedom\n- samadhi: Deep concentration, high states of stillness, or (in Hindu usage) enlightenment\n- sankaras: Conditioned habits of mind and body, as well as all created phenomena\n- shikan-taza: The Zen practice of just sitting—pure presence without chasing any goal\n- vipassana: Insight Meditation; the gentle, honest practice of mindful attention\n\n### Traditions, Teachers, and Community\n\n- deva: An angel or heavenly being\n- lama: A Tibetan spiritual teacher, master, or sage\n- maha mudra: Universal awakened consciousness and the practices that reveal it\n- Rinzai school: A Zen school using koans and fierce determination toward deep realization\n- Soto school: A Japanese Zen school centered on just sitting and awakening right now\n- sangha / satsang: Spiritual community—monks, nuns, practitioners, and fellow travelers on the path\n- Sufi: The mystical tradition within Islam\n- tantra: Buddhist and Hindu practices that turn passion and strong energy directly into awakening\n- Theravada Buddhism: The tradition of the Elders, widely practiced across South and Southeast Asia\n- yoga / yogi: Spiritual disciplines of body, mind, or selfless service—and any person who practices them\n\n==Treat this glossary not as a test to memorize, but as a pocket map you can visit whenever an unfamiliar word appears on your path.==",
+  "keyTerms": [
+    {
+      "term": "dharma",
+      "meaning": "Universal truth, the Buddha's teachings, all mental and physical elements, and our own lived spiritual path."
+    },
+    {
+      "term": "vipassana",
+      "meaning": "Insight Meditation—the practice of steady, mindful attention to what is happening right now."
+    },
+    {
+      "term": "sangha",
+      "meaning": "Spiritual community: the circle of fellow practitioners, teachers, and friends who support awakening together."
+    },
+    {
+      "term": "sankaras",
+      "meaning": "Conditioned habits and patterns of mind and body, as well as all created phenomena."
+    }
+  ],
+  "crossStreamParallels": [
+    "Shared Vocabulary of Contemplation: Notice how words like sangha (community), nirvana (deep peace), and dharma (living truth) echo ideas found in many faiths—from fellowship and grace to natural law and wholeness."
+  ],
+  "keyTakeaway": "Spiritual vocabulary is a bridge, not a barrier: keep these plain-language meanings close so ancient terms stay grounded in your own direct experience.",
+  "diagram": {
+    "type": "cycle",
+    "title": "How the Glossary Fits Together",
+    "caption": "Four connected families of terms used across A Path with Heart.",
+    "nodes": [
+      {
+        "label": "Truth & Path",
+        "description": "Dharma, Tao, Buddha nature, nondual, nirvana, and samsara.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Daily Practice",
+        "description": "Vipassana, shikan-taza, koan, samadhi, jhana, and yoga.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Inner Experiences",
+        "description": "Kensho, satori, kriyas, makyo, chakras, and pseudo-nirvana.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Community & Lineages",
+        "description": "Sangha, satsang, lama, bodhisattva, Theravada, Zen, and Sufi.",
+        "color": "#9b5de5"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Quick-Reference Term Pairs",
+      "caption": "Pairs of glossary terms that are especially helpful to tell apart.",
+      "headers": [
+        "Term A",
+        "Term B",
+        "Helpful Difference"
+      ],
+      "rows": [
+        [
+          "samsara",
+          "nirvana",
+          "Endless cycles of change vs. the deepest peace beyond suffering"
+        ],
+        [
+          "kensho / satori",
+          "pseudo-nirvana",
+          "A genuine flash of awakening vs. early bliss mistaken for the goal"
+        ],
+        [
+          "Rinzai Zen",
+          "Soto Zen",
+          "Uses koans and strong determination vs. just sitting with no goal"
+        ],
+        [
+          "sangha",
+          "satsang",
+          "Buddhist spiritual community vs. the broader word for spiritual gathering"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

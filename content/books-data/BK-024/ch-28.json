@@ -1,0 +1,101 @@
+{
+  "id": "BK-024-ch-28",
+  "order": 28,
+  "headline": "Integrity in Community: The Teachers Code of Ethics",
+  "sectionScope": "Appendix: Insight Meditation Teachers Code of Ethics",
+  "content": "### Why Western Lay Teachers Needed Clear Guidelines\n\nSince 1975, Insight Meditation teachers across America and Europe have gathered regularly to talk honestly about the responsibility of guiding others. In Asian Buddhism, monastic teachers live inside centuries of custom and 227 formal vows. In the West, however, large communities are led mostly by lay teachers who live outside monasteries. Because spiritual life rests on a mindful, caring relationship to the world around us, these teachers recognized the need for clear, grounded ethical agreements suited to Western life. ==Adapting the five basic Buddhist training precepts gives teachers and students a shared foundation of trust and nonharming.==\n\n### The Five Precepts for Teachers\n\nEach precept translates ancient wisdom into practical daily commitments:\n\n- Refraining from killing: Honoring the interconnection of all beings and practicing nonharming, while reflecting thoughtfully on hard questions like abortion, euthanasia, pests, and diet\n- Refraining from stealing: Respecting others' property, using Earth's resources ecologically, handling dharma funds honestly, and teaching without favoritism toward wealth\n- Refraining from false speech: Speaking what is true and useful, avoiding gossip, and grounding communication in clarity, honesty, and loving-kindness\n- Refraining from sexual misconduct: Avoiding sexual harm, exploitation, or adultery; keeping celibacy or marriage vows; and never using teaching authority to pursue a student\n- Refraining from intoxicants that cause heedlessness: Keeping retreats and retreat grounds completely free of intoxicants, avoiding misuse at all times, and addressing addiction immediately within the community\n\nBecause several single teachers had formed healthy partnerships with former students, the code spells out strict boundaries around that possibility. ==A sexual relationship is never appropriate between an active teacher and student, nor may any hint of romance arise during formal teaching or retreats.== If genuine mutual interest later develops between an unmarried teacher and a former student, the student must be studying under another teacher, at least three months must pass after formal teaching ends, and both must clearly commit to causing no harm.\n\n### Accountability Through the Ethics Committee\n\nMore than two thousand years ago, the Buddha laid out procedures in the *Patimokkha* (Code of Discipline) for handling broken vows—from formal apologies and retaking precepts, to councils of elders setting temporary suspension, to lifetime removal in the gravest cases. Following that spirit, Western teachers agreed to establish an Ethics Committee on each coast, made up of four widely respected members:\n\n- One teacher chosen by the teachers\n- One board member chosen by the board\n- One staff member chosen by the staff\n- One general community member chosen by the board\n\n> ==\"We do not intend the Ethics Committee to be some kind of moralistic body that seeks out bad teachers or students to punish them. We all jointly hold a responsibility to create an environment of integrity.\"==\n\nWhen a teacher's conduct is questioned, the process moves step by step. Concerned members are encouraged first to speak directly with the teacher if possible. If that does not resolve the concern—or if the issue is serious—they bring it to the Ethics Committee. The committee meets with everyone involved, together or separately, to work toward resolution. For serious matters that could require suspending a teacher, the committee consults the broader teachers' body, and together they publish guidelines for staff, board members, and community integrity.\n\nThe goal is never punishment for its own sake, but keeping a safe, honest home where awakening can unfold. As the traditional chant reminds us, ==the five precepts of nonharming are a vehicle for our happiness, good fortune, and the liberation of all.==",
+  "keyTerms": [
+    {
+      "term": "Five Precepts",
+      "meaning": "The core Buddhist ethical commitments—refraining from killing, stealing, false speech, sexual misconduct, and heedlessness-causing intoxicants—adapted here for Western lay dharma teachers."
+    },
+    {
+      "term": "Patimokkha",
+      "meaning": "The ancient Buddhist Code of Discipline established over two thousand years ago to address broken vows through apology, elder councils, and clear accountability."
+    },
+    {
+      "term": "Ethics Committee",
+      "meaning": "A four-member council (teacher, board member, staff member, and community member) created on each coast to handle ethical concerns fairly and protect community integrity."
+    }
+  ],
+  "crossStreamParallels": [
+    "Professional Ethics & Fiduciary Duty: Mirrors codes of ethics in therapy, medicine, and education that guard against power imbalances—especially dual relationships—by requiring clear boundaries and cooling-off periods.",
+    "Restorative Justice: Reflects a community-centered approach focused on direct conversation, transparent accountability, and repairing trust rather than purely punitive judgment."
+  ],
+  "keyTakeaway": "Spiritual freedom requires grounded ethical boundaries; clear precepts, honest accountability, and shared community responsibility protect trust so genuine awakening can thrive.",
+  "diagram": {
+    "type": "flow",
+    "title": "Steps for Addressing Ethical Concerns",
+    "caption": "The transparent pathway created by Insight Meditation communities to resolve teacher misconduct.",
+    "nodes": [
+      {
+        "label": "Direct Dialogue",
+        "description": "Speak directly with the teacher first when it feels safe and appropriate.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Ethics Committee",
+        "description": "Bring unresolved or serious concerns to the four-member coastal council.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Joint Review",
+        "description": "Meet with involved parties together or separately to seek honest resolution.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Community Action",
+        "description": "For major issues, consult all teachers to decide next steps or suspension.",
+        "color": "#e76f51"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Five Precepts Adapted for Lay Teachers",
+      "caption": "Core ethical commitments agreed upon by Western Insight Meditation teachers.",
+      "headers": [
+        "Precept",
+        "Core Commitment",
+        "Specific Teacher Safeguard"
+      ],
+      "rows": [
+        [
+          "Non-killing",
+          "Reverence for all life and nonharming",
+          "Ongoing care around complex life-and-death issues"
+        ],
+        [
+          "Non-stealing",
+          "Respect for property and Earth's resources",
+          "Honest handling of dharma funds; no wealth favoritism"
+        ],
+        [
+          "Truthful speech",
+          "Honest, clear, and kind communication",
+          "Refraining from community gossip"
+        ],
+        [
+          "Sexual integrity",
+          "No exploitation, harm, or adultery",
+          "No student-teacher romance; 3+ month rule after ending"
+        ],
+        [
+          "Non-intoxication",
+          "Avoiding substances that cloud awareness",
+          "No intoxicants at retreats; prompt help for addiction"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Personal Integrity Check",
+      "steps": [
+        "Review the five precepts (nonharming, honesty with resources, truthful speech, sexual integrity, and clear awareness) and notice which one asks for the most care in your life right now.",
+        "Write down one small, concrete boundary or habit that would make your relationships and community feel safer and more trustworthy this week."
+      ]
+    }
+  ]
+}

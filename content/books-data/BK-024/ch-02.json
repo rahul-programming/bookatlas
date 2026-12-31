@@ -1,0 +1,46 @@
+{
+  "id": "BK-024-ch-02",
+  "order": 2,
+  "headline": "Origins and Context of a Classic Guide",
+  "sectionScope": "Publication Context and Historical Place of the Book",
+  "content": "### A Living Bridge Built in 1993\n\nWhen *A Path with Heart* first appeared in 1993, Western readers were still discovering how Asian contemplative traditions could fit into busy modern lives. Until then, many books on meditation offered either strict traditional rules or idealized promises of bliss. Jack Kornfield stepped into that moment with a grounded, deeply personal guide subtitled *A Guide Through the Perils and Promises of Spiritual Life*.\n\nNotice the honesty tucked right into that subtitle. Kornfield never pretends that spiritual practice is only sunny skies and effortless calm. Instead, he treats the spiritual life as a living craft that unfolds in the midst of family, career, loss, and community—honoring both its genuine promises and its very real perils.\n\n### Why It Still Speaks So Clearly Today\n\nMore than three decades later, the book remains a cornerstone of American Buddhism because it refuses to hide the human side of awakening. Whether you come to meditation from a formal tradition or from simple curiosity, the core invitation feels completely fresh:\n\n- Practice does not require retreating permanently from the modern world\n- Difficulties and doubts are normal parts of the path, not signs of failure\n- Ancient Buddhist wisdom can be spoken in clear, compassionate, everyday language\n\n==First published as a bridge between timeless Buddhist wisdom and everyday Western life, this guide continues to offer steady shelter for anyone seeking a kinder, truer way to live.==\n\n### Stepping In with Patience\n\nYou are stepping into a well-loved companion that has walked beside countless readers through first retreats, quiet mornings, heartbreak, and renewal. ==There is no rush here—only an invitation to slow down, listen closely, and let these teachings settle gently into your daily life.==",
+  "keyTerms": [
+    {
+      "term": "Perils and Promises",
+      "meaning": "The honest balance Kornfield brings to spiritual life, naming both the genuine joy of awakening and the common traps along the way."
+    },
+    {
+      "term": "American Buddhism",
+      "meaning": "The evolving effort to translate timeless Eastern meditation traditions into accessible, psychologically grounded practice for contemporary daily life."
+    }
+  ],
+  "crossStreamParallels": [
+    "Timeless Manuals of Practice: Much like earlier letters and guidebooks written to ordinary seekers rather than scholars, this 1993 classic keeps its focus on lived experience, honesty, and daily kindness."
+  ],
+  "keyTakeaway": "Born in 1993 as a candid guide to both the promises and perils of spiritual life, A Path with Heart endures because it speaks to real modern people with honesty, simplicity, and lasting warmth.",
+  "diagram": {
+    "type": "timeline",
+    "title": "From Ancient Roots to Everyday Reading",
+    "caption": "How timeless meditation teachings became a practical companion for modern readers.",
+    "nodes": [
+      {
+        "label": "Ancient Roots",
+        "description": "Centuries of Buddhist mindfulness, loving-kindness, and insight teachings.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "1993 Publication",
+        "description": "Kornfield shares an honest Western guide to both promises and perils.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Digital Editions",
+        "description": "The book continues reaching new generations of everyday readers.",
+        "color": "#f4a261"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

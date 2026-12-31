@@ -1,0 +1,46 @@
+{
+  "id": "BK-024-ch-32",
+  "order": 32,
+  "headline": "Dedication: Love, Integration, and Courageous Teachers",
+  "sectionScope": "Author's Dedication",
+  "content": "### Three Circles of Gratitude\n\nIn a brief, heartfelt dedication, Jack Kornfield offers *A Path with Heart* to the three loves and teachers who shaped its spirit. Each line quietly mirrors the message of the entire book: awakening is never separate from marriage, deep inquiry, or courageous teachers willing to meet the modern world.\n\n- To his wife, Liana: Thanking her for her love, wisdom, deep questioning, heartfelt support, and the blessings of their marriage together\n- To Hameed Ali (A. H. Almaas): Honoring teachings that deeply weave together everyday life, love, and the sacred\n- To courageous modern masters: Celebrating the spirit of innovation found in Achaan Chah, the Dalai Lama, Mahasi Sayadaw, Buddhadasa Bhikkhu, Chogyam Trungpa, Maha Ghosananda, U Ba Khin, and many others\n\n==Every genuine spiritual book begins in gratitude—for the loved ones who keep us honest and the teachers who help ancient wisdom breathe in our own time.==\n\n==Putting marriage, psychology, and monastic mastery side by side shows us that the sacred lives equally at the kitchen table and in the meditation hall.==",
+  "keyTerms": [
+    {
+      "term": "Spirit of Innovation",
+      "meaning": "The courage of modern masters who kept ancient spiritual truths alive, flexible, and accessible for a changing world."
+    },
+    {
+      "term": "Integrating Life, Love, and the Sacred",
+      "meaning": "Refusing to split intimate relationships and ordinary daily life away from spiritual awakening."
+    }
+  ],
+  "crossStreamParallels": [
+    "Gratitude to Lineage: Across contemplative traditions, works open or close by honoring teachers, partners, and elders—reminding us that no one awakens completely alone."
+  ],
+  "keyTakeaway": "Kornfield's dedication honors his partner, a modern teacher of integration, and courageous masters from across Asia—quietly showing that awakening blooms through both intimacy and lineage.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Circles of the Dedication",
+    "caption": "The personal, psychological, and contemplative roots honored in the dedication.",
+    "nodes": [
+      {
+        "label": "Love & Partnership",
+        "description": "Liana's warmth, honest questioning, and the blessings of marriage.",
+        "color": "#e76f51"
+      },
+      {
+        "label": "Living Integration",
+        "description": "A. H. Almaas's teachings uniting daily life, love, and the sacred.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Courageous Masters",
+        "description": "Achaan Chah, the Dalai Lama, Mahasi Sayadaw, and other modern innovators.",
+        "color": "#4f86c6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

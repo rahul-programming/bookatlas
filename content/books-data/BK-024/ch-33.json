@@ -1,0 +1,51 @@
+{
+  "id": "BK-024-ch-33",
+  "order": 33,
+  "headline": "Acknowledgments: A Book Shaped by Community",
+  "sectionScope": "Acknowledgments and Origins of the Book",
+  "content": "### How This Book Came to Life\n\nIn the acknowledgments written at Spirit Rock Center in Woodacre, California in 1992, Jack Kornfield pulls back the curtain on how *A Path with Heart* was born. It did not start as a neat theory written in isolation. ==The book grew out of talks given in 1986 to the Spiritual Emergency Network—psychologists and spiritual counselors helping people through intense inner transitions that our culture often mistakes for mental illness.==\n\n### The Friends and Editors Who Helped\n\nJust as a sangha supports every meditator, a devoted circle of editors, friends, and peers helped shape scattered dharma talks into a clear, caring guide:\n\n- Evelyn Sweeney: A seventy-three-year-old senior student, editor, and tireless friend whose energy sustained this book and several other vipassana teachers' books\n- Jane Hirshfield: Poet, writer, and dharma student whose clarity shaped the structure and wisdom of every chapter\n- Barbara Gates: Writer and friend who patiently cleared early chapters out of the thickets of spoken talks\n- Teaching colleagues: Joseph Goldstein, Sharon Salzberg, Stephen Levine, and Stan and Christina Grof, whose insights inspired key themes throughout the book\n- Leslie Meredith: Kornfield's supportive editor and reader at Bantam Books\n\n### Honoring Teachers and Students\n\nKornfield closes with deep gratitude for the many teachers who guided him across Asia, Europe, and North America, and for the students whose real-life stories give these pages their heartbeat (with names and details thoughtfully changed to protect privacy). ==Even a book about the inner journey is a collective gift—carried forward by honest students, caring colleagues, and patient friends.==",
+  "keyTerms": [
+    {
+      "term": "Spiritual Emergency Network",
+      "meaning": "A group of psychologists and spiritual counselors supporting people through powerful spiritual transitions that are often misunderstood as mental illness."
+    },
+    {
+      "term": "Spirit Rock Center",
+      "meaning": "The Insight Meditation community center in Woodacre, California, where Jack Kornfield completed these acknowledgments in 1992."
+    }
+  ],
+  "crossStreamParallels": [
+    "Community Craft: Just as wisdom traditions pass teachings down through shared study and friendship, this book moved from spoken talks to printed pages through a caring circle of editors, poets, and peers."
+  ],
+  "keyTakeaway": "A Path with Heart began as compassionate talks for people in intense spiritual transitions and came alive through the steady love of editors, colleagues, teachers, and everyday students.",
+  "diagram": {
+    "type": "timeline",
+    "title": "From Spoken Talks to Printed Book",
+    "caption": "How a community of teachers, editors, and counselors brought A Path with Heart to readers.",
+    "nodes": [
+      {
+        "label": "1986 Talks",
+        "description": "Original lectures offered to the Spiritual Emergency Network.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Peer Influence",
+        "description": "Insights shared with Goldstein, Salzberg, Levine, and the Grofs.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Editorial Care",
+        "description": "Shaped with Evelyn Sweeney, Jane Hirshfield, Barbara Gates, and Leslie Meredith.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "1992 Completion",
+        "description": "Finished at Spirit Rock Center with deep thanks to all students.",
+        "color": "#9b5de5"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

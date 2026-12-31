@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:12:32.842395+00:00",
+  "generatedAt": "2026-12-31T16:17:42.928752+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 23,
+    "verified": 24,
     "inProgress": 0,
     "paused": 0,
-    "pending": 28,
-    "chaptersDone": 612,
+    "pending": 27,
+    "chaptersDone": 648,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-024",
-      "title": "A Path with Heart",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 36,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-025",
       "title": "After the Ecstasy, the Laundry",

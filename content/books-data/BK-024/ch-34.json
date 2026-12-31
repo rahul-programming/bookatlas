@@ -1,0 +1,46 @@
+{
+  "id": "BK-024-ch-34",
+  "order": 34,
+  "headline": "Further Works & Insight Meditation Resources",
+  "sectionScope": "Other Books by Jack Kornfield and Practice Resources",
+  "content": "### Exploring More of Jack Kornfield's Writing\n\nReaders who feel at home in the warmth and honesty of *A Path with Heart* can continue walking with Jack Kornfield through his earlier books and collaborations. ==Each title offers a slightly different doorway into mindfulness—from intimate portraits of forest monks to everyday stories of wisdom and kindness.==\n\n- *Living Buddhist Masters*: Profiles and teachings of influential modern meditation masters across Southeast Asia\n- *A Still Forest Pool* (with Paul Breiter): The earthy, direct teachings of the Thai forest master Achaan Chah\n- *Seeking the Heart of Wisdom* (with Joseph Goldstein): A classic, practical companion to Insight Meditation\n- *Stories of the Spirit, Stories of the Heart* (with Christina Feldman): Short teaching stories from spiritual traditions worldwide\n- *Sayings of the Buddha*: Concise, timeless words of wisdom for daily reflection\n\n### Finding Practice Centers and Recorded Talks\n\nFor those who wish to move beyond reading into live community or audio practice, this closing note points toward two well-known pillars of Western Insight Meditation:\n\n- Spirit Rock Center (Woodacre, California): A retreat and community center offering classes, retreats, and information about Insight Meditation\n- Dharma Seed Tape Library (Wendell Depot, Massachusetts): An audio library preserving recorded dharma talks and guided meditations\n\n==Books can plant the seed, yet listening to living teachers and sitting with a welcoming community helps those seeds grow strong roots.==",
+  "keyTerms": [
+    {
+      "term": "Spirit Rock Center",
+      "meaning": "A major Insight Meditation center in Woodacre, California, offering retreats, teachings, and community programs."
+    },
+    {
+      "term": "Dharma Seed Tape Library",
+      "meaning": "An archive and library of recorded meditation lectures and guided practices founded to share dharma talks widely."
+    }
+  ],
+  "crossStreamParallels": [
+    "Books, Audio, and Gathering: Most living spiritual paths rest on three supports—wise reading, spoken guidance from teachers, and shared practice in a supportive community."
+  ],
+  "keyTakeaway": "Pair Jack Kornfield's companion books with recorded dharma talks and welcoming meditation centers to carry these teachings off the page and into daily life.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Ways to Keep Learning",
+    "caption": "Turning the final page of the book into an ongoing practice.",
+    "nodes": [
+      {
+        "label": "Companion Books",
+        "description": "Deepen your study with Kornfield's collections, stories, and Buddhist guides.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Audio Talks",
+        "description": "Listen to recorded lectures and guided meditations through Dharma Seed.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Live Community",
+        "description": "Connect with teachers and retreats through centers like Spirit Rock.",
+        "color": "#f4a261"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}
