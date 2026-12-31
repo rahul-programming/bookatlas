@@ -13,7 +13,9 @@ All future books added to BookAtlas must follow these rules so summaries stay wa
 - Put lists, steps, and enumerations on **new lines as bullet points** (`- ` and nested `  - `), never inline like `(1) ..., (2) ..., (3) ...`.
 - Use clean subheadings (`###` / `####`) and occasional blockquotes (`> ==...==`) to break up long sections.
 
-## 3. Chapter Structure & Front Matter
+## 3. Titles, Authors & Chapter Structure
+- **No number prefixes** in book titles or authors (strip `14. `, `15_`, `16 - `, etc.).
+- **Verify the actual title and author from inside the book** (title page / copyright / opening), never rely blindly on the filename.
 - **Skip pure front-matter chapters**: publication details, street addresses, ISBN/DDC, edition history, tables of contents, copyright pages, and PDF-filename notes.
 - Align chapter breaks as closely as possible to the **original book's chapters**.
 - Keep substantive depth at **>= 30%** of the original book (and per-chapter floor in `validate_book.py`).

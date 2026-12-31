@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -86,6 +87,8 @@ def main() -> None:
         status = st.get("status", "pending")
         assembled_path = ASSEMBLED_DIR / f"{bid}.json"
         content_hash = ""
+        assembled_title = ""
+        assembled_author = ""
         if assembled_path.exists():
             payload = json.loads(assembled_path.read_text(encoding="utf-8"))
             if sync_blinks_from_chapters(payload):
@@ -93,11 +96,18 @@ def main() -> None:
                 assembled_path.write_bytes(raw)
             else:
                 raw = assembled_path.read_bytes()
+            assembled_title = (payload.get("title") or "").strip()
+            assembled_author = (payload.get("author") or "").strip()
             content_hash = sha256_bytes(raw)
             (BOOKS_OUT / f"{bid}.json").write_bytes(raw)
             file_hashes[f"books/{bid}.json"] = content_hash
         if status == "verified":
             verified_count += 1
+
+        raw_title = assembled_title or b["title"]
+        raw_author = assembled_author or b.get("author", "Unknown")
+        clean_title = re.sub(r"^\s*\d{1,4}[\.\)\-_:\s]+\s*", "", raw_title).strip() or raw_title
+        clean_author = re.sub(r"^\s*\d{1,4}[\.\)\-_:\s]+\s*", "", raw_author).strip() or raw_author
 
         row = {
             "id": bid,
@@ -108,8 +118,8 @@ def main() -> None:
             "tags": b.get("tags", []),
             "tier": b.get("tier", 1),
             "priorityRank": b.get("priority_rank", 999),
-            "title": b["title"],
-            "author": b.get("author", "Unknown"),
+            "title": clean_title,
+            "author": clean_author,
             "focus": b.get("focus", ""),
             "bookClass": b.get("book_class", "local_book"),
             "status": status,

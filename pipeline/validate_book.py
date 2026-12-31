@@ -215,6 +215,13 @@ def validate_one(book_meta: dict, existing_state: dict) -> tuple[bool, list[str]
 
     if not meta_file.exists():
         errors.append(f"{bid}: missing meta.json")
+    else:
+        meta_title = (meta.get("title", "") or "").strip()
+        meta_author = (meta.get("author", "") or "").strip()
+        if re.match(r"^\d{1,4}[\.\)\-_\s]+", meta_title):
+            errors.append(f"{bid}: meta.title {meta_title!r} has a leading number prefix — verify actual book title")
+        if re.match(r"^\d{1,4}[\.\)\-_\s]+", meta_author):
+            errors.append(f"{bid}: meta.author {meta_author!r} has a leading number prefix — verify actual author")
     if len(loaded_chapters) < target_ch:
         errors.append(f"{bid}: {len(loaded_chapters)}/{target_ch} chapters generated")
     if min_total and ch_content_total < min_total:

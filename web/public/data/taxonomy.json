@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:18:46.384225+00:00",
+  "generatedAt": "2026-12-31T07:34:41.743197+00:00",
   "totalBooks": 14,
   "domains": [
     {
@@ -24,13 +24,13 @@
             },
             {
               "id": "BK-013",
-              "title": "15. Dhammaratana Guide-Through-The-Abhidhamma",
-              "author": "Unknown"
+              "title": "Guide Through the Visuddhimagga",
+              "author": "U Dhammaratana"
             },
             {
               "id": "BK-014",
-              "title": "Path of Purification 2011",
-              "author": "16. Visuddhimagga"
+              "title": "The Path of Purification (Visuddhimagga)",
+              "author": "Bhadantācariya Buddhaghosa (trans. Bhikkhu Ñāṇamoli)"
             }
           ]
         },
@@ -50,8 +50,8 @@
             },
             {
               "id": "BK-012",
-              "title": "14. Comprehensive Manual of Abhidhamma",
-              "author": "Unknown"
+              "title": "A Comprehensive Manual of Abhidhamma",
+              "author": "Bhikkhu Bodhi (Ed.), Mahāthera Nārada & U Rewata Dhamma"
             }
           ]
         },
@@ -62,17 +62,17 @@
             {
               "id": "BK-005",
               "title": "Road to Liberation",
-              "author": "Anson"
+              "author": "Ron Wijewantha"
             },
             {
               "id": "BK-010",
               "title": "The Word of the Buddha",
-              "author": "Nyanatiloka"
+              "author": "Nyanatiloka Mahathera"
             },
             {
               "id": "BK-011",
               "title": "The Requisites of Enlightenment",
-              "author": "Ledi Sayadaw"
+              "author": "Ledi Sayādaw"
             }
           ]
         },
@@ -83,12 +83,12 @@
             {
               "id": "BK-003",
               "title": "A Still Forest Pool",
-              "author": "Jack Kornfield"
+              "author": "Ajahn Chah (compiled by Jack Kornfield & Paul Breiter)"
             },
             {
               "id": "BK-004",
-              "title": "Meditation",
-              "author": "Ajahn Chah"
+              "title": "Meditation: A Collection of Talks on Cultivating the Mind",
+              "author": "Ajahn Chah (edited by Bhikkhu Nyanatusita)"
             }
           ]
         },
@@ -99,7 +99,7 @@
             {
               "id": "BK-007",
               "title": "The Life of the Buddha",
-              "author": "Bhikkhu Nyanamoli"
+              "author": "Bhikkhu Ñāṇamoli"
             }
           ]
         },
@@ -109,7 +109,7 @@
           "books": [
             {
               "id": "BK-001",
-              "title": "Happiness A Guide to Developing Lifes Most Important Skill",
+              "title": "Happiness: A Guide to Developing Life's Most Important Skill",
               "author": "Matthieu Ricard"
             }
           ]

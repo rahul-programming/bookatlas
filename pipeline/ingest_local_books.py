@@ -240,11 +240,17 @@ def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:60] or "book"
 
 
+def strip_number_prefix(text: str) -> str:
+    """Strip leading numeric prefixes like '14. ', '03 - ', '16) ' from book names/authors."""
+    cleaned = re.sub(r"^\s*\d{1,4}[\.\)\-_:\s]+\s*", "", text or "")
+    return re.sub(r"\s+", " ", cleaned).strip()
+
+
 def infer_title_author(path: Path) -> tuple[str, str]:
-    stem = path.stem.replace("_", " ").strip()
+    stem = strip_number_prefix(path.stem.replace("_", " "))
     if " - " in stem:
         left, right = stem.split(" - ", 1)
-        return right.strip(), left.strip()
+        return strip_number_prefix(right), strip_number_prefix(left)
     return stem, "Unknown"
 
 
