@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:38:41.852246+00:00",
+  "generatedAt": "2026-12-31T15:12:32.842395+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 22,
+    "verified": 23,
     "inProgress": 0,
     "paused": 0,
-    "pending": 29,
-    "chaptersDone": 602,
+    "pending": 28,
+    "chaptersDone": 612,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-023",
-      "title": "A Heart as Wide as the World",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 10,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-024",
       "title": "A Path with Heart",

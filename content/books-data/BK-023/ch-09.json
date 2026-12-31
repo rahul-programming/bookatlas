@@ -1,0 +1,46 @@
+{
+  "id": "BK-023-ch-09",
+  "order": 9,
+  "headline": "Carrying the Practice Beyond the Page",
+  "sectionScope": "For More Information — Retreats and Recordings",
+  "content": "### Continuing With Community and Study\n\nAt the close of the stories, Sharon Salzberg offers a simple doorway for readers who want to keep exploring Insight Meditation in real life. Rather than leaving you to practice alone, the book points toward two trusted hubs of support:\n\n- The Insight Meditation Society in Barre, Massachusetts, for information on meditation retreats and worldwide teaching\n- The Dharma Seed Tape Library in Wendell Depot, Massachusetts, for recorded audio and video talks you can listen to at home\n\n==Reading about lovingkindness plants a seed, and steady community or a friendly voice in your headphones helps that seed keep growing.==\n\nWhether you ever sit a quiet retreat or simply listen to a short talk while folding laundry, remember that support is always close at hand. ==A warm heart thrives best when it is reminded, gently and often, that it does not have to walk alone.==",
+  "keyTerms": [
+    {
+      "term": "Insight Meditation Society",
+      "meaning": "A well-known retreat center in Barre, Massachusetts, co-founded by Sharon Salzberg and colleagues to offer silent retreats and teachings."
+    },
+    {
+      "term": "Dharma Seed Tape Library",
+      "meaning": "An archive offering recorded Insight Meditation talks so learners can continue studying wherever they live."
+    }
+  ],
+  "crossStreamParallels": [
+    "Lifelong Learning Communities: Just as book clubs, choirs, and study circles keep a skill alive over years, retreat centers and recorded talks help mindfulness become a steady, supported habit."
+  ],
+  "keyTakeaway": "When a book ends, practice does not have to stop—retreats, teachers, and recorded talks offer warm companionship for keeping your heart open over time.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Reading to Ongoing Practice",
+    "caption": "Simple ways to keep the warmth of these stories alive in daily life.",
+    "nodes": [
+      {
+        "label": "Finish the Story",
+        "description": "Pause and let a favorite reflection settle into your heart.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Listen & Learn",
+        "description": "Use recorded Dharma talks to bring reminders into ordinary routines.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Gather & Retreat",
+        "description": "Explore silent retreats or local teaching communities when ready.",
+        "color": "#f4a261"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,84 @@
+{
+  "ideaCards": [
+    {
+      "title": "Connection Over Perfection",
+      "category": "Core Heart",
+      "front": "Does lovingkindness mean always feeling warm and sweet?",
+      "back": "No—it means caring honestly and steadily about our shared wish to be happy and free from suffering, even on hard or grumpy days."
+    },
+    {
+      "title": "Compassion Without Collapse",
+      "category": "Karuna",
+      "front": "What keeps compassion from turning into overwhelm or pity?",
+      "back": "Equanimity and clarity: holding pain with a steady, caring heart instead of drowning in it or pushing it away."
+    },
+    {
+      "title": "Joy for Others",
+      "category": "Mudita",
+      "front": "Why does Salzberg emphasize sympathetic joy?",
+      "back": "Celebrating another person's good fortune loosens envy and scarcity, reminding us that happiness isn't a zero-sum pie."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "A Heart as Wide as the World",
+      "source": "Title Theme",
+      "summary": "Like sky that makes room for both storms and sunshine, a practiced heart widens to hold joy, sorrow, strangers, and ourselves."
+    }
+  ],
+  "mindMap": {
+    "label": "A Heart as Wide as the World",
+    "children": [
+      {
+        "label": "Opening the Heart",
+        "children": [
+          {"label": "Lovingkindness (Metta)"},
+          {"label": "Self-Friendliness"},
+          {"label": "Forgiveness"}
+        ]
+      },
+      {
+        "label": "Meeting Pain",
+        "children": [
+          {"label": "Compassion (Karuna)"},
+          {"label": "Grief & Loss"},
+          {"label": "Courage"}
+        ]
+      },
+      {
+        "label": "Freedom & Balance",
+        "children": [
+          {"label": "Sympathetic Joy (Mudita)"},
+          {"label": "Equanimity (Upekkha)"},
+          {"label": "Everyday Connection"}
+        ]
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "donut",
+      "title": "The Four Boundless Qualities",
+      "caption": "The four heart practices woven throughout Salzberg's stories.",
+      "data": [
+        {"label": "Lovingkindness", "value": 30, "color": "emerald"},
+        {"label": "Compassion", "value": 30, "color": "teal"},
+        {"label": "Sympathetic Joy", "value": 20, "color": "amber"},
+        {"label": "Equanimity", "value": 20, "color": "blue"}
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "The Four Heart Qualities in Story Form",
+      "caption": "How each Brahma Vihara shows up in ordinary moments.",
+      "headers": ["Quality", "Simple Meaning", "When Needed Most"],
+      "rows": [
+        ["Metta", "Wishing well with friendliness", "Self-judgment or loneliness"],
+        ["Karuna", "Caring response to pain", "Grief, illness, or hardship"],
+        ["Mudita", "Celebrating others' joy", "Envy or scarcity thinking"],
+        ["Upekkha", "Steady, open balance", "Overwhelm or control habits"]
+      ]
+    }
+  ]
+}

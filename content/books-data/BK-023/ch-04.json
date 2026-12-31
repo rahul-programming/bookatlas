@@ -1,0 +1,60 @@
+{
+  "id": "BK-023-ch-04",
+  "order": 4,
+  "headline": "Gratitude for Teachers, Friends, and Shared Service",
+  "sectionScope": "Acknowledgments",
+  "content": "### No One Walks the Path Alone\n\nIn her acknowledgments, Sharon Salzberg pauses before the first story to thank the wide circle of teachers, friends, and collaborators who helped bring this book to life. She expresses lasting gratitude to His Holiness the Dalai Lama of Tibet, Aung San Suu Kyi of Burma, and all of the teachers whose stories gently light up the pages ahead.\n\nHer thanks also turn to the people who nudged the book from an idea into a finished offering:\n\n- Sam Bercholz, who encouraged her to write another book, and Peter Turner, who guided it from start to finish\n- Alice Walker, whose conversations helped shape the book's direction\n- A broad circle of friends and thinkers—including Joseph Goldstein, Dan Goleman, Tara Bennett-Goleman, Ram Dass, Mirabai Bush, Joan Halifax, and many others—whose ongoing talks about spirituality and social action deepened her understanding\n- Shoshana Alexander for editorial vision, Kate Wheeler for revealing the deeper point of several stories, and Eric McCord for clarifying the sequence of ideas\n- David Berman and Hal Ross for late-night computer help, careful editing, and a generous spirit of service\n\n==Even a book about quiet meditation is never a solo effort; it is woven together by friendship, conversation, and generous service.==\n\n### Friends Named and Unnamed\n\nSalzberg also thanks friends who generously let their real stories appear in the book—including Joseph Goldstein, Kamala Masters, and Sylvia Boorstein—alongside a legion of unnamed friends whose laughter, struggles, and kindness live quietly inside the anecdotes. She closes with a line full of warmth: it is wonderful to be able to share this lifetime with all of them.\n\n==Recognizing who has carried us along the way softens the heart and reminds us that the spiritual path is meant to be shared.==",
+  "keyTerms": [
+    {
+      "term": "Spirituality and Social Action",
+      "meaning": "The ongoing conversation about how quiet inner practice naturally supports caring service and justice in the world."
+    },
+    {
+      "term": "Sangha (Community)",
+      "meaning": "The circle of teachers, friends, and fellow travelers who encourage, challenge, and sustain us on the path."
+    }
+  ],
+  "crossStreamParallels": [
+    "Ubuntu Philosophy: Just as Salzberg traces every page to a web of teachers and friends, the African idea of Ubuntu teaches that we become who we are through our relationships with others."
+  ],
+  "keyTakeaway": "Gratitude pulls us out of the myth that we do everything alone; every insight we treasure grew inside a web of teachers, friends, and shared service.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Circle of Gratitude",
+    "caption": "How teachers, friends, and service work together to turn personal experience into shared wisdom.",
+    "nodes": [
+      {
+        "label": "Teachers",
+        "description": "Voices like the Dalai Lama and Aung San Suu Kyi model courage and compassion.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Dialogue",
+        "description": "Conversations on inner life and social action spark new clarity.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Craft & Service",
+        "description": "Editors, helpers, and late-night collaborators shape the stories with care.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Shared Lifetime",
+        "description": "Friends named and unnamed offer the living warmth behind every page.",
+        "color": "#9b5de5"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "A Quick Thank-You Inventory",
+      "steps": [
+        "Take two minutes to recall three people who helped shape something good in your life—a teacher, a friend, or a quiet helper.",
+        "Notice one specific quality or kindness each person shared with you.",
+        "Silently wish them well, or send a short note letting one of them know they mattered."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "BK-023-ch-02",
+  "order": 2,
+  "headline": "Voices and Lineages Behind the Stories",
+  "sectionScope": "Publication Context and Literary Voices Woven Into the Book",
+  "content": "### A Book Shaped by Many Streams of Wisdom\n\nFirst published in 1997 by Shambhala Publications in Boston, A Heart as Wide as the World grew out of a rich circle of teachers, writers, and poets. Rather than treating Buddhist practice as an isolated island, Sharon Salzberg lets her reflections converse with other voices that point toward the same open, tender way of living.\n\nAmong the poetic and spiritual sources acknowledged at the start of the book are:\n\n- Rainer Maria Rilke's Book of Hours, translated by Anita Barrows and Joanna Macy\n- The Tao Te Ching, rendered by Stephen Mitchell\n- Dialogues with a Modern Mystic, by Andrew Harvey and Mark Matousek\n- The Spring of My Life, by the Japanese poet Kobayashi Issa, translated by Sam Hamill\n\nAn earlier version of her essay \"Faith—to Place the Heart Upon\" also appeared in Tricycle: The Buddhist Review, showing how these short pieces were tested and shared with real communities of readers.\n\n==Different traditions speak in different words, yet the finest poetry and spiritual writing always point back to the same quiet truth of belonging.==\n\n### Reading With an Open Companion\n\nThe cover photograph by Andrew Olendzki, a longtime scholar and colleague, adds to the sense that this book is a shared offering made among friends. As you step into the chapters ahead, you can think of it less as a textbook and more as a warm conversation across time—where ancient Buddhist insight sits comfortably beside modern poetry, Taoist simplicity, and honest human laughter.\n\n==You do not need to memorize a single tradition to benefit here; let each poem, story, or gentle phrase meet you right where your heart is today.==",
+  "keyTerms": [
+    {
+      "term": "Inter-tradition Dialogue",
+      "meaning": "Bringing Buddhist reflections together with poets and mystics from other streams to highlight shared human truths."
+    },
+    {
+      "term": "Living Offering",
+      "meaning": "Seeing a book not as rigid doctrine, but as a warm conversation shaped by teachers, editors, poets, and readers alike."
+    }
+  ],
+  "crossStreamParallels": [
+    "Comparative Contemplative Literature: Pairing Rilke, the Tao Te Ching, and Issa with Buddhist insight echoes Thomas Merton's practice of listening for universal compassion across faiths and poets."
+  ],
+  "keyTakeaway": "This collection sits inside a warm chorus of poets, mystics, and teachers who remind us that wisdom and tenderness belong to the whole human family.",
+  "diagram": {
+    "type": "cycle",
+    "title": "Streams Feeding One Book",
+    "caption": "How diverse voices blend together to support the stories inside A Heart as Wide as the World.",
+    "nodes": [
+      {
+        "label": "Buddhist Practice",
+        "description": "Over twenty-five years of insight meditation and lovingkindness teachings.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "World Poetry",
+        "description": "Lines from Rilke and Kobayashi Issa that give tender shape to lived experience.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Taoist & Mystic Voices",
+        "description": "Reflections from the Tao Te Ching and modern mystics on simplicity and trust.",
+        "color": "#e9c46a"
+      },
+      {
+        "label": "Community Dialogue",
+        "description": "Shared essays, friends, and readers keeping the teachings grounded and warm.",
+        "color": "#f4a261"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Key Literary Companions in the Book",
+      "caption": "Selected voices referenced alongside Salzberg's own stories.",
+      "headers": [
+        "Source",
+        "Voice / Translator",
+        "What It Brings"
+      ],
+      "rows": [
+        [
+          "Book of Hours",
+          "Rainer Maria Rilke (trans. Barrows & Macy)",
+          "Poetic courage to widen our circle of life"
+        ],
+        [
+          "Tao Te Ching",
+          "Stephen Mitchell",
+          "Gentle simplicity and ease with change"
+        ],
+        [
+          "The Spring of My Life",
+          "Kobayashi Issa (trans. Sam Hamill)",
+          "Tender, ordinary wonder at small creatures and days"
+        ],
+        [
+          "Dialogues with a Modern Mystic",
+          "Andrew Harvey & Mark Matousek",
+          "Direct spiritual warmth and devotion"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

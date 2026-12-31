@@ -1,0 +1,78 @@
+{
+  "id": "BK-023-ch-03",
+  "order": 3,
+  "headline": "A Roadmap Through the Three Parts of the Book",
+  "sectionScope": "Table of Contents and Reading Journey",
+  "content": "### Three Gentle Stages of Opening the Heart\n\nFollowing the Acknowledgments and Introduction, A Heart as Wide as the World unfolds across three parts. Each part gathers short, standalone essays—most only a few pages long—so you can read slowly, pausing to let a single image or question stay with you through the day.\n\n==You do not have to rush from cover to cover; each short chapter works like a stepping-stone you can rest on whenever you need steady footing.==\n\n### Part One: The Spirit of Meditation\n\nThe first section lays a warm foundation for inner practice. In essays such as \"I Have What You Need,\" \"Coming Alive,\" \"Happy to Concentrate,\" \"The Heavenly Abodes,\" \"Self-Forgiveness,\" and \"Resting the Exhausted Mind,\" Salzberg explores what really motivates us to sit down and pay attention. She gently untangles everyday struggles like anger, restlessness, waiting to live, and self-doubt, showing how daily liberation grows drop by drop.\n\n### Part Two: The Practice of Transformation\n\nThe middle section turns toward the heart of change—learning how to meet life's joys and pains without closing down. Through stories like \"Like the Presence of the Sky,\" \"Judging,\" \"Your Last Apple,\" \"The Web of Connection,\" \"Faith—to Place the Heart Upon,\" \"The Bridge of Empathy,\" \"No Pizza in Nirvana,\" and \"Compassion Is a Verb,\" we learn how love and wisdom reshape the way we see ourselves, our suffering, and even death.\n\n### Part Three: Living with Wisdom and Compassion\n\nThe final section brings these qualities straight into community and daily action. Essays including \"The Buddha's Revolution,\" \"Greedy, Grumpy, Sleepy, Anxious, and/or Dubious,\" \"The Middle of the Middle Way,\" \"Joyful Compassion,\" \"The Heart of Forgiveness,\" \"Truth-Telling,\" \"The Presence of Patience,\" and \"Wonderment\" remind us that awakening is not a private trophy. It shows up in how we speak, forgive, give, and keep going forward step by step.\n\n==Read together, the three parts trace a simple arc: steady the mind, open the heart to change, and carry kindness into the world around you.==",
+  "keyTerms": [
+    {
+      "term": "Three-Part Arc",
+      "meaning": "The book's gentle movement from the spirit of meditation, through inner transformation, into active wisdom and compassion."
+    },
+    {
+      "term": "Standalone Essays",
+      "meaning": "Short, story-led chapters designed to be savored one at a time rather than studied all at once."
+    }
+  ],
+  "crossStreamParallels": [
+    "Classic Threefold Path: This structure mirrors the traditional Buddhist training of steadiness (samadhi), transformative insight (panna), and compassionate living (sila), translated into warm everyday stories."
+  ],
+  "keyTakeaway": "The book moves gently from building a friendly foundation in meditation, to transforming pain through openness and empathy, to living with patience, truth, and joyful compassion in the world.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Your Journey Through the Book",
+    "caption": "How the three parts build on each other from first breath to everyday service.",
+    "nodes": [
+      {
+        "label": "Opening & Welcome",
+        "description": "Acknowledgments and Introduction set the tone of connection and trust.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Part 1: Spirit of Meditation",
+        "description": "24 essays on effort, breath, forgiveness, doubt, and daily liberation.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Part 2: Transformation",
+        "description": "22 essays on pain, judging, connection, faith, empathy, and active compassion.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Part 3: Wisdom in Action",
+        "description": "23 essays on balance, forgiveness, truth-telling, patience, giving, and wonder.",
+        "color": "#9b5de5"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "At-a-Glance Map of the Three Parts",
+      "caption": "Where to dip in depending on what your heart needs today.",
+      "headers": [
+        "Section",
+        "Core Focus",
+        "Sample Themes"
+      ],
+      "rows": [
+        [
+          "Part One",
+          "The Spirit of Meditation",
+          "Breath, effort, anger, restlessness, self-forgiveness, doubt"
+        ],
+        [
+          "Part Two",
+          "The Practice of Transformation",
+          "Pain, judging, connection, faith, empathy, dying, compassion"
+        ],
+        [
+          "Part Three",
+          "Living with Wisdom & Compassion",
+          "Middle way, forgiveness, truth-telling, patience, giving, wonder"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

@@ -1,0 +1,73 @@
+{
+  "id": "BK-023-ch-10",
+  "order": 10,
+  "headline": "Further Reading on Lovingkindness and Insight",
+  "sectionScope": "Books by Sharon Salzberg",
+  "content": "### Three Companion Books for the Journey\n\nThe closing pages gather three of Sharon Salzberg's companion titles, each approaching the same warm goal from a slightly different angle. Together, they help readers move naturally from gentle stories to daily practice and community wisdom.\n\n- A Heart as Wide as the World: Short, heartfelt essays and personal anecdotes showing how ordinary moments offer real aid, comfort, and transformation on the path of lovingkindness.\n- Lovingkindness: The Revolutionary Art of Happiness: A deeper look at how the Buddhist practice of lovingkindness uncovers the radiant, joyful heart within us and builds genuine compassion for others.\n- Voices of Insight: An anthology where leading Western Buddhist teachers share their personal journeys, core teachings of the Buddha, lessons from their own teachers, and grounded advice for work, family, and service.\n\n==Calling lovingkindness \"revolutionary\" is a gentle nudge: true kindness is not soft escape, but a brave way to reshape how we live.==\n\n### Where to Go Next\n\nEach title meets a different season of practice. When you want comfort and humor, return to the stories. When you want step-by-step steadiness, open Lovingkindness. When you want to hear many everyday voices navigating work, family, and service, pick up Voices of Insight. ==Like good friends around a kitchen table, these books keep pointing you back to the bright, caring heart already inside you.==",
+  "keyTerms": [
+    {
+      "term": "Revolutionary Happiness",
+      "meaning": "Salzberg's description of lovingkindness as a bold, practical force that transforms how we care for ourselves and others."
+    },
+    {
+      "term": "Buddha Dharma in Daily Life",
+      "meaning": "Bringing meditation insights straight into ordinary responsibilities like work, family, and community service."
+    }
+  ],
+  "crossStreamParallels": [
+    "Practical Virtue Traditions: Emphasizing work, family, and service alongside inner joy echoes grounded philosophies everywhere that measure wisdom by how kindly we live."
+  ],
+  "keyTakeaway": "Whether through stories, focused lovingkindness practice, or an anthology of teachers, Salzberg's books all invite us to bring a joyful, steady heart into work, family, and service.",
+  "diagram": {
+    "type": "flow",
+    "title": "Choosing Your Next Companion Book",
+    "caption": "Three complementary ways to keep exploring Sharon Salzberg's teachings.",
+    "nodes": [
+      {
+        "label": "Everyday Stories",
+        "description": "A Heart as Wide as the World offers short anecdotes for comfort and insight.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Lovingkindness Practice",
+        "description": "Lovingkindness explores cultivating a radiant, joyful, compassionate heart.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Shared Voices",
+        "description": "Voices of Insight brings teachings straight into work, family, and service.",
+        "color": "#f4a261"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Books by Sharon Salzberg",
+      "caption": "A quick guide to the companion volumes highlighted at the end of the book.",
+      "headers": [
+        "Title",
+        "Format",
+        "Best For"
+      ],
+      "rows": [
+        [
+          "A Heart as Wide as the World",
+          "Short essays & stories",
+          "Gentle daily reminders and comfort"
+        ],
+        [
+          "Lovingkindness: The Revolutionary Art of Happiness",
+          "Guided heart practice",
+          "Deepening self-kindness and compassion"
+        ],
+        [
+          "Voices of Insight",
+          "Teacher anthology",
+          "Applying wisdom to work, family, and service"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

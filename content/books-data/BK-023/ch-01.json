@@ -1,0 +1,60 @@
+{
+  "id": "BK-023-ch-01",
+  "order": 1,
+  "headline": "Welcome to a Heart as Wide as the World",
+  "sectionScope": "About the Book, Praise, and Author Context",
+  "content": "### Everyday Moments as a Doorway to Peace\n\nThis book invites us into a simple and hopeful promise: Buddhist teachings are not distant ideas locked away in quiet monasteries. They can soften and steady our real lives right here and now. Drawing on more than twenty-five years of teaching and meditation practice, Sharon Salzberg shares short essays filled with warm stories, honest personal reflections, and gentle comfort for anyone walking a spiritual path.\n\nInstead of handing us heavy rules, she points to ordinary, unexpected moments that wake the heart up:\n\n- A market stall hawker calling out, \"I have what you need!\"\n- Hotel guests reacting in very different ways to a midnight fire alarm\n- Her teacher, Dipa Ma, offering a quiet blessing to a hostile dog\n- The Dalai Lama laughing wholeheartedly at his own mistake\n\n==Each small, passing moment can help guide us toward a seamless sense of connection and an unbounded heart.==\n\n### About Sharon Salzberg\n\nSharon Salzberg is one of America's best-loved spiritual teachers and writers. Having practiced Buddhist meditation for over thirty years, she helped co-found both the Barre Center for Buddhist Studies and the Insight Meditation Society, and she leads retreats across the United States and around the world. Her voice is known for pairing deep mindfulness and wisdom with kindness, humor, and everyday warmth.\n\n==What makes this book so welcoming is its gentle reminder that we already have everything we need to begin opening our hearts—we only have to pay attention to the life right in front of us.==",
+  "keyTerms": [
+    {
+      "term": "Everyday Practice",
+      "meaning": "Finding opportunities for mindfulness, kindness, and wisdom inside ordinary events rather than waiting for special retreat conditions."
+    },
+    {
+      "term": "Unbounded Heart",
+      "meaning": "A heart that learns to stay open, connected, and caring across both pleasant and difficult moments."
+    }
+  ],
+  "crossStreamParallels": [
+    "Narrative Spirituality: Like parables in Christian, Sufi, and Hasidic traditions, Salzberg uses brief, memorable anecdotes to make deep inner truths feel close and livable."
+  ],
+  "keyTakeaway": "Spiritual growth does not require leaving ordinary life behind; small, honest moments—even awkward or surprising ones—are the very ground where a wider heart grows.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Stories Open the Heart",
+    "caption": "Salzberg turns simple moments of daily life into living reminders of wisdom and compassion.",
+    "nodes": [
+      {
+        "label": "Ordinary Moment",
+        "description": "A market call, a fire alarm, or a simple mistake catches our attention.",
+        "color": "#4f86c6"
+      },
+      {
+        "label": "Mindful Notice",
+        "description": "We pause long enough to see how our heart reacts with fear or warmth.",
+        "color": "#2a9d8f"
+      },
+      {
+        "label": "Gentle Reflection",
+        "description": "A short story or teaching helps us view the moment with humor and kindness.",
+        "color": "#f4a261"
+      },
+      {
+        "label": "Wider Heart",
+        "description": "We step forward feeling less alone and more connected to others.",
+        "color": "#9b5de5"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Spotting One Small Teaching Today",
+      "steps": [
+        "Pick one ordinary moment from your day—waiting in line, hearing a stranger speak, or making a small mistake.",
+        "Pause for ten seconds and ask softly, 'What is this moment showing me about my heart right now?'",
+        "Write down a single sentence about how a little extra kindness could change how you meet it."
+      ]
+    }
+  ]
+}
