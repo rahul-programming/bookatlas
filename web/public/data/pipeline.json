@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:56:21.478182+00:00",
+  "generatedAt": "2026-12-31T14:38:41.852246+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 21,
+    "verified": 22,
     "inProgress": 0,
     "paused": 0,
-    "pending": 30,
-    "chaptersDone": 597,
+    "pending": 29,
+    "chaptersDone": 602,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-022",
-      "title": "A Heart Full of Peace (Joseph Goldstein)",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 5,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-023",
       "title": "A Heart as Wide as the World",

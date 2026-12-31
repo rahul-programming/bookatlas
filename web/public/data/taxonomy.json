@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:54:02.745430+00:00",
+  "generatedAt": "2026-12-31T14:35:56.782477+00:00",
   "totalBooks": 51,
   "domains": [
     {
@@ -150,8 +150,8 @@
           "books": [
             {
               "id": "BK-022",
-              "title": "A Heart Full of Peace (Joseph Goldstein)",
-              "author": "Unknown"
+              "title": "A Heart Full of Peace",
+              "author": "Joseph Goldstein"
             },
             {
               "id": "BK-023",
