@@ -5198,11 +5198,31 @@
         "title": "From Daily Contemplation to Facing Suffering",
         "caption": "How Ricard bridges the practice of meditation (Chapter 5) with honest recognition of the three modalities of suffering (Chapter 6).",
         "nodes": [
-          "Reject Cynicism & 'Wicked World Syndrome'",
-          "Draw Inspiration from Living Sages",
-          "Practice Daily Meditation (Waterfall → River → Ocean)",
-          "Recognize Visible, Hidden & Invisible Suffering",
-          "Commit to Individual Liberation via Root Causes"
+          {
+            "label": "Reject Cynicism & 'Wicked World Syndrome'",
+            "description": "",
+            "color": "blue"
+          },
+          {
+            "label": "Draw Inspiration from Living Sages",
+            "description": "",
+            "color": "amber"
+          },
+          {
+            "label": "Practice Daily Meditation",
+            "description": "Waterfall → River → Ocean",
+            "color": "teal"
+          },
+          {
+            "label": "Recognize Visible, Hidden & Invisible Suffering",
+            "description": "",
+            "color": "purple"
+          },
+          {
+            "label": "Commit to Individual Liberation via Root Causes",
+            "description": "",
+            "color": "emerald"
+          }
         ]
       },
       "charts": [
@@ -5317,10 +5337,26 @@
         "title": "The Four Noble Truths as a Practical Healing Process",
         "caption": "Ricard's concise four-step sequence drawn from the Buddha's first teaching in the Deer Park outside Varanasi.",
         "nodes": [
-          "1. Recognize Suffering (obvious & subtle)",
-          "2. Eliminate Its Source (ignorance, craving, malice, pride)",
-          "3. Realize Cessation (ending suffering is possible)",
-          "4. Practice the Path (transform mind & habits)"
+          {
+            "label": "Recognize Suffering",
+            "description": "obvious & subtle",
+            "color": "blue"
+          },
+          {
+            "label": "Eliminate Its Source",
+            "description": "ignorance, craving, malice, pride",
+            "color": "amber"
+          },
+          {
+            "label": "Realize Cessation",
+            "description": "ending suffering is possible",
+            "color": "teal"
+          },
+          {
+            "label": "Practice the Path",
+            "description": "transform mind & habits",
+            "color": "purple"
+          }
         ]
       },
       "charts": [
@@ -5425,11 +5461,31 @@
         "title": "How the Ego Crystallizes and Perpetuates Suffering",
         "caption": "The feedback loop outlined in Chapter 7 from instinctive awareness to defensive duality and emotional turmoil.",
         "nodes": [
-          "Mental Flow of Experience",
-          "Superimpose Label 'I' (Autonomous Self)",
-          "Extend to 'Mine' (Body, Vase, Status)",
-          "Fear of Threat → Attraction & Aversion",
-          "Heightened Suffering & Isolation"
+          {
+            "label": "Mental Flow of Experience",
+            "description": "",
+            "color": "blue"
+          },
+          {
+            "label": "Superimpose Label 'I'",
+            "description": "Autonomous Self",
+            "color": "amber"
+          },
+          {
+            "label": "Extend to 'Mine'",
+            "description": "Body, Vase, Status",
+            "color": "teal"
+          },
+          {
+            "label": "Fear of Threat → Attraction & Aversion",
+            "description": "",
+            "color": "purple"
+          },
+          {
+            "label": "Heightened Suffering & Isolation",
+            "description": "",
+            "color": "emerald"
+          }
         ]
       },
       "charts": [
@@ -5657,11 +5713,31 @@
         "title": "Transforming Destructive Thoughts into Open Awareness",
         "caption": "The practical sequence from Chapter 8 for disarming acute emotional storms instead of fueling them.",
         "nodes": [
-          "Trigger Event & Rising Emotion",
-          "Resist Blaming Outside World or Fleeing",
-          "Inspect Emotion Directly (Pull the Arrow)",
-          "Spot Empty Nature & Gap Between Thoughts",
-          "Broaden Horizon (Sky / Plane Perspective + Compassion)"
+          {
+            "label": "Trigger Event & Rising Emotion",
+            "description": "",
+            "color": "blue"
+          },
+          {
+            "label": "Resist Blaming Outside World or Fleeing",
+            "description": "",
+            "color": "amber"
+          },
+          {
+            "label": "Inspect Emotion Directly",
+            "description": "Pull the Arrow",
+            "color": "teal"
+          },
+          {
+            "label": "Spot Empty Nature & Gap Between Thoughts",
+            "description": "",
+            "color": "purple"
+          },
+          {
+            "label": "Broaden Horizon",
+            "description": "Sky / Plane Perspective + Compassion",
+            "color": "emerald"
+          }
         ]
       },
       "charts": [],
@@ -5871,10 +5947,26 @@
         "title": "Three Responses to a Disturbing Emotion",
         "caption": "Contrasting unhealthy venting and unhealthy repression against mindful familiarization.",
         "nodes": [
-          "Emotion Arises (Thought + Feeling)",
-          "Unhealthy Path A: Vent / Indulge → Lowers Threshold & Builds Habit",
-          "Unhealthy Path B: Repress → Stored Tension & Harm",
-          "Mindful Path: Recognize & Apply Antidote or Liberation → Dissolves Without Trace"
+          {
+            "label": "Emotion Arises",
+            "description": "Thought + Feeling",
+            "color": "blue"
+          },
+          {
+            "label": "Unhealthy Path A",
+            "description": "Vent / Indulge → Lowers Threshold & Builds Habit",
+            "color": "amber"
+          },
+          {
+            "label": "Unhealthy Path B",
+            "description": "Repress → Stored Tension & Harm",
+            "color": "teal"
+          },
+          {
+            "label": "Mindful Path",
+            "description": "Recognize & Apply Antidote or Liberation → Dissolves Without Trace",
+            "color": "purple"
+          }
         ]
       },
       "charts": [],
@@ -5979,9 +6071,21 @@
         "title": "Intervening in Emotions Across Time",
         "caption": "Progression of contemplative skill from post-episode reflection to preventive awareness.",
         "nodes": [
-          "Stage 1 — After Subsided: Review biased perception once the refractory period ends",
-          "Stage 2 — Before Arising: Cut 'firebreaks' through alertness and spotting early triggers",
-          "Stage 3 — At Emergence: Recognize thought's empty nature directly so it dissolves harmlessly"
+          {
+            "label": "Stage 1 — After Subsided",
+            "description": "Review biased perception once the refractory period ends",
+            "color": "blue"
+          },
+          {
+            "label": "Stage 2 — Before Arising",
+            "description": "Cut 'firebreaks' through alertness and spotting early triggers",
+            "color": "amber"
+          },
+          {
+            "label": "Stage 3 — At Emergence",
+            "description": "Recognize thought's empty nature directly so it dissolves harmlessly",
+            "color": "teal"
+          }
         ]
       },
       "charts": [],
@@ -6071,10 +6175,26 @@
         "title": "The Salt-Water Cycle of Obsessive Desire",
         "caption": "How feeding mental representations deepens dependency rather than resolving craving.",
         "nodes": [
-          "Trigger (Sense Object or Memory)",
-          "Mental Representation (Exaggerates Qualities)",
-          "Indulgence (Brief Satiation Respite)",
-          "Reinforced Habit (More Intrusive Imagery & Stronger Craving)"
+          {
+            "label": "Trigger",
+            "description": "Sense Object or Memory",
+            "color": "blue"
+          },
+          {
+            "label": "Mental Representation",
+            "description": "Exaggerates Qualities",
+            "color": "amber"
+          },
+          {
+            "label": "Indulgence",
+            "description": "Brief Satiation Respite",
+            "color": "teal"
+          },
+          {
+            "label": "Reinforced Habit",
+            "description": "More Intrusive Imagery & Stronger Craving",
+            "color": "purple"
+          }
         ]
       },
       "charts": [],
@@ -6163,10 +6283,26 @@
         "title": "Freedom vs. Drift: Two Views of Agency",
         "caption": "Ricard contrasts external, impulse-driven freedom with disciplined inner mastery.",
         "quadrants": [
-          "External & Uncharted: Doing whatever impulses dictate — feels 'free' yet drifts like a rudderless boat",
-          "External & Directed: Pursuing worldly goals without inner freedom — still vulnerable to anxiety and craving",
-          "Internal & Passive: Suppressing action or emotion without clarity — creates inner conflict and stagnation",
-          "Internal & Directed (Inner Freedom): Free from ego's dictatorship, steering steadily toward wisdom and compassion"
+          {
+            "title": "External & Uncharted",
+            "description": "Doing whatever impulses dictate — feels 'free' yet drifts like a rudderless boat",
+            "color": "blue"
+          },
+          {
+            "title": "External & Directed",
+            "description": "Pursuing worldly goals without inner freedom — still vulnerable to anxiety and craving",
+            "color": "amber"
+          },
+          {
+            "title": "Internal & Passive",
+            "description": "Suppressing action or emotion without clarity — creates inner conflict and stagnation",
+            "color": "teal"
+          },
+          {
+            "title": "Internal & Directed (Inner Freedom)",
+            "description": "Free from ego's dictatorship, steering steadily toward wisdom and compassion",
+            "color": "purple"
+          }
         ]
       },
       "charts": [],

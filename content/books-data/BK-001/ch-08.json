@@ -49,11 +49,31 @@
     "title": "How the Ego Crystallizes and Perpetuates Suffering",
     "caption": "The feedback loop outlined in Chapter 7 from instinctive awareness to defensive duality and emotional turmoil.",
     "nodes": [
-      "Mental Flow of Experience",
-      "Superimpose Label 'I' (Autonomous Self)",
-      "Extend to 'Mine' (Body, Vase, Status)",
-      "Fear of Threat → Attraction & Aversion",
-      "Heightened Suffering & Isolation"
+      {
+        "label": "Mental Flow of Experience",
+        "description": "",
+        "color": "blue"
+      },
+      {
+        "label": "Superimpose Label 'I'",
+        "description": "Autonomous Self",
+        "color": "amber"
+      },
+      {
+        "label": "Extend to 'Mine'",
+        "description": "Body, Vase, Status",
+        "color": "teal"
+      },
+      {
+        "label": "Fear of Threat → Attraction & Aversion",
+        "description": "",
+        "color": "purple"
+      },
+      {
+        "label": "Heightened Suffering & Isolation",
+        "description": "",
+        "color": "emerald"
+      }
     ]
   },
   "charts": [

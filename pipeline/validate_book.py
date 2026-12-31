@@ -89,10 +89,22 @@ def validate_diagram(diagram: dict, label: str) -> list[str]:
         return [f"{label}: invalid diagram.type={dtype!r}"]
     if not diagram.get("title"):
         errs.append(f"{label}: diagram missing title")
-    if dtype in ("cycle", "flow", "timeline") and len(diagram.get("nodes", [])) < 3:
-        errs.append(f"{label}: {dtype} diagram requires >= 3 nodes")
-    if dtype == "matrix" and len(diagram.get("quadrants", [])) != 4:
-        errs.append(f"{label}: matrix diagram requires 4 quadrants")
+    if dtype in ("cycle", "flow", "timeline"):
+        nodes = diagram.get("nodes", [])
+        if len(nodes) < 3:
+            errs.append(f"{label}: {dtype} diagram requires >= 3 nodes")
+        for idx, n in enumerate(nodes, start=1):
+            if not isinstance(n, dict) or not (n.get("label") or n.get("title")):
+                errs.append(f"{label}: {dtype} diagram node {idx} must be an object with 'label' or 'title'")
+                break
+    if dtype == "matrix":
+        quads = diagram.get("quadrants", [])
+        if len(quads) != 4:
+            errs.append(f"{label}: matrix diagram requires 4 quadrants")
+        for idx, q in enumerate(quads, start=1):
+            if not isinstance(q, dict) or not (q.get("title") or q.get("label")):
+                errs.append(f"{label}: matrix diagram quadrant {idx} must be an object with 'title' or 'label'")
+                break
     if dtype == "comparison":
         comp = diagram.get("comparison", {})
         if not comp.get("sideA") or not comp.get("sideB"):

@@ -36,9 +36,11 @@ export function DiagramRenderer({ diagram }: { diagram?: BookDiagram }) {
         diagram.nodes && (
           <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "stretch" }}>
             {diagram.nodes.map((n, i) => {
-              const title = n.label || n.title || `Step ${i + 1}`;
-              const desc = n.sublabel || n.detail || n.description || "";
-              const borderCol = accentFor(n.color);
+              const title =
+                typeof n === "string" ? n : n.label || n.title || `Step ${i + 1}`;
+              const desc =
+                typeof n === "string" ? "" : n.sublabel || n.detail || n.description || "";
+              const borderCol = accentFor(typeof n === "string" ? undefined : n.color);
               const hasNext = i < (diagram.nodes?.length || 0) - 1;
               return (
                 <div key={i} style={{ display: "flex", alignItems: "center", gap: 6, flex: "1 1 200px" }}>

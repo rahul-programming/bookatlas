@@ -49,10 +49,26 @@
     "title": "Freedom vs. Drift: Two Views of Agency",
     "caption": "Ricard contrasts external, impulse-driven freedom with disciplined inner mastery.",
     "quadrants": [
-      "External & Uncharted: Doing whatever impulses dictate — feels 'free' yet drifts like a rudderless boat",
-      "External & Directed: Pursuing worldly goals without inner freedom — still vulnerable to anxiety and craving",
-      "Internal & Passive: Suppressing action or emotion without clarity — creates inner conflict and stagnation",
-      "Internal & Directed (Inner Freedom): Free from ego's dictatorship, steering steadily toward wisdom and compassion"
+      {
+        "title": "External & Uncharted",
+        "description": "Doing whatever impulses dictate — feels 'free' yet drifts like a rudderless boat",
+        "color": "blue"
+      },
+      {
+        "title": "External & Directed",
+        "description": "Pursuing worldly goals without inner freedom — still vulnerable to anxiety and craving",
+        "color": "amber"
+      },
+      {
+        "title": "Internal & Passive",
+        "description": "Suppressing action or emotion without clarity — creates inner conflict and stagnation",
+        "color": "teal"
+      },
+      {
+        "title": "Internal & Directed (Inner Freedom)",
+        "description": "Free from ego's dictatorship, steering steadily toward wisdom and compassion",
+        "color": "purple"
+      }
     ]
   },
   "charts": [],

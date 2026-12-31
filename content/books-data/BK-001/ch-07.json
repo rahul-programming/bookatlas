@@ -53,10 +53,26 @@
     "title": "The Four Noble Truths as a Practical Healing Process",
     "caption": "Ricard's concise four-step sequence drawn from the Buddha's first teaching in the Deer Park outside Varanasi.",
     "nodes": [
-      "1. Recognize Suffering (obvious & subtle)",
-      "2. Eliminate Its Source (ignorance, craving, malice, pride)",
-      "3. Realize Cessation (ending suffering is possible)",
-      "4. Practice the Path (transform mind & habits)"
+      {
+        "label": "Recognize Suffering",
+        "description": "obvious & subtle",
+        "color": "blue"
+      },
+      {
+        "label": "Eliminate Its Source",
+        "description": "ignorance, craving, malice, pride",
+        "color": "amber"
+      },
+      {
+        "label": "Realize Cessation",
+        "description": "ending suffering is possible",
+        "color": "teal"
+      },
+      {
+        "label": "Practice the Path",
+        "description": "transform mind & habits",
+        "color": "purple"
+      }
     ]
   },
   "charts": [

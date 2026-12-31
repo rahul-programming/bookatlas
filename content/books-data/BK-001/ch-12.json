@@ -49,10 +49,26 @@
     "title": "Three Responses to a Disturbing Emotion",
     "caption": "Contrasting unhealthy venting and unhealthy repression against mindful familiarization.",
     "nodes": [
-      "Emotion Arises (Thought + Feeling)",
-      "Unhealthy Path A: Vent / Indulge → Lowers Threshold & Builds Habit",
-      "Unhealthy Path B: Repress → Stored Tension & Harm",
-      "Mindful Path: Recognize & Apply Antidote or Liberation → Dissolves Without Trace"
+      {
+        "label": "Emotion Arises",
+        "description": "Thought + Feeling",
+        "color": "blue"
+      },
+      {
+        "label": "Unhealthy Path A",
+        "description": "Vent / Indulge → Lowers Threshold & Builds Habit",
+        "color": "amber"
+      },
+      {
+        "label": "Unhealthy Path B",
+        "description": "Repress → Stored Tension & Harm",
+        "color": "teal"
+      },
+      {
+        "label": "Mindful Path",
+        "description": "Recognize & Apply Antidote or Liberation → Dissolves Without Trace",
+        "color": "purple"
+      }
     ]
   },
   "charts": [],

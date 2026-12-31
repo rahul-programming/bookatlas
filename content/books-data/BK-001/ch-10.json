@@ -49,11 +49,31 @@
     "title": "Transforming Destructive Thoughts into Open Awareness",
     "caption": "The practical sequence from Chapter 8 for disarming acute emotional storms instead of fueling them.",
     "nodes": [
-      "Trigger Event & Rising Emotion",
-      "Resist Blaming Outside World or Fleeing",
-      "Inspect Emotion Directly (Pull the Arrow)",
-      "Spot Empty Nature & Gap Between Thoughts",
-      "Broaden Horizon (Sky / Plane Perspective + Compassion)"
+      {
+        "label": "Trigger Event & Rising Emotion",
+        "description": "",
+        "color": "blue"
+      },
+      {
+        "label": "Resist Blaming Outside World or Fleeing",
+        "description": "",
+        "color": "amber"
+      },
+      {
+        "label": "Inspect Emotion Directly",
+        "description": "Pull the Arrow",
+        "color": "teal"
+      },
+      {
+        "label": "Spot Empty Nature & Gap Between Thoughts",
+        "description": "",
+        "color": "purple"
+      },
+      {
+        "label": "Broaden Horizon",
+        "description": "Sky / Plane Perspective + Compassion",
+        "color": "emerald"
+      }
     ]
   },
   "charts": [],

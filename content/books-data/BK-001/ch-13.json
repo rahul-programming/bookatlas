@@ -49,9 +49,21 @@
     "title": "Intervening in Emotions Across Time",
     "caption": "Progression of contemplative skill from post-episode reflection to preventive awareness.",
     "nodes": [
-      "Stage 1 — After Subsided: Review biased perception once the refractory period ends",
-      "Stage 2 — Before Arising: Cut 'firebreaks' through alertness and spotting early triggers",
-      "Stage 3 — At Emergence: Recognize thought's empty nature directly so it dissolves harmlessly"
+      {
+        "label": "Stage 1 — After Subsided",
+        "description": "Review biased perception once the refractory period ends",
+        "color": "blue"
+      },
+      {
+        "label": "Stage 2 — Before Arising",
+        "description": "Cut 'firebreaks' through alertness and spotting early triggers",
+        "color": "amber"
+      },
+      {
+        "label": "Stage 3 — At Emergence",
+        "description": "Recognize thought's empty nature directly so it dissolves harmlessly",
+        "color": "teal"
+      }
     ]
   },
   "charts": [],

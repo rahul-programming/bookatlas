@@ -49,10 +49,26 @@
     "title": "The Salt-Water Cycle of Obsessive Desire",
     "caption": "How feeding mental representations deepens dependency rather than resolving craving.",
     "nodes": [
-      "Trigger (Sense Object or Memory)",
-      "Mental Representation (Exaggerates Qualities)",
-      "Indulgence (Brief Satiation Respite)",
-      "Reinforced Habit (More Intrusive Imagery & Stronger Craving)"
+      {
+        "label": "Trigger",
+        "description": "Sense Object or Memory",
+        "color": "blue"
+      },
+      {
+        "label": "Mental Representation",
+        "description": "Exaggerates Qualities",
+        "color": "amber"
+      },
+      {
+        "label": "Indulgence",
+        "description": "Brief Satiation Respite",
+        "color": "teal"
+      },
+      {
+        "label": "Reinforced Habit",
+        "description": "More Intrusive Imagery & Stronger Craving",
+        "color": "purple"
+      }
     ]
   },
   "charts": [],
