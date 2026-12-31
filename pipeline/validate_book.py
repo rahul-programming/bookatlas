@@ -230,9 +230,9 @@ def validate_one(book_meta: dict, existing_state: dict) -> tuple[bool, list[str]
     else:
         meta_title = (meta.get("title", "") or "").strip()
         meta_author = (meta.get("author", "") or "").strip()
-        if re.match(r"^\d{1,4}[\.\)\-_\s]+", meta_title):
+        if re.match(r"^\s*\d{1,4}\s*[\.\)\-_:]+", meta_title):
             errors.append(f"{bid}: meta.title {meta_title!r} has a leading number prefix — verify actual book title")
-        if re.match(r"^\d{1,4}[\.\)\-_\s]+", meta_author):
+        if re.match(r"^\s*\d{1,4}\s*[\.\)\-_:]+", meta_author):
             errors.append(f"{bid}: meta.author {meta_author!r} has a leading number prefix — verify actual author")
     if len(loaded_chapters) < target_ch:
         errors.append(f"{bid}: {len(loaded_chapters)}/{target_ch} chapters generated")
