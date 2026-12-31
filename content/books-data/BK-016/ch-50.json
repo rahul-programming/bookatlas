@@ -1,0 +1,55 @@
+{
+  "id": "BK-016-ch-50",
+  "order": 50,
+  "headline": "A Bow of Gratitude: Teachers, Translators, and Helpers Behind the Book",
+  "sectionScope": "Acknowledgments",
+  "content": "### Standing on the Shoulders of Great Teachers\n\nJoseph Goldstein closes his book with a heartfelt bow of gratitude. No deep guide to awakening is ever written alone, and he starts by honoring the two teachers who shaped his lifelong love for the Satipaṭṭhāna teachings.\n\n- Anagārika Munindra encouraged an open-minded spirit in Dharma practice, teaching Goldstein to explore many different ways of nurturing mindfulness with curiosity rather than rigidity.\n- Sayadaw U Paṇḍita brought extraordinary learning and mastery of the Buddhist texts, setting a high bar of aspiration, clarity, and steady effort.\n\n### Scholars Who Opened the Texts\n\nGoldstein also thanks two contemporary scholars whose patient work made the Buddha's ancient Pali discourses clear and welcoming for everyday readers who do not read Pali.\n\n- Bhikkhu Anālayo, for his inspiring study and translation of the Satipaṭṭhāna Sutta.\n- Bhikkhu Bodhi and Wisdom Publications, for crisp, accessible translations of the Buddha's core discourses.\n\n==Every clear teaching we receive today is a link in a living chain of generosity, kept alive by teachers, translators, and careful listeners.==\n\n### Editors, Researchers, and Publishing Friends\n\nFinally, he appreciates the practical team who turned years of retreat talks into a polished book:\n\n- Editors Nancy Burnett and Amy Rost, who refined the structure and clarity of every page.\n- Jill Shepherd, who tracked down the exact sources of many quotations.\n- Dennis Holmes and Lloyd Williams, who first encouraged him to share these teachings widely.\n- Literary agent Reid Boates, along with Tami Simon and the Sounds True team, whose enthusiasm sustained the long hours of writing.\n\nIn a humble closing note, Goldstein takes full responsibility for any errors that remain—a quiet example of the integrity and care that run through the entire book.",
+  "keyTerms": [
+    {
+      "term": "Satipaṭṭhāna",
+      "meaning": "The Buddha's core framework for establishing steady mindfulness across body, feelings, mind, and mental patterns."
+    },
+    {
+      "term": "Anagārika Munindra",
+      "meaning": "One of Goldstein's primary teachers in Bodh Gaya, remembered for his open, curious approach to practice."
+    },
+    {
+      "term": "Sayadaw U Paṇḍita",
+      "meaning": "A renowned Burmese meditation master whose deep scholarship and discipline strongly influenced Goldstein."
+    }
+  ],
+  "crossStreamParallels": [
+    "In both classical philosophy and modern science, writers routinely begin or end by naming mentors and editors—reminding us that real insight grows in community, not in isolation."
+  ],
+  "keyTakeaway": "This book was built through a generous network of meditation teachers, Pali translators, editors, and supporters who each helped carry ancient wisdom into plain modern English.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Lineage Behind This Book",
+    "caption": "How living wisdom travels from classical teachers to the page in your hands.",
+    "nodes": [
+      {
+        "label": "Meditation Teachers",
+        "description": "Anagārika Munindra and Sayadaw U Paṇḍita sparked Goldstein's love and rigor for satipaṭṭhāna.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "Text Translators",
+        "description": "Bhikkhu Anālayo and Bhikkhu Bodhi rendered dense Pali discourses into clear English.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "Editors & Helpers",
+        "description": "Editors, quotation researchers, and early encouragers shaped the manuscript's flow.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "Publishing Team",
+        "description": "Sounds True and Goldstein's agent brought the finished guide to readers everywhere.",
+        "color": "#d97706"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

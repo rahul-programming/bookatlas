@@ -1,0 +1,55 @@
+{
+  "id": "BK-016-ch-56",
+  "order": 56,
+  "headline": "Credits, Permissions, and the Literary Care Behind This Edition",
+  "sectionScope": "Copyright, Permissions, and Publication Details",
+  "content": "### Closing Credits for the 2013 Edition\n\nThis final page records the publication details and copyright permissions for the 2013 Sounds True edition of Mindfulness: A Practical Guide to Awakening by Joseph Goldstein. It also credits Rachael Murray for the cover design.\n\n### Permissions That Made the Book Possible\n\nEven on the copyright page, you can spot the blend of careful scholarship and poetic warmth that defines Goldstein's writing. The publisher gratefully acknowledges permission to reprint excerpts from:\n\n- Bhikkhu Anālayo's Satipaṭṭhāna: The Direct Path to Realization (Windhorse Publications).\n- The Middle Length Discourses of the Buddha, translated by Bhikkhu Bodhi and Bhikkhu Ñāṇamoli (Wisdom Publications).\n- The Connected Discourses of the Buddha, translated by Bhikkhu Bodhi (Wisdom Publications).\n- Fernando Pessoa's poem \"Live, You Say, in the Present\" (City Lights Books).\n- Wisława Szymborska's poem \"View with a Grain of Sand\" (Houghton Mifflin Harcourt).\n\n==Seeing Buddhist scripture right beside modern poets on the credits page reminds us that mindfulness belongs to all of human life, not just a monastery wall.==\n\n### Archival Subject Classification\n\nThe Library of Congress catalogs the book under Buddhist meditation and the Satipaṭṭhāna Sutta within the Majjhima Nikāya of the Pali canon—confirming its place as a serious, well-grounded bridge between ancient scriptural study and practical daily awakening.",
+  "keyTerms": [
+    {
+      "term": "Satipaṭṭhāna Sutta",
+      "meaning": "The classical Pali discourse (Majjhima Nikāya 10) that forms the backbone of this book."
+    },
+    {
+      "term": "Majjhima Nikāya",
+      "meaning": "The Middle Length Discourses of the Buddha, the canonical home of the Satipaṭṭhāna Sutta."
+    },
+    {
+      "term": "Permissions",
+      "meaning": "Formal acknowledgments allowing an author to quote translated scriptures, books, and poems faithfully."
+    }
+  ],
+  "crossStreamParallels": [
+    "Like the end credits of a film, a copyright page honors the translators, poets, and designers whose quiet craftsmanship brings a single cohesive work into the world."
+  ],
+  "keyTakeaway": "The publication page closes the book with transparent credits to its 2013 edition, cover designer, translated Pali suttas, and featured modern poets.",
+  "diagram": {
+    "type": "flow",
+    "title": "What Appears on the Final Page",
+    "caption": "The quiet closing record that anchors the book in publishing and literary care.",
+    "nodes": [
+      {
+        "label": "2013 Edition",
+        "description": "Published by Sounds True in Boulder, Colorado, with cover design by Rachael Murray.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "Scriptural Permissions",
+        "description": "Acknowledges translations by Bhikkhu Anālayo, Bhikkhu Bodhi, and Bhikkhu Ñāṇamoli.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "Literary Permissions",
+        "description": "Credits poems by Fernando Pessoa and Wisława Szymborska used inside the chapters.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "Canonical Filing",
+        "description": "Cataloged under Buddhist meditation and the Satipaṭṭhāna Sutta of the Pali canon.",
+        "color": "#d97706"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

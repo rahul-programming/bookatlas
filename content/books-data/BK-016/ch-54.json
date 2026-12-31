@@ -1,0 +1,46 @@
+{
+  "id": "BK-016-ch-54",
+  "order": 54,
+  "headline": "Where to Go Next: Other Books and Audio Courses by Joseph Goldstein",
+  "sectionScope": "Also by Joseph Goldstein",
+  "content": "### Continuing the Conversation\n\nIf Joseph Goldstein's clear, unhurried style clicked with you, this short bibliography points straight to his other books and guided audio teachings. Each title deepens a slightly different angle of the same everyday path to freedom.\n\n### Books\n\n- A Heart Full of Peace\n- One Dharma: The Emerging Western Buddhism\n- Insight Meditation: The Practice of Freedom\n- The Experience of Insight\n- Seeking the Heart of Wisdom (with Jack Kornfield)\n\n### Audio Teachings\n\n- Abiding in Mindfulness, Volume 1: The Body\n- Abiding in Mindfulness, Volume 2: On Feeling, the Mind, and Dhamma\n- Abiding in Mindfulness, Volume 3: On Dhamma\n- Insight Meditation Kit: A Step-by-Step Course on How to Meditate (with Sharon Salzberg)\n- Mindfulness: A Practical Guide to Awakening\n\n==Notice how the three volumes of Abiding in Mindfulness mirror the exact arc of this book—making them an ideal companion when you want to hear the teachings spoken aloud.==\n\nWhether you prefer reading quietly or listening during a daily walk, these works offer a steady, friendly voice to return to again and again.",
+  "keyTerms": [
+    {
+      "term": "One Dharma",
+      "meaning": "Goldstein's exploration of how Theravāda, Zen, and Tibetan traditions illuminate one shared path of awakening."
+    },
+    {
+      "term": "Seeking the Heart of Wisdom",
+      "meaning": "A classic introduction to insight meditation coauthored with Jack Kornfield."
+    }
+  ],
+  "crossStreamParallels": [
+    "Just like returning to a favorite album reveals fresh melodies each year, revisiting a trusted teacher across both print and audio deepens what first landed on the page."
+  ],
+  "keyTakeaway": "Goldstein's wider library gives you both readable classics and step-by-step audio courses that reinforce the exact mindfulness framework taught in this book.",
+  "diagram": {
+    "type": "flow",
+    "title": "Ways to Keep Learning",
+    "caption": "Choosing the next format that fits how you like to practice.",
+    "nodes": [
+      {
+        "label": "Core Guides",
+        "description": "The Experience of Insight and Insight Meditation offer concise, foundational practice wisdom.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "Broader Vision",
+        "description": "One Dharma and A Heart Full of Peace explore harmony across Buddhist traditions and daily life.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "Guided Audio",
+        "description": "The Abiding in Mindfulness volumes and Insight Meditation Kit bring the teachings directly to your ears.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

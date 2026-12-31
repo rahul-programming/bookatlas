@@ -152,11 +152,17 @@
       "updatedAt": "2026-12-31T08:26:01.902888+00:00"
     },
     "BK-016": {
-      "status": "pending",
-      "chapters_done": 0,
-      "content_chars": 0,
-      "actual_chars": 0,
-      "pct_of_original": 0.0
+      "status": "verified",
+      "chapters_done": 56,
+      "target_chapters": 56,
+      "content_chars": 316381,
+      "actual_chars": 462046,
+      "pct_of_original": 38.1,
+      "errors": [],
+      "warnings": [
+        "BK-016/ch-01: opening chapter may contain front-matter / publication / TOC clutter"
+      ],
+      "updatedAt": "2026-12-31T08:34:56.835460+00:00"
     },
     "BK-017": {
       "status": "pending",

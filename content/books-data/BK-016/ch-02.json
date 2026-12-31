@@ -1,0 +1,51 @@
+{
+  "id": "BK-016-ch-02",
+  "order": 2,
+  "headline": "Finding a Spiritual Home: How One Simple Sentence Started It All",
+  "sectionScope": "Preface",
+  "content": "### A Journey Back to Asia\n\nJoseph Goldstein's path began quietly as a Peace Corps volunteer in Thailand. Back home in 1967, trying to meditate on his own, he quickly saw he needed a real teacher—no easy thing in the West at that time. So he traveled back to Asia, wandered through Himalayan hill stations (showing up in winter, when all the Tibetan teachers had wisely headed south), and eventually landed in Bodh Gaya, India, the village where Siddhartha Gotama awakened.\n\n### One Sentence That Changed Everything\n\nThere he met Anagārika Munindra, fresh from nine years of training in Burma and teaching vipassanā, or insight meditation. Munindra welcomed him with a line so plain and direct that Goldstein instantly knew he was home:\n\n> ==If you want to understand your mind, sit down and observe it.==\n\n### From Foundations to Ways of Establishing\n\nThose simple—though not always easy—practices all grow from the Satipaṭṭhāna Sutta. People usually translate satipaṭṭhāna as the four foundations of mindfulness, yet Goldstein favors a gentle shift: ==the four ways of establishing mindfulness.== That small tweak puts the spotlight on the living process of awareness itself rather than only on what you are looking at.\n\nInspired by Anālayo's line-by-line book on the sutta, Goldstein gave forty-six talks at the Forest Refuge in Barre, Massachusetts. This book grew right out of those talks—blending the Buddha's words, voices from many traditions, and honest stories from Goldstein's own cushion, always aimed at practical transformation.",
+  "keyTerms": [
+    {
+      "term": "Vipassanā",
+      "meaning": "Insight meditation—looking directly at mind and body to see how suffering is created and how we can become free."
+    },
+    {
+      "term": "Four ways of establishing mindfulness",
+      "meaning": "Goldstein's preferred rendering of satipaṭṭhāna, emphasizing the active process of being aware rather than just the object of attention."
+    }
+  ],
+  "crossStreamParallels": [
+    "In empirical science as in vipassanā, understanding begins with direct, patient observation of what is actually happening rather than guessing from theory."
+  ],
+  "keyTakeaway": "Insight meditation is simple in design—sit down and observe your mind—and viewing satipaṭṭhāna as ways of establishing mindfulness highlights awareness itself as the heart of the practice.",
+  "diagram": {
+    "type": "timeline",
+    "title": "From Thailand to This Book",
+    "caption": "The personal path that shaped Mindfulness: A Practical Guide to Awakening.",
+    "nodes": [
+      {
+        "label": "Peace Corps, Thailand",
+        "description": "First spark of interest in Buddhism and meditation before returning home in 1967.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "Bodh Gaya, India",
+        "description": "Meets Anagārika Munindra after wintering in empty Himalayan hill stations.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "Anālayo's Study",
+        "description": "Sparks a fresh, line-by-line investigation of the entire Satipaṭṭhāna Sutta.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "Forest Refuge Talks",
+        "description": "Forty-six retreat lectures at IMS in Barre become the backbone of this book.",
+        "color": "#d97706"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

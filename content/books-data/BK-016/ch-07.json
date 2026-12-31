@@ -1,0 +1,55 @@
+{
+  "id": "BK-016-ch-07",
+  "order": 7,
+  "headline": "Concentration: The Collected Nature of Mind",
+  "sectionScope": "Chapter 4 — Developing samādhi through ethical harmony, refined enjoyment, continuity of mindfulness, and patience",
+  "content": "### Free from Desires and Discontent\n\nIn describing the four foundations of mindfulness, the Buddha encourages us to practice \"free from desires and discontent with regard to the world.\" That phrase points to samādhi—concentration, composure, and a collected, unified mind. Ajahn Sucitto warmly calls it \"refined enjoyment,\" settling into the body until tension unravels without fear or \"ought to.\"\n\n### Ethics as the Dock Rope\n\nConcentration needs the ground of nonharming (sīla); without it, worry and regret keep stirring the mind. When Munindra-ji visited America, he noticed people wanted enlightenment while skipping morality—like rowing furiously without untying the boat from the dock.\n\nIn daily life, the five precepts give clear guardrails:\n\n- Not killing\n- Not stealing\n- No sexual misconduct\n- Not lying\n- Avoiding intoxicants that dull mindfulness\n\nEven small retreat moments refine sīla—like the Insight Meditation Society \"window wars\" over cold air versus fresh air. Letting go of our own preference clears the way for ease. ==Contrary to grim ideas about discipline, this is essentially a path of increasing happiness.==\n\n### Two Ways to Build Continuity\n\nConcentration grows through continuity of mindfulness, woven from two styles:\n\n- Directed awareness on one anchor—like the breath or exact sensations in each footstep (which rescued Joseph from early daydreaming!).\n- Choiceless awareness (momentary samādhi), holding steady attention across changing objects.\n\nWe narrow in when scattered or sluggish, then open wide once steadiness returns.\n\n### Respecting the Time It Takes\n\nConcentration works like a sturdy fence that keeps hindrances—lust, aversion, and restlessness—outside the yard.\n\n> ==In a culture chasing instant results, giving samādhi patient time builds the calm composure that supports lasting freedom.==\n\nEven though samādhi is not the final goal, the Buddha emphasized that respecting concentration keeps the Dharma alive and strong.",
+  "keyTerms": [
+    {
+      "term": "Samādhi (Concentration)",
+      "meaning": "Collectedness, composure, and unification of mind free from pulling desires and nagging discontent."
+    },
+    {
+      "term": "Momentary Samādhi",
+      "meaning": "One-pointed stability of attention maintained on changing objects moment after moment."
+    }
+  ],
+  "crossStreamParallels": [
+    "In both classical yoga and Buddhist meditation, ethical restraint is treated not as dry moralism but as the practical precondition for an untroubled, steady mind."
+  ],
+  "keyTakeaway": "Samādhi blooms naturally from ethical nonharming and steady, gentle enjoyment of embodied presence—giving the mind a peaceful fence against distractions and patience to deepen over time.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Samādhi Grows",
+    "nodes": [
+      {
+        "label": "Untie the Rope (Sīla)",
+        "description": "Live with nonharming so worry and regret quiet down.",
+        "color": "#50B88A"
+      },
+      {
+        "label": "Embodied Ease",
+        "description": "Settle into the body and enjoy simple present-moment steadiness.",
+        "color": "#4A90E2"
+      },
+      {
+        "label": "Continuous Mindfulness",
+        "description": "Weave single-object focus with momentary choiceless awareness.",
+        "color": "#F5A623"
+      },
+      {
+        "label": "Inner Peace",
+        "description": "Hindrances stay outside the fence, deepening calm composure.",
+        "color": "#8E7CC3"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Precision Walking",
+      "description": "On a short walk today, shift from simply knowing 'I am walking' to feeling the exact changing sensations of each step: lightness, heaviness, pressure, stiffness, and release."
+    }
+  ]
+}

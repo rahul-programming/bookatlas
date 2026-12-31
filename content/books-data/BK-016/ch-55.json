@@ -1,0 +1,46 @@
+{
+  "id": "BK-016-ch-55",
+  "order": 55,
+  "headline": "Preserving Living Wisdom: About the Publisher, Sounds True",
+  "sectionScope": "About Sounds True",
+  "content": "### A Publisher Built Around Transformation\n\nSounds True is a multimedia publisher founded in 1985 and based in Boulder, Colorado. Its mission is simple and heartfelt: to inspire and support personal transformation and spiritual awakening.\n\n### What \"Living Wisdom\" Means\n\nRather than treating books and recordings as mere stacks of information, Sounds True aims to preserve what it calls the \"living wisdom\" of each teacher, thinker, healer, or artist. Their goal is to create works that do more than explain ideas—they help carry the felt quality and clarity of a wisdom transmission.\n\n==The best spiritual media doesn't just fill your head with new facts; it gently reminds you of a steadiness and warmth you can actually live by.==\n\n### Free Learning Resources\n\nFor readers who want to keep exploring after closing the book, Sounds True highlights free offerings through its website (SoundsTrue.com):\n\n- Weekly audio interviews with contemporary teachers and thinkers.\n- Free downloads and interactive learning tools.\n- Ongoing resources and savings across its catalog of books and audio programs.\n\nIn a noisy media landscape, it is reassuring to find a publishing house devoted to unhurried, transformative teachings.",
+  "keyTerms": [
+    {
+      "term": "Living Wisdom",
+      "meaning": "Sounds True's guiding idea that books and audio should carry the authentic spirit of a teacher, not just dry facts."
+    },
+    {
+      "term": "Multimedia Publisher",
+      "meaning": "A publisher sharing teachings across print books, audio programs, and interactive learning tools."
+    }
+  ],
+  "crossStreamParallels": [
+    "In craft traditions—from music to carpentry—apprentices learn not only from blueprints, but from the living tone and presence of the master. Sounds True tries to bring that same spirit into publishing."
+  ],
+  "keyTakeaway": "Founded in 1985, Sounds True focuses on turning contemplative teachings into accessible books, audio, and free online resources that preserve each teacher's living wisdom.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Sounds True Mission",
+    "caption": "How the publisher connects teachers with everyday learners.",
+    "nodes": [
+      {
+        "label": "Gather Teachers",
+        "description": "Partners with spiritual teachers, thinkers, healers, and visionary artists.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "Preserve Voice",
+        "description": "Protects the authentic 'living wisdom' beyond plain information.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "Share Widely",
+        "description": "Offers books, audio, weekly interviews, and interactive tools for daily growth.",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

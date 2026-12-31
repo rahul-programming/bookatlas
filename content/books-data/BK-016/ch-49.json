@@ -1,0 +1,59 @@
+{
+  "id": "BK-016-ch-49",
+  "order": 49,
+  "headline": "Appendix B: Essential Pali & Sanskrit Glossary",
+  "sectionScope": "Appendix B — Glossary",
+  "content": "### A Friendly Companion for Reading\n\nPali and Sanskrit words can look intimidating at first glance, yet each one simply names something we already meet in our own minds every day. Appendix B gathers the key terms used across Mindfulness (all Pali unless marked otherwise), organized here in everyday clusters so you can skim and recognize them easily.\n\n### Core Practice & Heart Qualities\n- Sati — Mindfulness; bare, present-moment awareness\n- Sampajañña — Clear comprehension\n- Samādhi — Concentration; undistracted steadiness of mind\n- Samatha — Calm and concentration practice\n- Vipassanā — Insight meditation\n- Bhāvanā — Meditation, mental cultivation\n- Viriya — Energy, effort\n- Sīla — Ethical conduct\n- Paññā — Wisdom\n- Cetanā — Intention or volition\n- Citta — Heart-mind\n- Nāmarūpa — Mind and body\n- Mettā — Lovingkindness\n- Muditā — Empathetic joy; happiness in the happiness of others\n- Upekkhā — Equanimity\n- Pīti — Rapture, joy; passaddhi — tranquility, calm\n- Brahmavihāra — The divine abodes\n- Hiri & ottappa — Self-respect (moral shame) and respect for the wise (fear of wrongdoing)\n\n> ==These terms are not abstract jargon—they are labels for living states you can notice inside your own heart right now.==\n\n### The Three Characteristics, Hindrances & Awakening\n- Anicca — Impermanence\n- Dukkha — Suffering, unsatisfactoriness, stress\n- Anattā — Selflessness (and sakkāyadiṭṭhi — wrong view of self)\n- Taṇhā — Thirst, craving, or desire\n- Lobha, dosa, moha — Greed, hatred/aversion, and delusion\n- Kilesas — Defilements; Māra — the embodiment of delusion\n- Uddacca — Restlessness; kukkucca — worry, anxiety, guilt\n- Khandha (skandha in Sanskrit) — Aggregate; the five heaps of experience\n- Saṅkhārā — Conditioned things, volitional activities, or mental factors\n- Nibbāna — The unconditioned state, highest peace; arahant — fully enlightened being\n- Bodhichitta (Sanskrit) — The awakened heart-mind aspiring to free all beings\n\n### Traditions, Texts & Teaching Terms\n- Abhidhamma — Buddhist psychology; one of the three baskets alongside Suttas and Vinaya\n- Dhamma (dharma in Sanskrit) — The truth, the law, or the Buddha's teachings\n- Satipaṭṭhāna — Foundations of mindfulness; gocara — pasture or field of practice\n- Jhāna — Concentration absorption (with vitakka, initial application, and vicāra, sustained application)\n- Sangha — Community of practitioners\n- Theravāda — School of the Elders\n- Dzogchen — Tibetan practice of the Natural Great Perfection\n- Pokati (Thai) — Nature, ordinariness\n\n==Keep this glossary handy as a quick map whenever an unfamiliar Pali word crosses your path.==",
+  "keyTerms": [
+    {
+      "term": "Sati & Sampajañña",
+      "meaning": "Mindfulness paired with clear comprehension—the twin anchors of attentive awareness."
+    },
+    {
+      "term": "Anicca, Dukkha, Anattā",
+      "meaning": "The three characteristics of existence: impermanence, unsatisfactoriness, and selflessness."
+    },
+    {
+      "term": "Brahmavihāra",
+      "meaning": "The divine abodes, including lovingkindness (mettā), empathetic joy (muditā), and equanimity (upekkhā)."
+    },
+    {
+      "term": "Gocara",
+      "meaning": "Literally pasture—a warm image for the four safe fields of mindfulness."
+    }
+  ],
+  "crossStreamParallels": [
+    "Just like learning the vocabulary of a new craft or sport, having concise words for subtle inner states (like muditā or uddacca) makes them noticeably easier to spot and work with."
+  ],
+  "keyTakeaway": "Appendix B translates the book's Pali and Sanskrit vocabulary into plain, usable pointers for everyday states of mind, heart, and awakening.",
+  "diagram": {
+    "type": "flow",
+    "title": "Four Families of Glossary Terms",
+    "caption": "Grouping Pali vocabulary by how it shows up on the path.",
+    "nodes": [
+      {
+        "label": "Foundations & Path",
+        "description": "Sīla, sati, samādhi, paññā, viriya, and bhāvanā.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "Three Characteristics",
+        "description": "Anicca (impermanence), dukkha (stress), and anattā (selflessness).",
+        "color": "#0284c7"
+      },
+      {
+        "label": "Roots & Hindrances",
+        "description": "Lobha, dosa, moha, taṇhā, uddacca, kukkucca, and kilesas.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "Freedom & Heart",
+        "description": "Mettā, muditā, upekkhā, bodhichitta, arahant, and nibbāna.",
+        "color": "#d97706"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,55 @@
+{
+  "id": "BK-016-ch-01",
+  "order": 1,
+  "headline": "A Roadmap of the Book: Your Complete Guide to Awakening",
+  "sectionScope": "Table of Contents and Book Overview",
+  "content": "### How This Book Unfolds\n\nThink of this table of contents as a friendly trail map before a long, rewarding walk. Joseph Goldstein builds the entire book around one ancient, remarkably practical discourse: the Satipaṭṭhāna Sutta, the Buddha's guide to the four ways of establishing mindfulness.\n\n> ==You don't have to walk the whole path in one afternoon—every part of this map points back to the simple habit of noticing what is happening right now.==\n\n### The Four Stages of the Journey\n\n- Foundations of Practice (Chapters 1–6):\n  - The four core qualities of mind: ardency, clearly knowing, mindfulness, and concentration.\n  - The Satipaṭṭhāna refrain, showing how bare knowing and steady attention turn ordinary moments into insight.\n- Body, Feelings, and Mind (Chapters 7–14):\n  - Grounding awareness in breathing, postures, everyday activities, and physical characteristics.\n  - Watching pleasant, unpleasant, and neutral feelings alongside wholesome and unwholesome roots of mind.\n- Patterns of Experience, or Dhammas (Chapters 15–44):\n  - Working wisely with the five hindrances, the five aggregates, and the six sense spheres.\n  - Awakening the seven factors of enlightenment, seeing the Four Noble Truths, and walking the Noble Eightfold Path to nibbāna.\n- Reference Companion (Appendices and Back Matter):\n  - Appendix A offers Anālayo's full translation of the Satipaṭṭhāna Sutta, followed by a glossary, notes, and index.\n\n==Every chapter stands on its own, so you can read straight through or dip straight into the exact topic your practice needs today.==",
+  "keyTerms": [
+    {
+      "term": "Satipaṭṭhāna Sutta",
+      "meaning": "The Buddha's foundational discourse outlining four ways to establish mindfulness across body, feelings, mind, and mental patterns."
+    },
+    {
+      "term": "Dhammas",
+      "meaning": "Categories of experience and natural patterns of mind, such as the five hindrances, seven factors of awakening, and Four Noble Truths."
+    },
+    {
+      "term": "Nibbāna",
+      "meaning": "The Pali word for complete awakening and freedom from suffering, the culmination of the path mapped in this book."
+    }
+  ],
+  "crossStreamParallels": [
+    "Modern curriculum design follows a similar spiral structure: start with core habits, anchor them in concrete body-mind skills, and then scale up to bigger mental models."
+  ],
+  "keyTakeaway": "This book is a complete, step-by-step map of the Satipaṭṭhāna Sutta that you can either read sequentially or use as a practical reference whenever a specific challenge arises.",
+  "diagram": {
+    "type": "flow",
+    "title": "Four-Part Map of Mindfulness",
+    "caption": "How the forty-four chapters guide you from basic attention to full liberation.",
+    "nodes": [
+      {
+        "label": "1. Core Qualities",
+        "description": "Chapters 1–6: Ardency, clearly knowing, mindfulness, concentration, and the sutta's refrain.",
+        "color": "#4f46e5"
+      },
+      {
+        "label": "2. Immediate Experience",
+        "description": "Chapters 7–14: Grounding awareness in the body, feelings, and shifting states of mind.",
+        "color": "#0284c7"
+      },
+      {
+        "label": "3. Deeper Patterns",
+        "description": "Chapters 15–31: Five hindrances, five aggregates, six sense spheres, and seven awakening factors.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "4. The Liberating Path",
+        "description": "Chapters 32–44: Four Noble Truths, Noble Eightfold Path, and the realization of nibbāna.",
+        "color": "#d97706"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}
