@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -25,6 +26,43 @@ ASSEMBLED_DIR = ROOT / "content" / "books-assembled"
 
 VALID_DIAGRAM_TYPES = {"cycle", "flow", "matrix", "comparison", "timeline"}
 VALID_CHART_TYPES = {"bar", "horizontal_bar", "line", "donut", "stacked_bar"}
+INLINE_NUM_LIST_RE = re.compile(r"\(1\)\s+.{1,140}\(2\)\s+")
+FRONT_MATTER_WARN_MARKERS = (
+    "table of contents",
+    "isbn 10:",
+    "isbn 13:",
+    "p.o. box",
+    "typeset in ",
+    "although this pdf file is named",
+)
+
+
+def validate_style(ch: dict, label: str) -> tuple[list[str], list[str]]:
+    """Enforce readability & formatting rules for future books."""
+    errs: list[str] = []
+    warns: list[str] = []
+    content = ch.get("content", "") or ""
+    order = int(ch.get("order", 0))
+    headline = (ch.get("headline", "") or "").lower()
+
+    if "**" in content:
+        errs.append(f"{label}: contains forbidden literal '**' markdown (use ==highlight== or plain text)")
+
+    for line in content.splitlines():
+        stripped = line.lstrip()
+        if not stripped.startswith(("-", "*", "•")) and INLINE_NUM_LIST_RE.search(line):
+            errs.append(f"{label}: inline '(1) ... (2) ...' list found — convert to multi-line bullets")
+            break
+
+    if content.count("==") < 2:
+        warns.append(f"{label}: no ==...== emphasis highlight found")
+
+    if order == 1:
+        low_head = content[:600].lower()
+        if "front matter" in headline or any(m in low_head for m in FRONT_MATTER_WARN_MARKERS):
+            warns.append(f"{label}: opening chapter may contain front-matter / publication / TOC clutter")
+
+    return errs, warns
 
 
 def count_substantive_chars(obj) -> int:
@@ -105,6 +143,7 @@ def validate_table(table: dict, label: str) -> list[str]:
 def validate_one(book_meta: dict, existing_state: dict) -> tuple[bool, list[str], dict]:
     bid = book_meta["id"]
     errors: list[str] = []
+    warnings: list[str] = []
 
     sm_path = SOURCES_DIR / bid / "source_manifest.json"
     if not sm_path.exists():
@@ -164,6 +203,9 @@ def validate_one(book_meta: dict, existing_state: dict) -> tuple[bool, list[str]
             errors.extend(validate_chart(chart, f"{label}/chart-{i}"))
         for i, table in enumerate(ch.get("tables", []), start=1):
             errors.extend(validate_table(table, f"{label}/table-{i}"))
+        style_errs, style_warns = validate_style(ch, label)
+        errors.extend(style_errs)
+        warnings.extend(style_warns)
 
         loaded_chapters.append(ch)
 
@@ -235,6 +277,7 @@ def validate_one(book_meta: dict, existing_state: dict) -> tuple[bool, list[str]
         "actual_chars": actual_total,
         "pct_of_original": pct,
         "errors": errors[:15],
+        "warnings": warnings[:15],
         "updatedAt": datetime.now(timezone.utc).isoformat(),
     }
     return is_verified, errors, state_entry
@@ -262,6 +305,8 @@ def main() -> None:
         print(f"[{'PASS' if ok else entry['status'].upper()}] {b['id']} ({b['title']}): {entry['chapters_done']}/{entry['target_chapters']} ch, {entry['pct_of_original']}% orig")
         for e in errs[:4]:
             print(f"   - {e}")
+        for w in entry.get("warnings", [])[:4]:
+            print(f"   ! {w}")
 
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
     STATE_PATH.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
