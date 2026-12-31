@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-31T08:02:32.398675+00:00",
-  "totalBooks": 14,
+  "generatedAt": "2026-12-31T08:26:02.122717+00:00",
+  "totalBooks": 51,
   "domains": [
     {
       "slug": "philosophy-contemplative",
       "name": "Philosophy & Contemplative",
       "description": "Classical and modern philosophy, ethics, epistemology, and contemplative traditions.",
-      "bookCount": 14,
+      "bookCount": 49,
       "subtopics": [
         {
           "name": "Mental Cultivation & Practice",
-          "count": 4,
+          "count": 26,
           "books": [
             {
               "id": "BK-002",
@@ -31,6 +31,177 @@
               "id": "BK-014",
               "title": "The Path of Purification (Visuddhimagga)",
               "author": "Bhadantācariya Buddhaghosa (trans. Bhikkhu Ñāṇamoli)"
+            },
+            {
+              "id": "BK-015",
+              "title": "Seeing That Frees: Meditations on Emptiness and Dependent Arising",
+              "author": "Rob Burbea"
+            },
+            {
+              "id": "BK-016",
+              "title": "Mindfulness",
+              "author": "Joseph Goldstein"
+            },
+            {
+              "id": "BK-017",
+              "title": "Insight Meditation",
+              "author": "Joseph Goldstein"
+            },
+            {
+              "id": "BK-018",
+              "title": "Right Concentration A Practical Guide to the Jhanas (Leigh Brasington)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-019",
+              "title": "The path of insight meditation (Joseph Goldstein, Jack Kornfield)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-020",
+              "title": "The Science of Enlightenment",
+              "author": "Shinzen Young"
+            },
+            {
+              "id": "BK-021",
+              "title": "7 Treasures of Awakening: The Benefits of Mindfulness",
+              "author": "Joseph Goldstein"
+            },
+            {
+              "id": "BK-024",
+              "title": "A Path with Heart",
+              "author": "Jack Kornfield"
+            },
+            {
+              "id": "BK-026",
+              "title": "B003X27ORE EBOK",
+              "author": "Gunaratana, Bhante Henepola"
+            },
+            {
+              "id": "BK-027",
+              "title": "Eight Mindful Steps to Happiness: Walking the Buddha's Path",
+              "author": "Bhante Henepola Gunaratana"
+            },
+            {
+              "id": "BK-030",
+              "title": "Focused and Fearless A Meditator’s Guide to States of Deep Joy, Calm, and Clarity (Shaila Catherine)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-031",
+              "title": "How to Live Well with Chronic Pain and Illness",
+              "author": "Toni Bernhard"
+            },
+            {
+              "id": "BK-032",
+              "title": "Lovingkindness the revolutionary art of happiness (Sharon Salzberg, Jon Kabat-Zinn)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-034",
+              "title": "A Meditators Handbook (Ajahn Brahm, Jack Kornfield)",
+              "author": "Mindfulness, Bliss, and Beyond"
+            },
+            {
+              "id": "BK-035",
+              "title": "Natural pain relief how to soothe dissolve physical pain with mindfulness (Young, Shinzen, Young etc.)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-037",
+              "title": "the Power of Meditation A 28-Day Program (Salzberg, Sharon)",
+              "author": "Real Happiness"
+            },
+            {
+              "id": "BK-041",
+              "title": "The Art and Skill of Buddhist Meditation Mindfulness, Concentration, and Insight (Richard Shankman)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-044",
+              "title": "The Miracle of Mindfulness",
+              "author": "Thich Nhat Hanh"
+            },
+            {
+              "id": "BK-045",
+              "title": "The Way of Effortless Mindfulness",
+              "author": "Loch Kelly"
+            },
+            {
+              "id": "BK-046",
+              "title": "The issue at hand essays on Buddhist mindfulness practice (Fronsdal, Gil)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-047",
+              "title": "The Experience of Samadhi",
+              "author": "Richard Shankman"
+            },
+            {
+              "id": "BK-050",
+              "title": "When Awareness Becomes Natural",
+              "author": "Sayadaw U Tejaniya"
+            }
+          ]
+        },
+        {
+          "name": "Eastern & Contemplative",
+          "count": 11,
+          "books": [
+            {
+              "id": "BK-022",
+              "title": "A Heart Full of Peace (Joseph Goldstein)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-023",
+              "title": "A Heart as Wide as the World",
+              "author": "Sharon Salzberg"
+            },
+            {
+              "id": "BK-025",
+              "title": "After the Ecstasy, the Laundry",
+              "author": "Jack Kornfield"
+            },
+            {
+              "id": "BK-028",
+              "title": "Emptiness: A Practical Guide for Meditators",
+              "author": "Guy Armstrong"
+            },
+            {
+              "id": "BK-029",
+              "title": "First Buddhist Women",
+              "author": "Susan Murcott"
+            },
+            {
+              "id": "BK-036",
+              "title": "The emerging Western Buddhism (Joseph Goldstein)",
+              "author": "One Dharma"
+            },
+            {
+              "id": "BK-040",
+              "title": "Spectrum of Ecstasy The Five Wisdom Emotions According to Vajrayana Buddhism (Ngakpa Chogyam Khandro Dechen)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-042",
+              "title": "The Buddha before Buddhism",
+              "author": "Gil Fronsdal"
+            },
+            {
+              "id": "BK-043",
+              "title": "The End of Your World uncensored straight talk on the nature of enlightenment",
+              "author": "ADYASHANTI"
+            },
+            {
+              "id": "BK-049",
+              "title": "Wake Up To Your Life Discovering the Buddhist Path of Attention (Ken McLeod)",
+              "author": "Unknown"
+            },
+            {
+              "id": "BK-051",
+              "title": "Zen mind, beginner's mind",
+              "author": "Shunryū Suzuki"
             }
           ]
         },
@@ -77,6 +248,22 @@
           ]
         },
         {
+          "name": "Existentialism & Meaning",
+          "count": 2,
+          "books": [
+            {
+              "id": "BK-039",
+              "title": "Shift into Freedom: The Science and Practice of Open-Hearted Awareness",
+              "author": "Loch Kelly"
+            },
+            {
+              "id": "BK-048",
+              "title": "Unhindered A Mindful Path Through the Five Hindrances (Gil Fronsdal)",
+              "author": "Unknown"
+            }
+          ]
+        },
+        {
           "name": "Thai Forest Tradition & Insight",
           "count": 2,
           "books": [
@@ -115,9 +302,177 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "health-longevity",
+      "name": "Health & Longevity",
+      "description": "Nutrition, exercise physiology, sleep science, medicine, and mental health.",
+      "bookCount": 1,
+      "subtopics": [
+        {
+          "name": "Sleep & Recovery",
+          "count": 1,
+          "books": [
+            {
+              "id": "BK-033",
+              "title": "and Your Life - Kabat-Zinn, Jon",
+              "author": "Mindfulness for Beginners Reclaiming the Present Moment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "history-society",
+      "name": "History & Society",
+      "description": "World history, geopolitics, sociology, biography, and cultural evolution.",
+      "bookCount": 1,
+      "subtopics": [
+        {
+          "name": "Geopolitics & Governance",
+          "count": 1,
+          "books": [
+            {
+              "id": "BK-038",
+              "title": "Discovering the mind of Dzogchen (Ngakpa Chogyam, Khandro Dechen)",
+              "author": "Roaring silence"
+            }
+          ]
+        }
+      ]
     }
   ],
   "tagIndex": {
+    "nature": [
+      "BK-015",
+      "BK-016",
+      "BK-020",
+      "BK-024",
+      "BK-028",
+      "BK-029",
+      "BK-030",
+      "BK-032",
+      "BK-034",
+      "BK-036",
+      "BK-038",
+      "BK-039",
+      "BK-040",
+      "BK-041",
+      "BK-043",
+      "BK-045",
+      "BK-046",
+      "BK-051"
+    ],
+    "system": [
+      "BK-016",
+      "BK-017",
+      "BK-018",
+      "BK-019",
+      "BK-022",
+      "BK-023",
+      "BK-024",
+      "BK-026",
+      "BK-032",
+      "BK-033",
+      "BK-035",
+      "BK-037",
+      "BK-038",
+      "BK-040",
+      "BK-042",
+      "BK-047",
+      "BK-050"
+    ],
+    "gene": [
+      "BK-015",
+      "BK-017",
+      "BK-018",
+      "BK-019",
+      "BK-020",
+      "BK-024",
+      "BK-026",
+      "BK-027",
+      "BK-028",
+      "BK-030",
+      "BK-037",
+      "BK-042",
+      "BK-045",
+      "BK-046",
+      "BK-047",
+      "BK-048"
+    ],
+    "attention": [
+      "BK-016",
+      "BK-018",
+      "BK-021",
+      "BK-024",
+      "BK-026",
+      "BK-028",
+      "BK-033",
+      "BK-037",
+      "BK-041",
+      "BK-046",
+      "BK-048",
+      "BK-049",
+      "BK-050",
+      "BK-051"
+    ],
+    "energy": [
+      "BK-016",
+      "BK-017",
+      "BK-019",
+      "BK-021",
+      "BK-022",
+      "BK-030",
+      "BK-033",
+      "BK-034",
+      "BK-038",
+      "BK-040",
+      "BK-048"
+    ],
+    "focus": [
+      "BK-025",
+      "BK-029",
+      "BK-030",
+      "BK-034",
+      "BK-035",
+      "BK-037",
+      "BK-041",
+      "BK-045",
+      "BK-046",
+      "BK-047",
+      "BK-048"
+    ],
+    "buddhis": [
+      "BK-023",
+      "BK-025",
+      "BK-029",
+      "BK-036",
+      "BK-042",
+      "BK-044",
+      "BK-047",
+      "BK-049",
+      "BK-050",
+      "BK-051"
+    ],
+    "thinking": [
+      "BK-027",
+      "BK-031",
+      "BK-036",
+      "BK-039",
+      "BK-041"
+    ],
+    "judgment": [
+      "BK-017",
+      "BK-021",
+      "BK-026",
+      "BK-045"
+    ],
+    "perception": [
+      "BK-008",
+      "BK-038",
+      "BK-040",
+      "BK-043"
+    ],
     "vipassana": [
       "BK-003",
       "BK-008",
@@ -129,6 +484,16 @@
       "BK-009",
       "BK-012"
     ],
+    "discipline": [
+      "BK-025",
+      "BK-033",
+      "BK-044"
+    ],
+    "meditation": [
+      "BK-001",
+      "BK-004",
+      "BK-049"
+    ],
     "samadhi": [
       "BK-004",
       "BK-013",
@@ -138,6 +503,10 @@
       "BK-003",
       "BK-004"
     ],
+    "buddha": [
+      "BK-025",
+      "BK-029"
+    ],
     "cetasika": [
       "BK-006",
       "BK-012"
@@ -146,17 +515,41 @@
       "BK-006",
       "BK-012"
     ],
-    "meditation": [
+    "compassion": [
       "BK-001",
-      "BK-004"
+      "BK-044"
+    ],
+    "consciousness": [
+      "BK-027",
+      "BK-035"
+    ],
+    "emotion": [
+      "BK-031",
+      "BK-035"
+    ],
+    "evolution": [
+      "BK-023",
+      "BK-039"
+    ],
+    "habit": [
+      "BK-018",
+      "BK-051"
     ],
     "pali-canon": [
       "BK-007",
       "BK-010"
     ],
+    "sleep": [
+      "BK-031",
+      "BK-032"
+    ],
     "theravada": [
       "BK-002",
       "BK-014"
+    ],
+    "universe": [
+      "BK-034",
+      "BK-039"
     ],
     "visuddhimagga": [
       "BK-013",
@@ -165,14 +558,23 @@
     "asavas": [
       "BK-002"
     ],
+    "atom": [
+      "BK-015"
+    ],
     "bare-attention": [
       "BK-008"
+    ],
+    "bias": [
+      "BK-042"
     ],
     "biography": [
       "BK-007"
     ],
     "bodhipakkhiya-dhamma": [
       "BK-011"
+    ],
+    "brain": [
+      "BK-020"
     ],
     "buddhasasana": [
       "BK-005"
@@ -183,8 +585,8 @@
     "cankers": [
       "BK-002"
     ],
-    "compassion": [
-      "BK-001"
+    "chaos": [
+      "BK-031"
     ],
     "conditionality": [
       "BK-012"
@@ -192,17 +594,32 @@
     "daily-life": [
       "BK-006"
     ],
+    "decision": [
+      "BK-021"
+    ],
     "dhammaratana": [
       "BK-013"
     ],
     "dhammas": [
       "BK-009"
     ],
+    "dharma": [
+      "BK-050"
+    ],
+    "ecology": [
+      "BK-019"
+    ],
     "eightfold-path": [
       "BK-010"
     ],
+    "emergence": [
+      "BK-036"
+    ],
     "enlightenment-factors": [
       "BK-011"
+    ],
+    "ethics": [
+      "BK-027"
     ],
     "forest-tradition": [
       "BK-003"
@@ -228,14 +645,29 @@
     "liberation": [
       "BK-005"
     ],
+    "logic": [
+      "BK-028"
+    ],
+    "math": [
+      "BK-020"
+    ],
     "mind-training": [
       "BK-002"
+    ],
+    "neuron": [
+      "BK-015"
     ],
     "neuroscience": [
       "BK-001"
     ],
+    "nirvana": [
+      "BK-043"
+    ],
     "noble-path": [
       "BK-005"
+    ],
+    "noise": [
+      "BK-022"
     ],
     "nyanaponika": [
       "BK-009"
@@ -249,11 +681,17 @@
     "path-of-purification": [
       "BK-014"
     ],
-    "perception": [
-      "BK-008"
-    ],
     "practice": [
       "BK-005"
+    ],
+    "relationship": [
+      "BK-032"
+    ],
+    "rinpoche": [
+      "BK-049"
+    ],
+    "routine": [
+      "BK-022"
     ],
     "rupa": [
       "BK-012"
@@ -264,8 +702,17 @@
     "sila": [
       "BK-013"
     ],
+    "sutra": [
+      "BK-044"
+    ],
     "suttas": [
       "BK-007"
+    ],
+    "tao": [
+      "BK-023"
+    ],
+    "zen": [
+      "BK-043"
     ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:02:32.616906+00:00",
+  "generatedAt": "2026-12-31T08:26:02.362004+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -23,13 +23,338 @@
     ]
   },
   "summary": {
-    "totalBooks": 14,
-    "verified": 14,
+    "totalBooks": 51,
+    "verified": 15,
     "inProgress": 0,
     "paused": 0,
-    "pending": 0,
-    "chaptersDone": 358,
-    "chaptersTotal": 358
+    "pending": 36,
+    "chaptersDone": 412,
+    "chaptersTotal": 1320
   },
-  "queue": []
+  "queue": [
+    {
+      "id": "BK-016",
+      "title": "Mindfulness",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 56,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-017",
+      "title": "Insight Meditation",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 72,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-018",
+      "title": "Right Concentration A Practical Guide to the Jhanas (Leigh Brasington)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 21,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-019",
+      "title": "The path of insight meditation (Joseph Goldstein, Jack Kornfield)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 9,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-020",
+      "title": "The Science of Enlightenment",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 20,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-021",
+      "title": "7 Treasures of Awakening: The Benefits of Mindfulness",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 7,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-022",
+      "title": "A Heart Full of Peace (Joseph Goldstein)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 5,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-023",
+      "title": "A Heart as Wide as the World",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 10,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-024",
+      "title": "A Path with Heart",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 36,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-025",
+      "title": "After the Ecstasy, the Laundry",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 28,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-026",
+      "title": "B003X27ORE EBOK",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 139,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-027",
+      "title": "Eight Mindful Steps to Happiness: Walking the Buddha's Path",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 21,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-028",
+      "title": "Emptiness: A Practical Guide for Meditators",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 32,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-029",
+      "title": "First Buddhist Women",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 22,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-030",
+      "title": "Focused and Fearless A Meditator’s Guide to States of Deep Joy, Calm, and Clarity (Shaila Catherine)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 21,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-031",
+      "title": "How to Live Well with Chronic Pain and Illness",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 51,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-032",
+      "title": "Lovingkindness the revolutionary art of happiness (Sharon Salzberg, Jon Kabat-Zinn)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 20,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-033",
+      "title": "and Your Life - Kabat-Zinn, Jon",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 6,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-034",
+      "title": "A Meditators Handbook (Ajahn Brahm, Jack Kornfield)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 33,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-035",
+      "title": "Natural pain relief how to soothe dissolve physical pain with mindfulness (Young, Shinzen, Young etc.)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 8,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-036",
+      "title": "The emerging Western Buddhism (Joseph Goldstein)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 23,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-037",
+      "title": "the Power of Meditation A 28-Day Program (Salzberg, Sharon)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 18,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-038",
+      "title": "Discovering the mind of Dzogchen (Ngakpa Chogyam, Khandro Dechen)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 11,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-039",
+      "title": "Shift into Freedom: The Science and Practice of Open-Hearted Awareness",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 25,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-040",
+      "title": "Spectrum of Ecstasy The Five Wisdom Emotions According to Vajrayana Buddhism (Ngakpa Chogyam Khandro Dechen)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 28,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-041",
+      "title": "The Art and Skill of Buddhist Meditation Mindfulness, Concentration, and Insight (Richard Shankman)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 11,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-042",
+      "title": "The Buddha before Buddhism",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 25,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-043",
+      "title": "The End of Your World uncensored straight talk on the nature of enlightenment",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 20,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-044",
+      "title": "The Miracle of Mindfulness",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 17,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-045",
+      "title": "The Way of Effortless Mindfulness",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 21,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-046",
+      "title": "The issue at hand essays on Buddhist mindfulness practice (Fronsdal, Gil)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 12,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-047",
+      "title": "The Experience of Samadhi",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 27,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-048",
+      "title": "Unhindered A Mindful Path Through the Five Hindrances (Gil Fronsdal)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 5,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-049",
+      "title": "Wake Up To Your Life Discovering the Buddhist Path of Attention (Ken McLeod)",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 11,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-050",
+      "title": "When Awareness Becomes Natural",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 17,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    },
+    {
+      "id": "BK-051",
+      "title": "Zen mind, beginner's mind",
+      "status": "pending",
+      "chaptersDone": 0,
+      "targetChapters": 20,
+      "pctOfOriginal": 0.0,
+      "pausedReason": ""
+    }
+  ]
 }

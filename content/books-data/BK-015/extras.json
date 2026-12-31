@@ -1,0 +1,108 @@
+{
+  "ideaCards": [
+    {
+      "title": "Ways of Looking, Not Fixed Beliefs",
+      "category": "Core Method",
+      "front": "How does Rob Burbea invite us to understand 'insight'?",
+      "back": "As flexible, liberating 'ways of looking' rather than static doctrines to prove. A view is judged by whether it reduces clinging and eases suffering in real experience."
+    },
+    {
+      "title": "Emptiness & Fabrication",
+      "category": "Core Insight",
+      "front": "Why do things feel so solid and heavy?",
+      "back": "Because the mind actively fabricates (adds) solidity, permanence, and separateness through perception, attention, and clinging. Softening fabrication reveals emptiness naturally."
+    },
+    {
+      "title": "Play & Experimentation",
+      "category": "Practice Attitude",
+      "front": "Why does meditation need playfulness?",
+      "back": "Treating meditation like a craft with curiosity and improvisation keeps practice alive, builds confidence, and prevents turning emptiness into another rigid rule."
+    },
+    {
+      "title": "Even Emptiness Is Empty",
+      "category": "Deepest View",
+      "front": "What prevents emptiness itself from becoming a belief to cling to?",
+      "back": "Seeing that every view—including emptiness and awareness itself—arises dependently. When nothing offers a solid place to stand, the heart rests in open freedom."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Scout's Map",
+      "source": "Foreword by Joseph Goldstein",
+      "summary": "Burbea acts like a scout who walked ahead through difficult terrain, returning to show what each perspective opens up and gently inviting you further."
+    },
+    {
+      "title": "The Magician's Illusion",
+      "source": "Part Nine",
+      "summary": "Experience still appears vividly like a dream or a magician's trick, yet once we stop taking it as independently real, fear and grasping loosen."
+    }
+  ],
+  "mindMap": {
+    "label": "Seeing That Frees",
+    "children": [
+      {
+        "label": "Orientations",
+        "children": [
+          {"label": "Ways of Looking"},
+          {"label": "Emptiness & Fabrication"},
+          {"label": "Middle Way"}
+        ]
+      },
+      {
+        "label": "Tools",
+        "children": [
+          {"label": "Cultivating Insight"},
+          {"label": "Samādhi & Steadiness"},
+          {"label": "Play & Curiosity"}
+        ]
+      },
+      {
+        "label": "Deepening Roads",
+        "children": [
+          {"label": "Anicca, Dukkha, Anattā"},
+          {"label": "Concepts & Dualities"},
+          {"label": "Awareness & Time"}
+        ]
+      },
+      {
+        "label": "Heart & Freedom",
+        "children": [
+          {"label": "Love & Healing"},
+          {"label": "Dependent Cessation"},
+          {"label": "Beyond the Beyond"}
+        ]
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "bar",
+      "title": "Arc of Seeing That Frees (Parts 1–9)",
+      "caption": "Number of chapters in each major part of Rob Burbea's original 31-chapter guide.",
+      "data": [
+        {"label": "P1 Orientations", "value": 3, "color": "blue"},
+        {"label": "P2 Tools", "value": 2, "color": "teal"},
+        {"label": "P3 Setting Out", "value": 5, "color": "emerald"},
+        {"label": "P4 Deepening", "value": 5, "color": "amber"},
+        {"label": "P5 Highways", "value": 3, "color": "purple"},
+        {"label": "P6 Radical", "value": 3, "color": "rose"},
+        {"label": "P7 Adventures", "value": 3, "color": "blue"},
+        {"label": "P8 Mind & Time", "value": 4, "color": "teal"},
+        {"label": "P9 Beyond", "value": 3, "color": "purple"}
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "Quick Guide to Liberating Lenses",
+      "caption": "How different views help loosen clinging at different stages of practice.",
+      "headers": ["Lens / View", "What It Loosens", "Practical Effect"],
+      "rows": [
+        ["Mindfulness & Samādhi", "Restlessness & habit reactivity", "Steadies attention and softens distress"],
+        ["Causes & Conditions", "Blame & 'just me' stories", "Shows experience is woven together"],
+        ["Three Characteristics", "Solid, lasting self-views", "Builds dispassion and gentle letting go"],
+        ["Emptiness of Concepts & Time", "Subtle grasping at awareness", "Opens spacious ease and unfabricated peace"]
+      ]
+    }
+  ]
+}
