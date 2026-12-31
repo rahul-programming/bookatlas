@@ -10,7 +10,7 @@ All future books added to BookAtlas must follow these rules so summaries stay wa
 ## 2. Visual Formatting (Rendered by `RichProse.tsx`)
 - **Zero literal `**`** anywhere in content.
 - Use **`==key sentence or insight==`** for soft emphasis highlights in every chapter (rendered in amber/yellow across all 3 themes).
-- Put lists, steps, and enumerations on **new lines as bullet points** (`- ` and nested `  - `), never inline like `(1) ..., (2) ..., (3) ...`.
+- Put lists, steps, and enumerations with **more than 2 items** on **new lines as bullet points** (`- ` and nested `  - `), never inline like `(1) ..., (2) ..., (3) ...` or `item 1, item 2, item 3, and item 4`.
 - Use clean subheadings (`###` / `####`) and occasional blockquotes (`> ==...==`) to break up long sections.
 
 ## 3. Titles, Authors & Chapter Structure
