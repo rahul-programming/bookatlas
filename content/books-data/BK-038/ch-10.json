@@ -1,0 +1,93 @@
+{
+  "id": "BK-038-ch-10",
+  "order": 10,
+  "headline": "The Vivid Portal: Simultaneous Awareness and One Taste",
+  "sectionScope": "Chapter 9: The Vivid Portal (pp. 113–116)",
+  "content": "### Entering the Threshold of Dzogchen\n\nWhen awareness is simultaneously present in both the still lake and the leaping fish, we catch our first glimpse of nondual experience. This is nyi'med—indivisibility, the vivid portal of Dzogchen.\n\nEarlier we spoke of three elements: the still lake, the leaping fish, and the awareness present in both. That three-part split belongs strictly to the path, not the fruit. We slice up a single, seamless reality only so a dualistic mind can follow practical instructions. Paradox becomes the natural language here because we are using words to point past division itself.\n\n### Nyi'med: When Emptiness and Form Share One Taste\n\nNyi means \"two\" and med means \"not.\" As lha-tong matures, the difference fades between emptiness and form—space and energy, stillness (ne-pa or mi-thogpa) and movement (gYo-wa or thogpa). Both reveal one taste (ro-chig). You are no longer knocked off presence either by mental events arriving or by silence falling.\n\n> ==It is actually not possible to practice nyi'med—at a certain stage of practice, nyi'med simply happens.==\n\n- Stillness alone (ne-pa) is partial\n- Movement alone (gYo-wa) is partial\n- Only when both flow freely does uncontrived reality shine\n\nAt first, you may simply bounce back and forth between stillness and movement for a long time. You cannot manufacture one taste by effort. Yet staying open to the possibility of one taste—able to dwell equally in stillness or motion—is nyi'med itself.\n\n### Thought Arising as Meditation\n\nAsked about the difference between the pairs (absence vs. movement of namthogs, and mi-thogpa vs. thogpa), Ngakpa Chogyam explains that the academic Sanskrit equivalents matter far less than the Dzogchen usage. Here, namthog is shorthand for namthog gomdu charwa—thought arising as meditation.\n\n- Mi-thogpa and thogpa having one taste describes moving naturally between shi-ne and lha-tong\n- Absence and movement of namthogs having one taste describes empty presence and thought arising as meditation\n\n> ==Thought arising as meditation—that is the very point of what we are discussing together. And that could happen at any moment.==\n\nKhandro Dechen gently laughs off getting tangled in technical labels. The invitation is immediate and alive: right inside whatever thought appears next, presence is already there.",
+  "keyTerms": [
+    {
+      "term": "Nyi'med",
+      "meaning": "Indivisibility or nonduality ('not two'); effortless simultaneity of stillness and movement."
+    },
+    {
+      "term": "One taste (ro-chig)",
+      "meaning": "Experiencing emptiness and form—absence and movement of thought—as equal expressions of awareness."
+    },
+    {
+      "term": "Ne-pa / gYo-wa",
+      "meaning": "Stillness (resting without thoughts) and movement (arising and dissolving of mental events)."
+    },
+    {
+      "term": "Namthog gomdu charwa",
+      "meaning": "Thought arising as meditation; recognizing thoughts themselves as inseparable from awareness."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Mahamudra",
+      "concept": "One taste (ro-chig)",
+      "relation": "Shares the exact Tibetan term and realization that stillness and thought carry the same awakened flavor."
+    },
+    {
+      "stream": "Rinzai Zen",
+      "concept": "Everyday mind is the Way",
+      "relation": "Points directly to ordinary arising thoughts functioning as meditation rather than obstacles."
+    },
+    {
+      "stream": "Nondual Shaivism",
+      "concept": "Samarasya (equal flavor)",
+      "relation": "Describes the indivisible taste of quiet awareness and dynamic manifestation."
+    }
+  ],
+  "keyTakeaway": "You cannot force nyi'med; when you stay equally open to stillness and movement, emptiness and form reveal one taste and thought itself arises as meditation.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Natural Movement of Nyi'med",
+    "nodes": [
+      {
+        "label": "Stillness (Ne-pa)",
+        "description": "Empty presence without arising thoughts (mi-thogpa).",
+        "color": "#1e3a8a"
+      },
+      {
+        "label": "Movement (gYo-wa)",
+        "description": "Vivid thoughts and sensations leaping like fish (thogpa).",
+        "color": "#3730a3"
+      },
+      {
+        "label": "Simultaneous Awareness",
+        "description": "Presence stays unshaken in both absence and movement.",
+        "color": "#0f766e"
+      },
+      {
+        "label": "One Taste (Ro-chig)",
+        "description": "Emptiness and form blend; thought arises as meditation.",
+        "color": "#b45309"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Key Paired Terms in Nyi'med",
+      "headers": ["Pair", "Focus", "Meaning in Dzogchen Practice"],
+      "rows": [
+        ["Absence vs. movement of namthogs", "Nyi'med", "Empty presence and thought arising as meditation share one taste"],
+        ["Mi-thogpa vs. thogpa", "Shi-ne / Lha-tong transition", "Natural, effortless movement between stillness and arising thought"],
+        ["Ne-pa vs. gYo-wa", "Partial vs. whole", "Both are artificial alone; indivisible together"]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Staying Open to One Taste (Nyi'med)",
+      "fullText": "Nyi'med cannot be forced as a technique—it happens naturally when shi-ne and lha-tong alternate freely. Practice simply by staying equally open and unhurried whether thoughts are absent or moving, recognizing each arising thought as meditation itself.",
+      "steps": [
+        "Stop trying to hold onto stillness or chase away arising thoughts.",
+        "Notice when sitting rests in ne-pa (stillness) without clinging to it.",
+        "Notice when thoughts or sensations leap into gYo-wa (movement) without losing presence.",
+        "Stay open to the possibility that both share one taste—empty presence and thought arising as meditation."
+      ]
+    }
+  ]
+}

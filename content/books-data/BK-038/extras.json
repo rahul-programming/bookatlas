@@ -1,0 +1,83 @@
+{
+  "ideaCards": [
+    {
+      "id": "BK-038-ic-01",
+      "type": "mental-model",
+      "title": "Sky and Clouds",
+      "content": "Awareness is like the boundless open sky; thoughts, moods, and memories are passing clouds. We don't need to fight clouds or chase blue sky—just notice the spaciousness already holding everything."
+    },
+    {
+      "id": "BK-038-ic-02",
+      "type": "concept",
+      "title": "Rigpa (Open, Knowing Presence)",
+      "content": "Dzogchen points directly to rigpa—natural, awake awareness that needs no manufacturing or polishing. It is already present beneath ordinary mental chatter."
+    },
+    {
+      "id": "BK-038-ic-03",
+      "type": "mental-model",
+      "title": "Ocean and Waves",
+      "content": "Emotions and sensations surge like waves, yet they are never separate from the ocean of awareness. Allowing them to arise and dissolve without gripping turns turbulence into vivid energy."
+    },
+    {
+      "id": "BK-038-ic-04",
+      "type": "concept",
+      "title": "Naked Perception",
+      "content": "Stepping outside constant commentary lets sight, sound, and sensation shine directly—raw, immediate, and uncluttered by habitual labels."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Sky Holding All Weather",
+      "explanation": "Rainstorms, lightning, and sunny stillness all unfold inside the sky without ever damaging or staining it."
+    },
+    {
+      "title": "Roaring Silence",
+      "explanation": "True silence isn't an empty vacuum; it is alive, vibrant, and full of crisp sensory clarity—even in the middle of a noisy city."
+    },
+    {
+      "title": "Ocean and Its Waves",
+      "explanation": "A wave never needs to destroy itself to become water. Thoughts and emotions naturally settle back into the awareness they arose from."
+    }
+  ],
+  "mindMap": {
+    "label": "Roaring Silence",
+    "children": [
+      {
+        "label": "Sky-Like Mind",
+        "children": [
+          { "label": "Sky and Mind" },
+          { "label": "Thoughts and Clouds" },
+          { "label": "Presence and Awareness" }
+        ]
+      },
+      {
+        "label": "Direct Experience",
+        "children": [
+          { "label": "Naked Perception" },
+          { "label": "Ocean and Waves" },
+          { "label": "Flight into Vastness" }
+        ]
+      },
+      {
+        "label": "Beyond Concept",
+        "children": [
+          { "label": "Beyond Emptiness" },
+          { "label": "The Vivid Portal" },
+          { "label": "Natural Liberation" }
+        ]
+      }
+    ]
+  },
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "Core Dzogchen Metaphors in Roaring Silence",
+      "headers": ["Metaphor", "Represents", "Practical Shift"],
+      "rows": [
+        ["Sky & Clouds", "Awareness & Thoughts", "Stop fighting thoughts; notice the space around them"],
+        ["Ocean & Waves", "Rigpa & Emotions", "Feel emotional energy without turning it into a war"],
+        ["Roaring Silence", "Alive Stillness", "Enjoy vibrant clarity inside ordinary sound and motion"]
+      ]
+    }
+  ]
+}
