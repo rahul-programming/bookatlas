@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:56:28.813275+00:00",
+  "generatedAt": "2027-01-02T04:00:54.231420+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 29,
+    "verified": 30,
     "inProgress": 0,
     "paused": 0,
-    "pending": 22,
-    "chaptersDone": 890,
+    "pending": 21,
+    "chaptersDone": 911,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-030",
-      "title": "Focused and Fearless A Meditator’s Guide to States of Deep Joy, Calm, and Clarity (Shaila Catherine)",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 21,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-031",
       "title": "How to Live Well with Chronic Pain and Illness",

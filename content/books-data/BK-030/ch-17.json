@@ -1,0 +1,102 @@
+{
+  "id": "BK-030-ch-17",
+  "order": 17,
+  "headline": "A Simple Checklist for Jhana Practice",
+  "sectionScope": "Chapter 16: Summary of Meditation Instructions",
+  "content": "Before stepping into the final part of the book on liberating insight, Shaila Catherine pauses to offer a clear, pocket-sized review of the whole journey so far. Think of this chapter as a friendly trail map you can glance at anytime you want to refresh the basics.\n\n> ==Treat jhana practice not as collecting trophies, but as a gentle refinement of letting go—and trust that your own mind is no exception to this 2,600-year-old path.==\n\n### Setting the Tone and Starting with the Breath\n\nGood concentration grows inside a mind that feels bright, spacious, simple, and relaxed. ==Guard awareness with present-moment mindfulness, keep the breath as your clear anchor, and set aside other systems so practice stays uncluttered.== Welcome every chance to release a repetitive thought or unwholesome habit.\n\nTo begin focusing, place steady, curious attention right where the breath meets you. Try counting 1–10–1 for a few minutes; if thoughts keep tugging, count repeated numbers (1, 1, 1... 2, 2, 2...) while feeling the whole breath. As hindrances fade, let gladness and delight brighten awareness.\n\n### Entering, Deepening, and Moving Beyond\n\nWhen coarse physical sensation softens into a luminous mental sign (the nimitta), shift focus to that bright steadiness and let the mind rest inside the relief of absent hindrances. From there, move gently step by step:\n\n- First jhana: resolve quietly to enter and enjoy its inward mental cohesion.\n- Second jhana: let directed and sustained thought settle, focusing with rapt interest on the nimitta.\n- Third jhana: allow strong delight (piti) to fade and rest in subtle contentment (sukha).\n- Fourth jhana: release even sukha to abide in calm, neutral equanimity.\n\nStrengthen each level without forcing—alternating broad suffusion with narrow focus, resting warmly, and stepping cleanly in and out. ==Never stop at stillness alone: let every jhana dissolve under clear attention so calm becomes a springboard for seeing life truly and living with wisdom.==",
+  "keyTerms": [
+    {
+      "term": "Relinquishment",
+      "meaning": "The core spirit of jhana practice: letting go of hindrances, tension, and coarser mental states rather than trying to accumulate spiritual prizes."
+    },
+    {
+      "term": "Counting Method",
+      "meaning": "A beginner-friendly support using 1–10–1 cycles (or repeated numbers like 1, 1, 1...) to steady wandering attention onto the breath."
+    },
+    {
+      "term": "Springboard for Insight",
+      "meaning": "Using the clarity and calm of each absorption—especially watching what is present, absent, and dissolving—to understand reality directly."
+    }
+  ],
+  "crossStreamParallels": [
+    "Using a brief, uncluttered checklist before advancing to complex stages resembles aviation pre-flight routines and surgical checklists, which reliably prevent overcomplication and keep core fundamentals steady."
+  ],
+  "keyTakeaway": "This compact summary unites the entire jhana path—simple, relaxed attitudes, steady breath and nimitta focus, gentle progression through all four absorptions, and returning each calm state back to everyday insight.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Five-Step Jhana Checklist",
+    "caption": "From simple relaxed readiness to using absorption as a doorway for insight.",
+    "nodes": [
+      {
+        "label": "Simple Attitudes",
+        "description": "Stay bright, spacious, relaxed, and trusting of letting go.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Breath & Counting",
+        "description": "Anchor attention warmly and notice hindrances fading away.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Access & Nimitta",
+        "description": "Shift softly from coarse breath sensation to bright mental light.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Four Jhanas",
+        "description": "Move gently through cohesion, delight, contentment, and equanimity.",
+        "color": "#6b5b95"
+      },
+      {
+        "label": "Insight & Life",
+        "description": "Watch each state dissolve and let calm inform daily living.",
+        "color": "#8c6d46"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "At-a-Glance Jhana Practice Checklist",
+      "caption": "Key actions for each phase of concentration practice.",
+      "headers": [
+        "Stage",
+        "Core Action",
+        "Helpful Cue"
+      ],
+      "rows": [
+        [
+          "Initial Attitudes",
+          "Simplify practice and welcome letting go",
+          "Stay bright, spacious, relaxed, and confident"
+        ],
+        [
+          "Focused Breath",
+          "Anchor on the breath and count gently",
+          "Enjoy watching unwholesome thoughts fade"
+        ],
+        [
+          "Access Concentration",
+          "Shift to the luminous counterpart sign",
+          "Notice the relief of absent hindrances"
+        ],
+        [
+          "Sequential Jhanas",
+          "Release coarser factors step by step",
+          "Move gently from first through fourth jhana"
+        ],
+        [
+          "Basis for Insight",
+          "Exit mindfully and watch states dissolve",
+          "Dedicate the sit and carry calm into life"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "One-Minute Pre-Sit Checklist",
+      "fullText": "Before starting your next meditation, silently review three simple questions: Am I keeping this practice uncomplicated? Is my mind leaning toward brightness and relaxation? Am I willing to enjoy letting go rather than forcing results? Close the session with one quiet sentence dedicating your calm to your daily life."
+    }
+  ]
+}

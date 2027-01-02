@@ -1,6 +1,6 @@
 {
   "totalBooks": 51,
-  "verifiedBooks": 29,
+  "verifiedBooks": 30,
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "books": [
     {
@@ -878,7 +878,7 @@
     },
     {
       "id": "BK-030",
-      "slug": "focused-and-fearless-a-meditator-s-guide-to-states-of-deep-j",
+      "slug": "focused-and-fearless",
       "stream": "philosophy-contemplative",
       "streamName": "Philosophy & Contemplative",
       "subtheme": "Mental Cultivation & Practice",
@@ -890,21 +890,21 @@
       ],
       "tier": 1,
       "priorityRank": 30,
-      "title": "Focused and Fearless A Meditator’s Guide to States of Deep Joy, Calm, and Clarity (Shaila Catherine)",
-      "author": "Unknown",
+      "title": "Focused and Fearless: A Meditator's Guide to States of Deep Joy, Calm, and Clarity",
+      "author": "Shaila Catherine",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local PDF (21 chapters).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/Focused and Fearless A Meditator’s Guide to States of Deep Joy, Calm, and Clarity (Shaila Catherine).pdf",
       "estimatedOrigChars": 483198,
       "minTargetChars": 144960,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 173658,
+      "actualChars": 242038,
+      "pctOfOriginal": 35.9,
       "targetChapters": 21,
-      "chaptersDone": 0,
-      "contentHash": ""
+      "chaptersDone": 21,
+      "contentHash": "09a7671e812eeb40"
     },
     {
       "id": "BK-031",
