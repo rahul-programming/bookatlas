@@ -1,0 +1,89 @@
+{
+  "ideaCards": [
+    {
+      "id": "BK-036-ic-01",
+      "type": "mental-model",
+      "title": "One Dharma, Many Skillful Vehicles",
+      "content": "Goldstein argues that Theravada, Zen, and Tibetan Buddhism are not rival religions but different cultural doorways into the exact same awakening—freeing the mind from clinging, aversion, and confusion."
+    },
+    {
+      "id": "BK-036-ic-02",
+      "type": "concept",
+      "title": "The Two Wings of Dharma: Wisdom and Compassion",
+      "content": "Just as a bird needs both wings to fly, genuine practice pairs sharp seeing of how things really are (wisdom) with an open, caring heart toward all beings (compassion)."
+    },
+    {
+      "id": "BK-036-ic-03",
+      "type": "concept",
+      "title": "Rigpa / Non-Dual Awareness Meets Vipassana",
+      "content": "Theravada trains precise noticing of changing experience, while Dzogchen and Zen point directly to the open, knowing awareness in which experience appears. Together they prevent both spacing out and over-efforting."
+    },
+    {
+      "id": "BK-036-ic-04",
+      "type": "mental-model",
+      "title": "Holding Teachings Lightly",
+      "content": "The Buddha compared the Dharma to a raft for crossing a river: useful for getting to the far shore, clumsy if you strap it to your back forever. Maturity means testing every view by whether it relieves suffering."
+    },
+    {
+      "id": "BK-036-ic-05",
+      "type": "commentary-debate",
+      "title": "Unity vs. Loss of Lineage Depth",
+      "content": "Some teachers worry that blending traditions creates a shallow 'spiritual buffet.' Goldstein counters that respecting each lineage's rigor while staying open to complementary insights deepens rather than dilutes practice."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Raft Across the River",
+      "explanation": "A raft carries you safely to the far shore of freedom. Once you arrive, you leave it on the bank instead of hauling it around out of attachment."
+    },
+    {
+      "title": "Clear Sky and Passing Clouds",
+      "explanation": "Thoughts, moods, and beliefs shift like clouds across the sky. Practice helps us notice the clouds clearly without forgetting the open sky that holds them."
+    },
+    {
+      "title": "Two Wings of a Bird",
+      "explanation": "Wisdom without compassion can turn cold and detached; compassion without wisdom can collapse into burnout. Both wings must grow strong together."
+    }
+  ],
+  "mindMap": {
+    "label": "One Dharma",
+    "children": [
+      {
+        "label": "Three Traditions",
+        "children": [
+          { "label": "Theravada (Vipassana)" },
+          { "label": "Zen (Direct Presence)" },
+          { "label": "Tibetan (Dzogchen & Compassion)" }
+        ]
+      },
+      {
+        "label": "Core Shared Path",
+        "children": [
+          { "label": "Ethics & Integrity" },
+          { "label": "Concentration & Calm" },
+          { "label": "Wisdom & Emptiness" }
+        ]
+      },
+      {
+        "label": "Everyday Awakening",
+        "children": [
+          { "label": "Freedom from Clinging" },
+          { "label": "Openhearted Service" },
+          { "label": "Western Dharma Synthesis" }
+        ]
+      }
+    ]
+  },
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "Complementary Strengths of the Three Buddhist Streams",
+      "headers": ["Tradition", "Signature Strength", "Risk If Isolated"],
+      "rows": [
+        ["Theravada", "Clear, grounded maps of mindfulness and ethics", "Can feel overly analytical or dry"],
+        ["Zen", "Direct, unadorned presence in ordinary life", "Can blur into vague anti-intellectualism"],
+        ["Tibetan", "Vast compassion, vivid visualization, non-dual awareness", "Can feel complex or overly ornate"]
+      ]
+    }
+  ]
+}

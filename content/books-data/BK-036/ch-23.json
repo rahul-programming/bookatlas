@@ -1,0 +1,76 @@
+{
+  "id": "BK-036-ch-23",
+  "order": 23,
+  "headline": "Advance Praise for One Dharma",
+  "sectionScope": "Back Cover Endorsements & Publication Details",
+  "content": "### Voices Welcoming One Dharma\n\nThe back cover gathers warm praise from fellow teachers and writers who watched Buddhism take root in the West:\n\n- Clarity and mapmaking:\n  - Daniel Goleman calls it a brilliant map and American root text.\n  - Sylvia Boorstein praises its clear, orderly, authoritative voice.\n  - Bhante Henepola Gunaratana calls it a heartening handbook of the Buddha's central truth.\n- Bridging East and West:\n  - Coleman Barks compares it to a medieval bridge where pilgrims rest in openhearted emptiness.\n  - Jack Kornfield calls it a wise, mature vision destined to be a classic.\n- Heart and accessibility:\n  - Sharon Salzberg highlights its courage and integrity for Buddhist and non-Buddhist readers alike.\n  - Natalie Goldberg recommends it to her students, and Stephen Levine calls it a master class.\n\n> ==These voices celebrate a clear, grounded bridge between ancient lineages and everyday Western life.==\n\nPublished under ISBN 0-06-251700-7 ($24.95, Buddhism), One Dharma welcomes anyone drawn to the shared heart of awakening.",
+  "keyTerms": [
+    {
+      "term": "Root Text",
+      "meaning": "Daniel Goleman's description of One Dharma as a foundational guide for emerging American Buddhism."
+    },
+    {
+      "term": "Bridge Between East and West",
+      "meaning": "Coleman Barks's image of a meeting place where ancient traditions and modern readers rest in shared silence and openness."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Theravada",
+      "concept": "Central Truth of the Buddha",
+      "relation": "Affirmed by Bhante Gunaratana as staying true to the core message of liberation."
+    },
+    {
+      "stream": "Poetry & Mysticism",
+      "concept": "Openhearted Emptiness",
+      "relation": "Honored by Coleman Barks and Stephen Levine as a living, welcoming refuge."
+    }
+  ],
+  "keyTakeaway": "Acclaimed teachers and writers celebrate One Dharma as a clear, grounded, and welcoming bridge between ancient Buddhist lineages and modern life.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Readers Describe One Dharma",
+    "nodes": [
+      {
+        "label": "Clear Map",
+        "description": "Orderly, precise guidance across traditions",
+        "color": "#1d4ed8"
+      },
+      {
+        "label": "Living Bridge",
+        "description": "Connects East and West with warmth and depth",
+        "color": "#0284c7"
+      },
+      {
+        "label": "For Everyone",
+        "description": "Serves beginners, adepts, and non-Buddhists alike",
+        "color": "#0d9488"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Endorsements at a Glance",
+      "headers": ["Endorser", "Core Appreciation"],
+      "rows": [
+        ["Daniel Goleman", "Brilliant map and American root text"],
+        ["Jack Kornfield", "Lucid, wise, mature vision of Buddhism"],
+        ["Coleman Barks", "A bridge uniting East and West in openhearted emptiness"],
+        ["Sharon Salzberg", "Courageous, grounded, full of integrity for all readers"],
+        ["Bhante Henepola Gunaratana", "Clear handbook of the Buddha's central truth"]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Write Your Own One-Sentence Recommendation",
+      "fullText": "After finishing One Dharma, imagine a friend asking what the book is really about. Pause for a moment and write one honest, plain sentence describing what stayed with you most—whether a teaching, a story, or a quiet shift in how you pay attention.",
+      "steps": [
+        "Take a slow breath and recall the single chapter or image that spoke most strongly to you.",
+        "Describe it in one warm, everyday sentence free of jargon.",
+        "Notice how putting the Dharma in your own words brings it closer to daily life."
+      ]
+    }
+  ]
+}
