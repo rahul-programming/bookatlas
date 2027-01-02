@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:42:18.935349+00:00",
+  "generatedAt": "2027-01-02T08:43:43.551941+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 31,
+    "verified": 32,
     "inProgress": 0,
     "paused": 0,
-    "pending": 20,
-    "chaptersDone": 962,
+    "pending": 19,
+    "chaptersDone": 982,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-032",
-      "title": "Lovingkindness: The Revolutionary Art of Happiness",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 20,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-033",
       "title": "and Your Life - Kabat-Zinn, Jon",

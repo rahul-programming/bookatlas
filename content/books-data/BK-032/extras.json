@@ -1,0 +1,121 @@
+{
+  "ideaCards": [
+    {
+      "id": "BK-032-ic-01",
+      "type": "mental-model",
+      "title": "Metta as Unconditional Friendship",
+      "content": "Lovingkindness (metta) is not sentimental affection or clinging. It is an unwavering, spacious willingness to wish well to all beings—starting with ourselves—without demanding perfection or specific outcomes."
+    },
+    {
+      "id": "BK-032-ic-02",
+      "type": "concept",
+      "title": "The Four Brahmaviharas (Divine Abodes)",
+      "content": "Buddhist psychology names four boundless heart qualities that support one another: lovingkindness (metta), compassion (karuna), sympathetic joy (mudita), and equanimity (upekkha). Together they form a complete emotional refuge."
+    },
+    {
+      "id": "BK-032-ic-03",
+      "type": "mental-model",
+      "title": "Near Enemies vs. Far Enemies",
+      "content": "Every heart quality has an obvious opposite (far enemy) and a sneaky look-alike (near enemy). Lovingkindness is undermined by anger (far) and selfish attachment (near); compassion by cruelty (far) and pity (near); sympathetic joy by envy (far) and superficial exhilaration (near); equanimity by anxiety/clinging (far) and cold indifference (near)."
+    },
+    {
+      "id": "BK-032-ic-04",
+      "type": "concept",
+      "title": "The Widening Circles of Practice",
+      "content": "Traditional metta practice trains the heart step by step: first toward oneself, then a benefactor, a beloved friend, a neutral person, a difficult person, and finally all beings everywhere without boundary."
+    },
+    {
+      "id": "BK-032-ic-05",
+      "type": "commentary-debate",
+      "title": "Why Begin Lovingkindness with Ourselves?",
+      "content": "Many Western practitioners hesitate to direct wishes of safety and peace to themselves, fearing selfishness. Salzberg explains that self-hatred blocks genuine care for others; learning to treat ourselves as a friend softens the inner critic and creates a stable base for universal love."
+    },
+    {
+      "id": "BK-032-ic-06",
+      "type": "cross-stream",
+      "title": "Equanimity as Balance, Not Numbness",
+      "content": "Like Stoic steadiness and contemplative detachment across wisdom traditions, upekkha does not mean withdrawing from the world. It means holding both joy and sorrow in a wide, calm awareness without losing compassion."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "A Mother Protecting Her Only Child",
+      "explanation": "From the Metta Sutta: just as a mother naturally protects her only child even at the risk of her own life, we cultivate a boundless, protective goodwill toward all living beings."
+    },
+    {
+      "title": "Watering Seeds in a Garden",
+      "explanation": "Our minds hold seeds of anger, fear, kindness, and joy. Practicing metta phrases repeatedly waters the wholesome seeds until they become our default emotional climate rather than a rare exception."
+    },
+    {
+      "title": "A Handful of Salt in a River vs. a Cup",
+      "explanation": "The same pain or offense tastes unbearably bitter in a small cup of water (a tight, contracted heart) yet barely changes the taste of a flowing river (a vast, open heart strengthened by lovingkindness)."
+    },
+    {
+      "title": "Walking Through a Forest Without Shoes",
+      "explanation": "Trying to eliminate every sharp person or painful circumstance in the world is like trying to cover the whole earth with leather. Training the heart in equanimity and metta is like putting on sturdy shoes."
+    }
+  ],
+  "mindMap": {
+    "label": "Lovingkindness",
+    "children": [
+      {
+        "label": "Foundations of Metta",
+        "children": [
+          { "label": "Relearning Loveliness" },
+          { "label": "Self-Friendliness" },
+          { "label": "Classic Metta Phrases" }
+        ]
+      },
+      {
+        "label": "Working with Resistance",
+        "children": [
+          { "label": "Hindrances & Doubt" },
+          { "label": "Anger & Aversion" },
+          { "label": "Forgiveness Practice" }
+        ]
+      },
+      {
+        "label": "The Four Brahmaviharas",
+        "children": [
+          { "label": "Lovingkindness (Metta)" },
+          { "label": "Compassion (Karuna)" },
+          { "label": "Sympathetic Joy (Mudita)" },
+          { "label": "Equanimity (Upekkha)" }
+        ]
+      },
+      {
+        "label": "Living Love in the World",
+        "children": [
+          { "label": "Generosity (Dana)" },
+          { "label": "Ethical Integrity (Sila)" },
+          { "label": "Everyday Service" }
+        ]
+      }
+    ]
+  },
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "The Four Brahmaviharas with Near and Far Enemies",
+      "headers": ["Quality (Pali)", "Core Attitude", "Near Enemy (Look-alike)", "Far Enemy (Opposite)"],
+      "rows": [
+        ["Lovingkindness (Metta)", "Boundless friendliness & goodwill", "Selfish attachment / clinging", "Anger & ill-will"],
+        ["Compassion (Karuna)", "Trembling of the heart at suffering", "Pity / overwhelmed grief", "Cruelty & indifference to pain"],
+        ["Sympathetic Joy (Mudita)", "Delight in others' happiness", "Giddy excitement / hypocrisy", "Envy & resentment"],
+        ["Equanimity (Upekkha)", "Spacious balance & steadiness", "Cold indifference / numbness", "Anxiety, craving & aversion"]
+      ]
+    },
+    {
+      "title": "Classic Sequence of Metta Recipients",
+      "headers": ["Stage", "Focus", "Why It Matters"],
+      "rows": [
+        ["1", "Oneself", "Heals self-judgment and grounds love in direct experience"],
+        ["2", "Benefactor", "Opens natural gratitude toward someone who wished us well"],
+        ["3", "Beloved Friend", "Strengthens warmth without heavy attachment"],
+        ["4", "Neutral Person", "Dissolves habit of ignoring ordinary passersby"],
+        ["5", "Difficult Person", "Softens resentment and frees us from carrying anger"],
+        ["6", "All Beings", "Expands care evenly across every living creature"]
+      ]
+    }
+  ]
+}

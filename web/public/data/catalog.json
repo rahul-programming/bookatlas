@@ -1,6 +1,6 @@
 {
   "totalBooks": 51,
-  "verifiedBooks": 31,
+  "verifiedBooks": 32,
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "books": [
     {
@@ -954,17 +954,17 @@
       "author": "Sharon Salzberg",
       "focus": "Chapter-by-chapter >=30% visual summary of Sharon Salzberg's classic guide to lovingkindness (metta), compassion, sympathetic joy, and equanimity (20 sections).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/Lovingkindness  the revolutionary art of happiness (Sharon Salzberg, Jon Kabat-Zinn).pdf",
       "estimatedOrigChars": 369506,
       "minTargetChars": 110852,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 135700,
+      "actualChars": 204608,
+      "pctOfOriginal": 36.7,
       "targetChapters": 20,
-      "chaptersDone": 0,
-      "contentHash": ""
+      "chaptersDone": 20,
+      "contentHash": "2c5d270a987f04f1"
     },
     {
       "id": "BK-033",
