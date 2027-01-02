@@ -1,0 +1,123 @@
+{
+  "ideaCards": [
+    {
+      "id": "BK-034-ic-01",
+      "type": "mental-model",
+      "title": "The Seven Stages of the Basic Method",
+      "content": "Ajahn Brahm maps a clear progression into deep stillness: present-moment awareness, silent present-moment awareness, silent awareness of the breath, full sustained attention on the breath, the beautiful breath, the luminous nimitta, and full absorption in jhana."
+    },
+    {
+      "id": "BK-034-ic-02",
+      "type": "concept",
+      "title": "The Five Hindrances as Workshop Leaks",
+      "content": "Sensory desire, ill will, sloth and torpor, restlessness and remorse, and doubt sap mental energy like leaks in a bucket. Recognizing them gently—with kindness instead of fighting—starves them naturally."
+    },
+    {
+      "id": "BK-034-ic-03",
+      "type": "concept",
+      "title": "The Gatekeeper of Mindfulness",
+      "content": "True mindfulness sits like a watchful gatekeeper at the door of the present moment, politely declining thoughts of past and future so the mind can settle into effortless, bright stillness (samadhi)."
+    },
+    {
+      "id": "BK-034-ic-04",
+      "type": "mental-model",
+      "title": "Letting Go Is the Secret Engine",
+      "content": "Deep meditation is not achieved by grinding effort or forcing focus. It unfolds by dropping burdens one by one—past and future, inner chatter, body discomfort, and finally the subtle urge to control the experience."
+    },
+    {
+      "id": "BK-034-ic-05",
+      "type": "commentary-debate",
+      "title": "Samatha vs. Vipassana: Two Wings of One Bird",
+      "content": "Ajahn Brahm argues against splitting calm (samatha) and insight (vipassana) into rival camps. Deep stillness polishes the mind into a clear, powerful microscope through which impermanence, suffering, and non-self become unmistakably obvious."
+    },
+    {
+      "id": "BK-034-ic-06",
+      "type": "cross-stream",
+      "title": "The Nimitta and Absorbed Flow",
+      "content": "When the mind becomes completely still around the 'beautiful breath,' an inner visual sign of radiance (nimitta) can appear—mirroring contemplative accounts of inner light and effortless unity across traditions."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Donkey and the Rope",
+      "explanation": "Trying to yank a stubborn mind into stillness is like pulling on a restless donkey. When you gently let the rope go slack and offer patience, calm settles in on its own."
+    },
+    {
+      "title": "The Gatekeeper at the City Door",
+      "explanation": "Mindfulness stands guard at the entrance to the present moment, letting in only what is happening right now and turning away daydreams of yesterday and tomorrow."
+    },
+    {
+      "title": "The Muddy Lake Clearing on Its Own",
+      "explanation": "Stirring the mind with frantic effort keeps the water cloudy. Sitting completely still allows the silt of restlessness and doubt to sink to the bottom until clarity shines through."
+    },
+    {
+      "title": "Stepping Out of the Suit of Armor",
+      "explanation": "Deep meditation teaches us to unbuckle the heavy armor of control, worry, and ego we wear all day, discovering the light, blissful freedom waiting underneath."
+    }
+  ],
+  "mindMap": {
+    "label": "Mindfulness, Bliss, and Beyond",
+    "children": [
+      {
+        "label": "Basic Method (Stages 1–7)",
+        "children": [
+          { "label": "Present-Moment Silence" },
+          { "label": "The Beautiful Breath" },
+          { "label": "The Luminous Nimitta" },
+          { "label": "Jhana Absorption" }
+        ]
+      },
+      {
+        "label": "Overcoming Hindrances",
+        "children": [
+          { "label": "Desire & Ill Will" },
+          { "label": "Sloth & Restlessness" },
+          { "label": "Doubt & Letting Be" }
+        ]
+      },
+      {
+        "label": "The Jhanas & Beyond",
+        "children": [
+          { "label": "Four Material Jhanas" },
+          { "label": "Four Immaterial Jhanas" },
+          { "label": "Cessation & Bliss" }
+        ]
+      },
+      {
+        "label": "Liberating Insight",
+        "children": [
+          { "label": "Impermanence & Non-Self" },
+          { "label": "Dependent Origination" },
+          { "label": "Enlightenment & Compassion" }
+        ]
+      }
+    ]
+  },
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "The Seven Stages of Ajahn Brahm's Basic Method",
+      "headers": ["Stage", "Name", "Core Focus"],
+      "rows": [
+        ["1", "Present-Moment Awareness", "Let go of past and future; rest fully in now"],
+        ["2", "Silent Present-Moment Awareness", "Drop inner commentary; enjoy quiet knowing"],
+        ["3", "Silent Awareness of the Breath", "Let the breath sit naturally inside silent awareness"],
+        ["4", "Full Sustained Attention on the Breath", "Watch every micro-moment of each in- and out-breath"],
+        ["5", "The Beautiful Breath", "Sense the breath becoming soft, pleasant, and luminous"],
+        ["6", "The Nimitta", "Rest gently with the radiant inner sign of stillness"],
+        ["7", "Jhana", "Merge completely into effortless, blissful absorption"]
+      ]
+    },
+    {
+      "title": "The Five Hindrances and Gentle Remedies",
+      "headers": ["Hindrance", "How It Feels", "Practical Remedy"],
+      "rows": [
+        ["Sensory Desire", "Craving pleasant sights, sounds, or treats", "Notice its fleeting, unsatisfying hook; enjoy quiet contentment"],
+        ["Ill Will", "Frustration, resentment, or judging the sit", "Offer loving-kindness and open the door of the heart wide"],
+        ["Sloth & Torpor", "Drowsiness, heaviness, fog", "Sit upright, brighten attention, arouse joyful interest"],
+        ["Restlessness & Remorse", "Racing thoughts, fidgeting, guilt", "Slow down, forgive the past, rest in simple bodily stillness"],
+        ["Doubt", "Questioning the method or your ability", "Trust the process, gather clear guidance, keep practicing"]
+      ]
+    }
+  ]
+}
