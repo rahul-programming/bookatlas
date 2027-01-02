@@ -954,9 +954,7 @@ export function BookReader({
                         <RichProse
                           content={
                             ex.fullText ||
-                            (Array.isArray((ex as { steps?: string[] }).steps)
-                              ? (ex as { steps: string[] }).steps.map((s) => `- ${s}`).join("\n")
-                              : "")
+                            (Array.isArray(ex.steps) ? ex.steps.map((s) => `- ${s}`).join("\n") : "")
                           }
                           highlights={[]}
                           onRemoveHighlight={() => {}}
