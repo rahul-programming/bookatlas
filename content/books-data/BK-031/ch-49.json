@@ -1,0 +1,44 @@
+{
+  "id": "BK-031-ch-49",
+  "order": 49,
+  "headline": "About the Author & Companion Reading",
+  "sectionScope": "Author Biography and Recommended Companion Books by Toni Bernhard",
+  "content": "Toni Bernhard is an award-winning author and longtime Buddhist practitioner whose gentle voice grew directly out of lived experience. In 2001, she fell ill on a trip to Paris with what doctors initially called an acute viral infection—and she never recovered. Illness forced her to retire from her career as a law professor and six-year dean of students at the University of California, Davis.\n\n### Where to Keep Reading\n\nToday she lives in Davis with her husband, Tony, and their gray lab, Scout, writing her Psychology Today blog, \"Turning Straw Into Gold.\" ==Her life's work turns the quiet honesty of living at home with illness into practical comfort for thousands of readers.== If this book helped you, her companion titles continue the journey:\n\n- How to Be Sick — a Buddhist-inspired guide for the chronically ill and their caregivers.\n- How to Wake Up — a warm guide to navigating joy and sorrow for anyone, sick or well.\n- Her online reflections at tonibernhard.com and \"Turning Straw Into Gold.\"\n\n==You do not have to read everything at once—one short chapter or blog post on a tough day is more than enough.==",
+  "keyTerms": [
+    {
+      "term": "Turning Straw Into Gold",
+      "meaning": "The title of Toni Bernhard's Psychology Today blog, capturing her knack for finding wisdom inside unwanted hardship."
+    },
+    {
+      "term": "Companion guide",
+      "meaning": "Bernhard's earlier book How to Be Sick, written for both chronically ill people and their caregivers."
+    }
+  ],
+  "crossStreamParallels": "Much like memoirists who turn personal loss into practical guides, Bernhard translates a disrupted academic career into plain, compassionate teaching that meets readers right on the couch.",
+  "keyTakeaway": "Toni Bernhard writes not from theory alone, but from more than a decade of lived chronic illness—offering calm companion books and short reflections you can dip into anytime.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Toni Bernhard's Path to Writing",
+    "caption": "How an unexpected illness grew into a body of compassionate teaching.",
+    "nodes": [
+      {
+        "label": "Early 1990s",
+        "description": "Begins practicing Buddhism while teaching law at UC Davis.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "2001",
+        "description": "Falls ill on a trip to Paris and eventually retires from academia.",
+        "color": "#8c6d62"
+      },
+      {
+        "label": "Books & Blog",
+        "description": "Publishes How to Be Sick, How to Wake Up, and Turning Straw Into Gold.",
+        "color": "#5b8e7d"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

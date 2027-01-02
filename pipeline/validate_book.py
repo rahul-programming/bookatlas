@@ -215,6 +215,9 @@ def validate_one(book_meta: dict, existing_state: dict) -> tuple[bool, list[str]
             errors.extend(validate_chart(chart, f"{label}/chart-{i}"))
         for i, table in enumerate(ch.get("tables", []), start=1):
             errors.extend(validate_table(table, f"{label}/table-{i}"))
+        for i, ex in enumerate(ch.get("exercises", []), start=1):
+            if not isinstance(ex, dict) or not isinstance(ex.get("fullText"), str) or not ex.get("fullText", "").strip():
+                errors.append(f"{label}/exercise-{i}: missing non-empty string 'fullText'")
         style_errs, style_warns = validate_style(ch, label)
         errors.extend(style_errs)
         warnings.extend(style_warns)
@@ -240,6 +243,13 @@ def validate_one(book_meta: dict, existing_state: dict) -> tuple[bool, list[str]
         errors.append(f"{bid}: total prose {ch_content_total:,} < 30% floor {min_total:,}")
     if not extras_file.exists():
         errors.append(f"{bid}: missing extras.json")
+    else:
+        for i, c in enumerate(extras.get("ideaCards", []), start=1):
+            if not isinstance(c, dict) or not c.get("type") or not c.get("content"):
+                errors.append(f"{bid}/ideaCards[{i}]: missing 'type' or 'content'")
+        for i, a in enumerate(extras.get("textualAnalogies", []), start=1):
+            if not isinstance(a, dict) or not a.get("explanation"):
+                errors.append(f"{bid}/textualAnalogies[{i}]: missing 'explanation'")
 
     actual_total = count_substantive_chars(meta) + count_substantive_chars(loaded_chapters) + count_substantive_chars(extras)
     pct = round((ch_content_total / est_orig) * 100, 1) if est_orig else 0.0

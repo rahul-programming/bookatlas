@@ -1,0 +1,40 @@
+{
+  "id": "BK-031-ch-50",
+  "order": 50,
+  "headline": "Mindful Reading & Further Exploration",
+  "sectionScope": "Publisher Note: Where to Find More Classic and Practical Mindfulness Works",
+  "content": "This book was brought to readers by Wisdom Publications, a nonprofit publisher dedicated to classic and contemporary Buddhist books as well as practical works on mindfulness.\n\n==Mindful reading is never a race; one gentle page can carry you through a whole afternoon.== For readers wishing to explore related books on compassion, equanimity, and calm daily practice, their catalog offers accessible guides at wisdompubs.org.\n\n==Keeping a small shelf of comforting books nearby makes it easier to reach for kindness instead of worry on low-energy days.==",
+  "keyTerms": [
+    {
+      "term": "Practical mindfulness",
+      "meaning": "Down-to-earth books and practices focused on bringing calm awareness into ordinary daily life."
+    }
+  ],
+  "crossStreamParallels": "Bibliotherapy—the quiet use of comforting, trustworthy books—works best when you treat reading like a warm tea break rather than a homework assignment.",
+  "keyTakeaway": "Keep a few steady, compassionate books on mindfulness within reach so you always have a gentle voice nearby on hard days.",
+  "diagram": {
+    "type": "flow",
+    "title": "A Gentle Way to Keep Reading",
+    "caption": "Three simple steps to build a comforting bookshelf.",
+    "nodes": [
+      {
+        "label": "Choose Kind Voices",
+        "description": "Pick practical, non-judgmental books on mindfulness and self-compassion.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Read in Small Sips",
+        "description": "Enjoy a single page or paragraph whenever energy allows.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Bookmark Comfort",
+        "description": "Save favorite lines to revisit easily on tough afternoons.",
+        "color": "#d48a4b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

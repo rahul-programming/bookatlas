@@ -1,0 +1,47 @@
+{
+  "id": "BK-031-ch-02",
+  "order": 2,
+  "headline": "Meet Your Guide: Warmth, Honesty, and Heart Wisdom",
+  "sectionScope": "Overview and Author Note: Why Toni Bernhard Writes for the Chronically Ill",
+  "content": "Chronic pain and illness touch every corner of daily life—from shaken careers and strained relationships to quiet battles with self-blame and isolation.\n\n> ==You will feel accompanied, understood, and guided by the heart wisdom of a trustworthy friend who knows this road firsthand.==\n\nThrough practical, everyday examples, Toni Bernhard shows how mindfulness, equanimity, and compassion help you make peace with a life turned upside down. Author of the award-winning How to Be Sick and How to Wake Up, as well as the Psychology Today blog Turning Straw Into Gold, she offers ==warm, honest, unflinching guidance== without pretending the road is easy.",
+  "keyTerms": [
+    {
+      "term": "Equanimity",
+      "meaning": "A calm, balanced steadiness of heart that helps you stay grounded through the ups and downs of chronic illness."
+    }
+  ],
+  "crossStreamParallels": [
+    "Peer-led health support shows that people learn and heal most readily from a fellow traveler who shares real struggles with warmth and honesty rather than distant perfection."
+  ],
+  "keyTakeaway": "Toni Bernhard draws directly on her own lived experience with chronic illness to offer grounded, trustworthy tools in mindfulness, equanimity, and compassion.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Pillars of Toni Bernhard's Voice",
+    "caption": "What gives this guide its gentle, reliable tone.",
+    "nodes": [
+      {
+        "label": "Warmth & Honesty",
+        "description": "Speaks candidly about career loss, self-blame, and isolation without false cheer.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Practical Mindfulness",
+        "description": "Shares down-to-earth examples rooted in equanimity and compassion.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Lived Experience",
+        "description": "Guided by the author of How to Be Sick, How to Wake Up, and Turning Straw Into Gold.",
+        "color": "#d48a4b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Welcome a Gentle Guide",
+      "fullText": "Notice what it feels like to read someone who is not lecturing from above, but sitting beside you on the couch. Set a soft intention to keep only what genuinely helps you breathe a little easier."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "BK-031-ch-33",
+  "order": 33,
+  "headline": "Beware of 'Good Old Days Syndrome'",
+  "sectionScope": "Chapter 29: Seeing Past Memories Clearly So Nostalgia Does Not Steal the Present",
+  "content": "Even after years of adjusting to chronic illness, Toni Bernhard still catches herself falling into a mental trap she calls \"Good Old Days Syndrome.\" When it hits, she puts her pre-illness life on a shining pedestal—telling herself that working at the law school was always pure joy, family life was ideal, and she was free to go anywhere she pleased.\n\n> ==Remembrance of things past is not necessarily the remembrance of things as they were. — Marcel Proust==\n\n### Checking the Facts of the Past\n\nWhen Bernhard looks honestly at those memories, the glossy filter fades:\n\n- Being a law professor brought heavy workloads and grading drudgery, and as dean of students she once even needed police protection from a troubled student.\n- Family life was deeply loving, yet it still came with stress, conflicts, and ongoing disagreements.\n- Even before illness, she could never simply go anywhere at will whenever she wanted.\n\nRealizing that her old life held both easy days and hard days helps her stop distorting the past in ways that make today feel bleak.\n\n### Nostalgia for Other Eras\n\nPeople do the same thing with history. News anchors romanticize the 1950s as a \"sweet, innocent era,\" forgetting Red-baiting and laws that would have banned Bernhard's own children from marrying their partners of different races. Her own nostalgic decade, the 1960s, held music and flower power—right alongside police dogs and fire hoses turned on peaceful child protesters in Birmingham in 1963.\n\nOlder decades also lacked simple vaccines and antibiotics; a family friend from the 1930s could not even play outside in winter after a mild sniffle for fear of fatal infection. Even the feeling of being rushed is timeless: Laura Ingalls Wilder complained in 1924—from a rural Missouri farm—that everyone was hurrying, cluttered, and harassed with \"no time for anything anymore.\"\n\n### The Pharmacy Encounter\n\nBernhard noticed this syndrome again after running into an old acquaintance at the pharmacy. They hugged and chatted for fifteen minutes. Afterward, a wave of misery washed over her as she grieved a lost, cherished friendship. Tracing her pain back to frustrated desire, she realized she was longing for a closeness that had never actually existed—they had simply shared mutual friends.\n\n==The moment she saw through the fantasy, the heavy funk lifted, leaving only a gentler, familiar sadness that she could meet with kindness.== Every era and every chapter of life mixes joys and sorrows, ups and downs.",
+  "keyTerms": [
+    {
+      "term": "Good Old Days Syndrome",
+      "meaning": "A distorted way of remembering the past as ideal and effortless, which unfairly makes the present feel miserable."
+    },
+    {
+      "term": "Frustrated desire",
+      "meaning": "The quiet craving beneath a bad mood—such as wanting a past friendship or old lifestyle to be back the way you imagine it."
+    },
+    {
+      "term": "Comes-and-goes sadness",
+      "meaning": "The natural, passing grief over real losses that softens with self-kindness, unlike the heavier misery created by fantasy."
+    }
+  ],
+  "crossStreamParallels": "Memory researchers call this the 'rosy retrospection' bias: the brain routinely fades mundane frustrations and magnifies pleasant highlights when recalling earlier years, tricking us into comparing a real today against an edited highlight reel.",
+  "keyTakeaway": "Watch out for 'Good Old Days Syndrome'—no past era, friendship, or pre-illness life was ever purely perfect, and seeing memories clearly releases you from unnecessary misery in the present.",
+  "diagram": {
+    "type": "cycle",
+    "title": "Breaking the Good Old Days Cycle",
+    "caption": "How reality-checking nostalgia softens unnecessary grief.",
+    "nodes": [
+      {
+        "label": "Idealize the Past",
+        "description": "Mind edits out hard parts and remembers an old life or era as flawless.",
+        "color": "#8c6d62"
+      },
+      {
+        "label": "Feel Miserable Today",
+        "description": "Comparing real limitations to a fantasy triggers a heavy, stuck mood.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Trace & Fact-Check",
+        "description": "Ask what you are longing for and recall the real ups and downs of back then.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Meet Today Kindly",
+        "description": "Let the funk lift and tend any real, passing sadness with warmth.",
+        "color": "#5b8e7d"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Fantasy vs. Reality of the 'Good Old Days'",
+      "caption": "Examples Bernhard uses to puncture idealized memories.",
+      "headers": [
+        "Nostalgic Memory",
+        "What We Forget"
+      ],
+      "rows": [
+        [
+          "Pre-illness career was pure joy",
+          "Heavy workloads, grading drudgery, and a threatening student"
+        ],
+        [
+          "The 'sweet, innocent' 1950s",
+          "Red-baiting and laws banning interracial marriage"
+        ],
+        [
+          "Carefree 1960s flower power",
+          "Brutal violence against peaceful civil rights protesters in 1963"
+        ],
+        [
+          "Slower pace of early 1900s",
+          "Laura Ingalls Wilder called 1924 hurried and cluttered"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Balance One Nostalgic Memory",
+      "fullText": "Think of one pre-illness season or old relationship you tend to put on a pedestal. Gently list two genuinely good memories from that time, then add two ordinary frustrations or stresses that were also part of the picture—just to see the whole truth with kindness."
+    }
+  ]
+}

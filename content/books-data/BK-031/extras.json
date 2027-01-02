@@ -1,0 +1,139 @@
+{
+  "ideaCards": [
+    {
+      "title": "Two Layers of Suffering",
+      "category": "Core Insight",
+      "front": "What can we change even when physical pain won't stop?",
+      "back": "The added emotional suffering—frustration, self-blame, fear of the future—that multiplies raw symptoms into misery.",
+      "id": "IC-01",
+      "type": "concept",
+      "content": "What can we change even when physical pain won't stop? The added emotional suffering—frustration, self-blame, fear of the future—that multiplies raw symptoms into misery."
+    },
+    {
+      "title": "Kindness First",
+      "category": "Self-Compassion",
+      "front": "What is Toni Bernhard's simplest response to a flare-up?",
+      "back": "Treat yourself the way you would care for a dear friend who is hurting: drop the harsh inner critic and offer gentle steadiness.",
+      "id": "IC-02",
+      "type": "mental-model",
+      "content": "What is Toni Bernhard's simplest response to a flare-up? Treat yourself the way you would care for a dear friend who is hurting: drop the harsh inner critic and offer gentle steadiness."
+    },
+    {
+      "title": "Joy Inside Limits",
+      "category": "Meaning",
+      "front": "Can life still hold warmth and purpose with limited energy?",
+      "back": "Yes—small joys, quiet gratitude, honest connection, and mindful presence do not require a perfect body.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "Can life still hold warmth and purpose with limited energy? Yes—small joys, quiet gratitude, honest connection, and mindful presence do not require a perfect body."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Weather Passing Through",
+      "source": "Mindful Illness Practice",
+      "summary": "Symptoms, moods, and flare-ups behave like shifting weather—some days stormy, some mild—while awareness can stay steady and kind.",
+      "explanation": "Symptoms, moods, and flare-ups behave like shifting weather—some days stormy, some mild—while awareness can stay steady and kind. (Mindful Illness Practice)"
+    }
+  ],
+  "mindMap": {
+    "label": "Living Well With Illness",
+    "children": [
+      {
+        "label": "Inner Peace",
+        "children": [
+          {
+            "label": "Acceptance Without Resignation"
+          },
+          {
+            "label": "Self-Compassion"
+          },
+          {
+            "label": "Letting Go of 'Old Me'"
+          }
+        ]
+      },
+      {
+        "label": "Difficult Moments",
+        "children": [
+          {
+            "label": "Pain & Flare-Ups"
+          },
+          {
+            "label": "Guilt, Grief & Fear"
+          },
+          {
+            "label": "Zero-Energy Days"
+          }
+        ]
+      },
+      {
+        "label": "Relationships & Joy",
+        "children": [
+          {
+            "label": "Family & Friends"
+          },
+          {
+            "label": "Gentle Boundaries"
+          },
+          {
+            "label": "Small Everyday Joys"
+          }
+        ]
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "donut",
+      "title": "Core Focus of How to Live Well",
+      "caption": "Balance of compassion, practical skills, relationships, and everyday meaning.",
+      "data": [
+        {
+          "label": "Self-Compassion & Peace",
+          "value": 35,
+          "color": "emerald"
+        },
+        {
+          "label": "Working with Pain/Emotions",
+          "value": 25,
+          "color": "teal"
+        },
+        {
+          "label": "Relationships & Boundaries",
+          "value": 20,
+          "color": "blue"
+        },
+        {
+          "label": "Joy & Meaning",
+          "value": 20,
+          "color": "amber"
+        }
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "Gentle Reframes for Hard Health Days",
+      "caption": "Simple shifts from Toni Bernhard's practical guide.",
+      "headers": [
+        "Painful Thought",
+        "Mindful Reframe"
+      ],
+      "rows": [
+        [
+          "I used to do so much more",
+          "This body is doing its best today"
+        ],
+        [
+          "I'm a burden to everyone",
+          "Letting others help builds shared care"
+        ],
+        [
+          "I have to fix this right now",
+          "I can just rest gently in this moment"
+        ]
+      ]
+    }
+  ]
+}

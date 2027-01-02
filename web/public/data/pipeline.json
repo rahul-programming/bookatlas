@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:38:46.333015+00:00",
+  "generatedAt": "2027-01-02T08:39:32.840085+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 30,
+    "verified": 31,
     "inProgress": 0,
     "paused": 0,
-    "pending": 21,
-    "chaptersDone": 911,
+    "pending": 20,
+    "chaptersDone": 962,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-031",
-      "title": "How to Live Well with Chronic Pain and Illness: A Mindful Guide",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 51,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-032",
       "title": "Lovingkindness the revolutionary art of happiness (Sharon Salzberg, Jon Kabat-Zinn)",

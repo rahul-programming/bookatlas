@@ -1,0 +1,79 @@
+{
+  "id": "BK-031-ch-03",
+  "order": 3,
+  "headline": "A Gentle Roadmap Through Eight Parts of Healing",
+  "sectionScope": "Book Roadmap: How the Forty-Two Short Chapters Support Every Stage of Your Week",
+  "content": "Living well with chronic illness is never a straight line, so this book is arranged like a welcoming neighborhood you can visit one short street at a time.\n\n> ==You do not need to read from cover to cover in a rush; each short chapter stands ready for whichever challenge shows up today.==\n\n### Eight Supportive Parts\n\nAfter an opening Introduction on making peace with a life upside down, Toni Bernhard organizes forty-two gentle chapters into eight clear parts:\n\n- Part I, Skills to Help with Each Day: Practical guidance on educating loved ones, crafting a not-to-do list, asking for help, saying no, taming complaints, patience, and kindness.\n- Part II, Mindfulness as Potent Medicine: Simple mindfulness practices that ease mental suffering and gently meet physical discomfort.\n- Part III, Responding Wisely to Troubling Thoughts and Emotions: Tools for stressful thinking, the blues, bad moods, and embarrassment.\n- Part IV, Special Challenges: Help for invisible illness, family conflict, doctor visits, acute flare-ups, sleep, grief for the old life, uncertainty, and caregiver care.\n- Part V, Isolation and Loneliness: Honest reflections and mindful healing for holidays and quiet, lonely days.\n- Part VI, Enjoy the Life You Have: Moving past envy and nostalgia to slow down, savor small moments, and appreciate your body.\n- Part VII, For Family, Friends, and Caregivers: Clear guidance on what to understand, what not to say, what truly helps, and lessons for the healthy.\n- Part VIII, Last but Not Least: True confessions, heartfelt wishes, and a closing afterword.\n\nTake your time, skip around freely, and ==let whichever chapter brings your shoulders down a notch be your starting place.==",
+  "keyTerms": [
+    {
+      "term": "Not-To-Do List",
+      "meaning": "A compassionate list of habits and pressures to gently stop doing so you can protect your limited energy and peace of mind."
+    }
+  ],
+  "crossStreamParallels": [
+    "Like a well-organized field guide for travelers, modular self-care lets you turn directly to the exact tool needed for today's weather instead of demanding linear perfection."
+  ],
+  "keyTakeaway": "The book's eight parts cover daily skills, mindfulness, hard emotions, real-world challenges, loneliness, joy, and caregiver guidance in short, approachable chapters.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Arc of the Eight Parts",
+    "caption": "How the book moves from daily survival skills to deeper peace, joy, and shared understanding.",
+    "nodes": [
+      {
+        "label": "Daily Skills",
+        "description": "Parts I–II build everyday pacing, boundaries, kindness, and soothing mindfulness.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Inner Weather",
+        "description": "Part III offers steady tools for hard thoughts, sadness, bad moods, and shame.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Life Challenges",
+        "description": "Parts IV–V navigate invisible illness, doctors, sleep, uncertainty, and loneliness.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Joy & Connection",
+        "description": "Parts VI–VIII savor the life you have and bridge understanding with loved ones.",
+        "color": "#8c6d62"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Quick Guide to the Book's Eight Parts",
+      "caption": "Where to turn depending on what you need most today.",
+      "headers": [
+        "Part",
+        "Focus"
+      ],
+      "rows": [
+        [
+          "Parts I–II",
+          "Daily boundaries, pacing, kindness, and mindfulness for pain"
+        ],
+        [
+          "Part III",
+          "Working gently with hard thoughts, low moods, and embarrassment"
+        ],
+        [
+          "Parts IV–V",
+          "Navigating doctors, sleep, uncertainty, flare-ups, and loneliness"
+        ],
+        [
+          "Parts VI–VIII",
+          "Savoring life, educating loved ones, and closing reflections"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Pick One Door to Open",
+      "fullText": "Glance over the eight parts above and circle mentally the single area that feels heaviest for you right now—whether daily limits, hard emotions, doctor visits, or loneliness. Give yourself permission to begin there."
+    }
+  ]
+}

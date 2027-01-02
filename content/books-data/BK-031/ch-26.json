@@ -1,0 +1,85 @@
+{
+  "id": "BK-031-ch-26",
+  "order": 26,
+  "headline": "The Pesky Issue of Sleep",
+  "sectionScope": "Chapter 22: Why Traditional Sleep Hygiene Advice Rarely Fits a Chronically Ill Body",
+  "content": "Every week seems to bring another article on \"proper sleep hygiene.\" Those tips may help healthy sleepers, yet they often feel unrealistic—or even laughable—when your body lives by the rules of chronic illness. Toni Bernhard looks gently at the most common rules and shares what actually helps her.\n\n> ==If traditional sleep tips work for you, wonderful—keep using them. If they do not, give yourself permission to let them go without guilt.==\n\n### When the Bed Is Your Whole World\n\nStandard advice warns you never to use your bedroom for anything besides sleep and sex. That list of \"forbidden\" bedroom habits includes:\n\n- Talking on the phone or listening to the radio\n- Watching television or using a computer\n- Reading or doing any kind of work\n\nFor many chronically ill people, that rule is simply impossible. Bernhard wrote her first two books—and this one—from a four-foot space in her bed, with her printer sitting just within reach of her left arm. Her bed serves as office, craft table, dining room, entertainment spot, and dog playground all at once.\n\n### Schedules, Naps, Exercise, and TV\n\nOther classic rules run into similar trouble when pain and fatigue call the shots:\n\n- Go to bed at the same time every night: Bernhard tries, yet pain and symptoms—not the clock—decide when sleep is actually possible.\n- Skip daytime naps: Experts warn naps upset natural sleep rhythms, yet chronic illness has already upset them. Without at least one nap (and sometimes four), her body crashes like someone with the flu, bringing painful payback symptoms the next day.\n- Get aerobic exercise: That might improve sleep for healthy people, yet for most people living with chronic illness, aerobic exercise is out of the question.\n- Remove the bedroom TV: Without a television in her bedroom, Bernhard would not have seen a single movie released since 2001. Her practical compromise is turning the screen brightness way down—something her kind husband patiently accommodates.\n\n### The Gift of Fake Sleeping and Shutdowns\n\nBernhard's favorite piece of conventional advice says that if you cannot fall asleep—or wake up at night—for 15 to 20 minutes, you should get up and move to another room for half an hour. For her, getting comfortable and waiting for symptoms to quiet down takes 45 to 60 minutes on a good night.\n\nMore importantly, she discovered that leaving bed makes the next day much harder. ==Instead, she practices \"fake sleeping\": lying still in her usual sleeping position and quietly pretending to sleep.== She later learned that countless readers with chronic illness rely on the same trick.\n\nShe even uses \"fake napping\" when symptoms block daytime sleep. Lying still for an hour or two gives her body a restorative \"shutdown,\" helping all systems rest even when real sleep refuses to come.",
+  "keyTerms": [
+    {
+      "term": "Sleep hygiene",
+      "meaning": "Standard healthy-sleep guidelines (like strict bedtimes, no naps, and keeping screens out of the bedroom) designed for able-bodied sleepers."
+    },
+    {
+      "term": "Fake sleeping",
+      "meaning": "Lying quietly in your usual sleeping position when you cannot fall asleep, which often restores more energy than getting out of bed."
+    },
+    {
+      "term": "Shutdown (fake napping)",
+      "meaning": "Resting completely still for an hour or two during the day when symptoms prevent actual sleep, giving the body a much-needed pause."
+    }
+  ],
+  "crossStreamParallels": "In nervous system research, quiet stillness with closed eyes—often called non-sleep deep rest—lowers heart rate and eases fatigue even when the brain does not enter formal sleep cycles.",
+  "keyTakeaway": "Release the guilt of breaking textbook sleep rules that were not written for your body; daytime naps, dimmed screens, and calm fake sleeping can all protect tomorrow's energy.",
+  "diagram": {
+    "type": "flow",
+    "title": "Gentle Alternatives to Rigid Sleep Rules",
+    "caption": "Practical adaptations when pain and fatigue dictate your nights.",
+    "nodes": [
+      {
+        "label": "Release Rigid Rules",
+        "description": "Recognize that healthy-body sleep advice was not built for chronic illness.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Adapt Your Space",
+        "description": "Keep comfort close by, dim the TV brightness, and let your bed support your day.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Welcome Naps",
+        "description": "Rest during the day as needed to prevent painful payback symptoms later.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Try Fake Sleeping",
+        "description": "Stay in bed resting quietly—all systems in shutdown—even if sleep won't arrive.",
+        "color": "#8c6d62"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Conventional Sleep Advice vs. Chronic Illness Reality",
+      "caption": "Why standard rules bend—and gentler options that actually help.",
+      "headers": [
+        "Traditional Rule",
+        "Why It Fails Here",
+        "Chronic-Illness Alternative"
+      ],
+      "rows": [
+        [
+          "Bed is only for sleep",
+          "The bed may be your office, dining spot, and craft space",
+          "Make your bed cozy and functional without guilt"
+        ],
+        [
+          "No daytime naps",
+          "Skipping naps triggers flu-like crashes and payback",
+          "Take one or more naps—or quiet shutdowns—as needed"
+        ],
+        [
+          "Get up after 20 minutes awake",
+          "Getting out of bed makes tomorrow's symptoms worse",
+          "Stay lying still and practice fake sleeping"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Try a One-Hour Shutdown",
+      "fullText": "The next time you feel wiped out but too wired or uncomfortable to nap, dim the room, silence alerts, lie in your normal resting position, and set no expectation to sleep. Treat the hour simply as quiet recovery time for your body."
+    }
+  ]
+}

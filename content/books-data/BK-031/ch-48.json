@@ -1,0 +1,76 @@
+{
+  "id": "BK-031-ch-48",
+  "order": 48,
+  "headline": "Acknowledgments: It Takes a Kind Circle",
+  "sectionScope": "Acknowledgments: Honoring the Team, Caregivers, Readers, and Family Behind the Book",
+  "content": "No book about living well with illness is ever written alone. Toni Bernhard closes by thanking the warm circle of people who helped bring these pages into the world and carried her through both chronic illness and breast cancer.\n\n### The People Who Held Her Up\n\n- Publishing and editing partners at Wisdom Publications—especially Tim McNeill, Josh Bartok, Tony Lulek, Lydia Anderson, and editor Laura Cunningham, who polished sentences until they sang with clarity.\n- Editors at Psychology Today online, who hosted her blog and helped many chapters find their earliest readers.\n- Friends Kari Peterson, Elizabeth Zimmer, Nhi Nguyen, Greg Off, Dawn Daro, Sylvia Boorstein, and Richard Farrell, who offered honest feedback, courage, and steady company.\n- Compassionate physicians—her primary care doctor Paul Riggle and her cancer care team, Richard Bold, Megan Daly, and Barbara Galligan.\n- Her housemate Jazmín Ramos, whose thoughtfulness and bright young spirit lifted difficult days.\n- Family members Bridgett Bernhard, Brad Tyler, her curious granddaughters Malia and Cam, and above all her husband and best friend Tony.\n\n==Every steady voice—from a trusted doctor to a friend who simply stays—makes chronic illness lighter to carry.== She also honors every reader, named and unnamed, who shared personal stories that gave this book its honesty and heart. ==Gratitude is a gentle practice that turns even a hard chapter into a shared human story.==",
+  "keyTerms": [
+    {
+      "term": "Care circle",
+      "meaning": "The mix of doctors, family, friends, editors, and fellow patients who each offer a small piece of steadiness."
+    },
+    {
+      "term": "Shared stories",
+      "meaning": "Honest accounts from other chronically ill people that ease loneliness and make a guide feel deeply real."
+    }
+  ],
+  "crossStreamParallels": "Social connection studies consistently show that feeling supported by even a small circle—doctors who listen, friends who stay, and loved ones who accept you as you are—lowers the emotional toll of long-term illness.",
+  "keyTakeaway": "Healing and writing both happen in community; pausing to thank the people who showed up, listened, and stayed brightens even the hardest seasons.",
+  "diagram": {
+    "type": "flow",
+    "title": "Circles of Support Behind This Book",
+    "caption": "Four kinds of care that carried Toni Bernhard through writing and treatment.",
+    "nodes": [
+      {
+        "label": "Editorial Team",
+        "description": "Publishers and editors who shaped early blog posts into clear, gentle chapters.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Medical Partners",
+        "description": "Primary care and cancer doctors who brought skill alongside real compassion.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Community & Friends",
+        "description": "Trusted readers, mentors, and friends who offered courage and warm company.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Home & Family",
+        "description": "Her husband Tony, children, granddaughters, and housemate who brightened daily life.",
+        "color": "#8c6d62"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Different Roles in a Helpful Support Circle",
+      "caption": "No single person has to meet every need when different people offer different strengths.",
+      "headers": [
+        "Kind of Helper",
+        "What They Offer"
+      ],
+      "rows": [
+        [
+          "Trusted doctors",
+          "Medical partnership, skill, and compassionate care"
+        ],
+        [
+          "Friends and mentors",
+          "Honest feedback, encouragement, and good company"
+        ],
+        [
+          "Fellow patients",
+          "Lived stories that remind you that you are not alone"
+        ],
+        [
+          "Close family",
+          "Day-to-day love, humor, and acceptance just as you are"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}
