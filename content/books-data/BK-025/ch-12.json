@@ -96,11 +96,13 @@
   "exercises": [
     {
       "title": "Death as a Quiet Advisor",
-      "instructions": "The next time impatience, irritation, or a petty argument flares up today, pause for three slow breaths and imagine death sitting calmly at arm's length to your left. Ask silently: 'Knowing my time is precious, does this fight really matter right now?'"
+      "instructions": "The next time impatience, irritation, or a petty argument flares up today, pause for three slow breaths and imagine death sitting calmly at arm's length to your left. Ask silently: 'Knowing my time is precious, does this fight really matter right now?'",
+      "fullText": "The next time impatience, irritation, or a petty argument flares up today, pause for three slow breaths and imagine death sitting calmly at arm's length to your left. Ask silently: 'Knowing my time is precious, does this fight really matter right now?'"
     },
     {
       "title": "Five Minutes with Nachiketa's Mirror",
-      "instructions": "Sit comfortably and watch thoughts, bodily sensations, and moods drift by for five minutes. Each time one grabs your attention, gently ask 'Who am I?' and notice whether that passing feeling or story is truly permanent—resting in the quiet space that watches it come and go."
+      "instructions": "Sit comfortably and watch thoughts, bodily sensations, and moods drift by for five minutes. Each time one grabs your attention, gently ask 'Who am I?' and notice whether that passing feeling or story is truly permanent—resting in the quiet space that watches it come and go.",
+      "fullText": "Sit comfortably and watch thoughts, bodily sensations, and moods drift by for five minutes. Each time one grabs your attention, gently ask 'Who am I?' and notice whether that passing feeling or story is truly permanent—resting in the quiet space that watches it come and go."
     }
   ]
 }

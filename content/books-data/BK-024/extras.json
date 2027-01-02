@@ -4,32 +4,45 @@
       "title": "Does This Path Have a Heart?",
       "category": "Core Compass",
       "front": "What is Jack Kornfield's primary test of genuine spiritual practice?",
-      "back": "Not how impressive your retreat experiences are, but whether your heart is growing kinder, humbler, steadier, and more connected to real life."
+      "back": "Not how impressive your retreat experiences are, but whether your heart is growing kinder, humbler, steadier, and more connected to real life.",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "What is Jack Kornfield's primary test of genuine spiritual practice? Not how impressive your retreat experiences are, but whether your heart is growing kinder, humbler, steadier, and more connected to real life."
     },
     {
       "title": "Naming the Demons",
       "category": "Working with Difficulty",
       "front": "How should we meet anger, grief, fear, or addiction when they show up in meditation?",
-      "back": "Turn toward them with honest awareness and gentle naming—just like the Buddha inviting Mara to tea—instead of fighting or pretending they aren't there."
+      "back": "Turn toward them with honest awareness and gentle naming—just like the Buddha inviting Mara to tea—instead of fighting or pretending they aren't there.",
+      "id": "IC-02",
+      "type": "mental-model",
+      "content": "How should we meet anger, grief, fear, or addiction when they show up in meditation? Turn toward them with honest awareness and gentle naming—just like the Buddha inviting Mara to tea—instead of fighting or pretending they aren't there."
     },
     {
       "title": "Spiritual Bypassing",
       "category": "Psychology & Practice",
       "front": "What trap happens when people use meditation to avoid messy human feelings?",
-      "back": "Spiritual bypassing—floating above grief, boundaries, or unfinished business. Real awakening includes and heals our whole human story."
+      "back": "Spiritual bypassing—floating above grief, boundaries, or unfinished business. Real awakening includes and heals our whole human story.",
+      "id": "IC-03",
+      "type": "cross-stream",
+      "content": "What trap happens when people use meditation to avoid messy human feelings? Spiritual bypassing—floating above grief, boundaries, or unfinished business. Real awakening includes and heals our whole human story."
     },
     {
       "title": "After the Ecstasy",
       "category": "Integration",
       "front": "Why do spiritual highs never stay forever?",
-      "back": "Because opening experiences are beginnings, not endings. Maturity shows up in how we love, listen, and live when ordinary days return."
+      "back": "Because opening experiences are beginnings, not endings. Maturity shows up in how we love, listen, and live when ordinary days return.",
+      "id": "IC-04",
+      "type": "cross-stream",
+      "content": "Why do spiritual highs never stay forever? Because opening experiences are beginnings, not endings. Maturity shows up in how we love, listen, and live when ordinary days return."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Inviting Mara to Tea",
       "source": "Early Buddhist Tradition",
-      "summary": "When fear or craving visits, instead of slamming the door or obeying it, recognize it warmly: 'I see you, Mara. Come sit for tea.'"
+      "summary": "When fear or craving visits, instead of slamming the door or obeying it, recognize it warmly: 'I see you, Mara. Come sit for tea.'",
+      "explanation": "When fear or craving visits, instead of slamming the door or obeying it, recognize it warmly: 'I see you, Mara. Come sit for tea.' (Early Buddhist Tradition)"
     }
   ],
   "mindMap": {
@@ -38,25 +51,43 @@
       {
         "label": "Beginning Again",
         "children": [
-          {"label": "Sitting & Attention"},
-          {"label": "Stopping the War"},
-          {"label": "Mindfulness of Body & Mind"}
+          {
+            "label": "Sitting & Attention"
+          },
+          {
+            "label": "Stopping the War"
+          },
+          {
+            "label": "Mindfulness of Body & Mind"
+          }
         ]
       },
       {
         "label": "Meeting Difficulty",
         "children": [
-          {"label": "Naming the Demons"},
-          {"label": "Healing Old Wounds"},
-          {"label": "Forgiveness & Grief"}
+          {
+            "label": "Naming the Demons"
+          },
+          {
+            "label": "Healing Old Wounds"
+          },
+          {
+            "label": "Forgiveness & Grief"
+          }
         ]
       },
       {
         "label": "Maturity & Balance",
         "children": [
-          {"label": "Teachers & Community"},
-          {"label": "Therapy & Shadow"},
-          {"label": "Ordinary Life as Path"}
+          {
+            "label": "Teachers & Community"
+          },
+          {
+            "label": "Therapy & Shadow"
+          },
+          {
+            "label": "Ordinary Life as Path"
+          }
         ]
       }
     ]
@@ -67,10 +98,26 @@
       "title": "Core Themes of A Path with Heart",
       "caption": "Balance of contemplative practice, emotional healing, and real-life integration.",
       "data": [
-        {"label": "Practice Foundations", "value": 30, "color": "blue"},
-        {"label": "Healing & Demons", "value": 30, "color": "amber"},
-        {"label": "Heart & Forgiveness", "value": 20, "color": "emerald"},
-        {"label": "Everyday Integration", "value": 20, "color": "teal"}
+        {
+          "label": "Practice Foundations",
+          "value": 30,
+          "color": "blue"
+        },
+        {
+          "label": "Healing & Demons",
+          "value": 30,
+          "color": "amber"
+        },
+        {
+          "label": "Heart & Forgiveness",
+          "value": 20,
+          "color": "emerald"
+        },
+        {
+          "label": "Everyday Integration",
+          "value": 20,
+          "color": "teal"
+        }
       ]
     }
   ],
@@ -78,12 +125,27 @@
     {
       "title": "Common Traps vs. A Path with Heart",
       "caption": "How Kornfield distinguishes strained spirituality from grounded maturity.",
-      "headers": ["Trap", "Path with Heart"],
+      "headers": [
+        "Trap",
+        "Path with Heart"
+      ],
       "rows": [
-        ["Chasing peak experiences", "Tending everyday kindness and clarity"],
-        ["Suppressing messy feelings", "Meeting grief and anger honestly"],
-        ["Harsh perfectionism", "Gentle patience and beginning again"],
-        ["Isolating from the world", "Bringing presence into love and work"]
+        [
+          "Chasing peak experiences",
+          "Tending everyday kindness and clarity"
+        ],
+        [
+          "Suppressing messy feelings",
+          "Meeting grief and anger honestly"
+        ],
+        [
+          "Harsh perfectionism",
+          "Gentle patience and beginning again"
+        ],
+        [
+          "Isolating from the world",
+          "Bringing presence into love and work"
+        ]
       ]
     }
   ]

@@ -91,11 +91,13 @@
   "exercises": [
     {
       "title": "Counting the Inner Judge",
-      "instructions": "For one ten-minute sit or quiet walk, gently tally every judgment that pops up about yourself, sounds, or other people—without scolding yourself for having them. Whenever you spot one, quietly smile and label it 'judging,' noticing how repetitive the habit is."
+      "instructions": "For one ten-minute sit or quiet walk, gently tally every judgment that pops up about yourself, sounds, or other people—without scolding yourself for having them. Whenever you spot one, quietly smile and label it 'judging,' noticing how repetitive the habit is.",
+      "fullText": "For one ten-minute sit or quiet walk, gently tally every judgment that pops up about yourself, sounds, or other people—without scolding yourself for having them. Whenever you spot one, quietly smile and label it 'judging,' noticing how repetitive the habit is."
     },
     {
       "title": "Softening One Layer of Armor",
-      "instructions": "Close your eyes for five minutes and scan your jaw, neck, shoulders, belly, and chest. Pick the single tightest spot, breathe warmly into it, and instead of forcing it to relax, ask: 'Can I let this tension just be here with kindness for one breath?'"
+      "instructions": "Close your eyes for five minutes and scan your jaw, neck, shoulders, belly, and chest. Pick the single tightest spot, breathe warmly into it, and instead of forcing it to relax, ask: 'Can I let this tension just be here with kindness for one breath?'",
+      "fullText": "Close your eyes for five minutes and scan your jaw, neck, shoulders, belly, and chest. Pick the single tightest spot, breathe warmly into it, and instead of forcing it to relax, ask: 'Can I let this tension just be here with kindness for one breath?'"
     }
   ]
 }

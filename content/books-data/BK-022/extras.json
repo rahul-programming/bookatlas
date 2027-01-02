@@ -4,26 +4,36 @@
       "title": "Small Moments Matter",
       "category": "Daily Practice",
       "front": "Do you need hours on a cushion to build a peaceful heart?",
-      "back": "No—brief, honest pauses of kindness, patience, and presence throughout the day steadily reshape the mind's habits."
+      "back": "No—brief, honest pauses of kindness, patience, and presence throughout the day steadily reshape the mind's habits.",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "Do you need hours on a cushion to build a peaceful heart? No—brief, honest pauses of kindness, patience, and presence throughout the day steadily reshape the mind's habits."
     },
     {
       "title": "Softening Reactivity",
       "category": "Peace",
       "front": "What turns an ordinary irritation into lasting conflict?",
-      "back": "Adding judgment, blame, and rehearsing the story. Pausing to feel the body and breathe opens room for a wiser response."
+      "back": "Adding judgment, blame, and rehearsing the story. Pausing to feel the body and breathe opens room for a wiser response.",
+      "id": "IC-02",
+      "type": "concept",
+      "content": "What turns an ordinary irritation into lasting conflict? Adding judgment, blame, and rehearsing the story. Pausing to feel the body and breathe opens room for a wiser response."
     },
     {
       "title": "Kindness Toward Yourself Too",
       "category": "Compassion",
       "front": "Who is often left out of compassion practice?",
-      "back": "Ourselves. A genuinely peaceful heart includes our own mistakes and limits with gentle understanding."
+      "back": "Ourselves. A genuinely peaceful heart includes our own mistakes and limits with gentle understanding.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "Who is often left out of compassion practice? Ourselves. A genuinely peaceful heart includes our own mistakes and limits with gentle understanding."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Balancing a Boat in Waves",
       "source": "Heart Teachings",
-      "summary": "Peace isn't stopping the ocean from moving; it's learning to keep a steady, open keel as the waves rise and fall."
+      "summary": "Peace isn't stopping the ocean from moving; it's learning to keep a steady, open keel as the waves rise and fall.",
+      "explanation": "Peace isn't stopping the ocean from moving; it's learning to keep a steady, open keel as the waves rise and fall. (Heart Teachings)"
     }
   ],
   "mindMap": {
@@ -32,25 +42,43 @@
       {
         "label": "Warmth",
         "children": [
-          {"label": "Lovingkindness"},
-          {"label": "Compassion"},
-          {"label": "Gratitude"}
+          {
+            "label": "Lovingkindness"
+          },
+          {
+            "label": "Compassion"
+          },
+          {
+            "label": "Gratitude"
+          }
         ]
       },
       {
         "label": "Steadiness",
         "children": [
-          {"label": "Equanimity"},
-          {"label": "Patience"},
-          {"label": "Mindful Pause"}
+          {
+            "label": "Equanimity"
+          },
+          {
+            "label": "Patience"
+          },
+          {
+            "label": "Mindful Pause"
+          }
         ]
       },
       {
         "label": "Daily Life",
         "children": [
-          {"label": "Wise Speech"},
-          {"label": "Generosity"},
-          {"label": "Beginning Again"}
+          {
+            "label": "Wise Speech"
+          },
+          {
+            "label": "Generosity"
+          },
+          {
+            "label": "Beginning Again"
+          }
         ]
       }
     ]
@@ -61,10 +89,26 @@
       "title": "Heart Qualities in A Heart Full of Peace",
       "caption": "Core themes woven through Goldstein's concise reflections.",
       "data": [
-        {"label": "Kindness & Love", "value": 30, "color": "emerald"},
-        {"label": "Peace & Calm", "value": 30, "color": "teal"},
-        {"label": "Wisdom & Clarity", "value": 20, "color": "blue"},
-        {"label": "Everyday Action", "value": 20, "color": "amber"}
+        {
+          "label": "Kindness & Love",
+          "value": 30,
+          "color": "emerald"
+        },
+        {
+          "label": "Peace & Calm",
+          "value": 30,
+          "color": "teal"
+        },
+        {
+          "label": "Wisdom & Clarity",
+          "value": 20,
+          "color": "blue"
+        },
+        {
+          "label": "Everyday Action",
+          "value": 20,
+          "color": "amber"
+        }
       ]
     }
   ],
@@ -72,11 +116,27 @@
     {
       "title": "Turning Tension into Peace",
       "caption": "Simple daily shifts from Goldstein's reflections.",
-      "headers": ["Habit", "Pause", "Peaceful Response"],
+      "headers": [
+        "Habit",
+        "Pause",
+        "Peaceful Response"
+      ],
       "rows": [
-        ["Rushing & stress", "Take three slow breaths", "Return to one thing at a time"],
-        ["Irritation at others", "Feel the tightness in chest/jaw", "Respond with patience and clarity"],
-        ["Self-criticism", "Notice the harsh tone", "Offer simple forgiveness and restart"]
+        [
+          "Rushing & stress",
+          "Take three slow breaths",
+          "Return to one thing at a time"
+        ],
+        [
+          "Irritation at others",
+          "Feel the tightness in chest/jaw",
+          "Respond with patience and clarity"
+        ],
+        [
+          "Self-criticism",
+          "Notice the harsh tone",
+          "Offer simple forgiveness and restart"
+        ]
       ]
     }
   ]

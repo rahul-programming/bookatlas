@@ -91,11 +91,13 @@
   "exercises": [
     {
       "title": "Watching the Unstructured Mind",
-      "instructions": "Lie down awake for ten minutes with no phone, radio, or TV. Simply watch where your mind drifts when no task directs it—worry, planning, memories, blame, or fantasies—to spot your favorite habitual loops."
+      "instructions": "Lie down awake for ten minutes with no phone, radio, or TV. Simply watch where your mind drifts when no task directs it—worry, planning, memories, blame, or fantasies—to spot your favorite habitual loops.",
+      "fullText": "Lie down awake for ten minutes with no phone, radio, or TV. Simply watch where your mind drifts when no task directs it—worry, planning, memories, blame, or fantasies—to spot your favorite habitual loops."
     },
     {
       "title": "The Subtle in the Mundane (Three-Food Taste Test)",
-      "instructions": "Take 20 minutes with three foods: one you like, one you dislike, and one that feels neutral. Eat slowly, bite by bite, tracking raw pleasant, unpleasant, and neutral feeling-tones along with any urges to reach for more or pull away."
+      "instructions": "Take 20 minutes with three foods: one you like, one you dislike, and one that feels neutral. Eat slowly, bite by bite, tracking raw pleasant, unpleasant, and neutral feeling-tones along with any urges to reach for more or pull away.",
+      "fullText": "Take 20 minutes with three foods: one you like, one you dislike, and one that feels neutral. Eat slowly, bite by bite, tracking raw pleasant, unpleasant, and neutral feeling-tones along with any urges to reach for more or pull away."
     }
   ]
 }

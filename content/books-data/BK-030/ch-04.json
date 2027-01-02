@@ -96,11 +96,13 @@
   "exercises": [
     {
       "title": "Mindful Presence to Taste",
-      "instructions": "Eat a brownie, cookie, or favorite treat very slowly without rushing or indulging. Separate raw physical sensations (flavor, saltiness, texture, warmth) from thoughts of craving or commentary about how 'good' it is. Notice when pleasure rises, shifts, and fades."
+      "instructions": "Eat a brownie, cookie, or favorite treat very slowly without rushing or indulging. Separate raw physical sensations (flavor, saltiness, texture, warmth) from thoughts of craving or commentary about how 'good' it is. Notice when pleasure rises, shifts, and fades.",
+      "fullText": "Eat a brownie, cookie, or favorite treat very slowly without rushing or indulging. Separate raw physical sensations (flavor, saltiness, texture, warmth) from thoughts of craving or commentary about how 'good' it is. Notice when pleasure rises, shifts, and fades."
     },
     {
       "title": "The Happiness of Non-Attachment",
-      "instructions": "During a neutral moment, a pleasant moment, or mild discomfort, spot the difference between a grasping mind and an ungrasping mind. When you feel even a brief moment without clinging, let that quiet ease soak in from head to toe."
+      "instructions": "During a neutral moment, a pleasant moment, or mild discomfort, spot the difference between a grasping mind and an ungrasping mind. When you feel even a brief moment without clinging, let that quiet ease soak in from head to toe.",
+      "fullText": "During a neutral moment, a pleasant moment, or mild discomfort, spot the difference between a grasping mind and an ungrasping mind. When you feel even a brief moment without clinging, let that quiet ease soak in from head to toe."
     }
   ]
 }

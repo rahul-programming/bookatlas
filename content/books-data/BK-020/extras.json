@@ -4,37 +4,51 @@
       "title": "The Core Triad",
       "category": "Framework",
       "front": "What three attention skills power every genuine meditation practice?",
-      "back": "Concentration power (holding attention where you want), sensory clarity (detecting experience in high resolution), and equanimity (letting experience come and go without push or pull)."
+      "back": "Concentration power (holding attention where you want), sensory clarity (detecting experience in high resolution), and equanimity (letting experience come and go without push or pull).",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "What three attention skills power every genuine meditation practice? Concentration power (holding attention where you want), sensory clarity (detecting experience in high resolution), and equanimity (letting experience come and go without push or pull)."
     },
     {
       "title": "Suffering = Pain × Resistance",
       "category": "Working with Difficulty",
       "front": "Why does mindfulness dramatically reduce suffering even when pain remains?",
-      "back": "Because resistance multiplies raw discomfort. Raising sensory clarity and equanimity softens resistance, turning solid pain into manageable flow."
+      "back": "Because resistance multiplies raw discomfort. Raising sensory clarity and equanimity softens resistance, turning solid pain into manageable flow.",
+      "id": "IC-02",
+      "type": "mental-model",
+      "content": "Why does mindfulness dramatically reduce suffering even when pain remains? Because resistance multiplies raw discomfort. Raising sensory clarity and equanimity softens resistance, turning solid pain into manageable flow."
     },
     {
       "title": "Purification",
       "category": "Deep Growth",
       "front": "How does steady awareness clear old emotional baggage?",
-      "back": "By feeling stored emotional-physical patterns clearly without fighting or acting them out, the nervous system naturally digests and releases them."
+      "back": "By feeling stored emotional-physical patterns clearly without fighting or acting them out, the nervous system naturally digests and releases them.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "How does steady awareness clear old emotional baggage? By feeling stored emotional-physical patterns clearly without fighting or acting them out, the nervous system naturally digests and releases them."
     },
     {
       "title": "Noting 'Gone'",
       "category": "Insight",
       "front": "What happens when you notice the exact moment a sound, sensation, or thought vanishes?",
-      "back": "Direct contact with impermanence and emptiness calms grasping, opens deep relief, and reveals the spacious source from which experience arises."
+      "back": "Direct contact with impermanence and emptiness calms grasping, opens deep relief, and reveals the spacious source from which experience arises.",
+      "id": "IC-04",
+      "type": "concept",
+      "content": "What happens when you notice the exact moment a sound, sensation, or thought vanishes? Direct contact with impermanence and emptiness calms grasping, opens deep relief, and reveals the spacious source from which experience arises."
     }
   ],
   "textualAnalogies": [
     {
       "title": "A High-Precision Microscope",
       "source": "Core Teaching",
-      "summary": "Concentration steadies the lens, sensory clarity sharpens the focus, and equanimity stops you from shaking the table."
+      "summary": "Concentration steadies the lens, sensory clarity sharpens the focus, and equanimity stops you from shaking the table.",
+      "explanation": "Concentration steadies the lens, sensory clarity sharpens the focus, and equanimity stops you from shaking the table. (Core Teaching)"
     },
     {
       "title": "Ice, Water, Steam",
       "source": "Flow & Emptiness",
-      "summary": "When resistance drops, frozen sensations soften into moving flow and eventually vanish into spacious stillness."
+      "summary": "When resistance drops, frozen sensations soften into moving flow and eventually vanish into spacious stillness.",
+      "explanation": "When resistance drops, frozen sensations soften into moving flow and eventually vanish into spacious stillness. (Flow & Emptiness)"
     }
   ],
   "mindMap": {
@@ -43,33 +57,57 @@
       {
         "label": "Core Skills",
         "children": [
-          {"label": "Concentration"},
-          {"label": "Sensory Clarity"},
-          {"label": "Equanimity"}
+          {
+            "label": "Concentration"
+          },
+          {
+            "label": "Sensory Clarity"
+          },
+          {
+            "label": "Equanimity"
+          }
         ]
       },
       {
         "label": "Inner Work",
         "children": [
-          {"label": "Calming & Clarifying"},
-          {"label": "Insight & Purification"},
-          {"label": "Pain Into Flow"}
+          {
+            "label": "Calming & Clarifying"
+          },
+          {
+            "label": "Insight & Purification"
+          },
+          {
+            "label": "Pain Into Flow"
+          }
         ]
       },
       {
         "label": "Deepening Realms",
         "children": [
-          {"label": "Emptiness & 'Gone'"},
-          {"label": "Impermanence & No-Self"},
-          {"label": "World Mysticism"}
+          {
+            "label": "Emptiness & 'Gone'"
+          },
+          {
+            "label": "Impermanence & No-Self"
+          },
+          {
+            "label": "World Mysticism"
+          }
         ]
       },
       {
         "label": "Future & Daily Life",
         "children": [
-          {"label": "Science & Neuroscience"},
-          {"label": "Service & Love"},
-          {"label": "Everyday Freedom"}
+          {
+            "label": "Science & Neuroscience"
+          },
+          {
+            "label": "Service & Love"
+          },
+          {
+            "label": "Everyday Freedom"
+          }
         ]
       }
     ]
@@ -80,9 +118,21 @@
       "title": "Shinzen Young's Core Attention Triad",
       "caption": "All three skills reinforce each other exponentially when trained together.",
       "data": [
-        {"label": "Concentration", "value": 90, "color": "blue"},
-        {"label": "Sensory Clarity", "value": 90, "color": "teal"},
-        {"label": "Equanimity", "value": 90, "color": "emerald"}
+        {
+          "label": "Concentration",
+          "value": 90,
+          "color": "blue"
+        },
+        {
+          "label": "Sensory Clarity",
+          "value": 90,
+          "color": "teal"
+        },
+        {
+          "label": "Equanimity",
+          "value": 90,
+          "color": "emerald"
+        }
       ]
     }
   ],
@@ -90,11 +140,27 @@
     {
       "title": "Three Core Skills in Practice",
       "caption": "Plain-English guide to how each skill helps.",
-      "headers": ["Skill", "Plain Meaning", "Everyday Benefit"],
+      "headers": [
+        "Skill",
+        "Plain Meaning",
+        "Everyday Benefit"
+      ],
       "rows": [
-        ["Concentration", "Staying on what matters", "Less scattered distraction"],
-        ["Sensory Clarity", "Seeing/feeling in sharp detail", "Catches subtle habits early"],
-        ["Equanimity", "Non-interference with flow", "Lower stress and reactivity"]
+        [
+          "Concentration",
+          "Staying on what matters",
+          "Less scattered distraction"
+        ],
+        [
+          "Sensory Clarity",
+          "Seeing/feeling in sharp detail",
+          "Catches subtle habits early"
+        ],
+        [
+          "Equanimity",
+          "Non-interference with flow",
+          "Lower stress and reactivity"
+        ]
       ]
     }
   ]

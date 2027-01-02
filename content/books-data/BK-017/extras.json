@@ -4,37 +4,51 @@
       "title": "One Taste",
       "category": "Core Teaching",
       "front": "What did the Buddha say all genuine teachings share?",
-      "back": "Just as the ocean has one taste—salt—every true Dharma teaching has one taste: freedom from clinging and suffering."
+      "back": "Just as the ocean has one taste—salt—every true Dharma teaching has one taste: freedom from clinging and suffering.",
+      "id": "IC-01",
+      "type": "concept",
+      "content": "What did the Buddha say all genuine teachings share? Just as the ocean has one taste—salt—every true Dharma teaching has one taste: freedom from clinging and suffering."
     },
     {
       "title": "Two Ways to Learn",
       "category": "Practice",
       "front": "How do wisdom and compassion grow together?",
-      "back": "Wisdom sees clearly that things change and cannot be gripped; compassion keeps the heart warm and open as we see the same struggle in everyone."
+      "back": "Wisdom sees clearly that things change and cannot be gripped; compassion keeps the heart warm and open as we see the same struggle in everyone.",
+      "id": "IC-02",
+      "type": "mental-model",
+      "content": "How do wisdom and compassion grow together? Wisdom sees clearly that things change and cannot be gripped; compassion keeps the heart warm and open as we see the same struggle in everyone."
     },
     {
       "title": "Meeting Pain Without Resistance",
       "category": "Working with Difficulty",
       "front": "What multiplies ordinary discomfort into suffering?",
-      "back": "The added resistance of 'I hate this' or 'this shouldn't be happening.' Simple, kind attention softens the extra layer of struggle."
+      "back": "The added resistance of 'I hate this' or 'this shouldn't be happening.' Simple, kind attention softens the extra layer of struggle.",
+      "id": "IC-03",
+      "type": "mental-model",
+      "content": "What multiplies ordinary discomfort into suffering? The added resistance of 'I hate this' or 'this shouldn't be happening.' Simple, kind attention softens the extra layer of struggle."
     },
     {
       "title": "Daily Life as Practice",
       "category": "Integration",
       "front": "Where does meditation actually count?",
-      "back": "Not just on the cushion, but in speech, work, relationships, waiting in line, and every moment we remember to be present."
+      "back": "Not just on the cushion, but in speech, work, relationships, waiting in line, and every moment we remember to be present.",
+      "id": "IC-04",
+      "type": "cross-stream",
+      "content": "Where does meditation actually count? Not just on the cushion, but in speech, work, relationships, waiting in line, and every moment we remember to be present."
     }
   ],
   "textualAnalogies": [
     {
       "title": "The Salt Taste of the Ocean",
       "source": "Opening Reflections",
-      "summary": "No matter where you taste the ocean, it tastes of salt. In the same way, every true teaching points toward one result: liberation."
+      "summary": "No matter where you taste the ocean, it tastes of salt. In the same way, every true teaching points toward one result: liberation.",
+      "explanation": "No matter where you taste the ocean, it tastes of salt. In the same way, every true teaching points toward one result: liberation. (Opening Reflections)"
     },
     {
       "title": "Clearing the Lens",
       "source": "Practice Reflections",
-      "summary": "Meditation doesn't invent a new truth—it gently cleans the dust off attention so we can see what has been here all along."
+      "summary": "Meditation doesn't invent a new truth—it gently cleans the dust off attention so we can see what has been here all along.",
+      "explanation": "Meditation doesn't invent a new truth—it gently cleans the dust off attention so we can see what has been here all along. (Practice Reflections)"
     }
   ],
   "mindMap": {
@@ -43,33 +57,57 @@
       {
         "label": "The Path",
         "children": [
-          {"label": "One Taste"},
-          {"label": "Four Noble Truths"},
-          {"label": "Teachers & Signposts"}
+          {
+            "label": "One Taste"
+          },
+          {
+            "label": "Four Noble Truths"
+          },
+          {
+            "label": "Teachers & Signposts"
+          }
         ]
       },
       {
         "label": "How to Practice",
         "children": [
-          {"label": "Sitting & Walking"},
-          {"label": "Mindfulness of Body & Mind"},
-          {"label": "Effort & Balance"}
+          {
+            "label": "Sitting & Walking"
+          },
+          {
+            "label": "Mindfulness of Body & Mind"
+          },
+          {
+            "label": "Effort & Balance"
+          }
         ]
       },
       {
         "label": "Difficult Moments",
         "children": [
-          {"label": "Desire & Aversion"},
-          {"label": "Doubt & Restlessness"},
-          {"label": "Pain & Fear"}
+          {
+            "label": "Desire & Aversion"
+          },
+          {
+            "label": "Doubt & Restlessness"
+          },
+          {
+            "label": "Pain & Fear"
+          }
         ]
       },
       {
         "label": "Heart & Freedom",
         "children": [
-          {"label": "Lovingkindness & Compassion"},
-          {"label": "Service in Daily Life"},
-          {"label": "Letting Go"}
+          {
+            "label": "Lovingkindness & Compassion"
+          },
+          {
+            "label": "Service in Daily Life"
+          },
+          {
+            "label": "Letting Go"
+          }
         ]
       }
     ]
@@ -80,10 +118,26 @@
       "title": "Focus of Insight Meditation",
       "caption": "Approximate balance of themes across Goldstein's short reflections.",
       "data": [
-        {"label": "Direct Practice", "value": 35, "color": "blue"},
-        {"label": "Difficult Emotions", "value": 25, "color": "amber"},
-        {"label": "Path & Wisdom", "value": 20, "color": "teal"},
-        {"label": "Heart & Daily Life", "value": 20, "color": "emerald"}
+        {
+          "label": "Direct Practice",
+          "value": 35,
+          "color": "blue"
+        },
+        {
+          "label": "Difficult Emotions",
+          "value": 25,
+          "color": "amber"
+        },
+        {
+          "label": "Path & Wisdom",
+          "value": 20,
+          "color": "teal"
+        },
+        {
+          "label": "Heart & Daily Life",
+          "value": 20,
+          "color": "emerald"
+        }
       ]
     }
   ],
@@ -91,12 +145,32 @@
     {
       "title": "Core Shifts on the Insight Path",
       "caption": "How practice gently transforms everyday habits of mind.",
-      "headers": ["Habit Pattern", "With Mindful Insight", "Result in Daily Life"],
+      "headers": [
+        "Habit Pattern",
+        "With Mindful Insight",
+        "Result in Daily Life"
+      ],
       "rows": [
-        ["Reacting to pleasant/unpleasant", "Noticing tone clearly without gripping", "Steadier calm and fewer regrets"],
-        ["Fighting pain or fear", "Staying open and curious to sensations", "Less added suffering and tension"],
-        ["Judging self and others", "Seeing shared human patterns", "Warmer kindness and patience"],
-        ["Waiting for ideal conditions", "Practicing right in ordinary moments", "Freedom becomes practical and immediate"]
+        [
+          "Reacting to pleasant/unpleasant",
+          "Noticing tone clearly without gripping",
+          "Steadier calm and fewer regrets"
+        ],
+        [
+          "Fighting pain or fear",
+          "Staying open and curious to sensations",
+          "Less added suffering and tension"
+        ],
+        [
+          "Judging self and others",
+          "Seeing shared human patterns",
+          "Warmer kindness and patience"
+        ],
+        [
+          "Waiting for ideal conditions",
+          "Practicing right in ordinary moments",
+          "Freedom becomes practical and immediate"
+        ]
       ]
     }
   ]

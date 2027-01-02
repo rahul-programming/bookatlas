@@ -105,11 +105,13 @@
   "exercises": [
     {
       "title": "Exploring the Space Between",
-      "instructions": "As you move through an ordinary day, gently notice the open space between objects, the quiet pause between breaths, and the stillness between thoughts. Rest in that spacious, unhurried awareness whenever it appears, without trying to force anything dramatic."
+      "instructions": "As you move through an ordinary day, gently notice the open space between objects, the quiet pause between breaths, and the stillness between thoughts. Rest in that spacious, unhurried awareness whenever it appears, without trying to force anything dramatic.",
+      "fullText": "As you move through an ordinary day, gently notice the open space between objects, the quiet pause between breaths, and the stillness between thoughts. Rest in that spacious, unhurried awareness whenever it appears, without trying to force anything dramatic."
     },
     {
       "title": "Post-Meditation Reflection Questions",
-      "instructions": "After emerging from deep stillness or any subtle state, quietly ask: What does this teach me? What does it reveal about how I live? Is this experience conditioned and changeable? And most simply: What is there left to cling to?"
+      "instructions": "After emerging from deep stillness or any subtle state, quietly ask: What does this teach me? What does it reveal about how I live? Is this experience conditioned and changeable? And most simply: What is there left to cling to?",
+      "fullText": "After emerging from deep stillness or any subtle state, quietly ask: What does this teach me? What does it reveal about how I live? Is this experience conditioned and changeable? And most simply: What is there left to cling to?"
     }
   ]
 }

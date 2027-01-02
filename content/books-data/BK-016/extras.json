@@ -4,37 +4,51 @@
       "title": "Bare Knowing",
       "category": "Core Practice",
       "front": "What does 'just knowing' mean in mindfulness practice?",
-      "back": "Knowing an experience—a breath, a pain, a thought—without adding a heavy story of 'I', 'me', or 'mine' on top of it."
+      "back": "Knowing an experience—a breath, a pain, a thought—without adding a heavy story of 'I', 'me', or 'mine' on top of it.",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "What does 'just knowing' mean in mindfulness practice? Knowing an experience—a breath, a pain, a thought—without adding a heavy story of 'I', 'me', or 'mine' on top of it."
     },
     {
       "title": "The Four Qualities",
       "category": "Foundation",
       "front": "Which four qualities work together at the start of the Satipaṭṭhāna Sutta?",
-      "back": "Ardency (gentle, steady energy), clearly knowing (clear comprehension), mindfulness (remembering to be present), and concentration (a collected, steady mind)."
+      "back": "Ardency (gentle, steady energy), clearly knowing (clear comprehension), mindfulness (remembering to be present), and concentration (a collected, steady mind).",
+      "id": "IC-02",
+      "type": "concept",
+      "content": "Which four qualities work together at the start of the Satipaṭṭhāna Sutta? Ardency (gentle, steady energy), clearly knowing (clear comprehension), mindfulness (remembering to be present), and concentration (a collected, steady mind)."
     },
     {
       "title": "Hindrances as Teachers",
       "category": "Working with Difficulty",
       "front": "How should we respond when craving, anger, sleepiness, restlessness, or doubt arise?",
-      "back": "Instead of fighting them or feeling like a failure, recognize them clearly as passing weather in the mind—each one becomes an object of mindfulness itself."
+      "back": "Instead of fighting them or feeling like a failure, recognize them clearly as passing weather in the mind—each one becomes an object of mindfulness itself.",
+      "id": "IC-03",
+      "type": "mental-model",
+      "content": "How should we respond when craving, anger, sleepiness, restlessness, or doubt arise? Instead of fighting them or feeling like a failure, recognize them clearly as passing weather in the mind—each one becomes an object of mindfulness itself."
     },
     {
       "title": "Seven Factors of Awakening",
       "category": "Path",
       "front": "How do the seven awakening factors balance the mind?",
-      "back": "Mindfulness steadies the whole system; investigation, energy, and joy energize a sluggish mind; while calm, concentration, and equanimity settle a restless one."
+      "back": "Mindfulness steadies the whole system; investigation, energy, and joy energize a sluggish mind; while calm, concentration, and equanimity settle a restless one.",
+      "id": "IC-04",
+      "type": "concept",
+      "content": "How do the seven awakening factors balance the mind? Mindfulness steadies the whole system; investigation, energy, and joy energize a sluggish mind; while calm, concentration, and equanimity settle a restless one."
     }
   ],
   "textualAnalogies": [
     {
       "title": "The Unforgettable Refrain",
       "source": "Satipaṭṭhāna Sutta",
-      "summary": "After every single exercise, the Buddha repeats the same chorus—internal, external, arising, passing, and just knowing—so mindfulness deepens from calm noticing into liberating wisdom."
+      "summary": "After every single exercise, the Buddha repeats the same chorus—internal, external, arising, passing, and just knowing—so mindfulness deepens from calm noticing into liberating wisdom.",
+      "explanation": "After every single exercise, the Buddha repeats the same chorus—internal, external, arising, passing, and just knowing—so mindfulness deepens from calm noticing into liberating wisdom. (Satipaṭṭhāna Sutta)"
     },
     {
       "title": "A Gentle, Persistent Fire",
       "source": "Chapter 1 (Ardency)",
-      "summary": "Ardency is not frantic forcing; it is the steady warmth of patient commitment that keeps practice alive through boring or difficult days."
+      "summary": "Ardency is not frantic forcing; it is the steady warmth of patient commitment that keeps practice alive through boring or difficult days.",
+      "explanation": "Ardency is not frantic forcing; it is the steady warmth of patient commitment that keeps practice alive through boring or difficult days. (Chapter 1 (Ardency))"
     }
   ],
   "mindMap": {
@@ -43,33 +57,57 @@
       {
         "label": "Opening Qualities",
         "children": [
-          {"label": "Ardency"},
-          {"label": "Clearly Knowing"},
-          {"label": "Mindfulness & Concentration"}
+          {
+            "label": "Ardency"
+          },
+          {
+            "label": "Clearly Knowing"
+          },
+          {
+            "label": "Mindfulness & Concentration"
+          }
         ]
       },
       {
         "label": "Body & Feelings",
         "children": [
-          {"label": "Breath & Postures"},
-          {"label": "Elements & Parts"},
-          {"label": "Pleasant, Unpleasant, Neutral"}
+          {
+            "label": "Breath & Postures"
+          },
+          {
+            "label": "Elements & Parts"
+          },
+          {
+            "label": "Pleasant, Unpleasant, Neutral"
+          }
         ]
       },
       {
         "label": "Mind & Patterns",
         "children": [
-          {"label": "States of Mind"},
-          {"label": "Five Hindrances"},
-          {"label": "Aggregates & Sense Bases"}
+          {
+            "label": "States of Mind"
+          },
+          {
+            "label": "Five Hindrances"
+          },
+          {
+            "label": "Aggregates & Sense Bases"
+          }
         ]
       },
       {
         "label": "Awakening",
         "children": [
-          {"label": "Seven Factors"},
-          {"label": "Four Noble Truths"},
-          {"label": "Freedom in Daily Life"}
+          {
+            "label": "Seven Factors"
+          },
+          {
+            "label": "Four Noble Truths"
+          },
+          {
+            "label": "Freedom in Daily Life"
+          }
         ]
       }
     ]
@@ -80,12 +118,36 @@
       "title": "Core Sections of Mindfulness (44 Chapters)",
       "caption": "How Goldstein distributes the 44 chapters across the Satipaṭṭhāna Sutta.",
       "data": [
-        {"label": "4 Qualities", "value": 4, "color": "blue"},
-        {"label": "Refrain", "value": 2, "color": "teal"},
-        {"label": "Body", "value": 7, "color": "emerald"},
-        {"label": "Feelings", "value": 3, "color": "amber"},
-        {"label": "Mind", "value": 4, "color": "purple"},
-        {"label": "Dhammas", "value": 24, "color": "rose"}
+        {
+          "label": "4 Qualities",
+          "value": 4,
+          "color": "blue"
+        },
+        {
+          "label": "Refrain",
+          "value": 2,
+          "color": "teal"
+        },
+        {
+          "label": "Body",
+          "value": 7,
+          "color": "emerald"
+        },
+        {
+          "label": "Feelings",
+          "value": 3,
+          "color": "amber"
+        },
+        {
+          "label": "Mind",
+          "value": 4,
+          "color": "purple"
+        },
+        {
+          "label": "Dhammas",
+          "value": 24,
+          "color": "rose"
+        }
       ]
     }
   ],
@@ -93,12 +155,32 @@
     {
       "title": "The Four Foundations at a Glance",
       "caption": "Quick map of what we observe in each foundation of mindfulness.",
-      "headers": ["Foundation", "What We Notice", "Key Freedom"],
+      "headers": [
+        "Foundation",
+        "What We Notice",
+        "Key Freedom"
+      ],
       "rows": [
-        ["Body (kāya)", "Breath, posture, daily actions, elements", "Releases solid identification with the body"],
-        ["Feelings (vedanā)", "Pleasant, unpleasant, neutral tone", "Breaks the automatic react-to-tone habit"],
-        ["Mind (citta)", "Greed, anger, calm, scattered, clear", "Sees moods as passing weather, not 'me'"],
-        ["Dhammas", "Hindrances, aggregates, senses, awakening factors, 4 Truths", "Turns understanding into steady liberation"]
+        [
+          "Body (kāya)",
+          "Breath, posture, daily actions, elements",
+          "Releases solid identification with the body"
+        ],
+        [
+          "Feelings (vedanā)",
+          "Pleasant, unpleasant, neutral tone",
+          "Breaks the automatic react-to-tone habit"
+        ],
+        [
+          "Mind (citta)",
+          "Greed, anger, calm, scattered, clear",
+          "Sees moods as passing weather, not 'me'"
+        ],
+        [
+          "Dhammas",
+          "Hindrances, aggregates, senses, awakening factors, 4 Truths",
+          "Turns understanding into steady liberation"
+        ]
       ]
     }
   ]

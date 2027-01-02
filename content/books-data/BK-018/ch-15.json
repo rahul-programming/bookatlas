@@ -61,13 +61,37 @@
   "tables": [
     {
       "title": "Practical Benefits of Regular Jhana Practice",
-      "headers": ["Area", "Effect", "Source / Support"],
+      "headers": [
+        "Area",
+        "Effect",
+        "Source / Support"
+      ],
       "rows": [
-        ["Attention", "Sustained focus requires less effort", "Richard Davidson (FA meditation studies)"],
-        ["Fear & Reactivity", "Lower amygdala activation and less gray-matter density", "Neuroscience / 8-week mindfulness study"],
-        ["Baseline Mood", "Shift toward left prefrontal cortex activity", "Daniel Goleman (Destructive Emotions) & MN 19.6"],
-        ["Sensual Craving", "Wholesome higher pleasure weakens worldly pull", "Culadukkhakkhandha Sutta (MN 14)"],
-        ["Daily Living", "A 'pleasant abiding here and now'", "MN 6.9 & MN 68.6"]
+        [
+          "Attention",
+          "Sustained focus requires less effort",
+          "Richard Davidson (FA meditation studies)"
+        ],
+        [
+          "Fear & Reactivity",
+          "Lower amygdala activation and less gray-matter density",
+          "Neuroscience / 8-week mindfulness study"
+        ],
+        [
+          "Baseline Mood",
+          "Shift toward left prefrontal cortex activity",
+          "Daniel Goleman (Destructive Emotions) & MN 19.6"
+        ],
+        [
+          "Sensual Craving",
+          "Wholesome higher pleasure weakens worldly pull",
+          "Culadukkhakkhandha Sutta (MN 14)"
+        ],
+        [
+          "Daily Living",
+          "A 'pleasant abiding here and now'",
+          "MN 6.9 & MN 68.6"
+        ]
       ]
     }
   ],
@@ -75,12 +99,14 @@
     {
       "title": "Drop the Expectations Test",
       "duration": "10 minutes",
-      "instructions": "At the start of your next sit, notice any quiet expectation—like 'my focus has to be rock-solid' or 'I should feel bliss today.' Smile at it and set it aside. Aim simply for gentle indistractability: returning kindly whenever the mind wanders."
+      "instructions": "At the start of your next sit, notice any quiet expectation—like 'my focus has to be rock-solid' or 'I should feel bliss today.' Smile at it and set it aside. Aim simply for gentle indistractability: returning kindly whenever the mind wanders.",
+      "fullText": "At the start of your next sit, notice any quiet expectation—like 'my focus has to be rock-solid' or 'I should feel bliss today.' Smile at it and set it aside. Aim simply for gentle indistractability: returning kindly whenever the mind wanders."
     },
     {
       "title": "Notice Wholesome vs. Chased Pleasure",
       "duration": "5 minutes",
-      "instructions": "During the day, compare two kinds of pleasant moments: one you chased (scrolling, snacking, buying) and one that arose quietly from settling down (deep breath, sunshine, quiet stillness). Notice which one leaves your mind calmer and less hungry afterward."
+      "instructions": "During the day, compare two kinds of pleasant moments: one you chased (scrolling, snacking, buying) and one that arose quietly from settling down (deep breath, sunshine, quiet stillness). Notice which one leaves your mind calmer and less hungry afterward.",
+      "fullText": "During the day, compare two kinds of pleasant moments: one you chased (scrolling, snacking, buying) and one that arose quietly from settling down (deep breath, sunshine, quiet stillness). Notice which one leaves your mind calmer and less hungry afterward."
     }
   ]
 }

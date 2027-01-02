@@ -61,23 +61,45 @@
   "tables": [
     {
       "title": "Troubleshooting the Shift into First Jhāna",
-      "headers": ["What Happens", "What It Means", "What to Do Next"],
+      "headers": [
+        "What Happens",
+        "What It Means",
+        "What to Do Next"
+      ],
       "rows": [
-        ["Random lights or white glow appear", "Signs of growing concentration", "Ignore them like a road sign; stay on your object"],
-        ["Breath feels faint or stops", "Strong access concentration", "Do not take a deep breath; shift to a pleasant sensation"],
-        ["Pleasant sensation disappears", "Concentration not yet ripe", "Return to the breath and stay longer in access"],
-        ["Mind cheers 'It's working!'", "Commentary stirred the still pool", "Drop the comment and return purely to pleasantness"]
+        [
+          "Random lights or white glow appear",
+          "Signs of growing concentration",
+          "Ignore them like a road sign; stay on your object"
+        ],
+        [
+          "Breath feels faint or stops",
+          "Strong access concentration",
+          "Do not take a deep breath; shift to a pleasant sensation"
+        ],
+        [
+          "Pleasant sensation disappears",
+          "Concentration not yet ripe",
+          "Return to the breath and stay longer in access"
+        ],
+        [
+          "Mind cheers 'It's working!'",
+          "Commentary stirred the still pool",
+          "Drop the comment and return purely to pleasantness"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Practice Letting Go of the Key",
-      "prompt": "After ten quiet minutes with your natural breath, check whether a mild pleasant sensation is resting in your hands, face, or chest. Intentionally let go of the breath for a minute and rest solely on the pleasant quality—not its shape or location."
+      "prompt": "After ten quiet minutes with your natural breath, check whether a mild pleasant sensation is resting in your hands, face, or chest. Intentionally let go of the breath for a minute and rest solely on the pleasant quality—not its shape or location.",
+      "fullText": "Practice Letting Go of the Key"
     },
     {
       "title": "Test the Gentle Half-Smile",
-      "prompt": "At the start of a sit, place the faintest hint of a smile on your lips, just like a Buddha statue. If it fades, gently put it back. Notice whether it eventually feels warm and natural once your mind settles."
+      "prompt": "At the start of a sit, place the faintest hint of a smile on your lips, just like a Buddha statue. If it fades, gently put it back. Notice whether it eventually feels warm and natural once your mind settles.",
+      "fullText": "Test the Gentle Half-Smile"
     }
   ]
 }

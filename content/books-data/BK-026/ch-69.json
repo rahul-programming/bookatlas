@@ -46,17 +46,30 @@
   "tables": [
     {
       "title": "Breath vs. Kasina as a Meditation Subject",
-      "headers": ["Subject", "What It Is", "How It Works"],
+      "headers": [
+        "Subject",
+        "What It Is",
+        "How It Works"
+      ],
       "rows": [
-        ["The Breath", "Everyday bodily sensation", "Used easily for both concentration and insight"],
-        ["Kasina", "Pure concept of a color, element, space, or consciousness", "Expands one essence evenly in every direction"]
+        [
+          "The Breath",
+          "Everyday bodily sensation",
+          "Used easily for both concentration and insight"
+        ],
+        [
+          "Kasina",
+          "Pure concept of a color, element, space, or consciousness",
+          "Expands one essence evenly in every direction"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Commit to One Well",
-      "prompt": "Pick a single meditation anchor—such as the breath at the nostrils—and promise yourself to stay with it every sit this week without switching techniques mid-session."
+      "prompt": "Pick a single meditation anchor—such as the breath at the nostrils—and promise yourself to stay with it every sit this week without switching techniques mid-session.",
+      "fullText": "Commit to One Well"
     }
   ]
 }

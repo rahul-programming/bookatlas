@@ -65,21 +65,50 @@
   "tables": [
     {
       "title": "Core Pali Terms Used Throughout the Book",
-      "headers": ["Pali Term", "Simple English Meaning", "Role in Practice"],
+      "headers": [
+        "Pali Term",
+        "Simple English Meaning",
+        "Role in Practice"
+      ],
       "rows": [
-        ["Sutta", "Discourse or teaching", "Source texts preserving the Buddha's instructions"],
-        ["Mettā", "Loving-kindness", "Ethical practice and concentration generator"],
-        ["Samādhi", "Indistractability", "Ability to stay with a chosen object calmly"],
-        ["Vitakka / Vicāra", "Thinking / Examining", "Mental activity present in the first jhāna"],
-        ["Pīti / Sukha", "Glee / Happiness", "Pleasurable physical and emotional energy of jhāna"],
-        ["Dukkha", "Unsatisfactoriness (\"bummer\")", "The problem the entire path aims to resolve"]
+        [
+          "Sutta",
+          "Discourse or teaching",
+          "Source texts preserving the Buddha's instructions"
+        ],
+        [
+          "Mettā",
+          "Loving-kindness",
+          "Ethical practice and concentration generator"
+        ],
+        [
+          "Samādhi",
+          "Indistractability",
+          "Ability to stay with a chosen object calmly"
+        ],
+        [
+          "Vitakka / Vicāra",
+          "Thinking / Examining",
+          "Mental activity present in the first jhāna"
+        ],
+        [
+          "Pīti / Sukha",
+          "Glee / Happiness",
+          "Pleasurable physical and emotional energy of jhāna"
+        ],
+        [
+          "Dukkha",
+          "Unsatisfactoriness (\"bummer\")",
+          "The problem the entire path aims to resolve"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Reframe Concentration as Indistractability",
-      "prompt": "During your next sit, notice if you associate 'concentration' with clenching your jaw or tightening your forehead. Whenever you catch tension, gently soften your face and remind yourself that samādhi simply means calmly noticing what you chose to notice."
+      "prompt": "During your next sit, notice if you associate 'concentration' with clenching your jaw or tightening your forehead. Whenever you catch tension, gently soften your face and remind yourself that samādhi simply means calmly noticing what you chose to notice.",
+      "fullText": "Reframe Concentration as Indistractability"
     }
   ]
 }

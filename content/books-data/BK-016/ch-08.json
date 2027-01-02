@@ -52,22 +52,40 @@
   "tables": [
     {
       "title": "Reframing Three Commonly Misunderstood Words",
-      "headers": ["Word", "Everyday Misreading", "Liberating Dharma Meaning"],
+      "headers": [
+        "Word",
+        "Everyday Misreading",
+        "Liberating Dharma Meaning"
+      ],
       "rows": [
-        ["Disenchanted", "Cynical or let down", "Breaking the spell; waking up to reality"],
-        ["Disillusioned", "Discouraged or bitter", "Seeing clearly without illusion"],
-        ["Dispassionate", "Cold, numb, or apathetic", "Open, spacious equanimity free of grasping"]
+        [
+          "Disenchanted",
+          "Cynical or let down",
+          "Breaking the spell; waking up to reality"
+        ],
+        [
+          "Disillusioned",
+          "Discouraged or bitter",
+          "Seeing clearly without illusion"
+        ],
+        [
+          "Dispassionate",
+          "Cold, numb, or apathetic",
+          "Open, spacious equanimity free of grasping"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "External Mindfulness Without Commentary",
-      "description": "In a public place today, watch someone walk, eat, or pour tea and note only the simple physical motion—no story, no praise, no critique. Smile if your mind slips into judging."
+      "description": "In a public place today, watch someone walk, eat, or pour tea and note only the simple physical motion—no story, no praise, no critique. Smile if your mind slips into judging.",
+      "fullText": "In a public place today, watch someone walk, eat, or pour tea and note only the simple physical motion—no story, no praise, no critique. Smile if your mind slips into judging."
     },
     {
       "title": "Spot Your Dominant View of Change",
-      "description": "During five minutes of sitting, gently notice whether you are catching the beginning of sensations (arising), the end (passing away), or both equally."
+      "description": "During five minutes of sitting, gently notice whether you are catching the beginning of sensations (arising), the end (passing away), or both equally.",
+      "fullText": "During five minutes of sitting, gently notice whether you are catching the beginning of sensations (arising), the end (passing away), or both equally."
     }
   ]
 }

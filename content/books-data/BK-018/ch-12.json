@@ -65,14 +65,42 @@
   "tables": [
     {
       "title": "Mapping the DN 2.76 Jhana Summary to Practice",
-      "headers": ["Summary Step (DN 2.76)", "Pali Term", "Stage in Practice"],
+      "headers": [
+        "Summary Step (DN 2.76)",
+        "Pali Term",
+        "Stage in Practice"
+      ],
       "rows": [
-        ["Hindrances abandoned", "nivarana pahina", "Access concentration"],
-        ["Gladness", "pamojja", "Enjoying the pleasant sensation before 1st jhana"],
-        ["Rapture", "piti", "First and second jhanas"],
-        ["Bodily tranquility", "passaddhakaya", "Second and third jhanas (piti subsiding)"],
-        ["Happiness", "sukha", "Third jhana (contentment without piti)"],
-        ["Concentration", "samadhi", "Fourth jhana (neutral, bright stillness)"]
+        [
+          "Hindrances abandoned",
+          "nivarana pahina",
+          "Access concentration"
+        ],
+        [
+          "Gladness",
+          "pamojja",
+          "Enjoying the pleasant sensation before 1st jhana"
+        ],
+        [
+          "Rapture",
+          "piti",
+          "First and second jhanas"
+        ],
+        [
+          "Bodily tranquility",
+          "passaddhakaya",
+          "Second and third jhanas (piti subsiding)"
+        ],
+        [
+          "Happiness",
+          "sukha",
+          "Third jhana (contentment without piti)"
+        ],
+        [
+          "Concentration",
+          "samadhi",
+          "Fourth jhana (neutral, bright stillness)"
+        ]
       ]
     }
   ],
@@ -80,12 +108,14 @@
     {
       "title": "Spot the Flavor of Equanimity",
       "duration": "10 minutes",
-      "instructions": "During the final minutes of your meditation sit, practice 'gazing upon' (upekkha) whatever feeling tone is present—pleasant, unpleasant, or neutral. Notice the difference between zoning out and resting in clear, friendly balance that doesn't grab or push away."
+      "instructions": "During the final minutes of your meditation sit, practice 'gazing upon' (upekkha) whatever feeling tone is present—pleasant, unpleasant, or neutral. Notice the difference between zoning out and resting in clear, friendly balance that doesn't grab or push away.",
+      "fullText": "During the final minutes of your meditation sit, practice 'gazing upon' (upekkha) whatever feeling tone is present—pleasant, unpleasant, or neutral. Notice the difference between zoning out and resting in clear, friendly balance that doesn't grab or push away."
     },
     {
       "title": "Trace the Gladness Spark",
       "duration": "10 minutes",
-      "instructions": "Next time your mind settles down in access concentration, pause to notice the subtle relief of being free from the five hindrances. Let a gentle smile or quiet gladness (pamojja) register for a moment before deciding whether to shift attention to a pleasant sensation."
+      "instructions": "Next time your mind settles down in access concentration, pause to notice the subtle relief of being free from the five hindrances. Let a gentle smile or quiet gladness (pamojja) register for a moment before deciding whether to shift attention to a pleasant sensation.",
+      "fullText": "Next time your mind settles down in access concentration, pause to notice the subtle relief of being free from the five hindrances. Let a gentle smile or quiet gladness (pamojja) register for a moment before deciding whether to shift attention to a pleasant sensation."
     }
   ]
 }

@@ -87,11 +87,13 @@
   "exercises": [
     {
       "title": "Feather vs. Laser Experiment",
-      "prompt": "Sit with the breath for five minutes using a gentle, focused probing attention. Then spend five minutes shifting to a wide, receptive mode—letting the breath come to you like waves reaching a shore. Notice which one softens the body and steadies the mind more today."
+      "prompt": "Sit with the breath for five minutes using a gentle, focused probing attention. Then spend five minutes shifting to a wide, receptive mode—letting the breath come to you like waves reaching a shore. Notice which one softens the body and steadies the mind more today.",
+      "fullText": "Feather vs. Laser Experiment"
     },
     {
       "title": "Breathing Through a Tight Spot",
-      "prompt": "Scan the central line of your body from seat to crown for any faint knot or constriction. Without forcing it away, imagine the breath or a warm pool of mettā resting right inside that spot and flowing cleanly through it for ten slow breaths."
+      "prompt": "Scan the central line of your body from seat to crown for any faint knot or constriction. Without forcing it away, imagine the breath or a warm pool of mettā resting right inside that spot and flowing cleanly through it for ten slow breaths.",
+      "fullText": "Breathing Through a Tight Spot"
     }
   ]
 }

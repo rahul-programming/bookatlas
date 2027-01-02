@@ -829,11 +829,13 @@
       "exercises": [
         {
           "title": "Naming Your Own Mentors",
-          "prompt": "Just as Buddhist nuns rarely awoke in a vacuum, write down two or three people—living or historical—whose courage or clarity helped you believe growth was possible. What specific quality did each one show you?"
+          "prompt": "Just as Buddhist nuns rarely awoke in a vacuum, write down two or three people—living or historical—whose courage or clarity helped you believe growth was possible. What specific quality did each one show you?",
+          "fullText": "Naming Your Own Mentors"
         },
         {
           "title": "Practicing Dhammadinna's Four Questions",
-          "prompt": "Pause for five minutes and ask yourself Dhammadinna's practical check-in: What is my heart focused on right now? What am I paying attention to? What small right effort is needed next? Then simply practice it once."
+          "prompt": "Pause for five minutes and ask yourself Dhammadinna's practical check-in: What is my heart focused on right now? What am I paying attention to? What small right effort is needed next? Then simply practice it once.",
+          "fullText": "Practicing Dhammadinna's Four Questions"
         }
       ],
       "origChars": 31649,
@@ -947,11 +949,13 @@
       "exercises": [
         {
           "title": "The Mustard Seed Pause",
-          "prompt": "Bring to mind one personal disappointment or sorrow that feels sharp and lonely today. Gently ask yourself: 'How many other homes in my neighborhood, or across the world, know a version of this same ache?' Notice whether widening the frame softens the isolation even slightly."
+          "prompt": "Bring to mind one personal disappointment or sorrow that feels sharp and lonely today. Gently ask yourself: 'How many other homes in my neighborhood, or across the world, know a version of this same ache?' Notice whether widening the frame softens the isolation even slightly.",
+          "fullText": "The Mustard Seed Pause"
         },
         {
           "title": "Naming the Arrow",
-          "prompt": "Ubbiri and Kisagotami both speak of an arrow lodged in the heart. Take five quiet minutes to write one sentence naming the exact loss or fear you still carry—and one sentence acknowledging what remains steady around you today."
+          "prompt": "Ubbiri and Kisagotami both speak of an arrow lodged in the heart. Take five quiet minutes to write one sentence naming the exact loss or fear you still carry—and one sentence acknowledging what remains steady around you today.",
+          "fullText": "Naming the Arrow"
         }
       ],
       "origChars": 31567,
@@ -1066,11 +1070,13 @@
       "exercises": [
         {
           "title": "Free by Means Of",
-          "prompt": "Mutta reframed her hardest burdens—mortar, pestle, and husband—as the very things that pushed her toward wisdom. Write down one frustrating chore or relationship tension you carry right now, and ask: 'What patience, honesty, or clarity is this difficulty teaching me?'"
+          "prompt": "Mutta reframed her hardest burdens—mortar, pestle, and husband—as the very things that pushed her toward wisdom. Write down one frustrating chore or relationship tension you carry right now, and ask: 'What patience, honesty, or clarity is this difficulty teaching me?'",
+          "fullText": "Free by Means Of"
         },
         {
           "title": "Letting Go With Dignity",
-          "prompt": "Notice the shift in Capa's voice when she stops pleading and says, 'Then good-bye, Kala. Where will you go?' Think of one moment where you tried to control someone else's choice. What would a calm, honest boundary sound like instead?"
+          "prompt": "Notice the shift in Capa's voice when she stops pleading and says, 'Then good-bye, Kala. Where will you go?' Think of one moment where you tried to control someone else's choice. What would a calm, honest boundary sound like instead?",
+          "fullText": "Letting Go With Dignity"
         }
       ],
       "origChars": 38696,
@@ -1164,7 +1170,8 @@
       "exercises": [
         {
           "title": "No Expiration Date",
-          "prompt": "Think of one quality you have been putting off because you feel 'too late' or 'too tired.' Following Sumana's example, name one small, unhurried way your years of experience might actually make you riper for it today."
+          "prompt": "Think of one quality you have been putting off because you feel 'too late' or 'too tired.' Following Sumana's example, name one small, unhurried way your years of experience might actually make you riper for it today.",
+          "fullText": "No Expiration Date"
         }
       ],
       "origChars": 11254,
@@ -1291,7 +1298,8 @@
       "exercises": [
         {
           "title": "My Same Self",
-          "prompt": "Think of an old role or label you used to wear—something you sometimes feel tempted to judge or hide. Like Vimala sitting under the tree as 'my same self,' write one short, kind sentence acknowledging how that past chapter shaped your honesty today."
+          "prompt": "Think of an old role or label you used to wear—something you sometimes feel tempted to judge or hide. Like Vimala sitting under the tree as 'my same self,' write one short, kind sentence acknowledging how that past chapter shaped your honesty today.",
+          "fullText": "My Same Self"
         }
       ],
       "origChars": 36487,
@@ -1412,7 +1420,8 @@
       "exercises": [
         {
           "title": "Your 'Hand's Reach' Companion",
-          "prompt": "Nuns practiced within hand's reach of a companion. Name one person in your life—a friend, sibling, or quiet mentor—whose steadiness helps you stay alert when you feel restless like Vijaya or discouraged like Sama. Send them a short thank-you today."
+          "prompt": "Nuns practiced within hand's reach of a companion. Name one person in your life—a friend, sibling, or quiet mentor—whose steadiness helps you stay alert when you feel restless like Vijaya or discouraged like Sama. Send them a short thank-you today.",
+          "fullText": "Your 'Hand's Reach' Companion"
         }
       ],
       "origChars": 24738,
@@ -1527,11 +1536,13 @@
       "exercises": [
         {
           "title": "Out of Eclipse",
-          "prompt": "Notice one recurring worry or habit that feels like Rahu's shadow eclipsing your clarity today. What small, practical act would let you step back out into the open sky like Mutta's full moon?"
+          "prompt": "Notice one recurring worry or habit that feels like Rahu's shadow eclipsing your clarity today. What small, practical act would let you step back out into the open sky like Mutta's full moon?",
+          "fullText": "Out of Eclipse"
         },
         {
           "title": "Pausing the Upraised Hand",
-          "prompt": "Recall a moment when anger flared like the tree-spirit's after her home was cut. Before acting, ask: 'What would holding the reins like a charioteer look like right here?'"
+          "prompt": "Recall a moment when anger flared like the tree-spirit's after her home was cut. Before acting, ask: 'What would holding the reins like a charioteer look like right here?'",
+          "fullText": "Pausing the Upraised Hand"
         }
       ],
       "origChars": 28806,
@@ -1640,11 +1651,13 @@
       "exercises": [
         {
           "title": "Checking the Chariot",
-          "prompt": "Pick one label you use tightly for yourself today (e.g., 'behind,' 'anxious,' 'bad at this'). Like Vajira examining a chariot, list three smaller, shifting pieces underneath it—thoughts, body sensations, or passing moods."
+          "prompt": "Pick one label you use tightly for yourself today (e.g., 'behind,' 'anxious,' 'bad at this'). Like Vajira examining a chariot, list three smaller, shifting pieces underneath it—thoughts, body sensations, or passing moods.",
+          "fullText": "Checking the Chariot"
         },
         {
           "title": "Washing From Within",
-          "prompt": "Notice one habit where you hope an outward ritual or quick fix will erase an inward discomfort. Following Punnika's gentle bluntness, name one honest change of action that actually gets to the root."
+          "prompt": "Notice one habit where you hope an outward ritual or quick fix will erase an inward discomfort. Following Punnika's gentle bluntness, name one honest change of action that actually gets to the root.",
+          "fullText": "Washing From Within"
         }
       ],
       "origChars": 34087,
@@ -1744,7 +1757,8 @@
       "exercises": [
         {
           "title": "Enough for Today",
-          "prompt": "Pick one routine habit of buying, scrolling, or comparing yourself with others this week. Pause before acting and ask: 'What do I truly need here to feel steady and alive?'"
+          "prompt": "Pick one routine habit of buying, scrolling, or comparing yourself with others this week. Pause before acting and ask: 'What do I truly need here to feel steady and alive?'",
+          "fullText": "Enough for Today"
         }
       ],
       "origChars": 9607,
@@ -1844,7 +1858,8 @@
       "exercises": [
         {
           "title": "Spirit Over Letter",
-          "prompt": "Look at one rule or habit in your family, team, or community. Ask two questions: What real-life moment created this rule, and does it still help people live together with fairness and dignity today?"
+          "prompt": "Look at one rule or habit in your family, team, or community. Ask two questions: What real-life moment created this rule, and does it still help people live together with fairness and dignity today?",
+          "fullText": "Spirit Over Letter"
         }
       ],
       "origChars": 8708,
@@ -1953,7 +1968,8 @@
       "exercises": [
         {
           "title": "Notice One Hindrance",
-          "prompt": "For one day, gently notice which of the five hindrances—desire, irritation, sluggishness, worry, or doubt—visits your mind most often. Name it plainly without judging it, and watch what shifts."
+          "prompt": "For one day, gently notice which of the five hindrances—desire, irritation, sluggishness, worry, or doubt—visits your mind most often. Name it plainly without judging it, and watch what shifts.",
+          "fullText": "Notice One Hindrance"
         }
       ],
       "origChars": 13129,
@@ -2261,26 +2277,36 @@
       "title": "Ordinary Life as the Doorway",
       "category": "Core Theme",
       "front": "What makes the Therīgāthā poems feel so alive 2,500 years later?",
-      "back": "They use concrete everyday images—burnt rice, wrinkled skin, lost children, oil lamps, kitchen pots—to express genuine, lived awakening."
+      "back": "They use concrete everyday images—burnt rice, wrinkled skin, lost children, oil lamps, kitchen pots—to express genuine, lived awakening.",
+      "id": "IC-01",
+      "type": "concept",
+      "content": "What makes the Therīgāthā poems feel so alive 2,500 years later? They use concrete everyday images—burnt rice, wrinkled skin, lost children, oil lamps, kitchen pots—to express genuine, lived awakening."
     },
     {
       "title": "Freedom Is for Everyone",
       "category": "History",
       "front": "Who joined the first community of Buddhist nuns?",
-      "back": "Women across every social rank—queens and nobles alongside beggars, widows, courtesans, and grieving mothers—united by the same capacity for freedom."
+      "back": "Women across every social rank—queens and nobles alongside beggars, widows, courtesans, and grieving mothers—united by the same capacity for freedom.",
+      "id": "IC-02",
+      "type": "commentary-debate",
+      "content": "Who joined the first community of Buddhist nuns? Women across every social rank—queens and nobles alongside beggars, widows, courtesans, and grieving mothers—united by the same capacity for freedom."
     },
     {
       "title": "Turning Grief into Clarity",
       "category": "Transformation",
       "front": "How did mothers like Kisagotami and Patacara find peace after unbearable loss?",
-      "back": "By discovering that grief and impermanence touch every household—opening deep compassion and releasing the crushing sense of 'only me.'"
+      "back": "By discovering that grief and impermanence touch every household—opening deep compassion and releasing the crushing sense of 'only me.'",
+      "id": "IC-03",
+      "type": "mental-model",
+      "content": "How did mothers like Kisagotami and Patacara find peace after unbearable loss? By discovering that grief and impermanence touch every household—opening deep compassion and releasing the crushing sense of 'only me.'"
     }
   ],
   "textualAnalogies": [
     {
       "title": "The Mustard Seed",
       "source": "Story of Kisagotami",
-      "summary": "Searching for a single mustard seed from a home untouched by death, a grieving mother realizes loss is universal—and finds healing in shared humanity."
+      "summary": "Searching for a single mustard seed from a home untouched by death, a grieving mother realizes loss is universal—and finds healing in shared humanity.",
+      "explanation": "Searching for a single mustard seed from a home untouched by death, a grieving mother realizes loss is universal—and finds healing in shared humanity. (Story of Kisagotami)"
     }
   ],
   "mindMap": {

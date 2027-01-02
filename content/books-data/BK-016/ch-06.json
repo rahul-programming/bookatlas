@@ -62,23 +62,45 @@
   "tables": [
     {
       "title": "Balancing the Spiritual Faculties",
-      "headers": ["Paired Faculties", "Too Much of the First", "Balanced by Mindfulness"],
+      "headers": [
+        "Paired Faculties",
+        "Too Much of the First",
+        "Balanced by Mindfulness"
+      ],
       "rows": [
-        ["Faith & Wisdom", "Blind belief, dogma, or excitement over 'pseudo-nirvāna'", "Open trust grounded in clear seeing"],
-        ["Wisdom & Faith", "Satisfied with current views, closed to deeper truth", "Insight open to what lies beyond"],
-        ["Energy & Concentration", "Restlessness and agitation", "Steady, alert vitality"],
-        ["Concentration & Energy", "Sloth, torpor, and drowsiness", "Bright, composed stillness"]
+        [
+          "Faith & Wisdom",
+          "Blind belief, dogma, or excitement over 'pseudo-nirvāna'",
+          "Open trust grounded in clear seeing"
+        ],
+        [
+          "Wisdom & Faith",
+          "Satisfied with current views, closed to deeper truth",
+          "Insight open to what lies beyond"
+        ],
+        [
+          "Energy & Concentration",
+          "Restlessness and agitation",
+          "Steady, alert vitality"
+        ],
+        [
+          "Concentration & Energy",
+          "Sloth, torpor, and drowsiness",
+          "Bright, composed stillness"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Just Seeing in Daily Life",
-      "description": "The next time you walk past shops, scroll a feed, or notice tempting displays, try labeling the experience simply as 'seeing' and feel the difference between reaching out and resting peacefully."
+      "description": "The next time you walk past shops, scroll a feed, or notice tempting displays, try labeling the experience simply as 'seeing' and feel the difference between reaching out and resting peacefully.",
+      "fullText": "The next time you walk past shops, scroll a feed, or notice tempting displays, try labeling the experience simply as 'seeing' and feel the difference between reaching out and resting peacefully."
     },
     {
       "title": "Notice the Cost of a Recurring Thought",
-      "description": "When an irritable or grasping thought keeps looping, gently ask: Does feeding this help me or anyone else, or does it cloud clarity? Watch how quickly its momentum softens."
+      "description": "When an irritable or grasping thought keeps looping, gently ask: Does feeding this help me or anyone else, or does it cloud clarity? Watch how quickly its momentum softens.",
+      "fullText": "When an irritable or grasping thought keeps looping, gently ask: Does feeding this help me or anyone else, or does it cloud clarity? Watch how quickly its momentum softens."
     }
   ]
 }

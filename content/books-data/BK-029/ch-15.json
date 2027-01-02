@@ -99,11 +99,13 @@
   "exercises": [
     {
       "title": "Checking the Chariot",
-      "prompt": "Pick one label you use tightly for yourself today (e.g., 'behind,' 'anxious,' 'bad at this'). Like Vajira examining a chariot, list three smaller, shifting pieces underneath it—thoughts, body sensations, or passing moods."
+      "prompt": "Pick one label you use tightly for yourself today (e.g., 'behind,' 'anxious,' 'bad at this'). Like Vajira examining a chariot, list three smaller, shifting pieces underneath it—thoughts, body sensations, or passing moods.",
+      "fullText": "Checking the Chariot"
     },
     {
       "title": "Washing From Within",
-      "prompt": "Notice one habit where you hope an outward ritual or quick fix will erase an inward discomfort. Following Punnika's gentle bluntness, name one honest change of action that actually gets to the root."
+      "prompt": "Notice one habit where you hope an outward ritual or quick fix will erase an inward discomfort. Following Punnika's gentle bluntness, name one honest change of action that actually gets to the root.",
+      "fullText": "Washing From Within"
     }
   ]
 }

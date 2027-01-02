@@ -50,10 +50,22 @@
   "tables": [
     {
       "title": "Comparing Attention Styles",
-      "headers": ["Approach", "What the Mind Does", "Result"],
+      "headers": [
+        "Approach",
+        "What the Mind Does",
+        "Result"
+      ],
       "rows": [
-        ["Following the breath", "Chases air down into the lungs and back out", "Scatters attention and creates effort"],
-        ["Watching the touch-point", "Waits calmly at one nostril spot like a sensor", "Builds sharp, steady access concentration"]
+        [
+          "Following the breath",
+          "Chases air down into the lungs and back out",
+          "Scatters attention and creates effort"
+        ],
+        [
+          "Watching the touch-point",
+          "Waits calmly at one nostril spot like a sensor",
+          "Builds sharp, steady access concentration"
+        ]
       ]
     }
   ],
@@ -65,7 +77,8 @@
         "Pick the exact spot at your nostrils where you feel the air touch most clearly.",
         "Picture a small sensor light turning on as air arrives and turning off as it leaves.",
         "Do not chase the breath inward or outward; simply wait right at the spot."
-      ]
+      ],
+      "fullText": "- Pick the exact spot at your nostrils where you feel the air touch most clearly.\n- Picture a small sensor light turning on as air arrives and turning off as it leaves.\n- Do not chase the breath inward or outward; simply wait right at the spot."
     }
   ]
 }

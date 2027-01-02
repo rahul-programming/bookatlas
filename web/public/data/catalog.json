@@ -454,7 +454,7 @@
       "pctOfOriginal": 34.2,
       "targetChapters": 54,
       "chaptersDone": 54,
-      "contentHash": "414443cf21eba14a"
+      "contentHash": "6706ecf196842247"
     },
     {
       "id": "BK-016",
@@ -484,7 +484,7 @@
       "pctOfOriginal": 38.1,
       "targetChapters": 56,
       "chaptersDone": 56,
-      "contentHash": "47c59bdeff563a3a"
+      "contentHash": "07b89eeffb4e6b8e"
     },
     {
       "id": "BK-017",
@@ -514,7 +514,7 @@
       "pctOfOriginal": 44.9,
       "targetChapters": 72,
       "chaptersDone": 72,
-      "contentHash": "e53327dd288d6e21"
+      "contentHash": "d958b387ee3adb8a"
     },
     {
       "id": "BK-018",
@@ -544,7 +544,7 @@
       "pctOfOriginal": 38.7,
       "targetChapters": 21,
       "chaptersDone": 21,
-      "contentHash": "c3384a468ffd962b"
+      "contentHash": "c1efa88b5592bb4d"
     },
     {
       "id": "BK-019",
@@ -574,7 +574,7 @@
       "pctOfOriginal": 34.9,
       "targetChapters": 9,
       "chaptersDone": 9,
-      "contentHash": "aa9bd619c2b85645"
+      "contentHash": "bccc45909af16a75"
     },
     {
       "id": "BK-020",
@@ -604,7 +604,7 @@
       "pctOfOriginal": 42.5,
       "targetChapters": 20,
       "chaptersDone": 20,
-      "contentHash": "7ec6a6788bb216d2"
+      "contentHash": "129ba196aa49d89e"
     },
     {
       "id": "BK-021",
@@ -634,7 +634,7 @@
       "pctOfOriginal": 37.8,
       "targetChapters": 7,
       "chaptersDone": 7,
-      "contentHash": "94c65adc0c88101f"
+      "contentHash": "e831e255601dd5ea"
     },
     {
       "id": "BK-022",
@@ -664,7 +664,7 @@
       "pctOfOriginal": 37.4,
       "targetChapters": 5,
       "chaptersDone": 5,
-      "contentHash": "094745b045a2d990"
+      "contentHash": "c8278bd9b8a42a9b"
     },
     {
       "id": "BK-023",
@@ -694,7 +694,7 @@
       "pctOfOriginal": 36.4,
       "targetChapters": 10,
       "chaptersDone": 10,
-      "contentHash": "6dfb207ad373b646"
+      "contentHash": "dd908f40d2ca2fc9"
     },
     {
       "id": "BK-024",
@@ -724,7 +724,7 @@
       "pctOfOriginal": 37.9,
       "targetChapters": 36,
       "chaptersDone": 36,
-      "contentHash": "86bea19a21e7088b"
+      "contentHash": "b0b1cc467cb5597e"
     },
     {
       "id": "BK-025",
@@ -754,7 +754,7 @@
       "pctOfOriginal": 38.8,
       "targetChapters": 28,
       "chaptersDone": 28,
-      "contentHash": "9aadddf110cc1688"
+      "contentHash": "8ad6be322cd58b60"
     },
     {
       "id": "BK-026",
@@ -784,7 +784,7 @@
       "pctOfOriginal": 43.7,
       "targetChapters": 139,
       "chaptersDone": 139,
-      "contentHash": "e39e248a472839f6"
+      "contentHash": "4968227057744c4c"
     },
     {
       "id": "BK-027",
@@ -814,7 +814,7 @@
       "pctOfOriginal": 41.7,
       "targetChapters": 21,
       "chaptersDone": 21,
-      "contentHash": "2a72ebdb968af680"
+      "contentHash": "6ca5d9b53cc2499e"
     },
     {
       "id": "BK-028",
@@ -844,7 +844,7 @@
       "pctOfOriginal": 35.3,
       "targetChapters": 32,
       "chaptersDone": 32,
-      "contentHash": "4b032d4407320bc7"
+      "contentHash": "85dfeaf895a7dd09"
     },
     {
       "id": "BK-029",
@@ -874,7 +874,7 @@
       "pctOfOriginal": 35.6,
       "targetChapters": 22,
       "chaptersDone": 22,
-      "contentHash": "1fad2eb11e0ac262"
+      "contentHash": "21dca274013b32aa"
     },
     {
       "id": "BK-030",
@@ -904,7 +904,7 @@
       "pctOfOriginal": 35.9,
       "targetChapters": 21,
       "chaptersDone": 21,
-      "contentHash": "09a7671e812eeb40"
+      "contentHash": "0a6d140f072a083f"
     },
     {
       "id": "BK-031",
@@ -920,7 +920,7 @@
       ],
       "tier": 1,
       "priorityRank": 31,
-      "title": "How to Live Well with Chronic Pain and Illness",
+      "title": "How to Live Well with Chronic Pain and Illness: A Mindful Guide",
       "author": "Toni Bernhard",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local EPUB (51 chapters).",
       "bookClass": "local_book",

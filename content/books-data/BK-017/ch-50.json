@@ -49,10 +49,22 @@
   "tables": [
     {
       "title": "Two Seeds of Intention",
-      "headers": ["Root Quality", "Example Mental Factors", "Natural Fruit"],
+      "headers": [
+        "Root Quality",
+        "Example Mental Factors",
+        "Natural Fruit"
+      ],
       "rows": [
-        ["Unskillful (Unwholesome)", "Greed, hatred, delusion", "Suffering, restlessness, contraction"],
-        ["Skillful (Wholesome)", "Generosity, love, wisdom", "Happiness, warmth, inner ease"]
+        [
+          "Unskillful (Unwholesome)",
+          "Greed, hatred, delusion",
+          "Suffering, restlessness, contraction"
+        ],
+        [
+          "Skillful (Wholesome)",
+          "Generosity, love, wisdom",
+          "Happiness, warmth, inner ease"
+        ]
       ]
     }
   ],
@@ -63,7 +75,8 @@
         "Once today, notice a strong urge to speak or act—perhaps a snappy reply or a selfish shortcut.",
         "Ask gently: 'If I plant this intention right now, what kind of fruit does it grow?'",
         "If it feels contracted or harmful, let it pass; choose one small act of generosity or honesty instead."
-      ]
+      ],
+      "fullText": "- Once today, notice a strong urge to speak or act—perhaps a snappy reply or a selfish shortcut.\n- Ask gently: 'If I plant this intention right now, what kind of fruit does it grow?'\n- If it feels contracted or harmful, let it pass; choose one small act of generosity or honesty instead."
     }
   ]
 }

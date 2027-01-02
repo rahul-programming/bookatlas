@@ -529,7 +529,8 @@
       "exercises": [
         {
           "title": "A Quiet Bow to One Ordinary Moment",
-          "prompt": "Pick one person, chore, or mildly annoying feeling you meet today. Before rushing past or judging it, pause for three slow breaths and offer a small inward bow—acknowledging one human thing worthy of respect in that person, or simply saying to the feeling, 'Welcome, you can sit here for a moment.' Notice whether anything softens in your chest or shoulders."
+          "prompt": "Pick one person, chore, or mildly annoying feeling you meet today. Before rushing past or judging it, pause for three slow breaths and offer a small inward bow—acknowledging one human thing worthy of respect in that person, or simply saying to the feeling, 'Welcome, you can sit here for a moment.' Notice whether anything softens in your chest or shoulders.",
+          "fullText": "A Quiet Bow to One Ordinary Moment"
         }
       ],
       "origChars": 4064,
@@ -634,7 +635,8 @@
             "Recall a recent moment of real calm, gratitude, or insight—and notice what ordinary task or irritation showed up right afterward.",
             "Instead of judging yourself for losing the calm, smile and recognize that this shift is simply the natural rhythm of being human.",
             "Pick one small everyday chore today (washing dishes, folding laundry, answering a message) and treat it as enlightened activity done with full patience."
-          ]
+          ],
+          "fullText": "- Recall a recent moment of real calm, gratitude, or insight—and notice what ordinary task or irritation showed up right afterward.\n- Instead of judging yourself for losing the calm, smile and recognize that this shift is simply the natural rhythm of being human.\n- Pick one small everyday chore today (washing dishes, folding laundry, answering a message) and treat it as enlightened activity done with full patience."
         }
       ],
       "origChars": 16937,
@@ -744,7 +746,8 @@
             "Sit quietly with a notebook and read Baba Yaga's prompt aloud: 'Are you on your own errand, or are you sent by another?'",
             "Write an honest, messy answer in the spirit of the third visitor—naming your personal desires, family influences, accidents, sorrows, and mysteries you cannot fully explain.",
             "Underline one small moment of wonder or beauty from your past week that reminded you to pay closer attention to being alive."
-          ]
+          ],
+          "fullText": "- Sit quietly with a notebook and read Baba Yaga's prompt aloud: 'Are you on your own errand, or are you sent by another?'\n- Write an honest, messy answer in the spirit of the third visitor—naming your personal desires, family influences, accidents, sorrows, and mysteries you cannot fully explain.\n- Underline one small moment of wonder or beauty from your past week that reminded you to pay closer attention to being alive."
         },
         {
           "title": "Spotting Your First Doorway",
@@ -752,7 +755,8 @@
             "List the two or three moments in your life that first made you wonder whether there was more to life than daily routine.",
             "Notice which doorway each came through: suffering, beauty, a sacred question, a surprising coincidence, or an ordinary everyday encounter.",
             "Choose one small way to honor that longing this week—ten minutes of quiet sitting, a walk without headphones, or reading a poem slowly."
-          ]
+          ],
+          "fullText": "- List the two or three moments in your life that first made you wonder whether there was more to life than daily routine.\n- Notice which doorway each came through: suffering, beauty, a sacred question, a surprising coincidence, or an ordinary everyday encounter.\n- Choose one small way to honor that longing this week—ten minutes of quiet sitting, a walk without headphones, or reading a poem slowly."
         }
       ],
       "origChars": 38408,
@@ -853,11 +857,13 @@
       "exercises": [
         {
           "title": "Counting the Inner Judge",
-          "instructions": "For one ten-minute sit or quiet walk, gently tally every judgment that pops up about yourself, sounds, or other people—without scolding yourself for having them. Whenever you spot one, quietly smile and label it 'judging,' noticing how repetitive the habit is."
+          "instructions": "For one ten-minute sit or quiet walk, gently tally every judgment that pops up about yourself, sounds, or other people—without scolding yourself for having them. Whenever you spot one, quietly smile and label it 'judging,' noticing how repetitive the habit is.",
+          "fullText": "For one ten-minute sit or quiet walk, gently tally every judgment that pops up about yourself, sounds, or other people—without scolding yourself for having them. Whenever you spot one, quietly smile and label it 'judging,' noticing how repetitive the habit is."
         },
         {
           "title": "Softening One Layer of Armor",
-          "instructions": "Close your eyes for five minutes and scan your jaw, neck, shoulders, belly, and chest. Pick the single tightest spot, breathe warmly into it, and instead of forcing it to relax, ask: 'Can I let this tension just be here with kindness for one breath?'"
+          "instructions": "Close your eyes for five minutes and scan your jaw, neck, shoulders, belly, and chest. Pick the single tightest spot, breathe warmly into it, and instead of forcing it to relax, ask: 'Can I let this tension just be here with kindness for one breath?'",
+          "fullText": "Close your eyes for five minutes and scan your jaw, neck, shoulders, belly, and chest. Pick the single tightest spot, breathe warmly into it, and instead of forcing it to relax, ask: 'Can I let this tension just be here with kindness for one breath?'"
         }
       ],
       "origChars": 25754,
@@ -963,11 +969,13 @@
       "exercises": [
         {
           "title": "Death as a Quiet Advisor",
-          "instructions": "The next time impatience, irritation, or a petty argument flares up today, pause for three slow breaths and imagine death sitting calmly at arm's length to your left. Ask silently: 'Knowing my time is precious, does this fight really matter right now?'"
+          "instructions": "The next time impatience, irritation, or a petty argument flares up today, pause for three slow breaths and imagine death sitting calmly at arm's length to your left. Ask silently: 'Knowing my time is precious, does this fight really matter right now?'",
+          "fullText": "The next time impatience, irritation, or a petty argument flares up today, pause for three slow breaths and imagine death sitting calmly at arm's length to your left. Ask silently: 'Knowing my time is precious, does this fight really matter right now?'"
         },
         {
           "title": "Five Minutes with Nachiketa's Mirror",
-          "instructions": "Sit comfortably and watch thoughts, bodily sensations, and moods drift by for five minutes. Each time one grabs your attention, gently ask 'Who am I?' and notice whether that passing feeling or story is truly permanent—resting in the quiet space that watches it come and go."
+          "instructions": "Sit comfortably and watch thoughts, bodily sensations, and moods drift by for five minutes. Each time one grabs your attention, gently ask 'Who am I?' and notice whether that passing feeling or story is truly permanent—resting in the quiet space that watches it come and go.",
+          "fullText": "Sit comfortably and watch thoughts, bodily sensations, and moods drift by for five minutes. Each time one grabs your attention, gently ask 'Who am I?' and notice whether that passing feeling or story is truly permanent—resting in the quiet space that watches it come and go."
         }
       ],
       "origChars": 40255,
@@ -1035,7 +1043,8 @@
             "Recall one moment in your life that felt unusually still, vast, or deeply real—even if it lasted only a few seconds.",
             "Notice what story or feeling followed: curiosity, peace, confusion, or a gentle urge to rush back to normal life.",
             "Rest a hand on your chest and whisper, 'It is safe to meet what is true right where I am.'"
-          ]
+          ],
+          "fullText": "- Recall one moment in your life that felt unusually still, vast, or deeply real—even if it lasted only a few seconds.\n- Notice what story or feeling followed: curiosity, peace, confusion, or a gentle urge to rush back to normal life.\n- Rest a hand on your chest and whisper, 'It is safe to meet what is true right where I am.'"
         }
       ],
       "origChars": 2535,
@@ -1139,7 +1148,8 @@
             "Sit or lie still for five minutes without adjusting your posture right away.",
             "Whenever you feel the urge to shift, scratch, or check your phone, pause for two breaths and notice the exact discomfort asking you to move.",
             "Move gently once you see the feeling clearly, silently wishing ease for every creature trying to get comfortable today."
-          ]
+          ],
+          "fullText": "- Sit or lie still for five minutes without adjusting your posture right away.\n- Whenever you feel the urge to shift, scratch, or check your phone, pause for two breaths and notice the exact discomfort asking you to move.\n- Move gently once you see the feeling clearly, silently wishing ease for every creature trying to get comfortable today."
         },
         {
           "title": "Holding One Shared Sorrow",
@@ -1147,7 +1157,8 @@
             "Bring to mind one small ache or worry in your own heart today and feel it softly in your chest.",
             "Whisper quietly: 'May I hold this with mercy—just like a mother holds a crying child.'",
             "Notice one other person or creature who might feel a similar ache right now, and breathe a wish of kindness toward both of you."
-          ]
+          ],
+          "fullText": "- Bring to mind one small ache or worry in your own heart today and feel it softly in your chest.\n- Whisper quietly: 'May I hold this with mercy—just like a mother holds a crying child.'\n- Notice one other person or creature who might feel a similar ache right now, and breathe a wish of kindness toward both of you."
         }
       ],
       "origChars": 18363,
@@ -1246,7 +1257,8 @@
             "Sit comfortably for five minutes and let your thoughts come and go without pushing any away.",
             "Picture each thought, mood, or memory as a tiny soap bubble floating past—notice it arrive, shine briefly, and pop on its own.",
             "As each bubble vanishes, rest your attention softly in the quiet space that remains behind it."
-          ]
+          ],
+          "fullText": "- Sit comfortably for five minutes and let your thoughts come and go without pushing any away.\n- Picture each thought, mood, or memory as a tiny soap bubble floating past—notice it arrive, shine briefly, and pop on its own.\n- As each bubble vanishes, rest your attention softly in the quiet space that remains behind it."
         },
         {
           "title": "One Empty Step",
@@ -1254,7 +1266,8 @@
             "Stand up and take ten very slow steps across the room.",
             "Feel the lifting, moving, and placing of each foot as simple sensation rather than a story about 'me walking.'",
             "At the end of the tenth step, pause and smile lightly at how effortlessly the body already knows how to move."
-          ]
+          ],
+          "fullText": "- Stand up and take ten very slow steps across the room.\n- Feel the lifting, moving, and placing of each foot as simple sensation rather than a story about 'me walking.'\n- At the end of the tenth step, pause and smile lightly at how effortlessly the body already knows how to move."
         }
       ],
       "origChars": 22705,
@@ -1363,7 +1376,8 @@
             "Take a slow, easy breath and notice the cool air entering your nose, remembering it just came from trees, grass, and open sky.",
             "Sip a little water and pause to picture it falling as rain, flowing through soil and rivers, and becoming part of your own body.",
             "Sit quietly for two minutes with the thought: 'I am not separate from this world; the world is breathing me.'"
-          ]
+          ],
+          "fullText": "- Take a slow, easy breath and notice the cool air entering your nose, remembering it just came from trees, grass, and open sky.\n- Sip a little water and pause to picture it falling as rain, flowing through soil and rivers, and becoming part of your own body.\n- Sit quietly for two minutes with the thought: 'I am not separate from this world; the world is breathing me.'"
         },
         {
           "title": "Seeing the Beloved in Disguise",
@@ -1371,7 +1385,8 @@
             "Choose one ordinary person you will interact with today—a coworker, cashier, or family member.",
             "For just ten seconds, soften your eyes and quietly imagine that the sacred mystery is wearing their face and voice.",
             "Notice how that simple shift changes the warmth and patience in your own heart."
-          ]
+          ],
+          "fullText": "- Choose one ordinary person you will interact with today—a coworker, cashier, or family member.\n- For just ten seconds, soften your eyes and quietly imagine that the sacred mystery is wearing their face and voice.\n- Notice how that simple shift changes the warmth and patience in your own heart."
         }
       ],
       "origChars": 16280,
@@ -1480,7 +1495,8 @@
             "Pause three times today during totally ordinary tasks—washing dishes, stepping outside, or finishing a chore.",
             "Notice the quiet moment right after a small worry or craving fades away.",
             "Take one gentle breath and silently whisper, 'Thank you for this coolness right here.'"
-          ]
+          ],
+          "fullText": "- Pause three times today during totally ordinary tasks—washing dishes, stepping outside, or finishing a chore.\n- Notice the quiet moment right after a small worry or craving fades away.\n- Take one gentle breath and silently whisper, 'Thank you for this coolness right here.'"
         },
         {
           "title": "Tossing Dirt on the Altar",
@@ -1488,7 +1504,8 @@
             "Write down one polished idea you hold about how you 'should' look as a calmer or more spiritual person.",
             "Smile kindly at that performance and cross it out.",
             "Spend five minutes simply sitting as your real, unedited self—tired, quirky, human, and completely welcome."
-          ]
+          ],
+          "fullText": "- Write down one polished idea you hold about how you 'should' look as a calmer or more spiritual person.\n- Smile kindly at that performance and cross it out.\n- Spend five minutes simply sitting as your real, unedited self—tired, quirky, human, and completely welcome."
         }
       ],
       "origChars": 21270,
@@ -1592,7 +1609,8 @@
             "Pick one spiritual or personal ideal that sometimes makes you feel inadequate (for example, 'always peaceful' or 'never angry').",
             "Rewrite it as a gentle compass rather than a pass/fail test—such as 'learning to pause with kindness when irritation visits.'",
             "Notice how much lighter your shoulders feel when ideals inspire you instead of policing you."
-          ]
+          ],
+          "fullText": "- Pick one spiritual or personal ideal that sometimes makes you feel inadequate (for example, 'always peaceful' or 'never angry').\n- Rewrite it as a gentle compass rather than a pass/fail test—such as 'learning to pause with kindness when irritation visits.'\n- Notice how much lighter your shoulders feel when ideals inspire you instead of policing you."
         },
         {
           "title": "Mapping Your Own Spiral",
@@ -1600,7 +1618,8 @@
             "Recall one recurring life challenge that has visited you more than once over the past few years.",
             "Jot down one small way you meet it with more patience, humor, or honesty today than you used to.",
             "Honor that quiet growth as real post-satori maturity."
-          ]
+          ],
+          "fullText": "- Recall one recurring life challenge that has visited you more than once over the past few years.\n- Jot down one small way you meet it with more patience, humor, or honesty today than you used to.\n- Honor that quiet growth as real post-satori maturity."
         }
       ],
       "origChars": 26544,
@@ -1704,7 +1723,8 @@
             "Notice one uncomfortable visitor returning today—worry, irritability, self-doubt, or disappointment.",
             "Pause and greet it out loud or silently by name: \"Oh, is that you again, old friend?\"",
             "Instead of arguing or chasing it away, take three slow breaths and imagine sitting across a table listening to what it is trying to protect."
-          ]
+          ],
+          "fullText": "- Notice one uncomfortable visitor returning today—worry, irritability, self-doubt, or disappointment.\n- Pause and greet it out loud or silently by name: \"Oh, is that you again, old friend?\"\n- Instead of arguing or chasing it away, take three slow breaths and imagine sitting across a table listening to what it is trying to protect."
         },
         {
           "title": "The Earthworm's Two-Word Practice",
@@ -1712,7 +1732,8 @@
             "Recall one spiritual or personal expectation you are gripping tightly right now—how calm, successful, or consistent you think you should be.",
             "On your next five exhales, gently repeat Ajahn Sumedho's simple phrase: \"Let go, let go.\"",
             "Notice even a small softening in your shoulders, jaw, or chest when you stop demanding permanence."
-          ]
+          ],
+          "fullText": "- Recall one spiritual or personal expectation you are gripping tightly right now—how calm, successful, or consistent you think you should be.\n- On your next five exhales, gently repeat Ajahn Sumedho's simple phrase: \"Let go, let go.\"\n- Notice even a small softening in your shoulders, jaw, or chest when you stop demanding permanence."
         }
       ],
       "origChars": 28167,
@@ -1816,7 +1837,8 @@
             "Think of a spiritual group, teacher, or leader you currently admire (or even a role you hold yourself).",
             "Ask quietly: \"Is feedback genuinely welcome here, and do clear, shared rules apply to the leader too?\"",
             "Finally ask Parsifal's question: \"Whom does this teaching truly serve—the leader's image, or the well-being and freedom of everyone involved?\""
-          ]
+          ],
+          "fullText": "- Think of a spiritual group, teacher, or leader you currently admire (or even a role you hold yourself).\n- Ask quietly: \"Is feedback genuinely welcome here, and do clear, shared rules apply to the leader too?\"\n- Finally ask Parsifal's question: \"Whom does this teaching truly serve—the leader's image, or the well-being and freedom of everyone involved?\""
         },
         {
           "title": "Reclaiming Your Own Lamp",
@@ -1824,7 +1846,8 @@
             "Write down one moment in life when you doubted your own gut feeling because an authority figure sounded confident.",
             "With kindness toward your younger self, name what your heart actually knew to be true.",
             "Finish with one small commitment to honor your own discriminating wisdom the next time something feels off."
-          ]
+          ],
+          "fullText": "- Write down one moment in life when you doubted your own gut feeling because an authority figure sounded confident.\n- With kindness toward your younger self, name what your heart actually knew to be true.\n- Finish with one small commitment to honor your own discriminating wisdom the next time something feels off."
         }
       ],
       "origChars": 36763,
@@ -1932,7 +1955,8 @@
             "Sit quietly for three minutes and scan your life across body, emotions, family, money, work, sexuality, community, and rest.",
             "Ask softly: 'Which part of my life have I quietly pushed outside my spiritual practice?'",
             "Pick one neglected area and offer it a single small gesture of honest attention, kindness, or care today."
-          ]
+          ],
+          "fullText": "- Sit quietly for three minutes and scan your life across body, emotions, family, money, work, sexuality, community, and rest.\n- Ask softly: 'Which part of my life have I quietly pushed outside my spiritual practice?'\n- Pick one neglected area and offer it a single small gesture of honest attention, kindness, or care today."
         },
         {
           "title": "Spot the Pillsbury Biscuit",
@@ -1940,7 +1964,8 @@
             "Notice one moment today when you feel frustrated that you or your life are not 'turning out right.'",
             "Ask with a gentle smile: 'Compared to what polished, store-bought picture?'",
             "Pause to actually taste the real moment—messy bowls and all—and name one honest thing that is alive and good right here."
-          ]
+          ],
+          "fullText": "- Notice one moment today when you feel frustrated that you or your life are not 'turning out right.'\n- Ask with a gentle smile: 'Compared to what polished, store-bought picture?'\n- Pause to actually taste the real moment—messy bowls and all—and name one honest thing that is alive and good right here."
         }
       ],
       "origChars": 20452,
@@ -2053,7 +2078,8 @@
             "When you finish work today, kick off your shoes and pause for three slow breaths.",
             "Put on one favorite song—or just hum quietly—and dance or stretch playfully for two minutes with a kitchen towel, honoring your body as it actually is.",
             "Place a gentle hand on your chest or belly and whisper: 'Thank you for carrying me through this day.'"
-          ]
+          ],
+          "fullText": "- When you finish work today, kick off your shoes and pause for three slow breaths.\n- Put on one favorite song—or just hum quietly—and dance or stretch playfully for two minutes with a kitchen towel, honoring your body as it actually is.\n- Place a gentle hand on your chest or belly and whisper: 'Thank you for carrying me through this day.'"
         },
         {
           "title": "One Chore as Prayer",
@@ -2061,7 +2087,8 @@
             "Pick one simple physical task you normally rush through—washing dishes, folding laundry, or making tea.",
             "Slow down slightly so both your hands and your heart stay in the room.",
             "With each movement, quietly repeat a simple wish: 'As I clean or fold this, may hearts everywhere feel a little lighter and clearer.'"
-          ]
+          ],
+          "fullText": "- Pick one simple physical task you normally rush through—washing dishes, folding laundry, or making tea.\n- Slow down slightly so both your hands and your heart stay in the room.\n- With each movement, quietly repeat a simple wish: 'As I clean or fold this, may hearts everywhere feel a little lighter and clearer.'"
         }
       ],
       "origChars": 39631,
@@ -2165,7 +2192,8 @@
             "Take a small notebook and pause at the end of the day—just like the exercise Kornfield's girlfriend gave him.",
             "Write down five simple things you genuinely liked today and five things you disliked, without judging them as 'unspiritual.'",
             "Notice how naming small preferences gently reconnects your awareness with your real feelings."
-          ]
+          ],
+          "fullText": "- Take a small notebook and pause at the end of the day—just like the exercise Kornfield's girlfriend gave him.\n- Write down five simple things you genuinely liked today and five things you disliked, without judging them as 'unspiritual.'\n- Notice how naming small preferences gently reconnects your awareness with your real feelings."
         },
         {
           "title": "The Airplane Hangar Check-In",
@@ -2173,7 +2201,8 @@
             "When a strong mood such as anger, jealousy, or worry arrives, pause and take three slow breaths.",
             "Picture the feeling sitting in a wide-open airplane hangar instead of a cramped garage where you keep bumping into it.",
             "Ask quietly, 'Is this whole feeling who I am?' and watch it shift on its own inside that larger space."
-          ]
+          ],
+          "fullText": "- When a strong mood such as anger, jealousy, or worry arrives, pause and take three slow breaths.\n- Picture the feeling sitting in a wide-open airplane hangar instead of a cramped garage where you keep bumping into it.\n- Ask quietly, 'Is this whole feeling who I am?' and watch it shift on its own inside that larger space."
         }
       ],
       "origChars": 42889,
@@ -2277,14 +2306,16 @@
             "Bring to mind one close family member who frequently frustrates or puzzles you.",
             "Write down one quiet expectation you still carry about how they 'should' change.",
             "Take a deep breath and gently ask: 'What would it feel like to meet them just as they are today, without needing to fix them?'"
-          ]
+          ],
+          "fullText": "- Bring to mind one close family member who frequently frustrates or puzzles you.\n- Write down one quiet expectation you still carry about how they 'should' change.\n- Take a deep breath and gently ask: 'What would it feel like to meet them just as they are today, without needing to fix them?'"
         },
         {
           "title": "Stop the Cycle for One Conversation",
           "steps": [
             "Before answering a tense text or entering a tricky family talk, pause silently inside—like a moment of Quaker silence.",
             "Take two slow breaths, name any old feeling (like shame or defensiveness) as 'just an old family wave passing through,' and speak one simple sentence from kindness instead."
-          ]
+          ],
+          "fullText": "- Before answering a tense text or entering a tricky family talk, pause silently inside—like a moment of Quaker silence.\n- Take two slow breaths, name any old feeling (like shame or defensiveness) as 'just an old family wave passing through,' and speak one simple sentence from kindness instead."
         }
       ],
       "origChars": 41850,
@@ -2393,7 +2424,8 @@
             "Before one tricky conversation today, pause for three slow breaths and ask silently: 'Am I speaking to win, or to understand?'",
             "Choose one simple intention for the talk—for instance, 'May I listen with curiosity and respect.'",
             "Notice how even the same plain words land differently when your tone comes from care instead of tension."
-          ]
+          ],
+          "fullText": "- Before one tricky conversation today, pause for three slow breaths and ask silently: 'Am I speaking to win, or to understand?'\n- Choose one simple intention for the talk—for instance, 'May I listen with curiosity and respect.'\n- Notice how even the same plain words land differently when your tone comes from care instead of tension."
         },
         {
           "title": "Seeing One Stranger Fresh",
@@ -2401,7 +2433,8 @@
             "Pick one routine interaction this week—a cashier, driver, coworker, or neighbor you normally rush past.",
             "Make gentle eye contact, smile warmly, and remind yourself: 'This person carries joys and sorrows just like me.'",
             "Offer one small unhurried act of appreciation—a sincere thank-you or a moment of real listening."
-          ]
+          ],
+          "fullText": "- Pick one routine interaction this week—a cashier, driver, coworker, or neighbor you normally rush past.\n- Make gentle eye contact, smile warmly, and remind yourself: 'This person carries joys and sorrows just like me.'\n- Offer one small unhurried act of appreciation—a sincere thank-you or a moment of real listening."
         }
       ],
       "origChars": 41216,
@@ -2510,7 +2543,8 @@
             "Before eating one snack or piece of fruit today, hold it in your hand for thirty seconds.",
             "Quietly picture the rain clouds, sunlight, soil, roots, and human hands that grew, picked, and carried it to you.",
             "Take the first bite slowly with a simple thank-you to the whole web of life."
-          ]
+          ],
+          "fullText": "- Before eating one snack or piece of fruit today, hold it in your hand for thirty seconds.\n- Quietly picture the rain clouds, sunlight, soil, roots, and human hands that grew, picked, and carried it to you.\n- Take the first bite slowly with a simple thank-you to the whole web of life."
         },
         {
           "title": "Your Own Trim Tab",
@@ -2518,7 +2552,8 @@
             "Write down one tiny, doable act of care for your neighborhood or the earth that you can actually keep up this week.",
             "Ask yourself honestly: 'Am I doing this out of guilt, or out of quiet love?' Soften the plan until it feels joyful.",
             "Do that small act faithfully once a day, trusting that small flaps steer big ships."
-          ]
+          ],
+          "fullText": "- Write down one tiny, doable act of care for your neighborhood or the earth that you can actually keep up this week.\n- Ask yourself honestly: 'Am I doing this out of guilt, or out of quiet love?' Soften the plan until it feels joyful.\n- Do that small act faithfully once a day, trusting that small flaps steer big ships."
         }
       ],
       "origChars": 42632,
@@ -2622,7 +2657,8 @@
             "Pause and recall one problem or plan you have been trying hard to figure out today.",
             "Take a slow breath and quietly say, 'Mai neh—it is uncertain, isn't it?' or simply, 'I don't know.'",
             "Notice whether your shoulders, jaw, or belly soften even a little when you let yourself rest inside not knowing for sixty seconds."
-          ]
+          ],
+          "fullText": "- Pause and recall one problem or plan you have been trying hard to figure out today.\n- Take a slow breath and quietly say, 'Mai neh—it is uncertain, isn't it?' or simply, 'I don't know.'\n- Notice whether your shoulders, jaw, or belly soften even a little when you let yourself rest inside not knowing for sixty seconds."
         },
         {
           "title": "Remembering to Bounce",
@@ -2630,7 +2666,8 @@
             "Choose one ordinary chore you tend to treat with grim seriousness—folding clothes, washing dishes, or opening email.",
             "Before starting, silently ask yourself, 'Where is the grace right here?' and smile slightly as if recalling a harmless joke.",
             "Do the task with full, gentle attention, treating it like a chance to enjoy being alive rather than a hurdle to get past."
-          ]
+          ],
+          "fullText": "- Choose one ordinary chore you tend to treat with grim seriousness—folding clothes, washing dishes, or opening email.\n- Before starting, silently ask yourself, 'Where is the grace right here?' and smile slightly as if recalling a harmless joke.\n- Do the task with full, gentle attention, treating it like a chance to enjoy being alive rather than a hurdle to get past."
         }
       ],
       "origChars": 32113,
@@ -2726,7 +2763,8 @@
             "Pick one voice from the list above you have never read—one poet, one contemplative teacher, and one storyteller.",
             "Read just a single page or poem at a time, letting it sit with you through your ordinary day rather than rushing to finish.",
             "Notice which single line returns to mind while doing dishes, walking, or listening to someone you love."
-          ]
+          ],
+          "fullText": "- Pick one voice from the list above you have never read—one poet, one contemplative teacher, and one storyteller.\n- Read just a single page or poem at a time, letting it sit with you through your ordinary day rather than rushing to finish.\n- Notice which single line returns to mind while doing dishes, walking, or listening to someone you love."
         }
       ],
       "origChars": 6097,
@@ -2740,26 +2778,36 @@
       "title": "The Laundry Comes Back",
       "category": "Core Truth",
       "front": "Why doesn't one big awakening experience fix every problem forever?",
-      "back": "Because deep openings reveal truth, while everyday habits, relationships, and old wounds still take patient, loving work to unwind."
+      "back": "Because deep openings reveal truth, while everyday habits, relationships, and old wounds still take patient, loving work to unwind.",
+      "id": "IC-01",
+      "type": "concept",
+      "content": "Why doesn't one big awakening experience fix every problem forever? Because deep openings reveal truth, while everyday habits, relationships, and old wounds still take patient, loving work to unwind."
     },
     {
       "title": "The Myth of Perfection",
       "category": "Humility",
       "front": "What did Kornfield discover interviewing spiritual masters across traditions?",
-      "back": "Even deeply awakened teachers still experience sadness, impatience, illness, and confusion—maturity is how honestly and kindly they meet it."
+      "back": "Even deeply awakened teachers still experience sadness, impatience, illness, and confusion—maturity is how honestly and kindly they meet it.",
+      "id": "IC-02",
+      "type": "concept",
+      "content": "What did Kornfield discover interviewing spiritual masters across traditions? Even deeply awakened teachers still experience sadness, impatience, illness, and confusion—maturity is how honestly and kindly they meet it."
     },
     {
       "title": "Disappointment as a Teacher",
       "category": "Growth",
       "front": "What good is the letdown after a retreat high?",
-      "back": "It strips away fantasy spirituality and turns our attention to the real, grounded practice of living wisely right where we are."
+      "back": "It strips away fantasy spirituality and turns our attention to the real, grounded practice of living wisely right where we are.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "What good is the letdown after a retreat high? It strips away fantasy spirituality and turns our attention to the real, grounded practice of living wisely right where we are."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Before & After Enlightenment",
       "source": "Classic Zen Saying",
-      "summary": "Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water—only now with a clearer, kinder heart."
+      "summary": "Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water—only now with a clearer, kinder heart.",
+      "explanation": "Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water—only now with a clearer, kinder heart. (Classic Zen Saying)"
     }
   ],
   "mindMap": {

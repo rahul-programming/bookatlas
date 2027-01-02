@@ -86,7 +86,8 @@
   "exercises": [
     {
       "title": "Two-Minute Post-Sit Review",
-      "prompt": "Right after your next meditation, sit quietly for two minutes and ask: What helped my mind settle today? What pulled it away?"
+      "prompt": "Right after your next meditation, sit quietly for two minutes and ask: What helped my mind settle today? What pulled it away?",
+      "fullText": "Two-Minute Post-Sit Review"
     }
   ]
 }

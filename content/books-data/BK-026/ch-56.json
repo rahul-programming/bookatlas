@@ -50,7 +50,8 @@
   "exercises": [
     {
       "title": "Look for the Clock",
-      "prompt": "Look at one ordinary object nearby—a chair, a lamp, or your phone—and mentally list three of its parts. Notice how the object's name only describes the parts working together. Then gently turn that same curiosity to one passing feeling or thought."
+      "prompt": "Look at one ordinary object nearby—a chair, a lamp, or your phone—and mentally list three of its parts. Notice how the object's name only describes the parts working together. Then gently turn that same curiosity to one passing feeling or thought.",
+      "fullText": "Look for the Clock"
     }
   ]
 }

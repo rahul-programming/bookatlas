@@ -57,18 +57,39 @@
   "tables": [
     {
       "title": "Comparing Three Access Concentration Methods",
-      "headers": ["Method", "Suggested Time", "What Signals Access", "Transition Tip"],
+      "headers": [
+        "Method",
+        "Suggested Time",
+        "What Signals Access",
+        "Transition Tip"
+      ],
       "rows": [
-        ["Mindfulness of Breathing", "Until steady, then 5–15 min", "Knowing every breath holistically without an aid", "Shift to a subtle pleasant sensation"],
-        ["Mettā Meditation", "At least 30 min (5+ min for self)", "Continuous warm feeling and ~30 min elapsed", "Drop words/people; rest on heart warmth"],
-        ["Body Scan (Sweeping)", "35–40 min full pass", "Completion of a calm, unhurried whole-body sweep", "Switch to pleasant spot or to the breath"]
+        [
+          "Mindfulness of Breathing",
+          "Until steady, then 5–15 min",
+          "Knowing every breath holistically without an aid",
+          "Shift to a subtle pleasant sensation"
+        ],
+        [
+          "Mettā Meditation",
+          "At least 30 min (5+ min for self)",
+          "Continuous warm feeling and ~30 min elapsed",
+          "Drop words/people; rest on heart warmth"
+        ],
+        [
+          "Body Scan (Sweeping)",
+          "35–40 min full pass",
+          "Completion of a calm, unhurried whole-body sweep",
+          "Switch to pleasant spot or to the breath"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Practice the Potter's Flywheel with Mettā",
-      "prompt": "Spend five minutes wishing yourself well using four short phrases (happy, healthy, safe, at peace). As soon as the feeling turns warm and steady, stop repeating the full lines and drop in a single keyword only when the warmth begins to fade."
+      "prompt": "Spend five minutes wishing yourself well using four short phrases (happy, healthy, safe, at peace). As soon as the feeling turns warm and steady, stop repeating the full lines and drop in a single keyword only when the warmth begins to fade.",
+      "fullText": "Practice the Potter's Flywheel with Mettā"
     }
   ]
 }

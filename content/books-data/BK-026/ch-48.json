@@ -45,7 +45,8 @@
   "exercises": [
     {
       "title": "Try a Short Pain Check-In",
-      "prompt": "Next time mild discomfort, impatience, or worry shows up today, pause for three breaths and speak to it in plain words: 'I have met this before. It changes and passes. Everyone feels things like this.' Notice if the extra layer of frustration softens."
+      "prompt": "Next time mild discomfort, impatience, or worry shows up today, pause for three breaths and speak to it in plain words: 'I have met this before. It changes and passes. Everyone feels things like this.' Notice if the extra layer of frustration softens.",
+      "fullText": "Try a Short Pain Check-In"
     }
   ]
 }

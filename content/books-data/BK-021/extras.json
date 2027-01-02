@@ -4,26 +4,36 @@
       "title": "Mindfulness Is Always Helpful",
       "category": "Core Factor",
       "front": "Which of the seven awakening factors can you never have too much of?",
-      "back": "Mindfulness. The other six come in balancing pairs—three energizing, three calming—while mindfulness itself knows which side the mind needs right now."
+      "back": "Mindfulness. The other six come in balancing pairs—three energizing, three calming—while mindfulness itself knows which side the mind needs right now.",
+      "id": "IC-01",
+      "type": "concept",
+      "content": "Which of the seven awakening factors can you never have too much of? Mindfulness. The other six come in balancing pairs—three energizing, three calming—while mindfulness itself knows which side the mind needs right now."
     },
     {
       "title": "The Energizing Trio",
       "category": "Balance",
       "front": "Which factors help when the mind feels foggy, bored, or sleepy?",
-      "back": "Investigation (curious interest), Energy (steady effort), and Rapture (uplifting joy)."
+      "back": "Investigation (curious interest), Energy (steady effort), and Rapture (uplifting joy).",
+      "id": "IC-02",
+      "type": "mental-model",
+      "content": "Which factors help when the mind feels foggy, bored, or sleepy? Investigation (curious interest), Energy (steady effort), and Rapture (uplifting joy)."
     },
     {
       "title": "The Calming Trio",
       "category": "Balance",
       "front": "Which factors help when the mind feels restless, anxious, or sped up?",
-      "back": "Calm (tranquility of body and mind), Concentration (steady focus), and Equanimity (balanced non-reactivity)."
+      "back": "Calm (tranquility of body and mind), Concentration (steady focus), and Equanimity (balanced non-reactivity).",
+      "id": "IC-03",
+      "type": "mental-model",
+      "content": "Which factors help when the mind feels restless, anxious, or sped up? Calm (tranquility of body and mind), Concentration (steady focus), and Equanimity (balanced non-reactivity)."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Tending a Fire",
       "source": "Traditional Buddhist Teaching",
-      "summary": "When a fire is dying, you add dry twigs and blow gently (investigation, energy, rapture). When it flares too high, you spread the logs and settle it (calm, concentration, equanimity)."
+      "summary": "When a fire is dying, you add dry twigs and blow gently (investigation, energy, rapture). When it flares too high, you spread the logs and settle it (calm, concentration, equanimity).",
+      "explanation": "When a fire is dying, you add dry twigs and blow gently (investigation, energy, rapture). When it flares too high, you spread the logs and settle it (calm, concentration, equanimity). (Traditional Buddhist Teaching)"
     }
   ],
   "mindMap": {
@@ -32,23 +42,37 @@
       {
         "label": "The Anchor",
         "children": [
-          {"label": "Mindfulness (Sati)"}
+          {
+            "label": "Mindfulness (Sati)"
+          }
         ]
       },
       {
         "label": "Energizing Trio",
         "children": [
-          {"label": "Investigation"},
-          {"label": "Energy"},
-          {"label": "Rapture"}
+          {
+            "label": "Investigation"
+          },
+          {
+            "label": "Energy"
+          },
+          {
+            "label": "Rapture"
+          }
         ]
       },
       {
         "label": "Calming Trio",
         "children": [
-          {"label": "Calm"},
-          {"label": "Concentration"},
-          {"label": "Equanimity"}
+          {
+            "label": "Calm"
+          },
+          {
+            "label": "Concentration"
+          },
+          {
+            "label": "Equanimity"
+          }
         ]
       }
     ]
@@ -59,9 +83,21 @@
       "title": "Role of the Seven Awakening Factors",
       "caption": "Grouping the seven treasures by their balancing function.",
       "data": [
-        {"label": "Anchor (Mindfulness)", "value": 1, "color": "purple"},
-        {"label": "Energizing Factors", "value": 3, "color": "amber"},
-        {"label": "Calming Factors", "value": 3, "color": "teal"}
+        {
+          "label": "Anchor (Mindfulness)",
+          "value": 1,
+          "color": "purple"
+        },
+        {
+          "label": "Energizing Factors",
+          "value": 3,
+          "color": "amber"
+        },
+        {
+          "label": "Calming Factors",
+          "value": 3,
+          "color": "teal"
+        }
       ]
     }
   ],
@@ -69,15 +105,47 @@
     {
       "title": "Balancing the Seven Treasures",
       "caption": "Simple cheat sheet for knowing what to invite in meditation.",
-      "headers": ["Factor", "Role", "Best When Mind Is..."],
+      "headers": [
+        "Factor",
+        "Role",
+        "Best When Mind Is..."
+      ],
       "rows": [
-        ["Mindfulness", "Always helpful anchor", "Any state at all"],
-        ["Investigation", "Energizing", "Dull, foggy, or bored"],
-        ["Energy", "Energizing", "Sluggish or discouraged"],
-        ["Rapture", "Energizing", "Dry or uninspired"],
-        ["Calm", "Calming", "Tense or agitated"],
-        ["Concentration", "Calming", "Scattered or jumping"],
-        ["Equanimity", "Calming", "Caught in push and pull"]
+        [
+          "Mindfulness",
+          "Always helpful anchor",
+          "Any state at all"
+        ],
+        [
+          "Investigation",
+          "Energizing",
+          "Dull, foggy, or bored"
+        ],
+        [
+          "Energy",
+          "Energizing",
+          "Sluggish or discouraged"
+        ],
+        [
+          "Rapture",
+          "Energizing",
+          "Dry or uninspired"
+        ],
+        [
+          "Calm",
+          "Calming",
+          "Tense or agitated"
+        ],
+        [
+          "Concentration",
+          "Calming",
+          "Scattered or jumping"
+        ],
+        [
+          "Equanimity",
+          "Calming",
+          "Caught in push and pull"
+        ]
       ]
     }
   ]

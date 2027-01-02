@@ -53,12 +53,32 @@
   "tables": [
     {
       "title": "Two Modes of Insight Practice",
-      "headers": ["Feature", "Mode 1: Getting an Insight", "Mode 2: Using a Way of Looking"],
+      "headers": [
+        "Feature",
+        "Mode 1: Getting an Insight",
+        "Mode 2: Using a Way of Looking"
+      ],
       "rows": [
-        ["Starting point", "Open mindfulness, calm, and curiosity", "Intentionally viewing through a freeing lens"],
-        ["Role of insight", "The result ('aha!' moment)", "The method and ongoing ground"],
-        ["Main strength", "Allows fresh, unforced discoveries", "Consolidates insight and steadily deepens it"],
-        ["Watch out for", "Waiting passively while reified views stay hidden", "Over-efforting or forgetting to enjoy the relief"]
+        [
+          "Starting point",
+          "Open mindfulness, calm, and curiosity",
+          "Intentionally viewing through a freeing lens"
+        ],
+        [
+          "Role of insight",
+          "The result ('aha!' moment)",
+          "The method and ongoing ground"
+        ],
+        [
+          "Main strength",
+          "Allows fresh, unforced discoveries",
+          "Consolidates insight and steadily deepens it"
+        ],
+        [
+          "Watch out for",
+          "Waiting passively while reified views stay hidden",
+          "Over-efforting or forgetting to enjoy the relief"
+        ]
       ]
     }
   ],
@@ -71,7 +91,8 @@
         "Without changing it yet, get curious: what quiet assumptions are riding along with this sensation (like 'this is mine,' 'this is annoying,' or 'this will stay')?",
         "Gently try on one freeing lens—for example, viewing the sensation purely as changing energy rather than a solid problem.",
         "Notice whether the feeling of tightness shifts even slightly, and rest in that difference for a breath or two."
-      ]
+      ],
+      "fullText": "- Settle quietly and notice one ordinary sensation—a sound, a breath, or tension in the jaw.\n- Without changing it yet, get curious: what quiet assumptions are riding along with this sensation (like 'this is mine,' 'this is annoying,' or 'this will stay')?\n- Gently try on one freeing lens—for example, viewing the sensation purely as changing energy rather than a solid problem.\n- Notice whether the feeling of tightness shifts even slightly, and rest in that difference for a breath or two."
     }
   ]
 }

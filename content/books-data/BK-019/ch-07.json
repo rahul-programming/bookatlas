@@ -61,21 +61,35 @@
   "tables": [
     {
       "title": "The First Two Forms of Simplicity",
-      "headers": ["Form of Simplicity", "Everyday Focus", "Key Image or Metaphor"],
+      "headers": [
+        "Form of Simplicity",
+        "Everyday Focus",
+        "Key Image or Metaphor"
+      ],
       "rows": [
-        ["Simplicity of Body", "Relaxed, alert posture; breath; mindful movement; healthy diet and exercise", "A well-tuned lute—strings neither too loose nor too tight"],
-        ["Simplicity of Action", "Precepts, nonharming, kindness, and noticing when the heart opens or closes", "A flower that naturally opens in warmth and closes in the cold"]
+        [
+          "Simplicity of Body",
+          "Relaxed, alert posture; breath; mindful movement; healthy diet and exercise",
+          "A well-tuned lute—strings neither too loose nor too tight"
+        ],
+        [
+          "Simplicity of Action",
+          "Precepts, nonharming, kindness, and noticing when the heart opens or closes",
+          "A flower that naturally opens in warmth and closes in the cold"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Silent Wish for Compassion",
-      "prompt": "While sitting quietly, bring to mind someone experiencing pain—or notice your own discomfort. Rest your attention near your heart and silently repeat, 'May you be free of suffering' for several minutes, simply feeling the warmth of the wish."
+      "prompt": "While sitting quietly, bring to mind someone experiencing pain—or notice your own discomfort. Rest your attention near your heart and silently repeat, 'May you be free of suffering' for several minutes, simply feeling the warmth of the wish.",
+      "fullText": "Silent Wish for Compassion"
     },
     {
       "title": "Being Present With Someone in Pain",
-      "prompt": "The next time you are with someone hurting physically or emotionally, stay quiet for a moment and watch your inner reactions pass. Look at them with basic warmth as a fellow human being and notice whether your heart feels open or closed."
+      "prompt": "The next time you are with someone hurting physically or emotionally, stay quiet for a moment and watch your inner reactions pass. Look at them with basic warmth as a fellow human being and notice whether your heart feels open or closed.",
+      "fullText": "Being Present With Someone in Pain"
     }
   ]
 }

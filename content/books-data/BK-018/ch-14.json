@@ -61,11 +61,27 @@
   "tables": [
     {
       "title": "The Six Psychic Powers (Iddhi) in Three Pairs",
-      "headers": ["Pair", "Traditional Powers", "Brasington's Practical Take"],
+      "headers": [
+        "Pair",
+        "Traditional Powers",
+        "Brasington's Practical Take"
+      ],
       "rows": [
-        ["Pair 1", "Mind-made body & supernormal powers (flying, walking on water)", "Likely lucid dreaming / WILD; highlights dreamlike nature of perception"],
-        ["Pair 2", "Divine ear & reading others' minds", "Comparable to ESP (clairaudience/telepathy); hints at our interconnectedness"],
-        ["Pair 3", "Past lives & divine eye (seeing beings pass on by karma)", "Not literal stopwatch math; points to impermanence, not-self, and karma"]
+        [
+          "Pair 1",
+          "Mind-made body & supernormal powers (flying, walking on water)",
+          "Likely lucid dreaming / WILD; highlights dreamlike nature of perception"
+        ],
+        [
+          "Pair 2",
+          "Divine ear & reading others' minds",
+          "Comparable to ESP (clairaudience/telepathy); hints at our interconnectedness"
+        ],
+        [
+          "Pair 3",
+          "Past lives & divine eye (seeing beings pass on by karma)",
+          "Not literal stopwatch math; points to impermanence, not-self, and karma"
+        ]
       ]
     }
   ],
@@ -73,12 +89,14 @@
     {
       "title": "Spot the 'Intoxicant' of the Day",
       "duration": "5 minutes",
-      "instructions": "At the end of the day, check gently which of the three main asavas pulled you most strongly: chasing a pleasant sense experience (sensual desire), wanting to become or protect a certain image (becoming), or reacting on autopilot without seeing clearly (ignorance). Just name it warmly—noticing is the first step to sobering up."
+      "instructions": "At the end of the day, check gently which of the three main asavas pulled you most strongly: chasing a pleasant sense experience (sensual desire), wanting to become or protect a certain image (becoming), or reacting on autopilot without seeing clearly (ignorance). Just name it warmly—noticing is the first step to sobering up.",
+      "fullText": "At the end of the day, check gently which of the three main asavas pulled you most strongly: chasing a pleasant sense experience (sensual desire), wanting to become or protect a certain image (becoming), or reacting on autopilot without seeing clearly (ignorance). Just name it warmly—noticing is the first step to sobering up."
     },
     {
       "title": "Notice the 'Bridge Upstream'",
       "duration": "5 minutes",
-      "instructions": "Think of one area in your meditation or personal life where you are trying to do something dramatic, impressive, or overly complicated. Ask yourself: 'Is there a simpler, direct bridge upstream—like steady kindness, basic mindfulness, or letting go?'"
+      "instructions": "Think of one area in your meditation or personal life where you are trying to do something dramatic, impressive, or overly complicated. Ask yourself: 'Is there a simpler, direct bridge upstream—like steady kindness, basic mindfulness, or letting go?'",
+      "fullText": "Think of one area in your meditation or personal life where you are trying to do something dramatic, impressive, or overly complicated. Ask yourself: 'Is there a simpler, direct bridge upstream—like steady kindness, basic mindfulness, or letting go?'"
     }
   ]
 }

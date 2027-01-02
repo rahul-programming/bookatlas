@@ -146,7 +146,8 @@
             "Find five quiet minutes and take three slow, easy breaths to settle.",
             "Gently ask yourself: Did I learn to live wisely? Notice what feelings or memories surface without judging yourself.",
             "Next ask: Did I love well? Pick one small, kind choice you can make today that aligns with your answer."
-          ]
+          ],
+          "fullText": "- Find five quiet minutes and take three slow, easy breaths to settle.\n- Gently ask yourself: Did I learn to live wisely? Notice what feelings or memories surface without judging yourself.\n- Next ask: Did I love well? Pick one small, kind choice you can make today that aligns with your answer."
         }
       ],
       "origChars": 18244,
@@ -260,7 +261,8 @@
             "Choose just one of the five precepts from the table above to practice closely for seven days.",
             "Notice the exact moment an impulse arises (to gossip, withhold, numb out, or react) before acting on it.",
             "At the end of the week, reflect briefly on how your heart felt, then pick a second precept for the next week."
-          ]
+          ],
+          "fullText": "- Choose just one of the five precepts from the table above to practice closely for seven days.\n- Notice the exact moment an impulse arises (to gossip, withhold, numb out, or react) before acting on it.\n- At the end of the week, reflect briefly on how your heart felt, then pick a second precept for the next week."
         },
         {
           "title": "Ten-Minute Breath and Touch-Point Sit",
@@ -268,7 +270,8 @@
             "Sit comfortably and notice where the breath feels clearest—abdomen, chest, or nostrils.",
             "Use a soft mental note of \"rise\" and \"fall\" (or \"in\" and \"out\"), letting the breath keep its natural pace.",
             "In any pause between breaths, feel your seat on the cushion or lips gently touching, and note \"hearing\" only when a sound pulls you away."
-          ]
+          ],
+          "fullText": "- Sit comfortably and notice where the breath feels clearest—abdomen, chest, or nostrils.\n- Use a soft mental note of \"rise\" and \"fall\" (or \"in\" and \"out\"), letting the breath keep its natural pace.\n- In any pause between breaths, feel your seat on the cushion or lips gently touching, and note \"hearing\" only when a sound pulls you away."
         }
       ],
       "origChars": 19333,
@@ -382,7 +385,8 @@
             "During a normal sitting session, wait before shifting your posture, scratching an itch, or opening your eyes.",
             "Pause for one quiet second and silently note \"intending\" as you feel the impulse to move.",
             "Move slowly while noticing how the intention (cause) naturally leads to the movement (effect)."
-          ]
+          ],
+          "fullText": "- During a normal sitting session, wait before shifting your posture, scratching an itch, or opening your eyes.\n- Pause for one quiet second and silently note \"intending\" as you feel the impulse to move.\n- Move slowly while noticing how the intention (cause) naturally leads to the movement (effect)."
         }
       ],
       "origChars": 18825,
@@ -491,7 +495,8 @@
       "exercises": [
         {
           "title": "Softly Noting Desire",
-          "instructions": "The next time a strong wanting arises during meditation or daily life, pause before reaching for it. Make a gentle mental note of \"desire, desire.\" Notice where you feel it in the gut, breath, or eyes, and observe whether it feels peaceful or tense as it rises and fades."
+          "instructions": "The next time a strong wanting arises during meditation or daily life, pause before reaching for it. Make a gentle mental note of \"desire, desire.\" Notice where you feel it in the gut, breath, or eyes, and observe whether it feels peaceful or tense as it rises and fades.",
+          "fullText": "The next time a strong wanting arises during meditation or daily life, pause before reaching for it. Make a gentle mental note of \"desire, desire.\" Notice where you feel it in the gut, breath, or eyes, and observe whether it feels peaceful or tense as it rises and fades."
         }
       ],
       "origChars": 18253,
@@ -595,7 +600,8 @@
       "exercises": [
         {
           "title": "Counting Subtle Judgments",
-          "instructions": "During a short sitting period, listen lightly to the judging voice—\"too noisy,\" \"too stiff,\" \"not good enough.\" Whisper \"judging\" each time and gently keep a tally, seeing how many small judgments pass through the mind without needing to fix any of them."
+          "instructions": "During a short sitting period, listen lightly to the judging voice—\"too noisy,\" \"too stiff,\" \"not good enough.\" Whisper \"judging\" each time and gently keep a tally, seeing how many small judgments pass through the mind without needing to fix any of them.",
+          "fullText": "During a short sitting period, listen lightly to the judging voice—\"too noisy,\" \"too stiff,\" \"not good enough.\" Whisper \"judging\" each time and gently keep a tally, seeing how many small judgments pass through the mind without needing to fix any of them."
         }
       ],
       "origChars": 18324,
@@ -699,11 +705,13 @@
       "exercises": [
         {
           "title": "Making a Hindrance Part of the Path (1 Week)",
-          "instructions": "Pick one frequent difficulty—irritation, fear, boredom, lust, doubt, or restlessness. For one week, notice what triggers it, how soft or loud it becomes, where it sits in your body, and what follows it. Soften around your resistance and watch it like an old friend."
+          "instructions": "Pick one frequent difficulty—irritation, fear, boredom, lust, doubt, or restlessness. For one week, notice what triggers it, how soft or loud it becomes, where it sits in your body, and what follows it. Soften around your resistance and watch it like an old friend.",
+          "fullText": "Pick one frequent difficulty—irritation, fear, boredom, lust, doubt, or restlessness. For one week, notice what triggers it, how soft or loud it becomes, where it sits in your body, and what follows it. Soften around your resistance and watch it like an old friend."
         },
         {
           "title": "Looking Beneath Difficult Behavior",
-          "instructions": "When someone feels abrasive or frustrating today, pause before reacting. Gently ask yourself what hidden fear, hurt, or suffering might be sitting underneath their behavior, and notice how that question shifts your heart."
+          "instructions": "When someone feels abrasive or frustrating today, pause before reacting. Gently ask yourself what hidden fear, hurt, or suffering might be sitting underneath their behavior, and notice how that question shifts your heart.",
+          "fullText": "When someone feels abrasive or frustrating today, pause before reacting. Gently ask yourself what hidden fear, hurt, or suffering might be sitting underneath their behavior, and notice how that question shifts your heart."
         }
       ],
       "origChars": 19235,
@@ -796,11 +804,13 @@
       "exercises": [
         {
           "title": "Silent Wish for Compassion",
-          "prompt": "While sitting quietly, bring to mind someone experiencing pain—or notice your own discomfort. Rest your attention near your heart and silently repeat, 'May you be free of suffering' for several minutes, simply feeling the warmth of the wish."
+          "prompt": "While sitting quietly, bring to mind someone experiencing pain—or notice your own discomfort. Rest your attention near your heart and silently repeat, 'May you be free of suffering' for several minutes, simply feeling the warmth of the wish.",
+          "fullText": "Silent Wish for Compassion"
         },
         {
           "title": "Being Present With Someone in Pain",
-          "prompt": "The next time you are with someone hurting physically or emotionally, stay quiet for a moment and watch your inner reactions pass. Look at them with basic warmth as a fellow human being and notice whether your heart feels open or closed."
+          "prompt": "The next time you are with someone hurting physically or emotionally, stay quiet for a moment and watch your inner reactions pass. Look at them with basic warmth as a fellow human being and notice whether your heart feels open or closed.",
+          "fullText": "Being Present With Someone in Pain"
         }
       ],
       "origChars": 18617,
@@ -908,11 +918,13 @@
       "exercises": [
         {
           "title": "Three-Minute Evening Anchor",
-          "prompt": "If a busy day leaves no time for your usual sit, pause at the edge of your bed or on the floor for just three minutes before sleeping. Notice your breath and let go of judging the day."
+          "prompt": "If a busy day leaves no time for your usual sit, pause at the edge of your bed or on the floor for just three minutes before sleeping. Notice your breath and let go of judging the day.",
+          "fullText": "Three-Minute Evening Anchor"
         },
         {
           "title": "Eat One Apple Mindfully",
-          "prompt": "Take one ordinary piece of food—like an apple—and eat it slowly in silence. Notice its colors, scent, texture, and taste, as well as any urges to rush or plan what comes next."
+          "prompt": "Take one ordinary piece of food—like an apple—and eat it slowly in silence. Notice its colors, scent, texture, and taste, as well as any urges to rush or plan what comes next.",
+          "fullText": "Eat One Apple Mindfully"
         }
       ],
       "origChars": 19416,
@@ -1006,11 +1018,13 @@
       "exercises": [
         {
           "title": "Week-by-Week Wakefulness Anchor",
-          "prompt": "Pick one routine action you normally do on autopilot—such as making tea, brushing your teeth, or opening doors. Pause for two seconds beforehand, then perform it with full, gentle attention all week."
+          "prompt": "Pick one routine action you normally do on autopilot—such as making tea, brushing your teeth, or opening doors. Pause for two seconds beforehand, then perform it with full, gentle attention all week.",
+          "fullText": "Week-by-Week Wakefulness Anchor"
         },
         {
           "title": "Two-Question Simplicity Review",
-          "prompt": "In a quiet moment, look over your schedule, home, work, possessions, and relationships. For each area ask: 'What would it be like to greatly simplify this?' and 'If it became simpler, would I be happy?'"
+          "prompt": "In a quiet moment, look over your schedule, home, work, possessions, and relationships. For each area ask: 'What would it be like to greatly simplify this?' and 'If it became simpler, would I be happy?'",
+          "fullText": "Two-Question Simplicity Review"
         }
       ],
       "origChars": 13977,
@@ -1024,37 +1038,51 @@
       "title": "Bare Attention",
       "category": "Core Practice",
       "front": "What is the simplest starting point of insight meditation?",
-      "back": "Noticing what is happening right now—breath, sound, sensation, or thought—without immediately judging, grabbing, or pushing it away."
+      "back": "Noticing what is happening right now—breath, sound, sensation, or thought—without immediately judging, grabbing, or pushing it away.",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "What is the simplest starting point of insight meditation? Noticing what is happening right now—breath, sound, sensation, or thought—without immediately judging, grabbing, or pushing it away."
     },
     {
       "title": "The Second Arrow of Pain",
       "category": "Working with Difficulty",
       "front": "Why does discomfort feel so heavy?",
-      "back": "Alongside the physical sensation (the first arrow), the mind adds fear, anger, and 'why me?' stories (the second arrow). Mindfulness softens that second layer."
+      "back": "Alongside the physical sensation (the first arrow), the mind adds fear, anger, and 'why me?' stories (the second arrow). Mindfulness softens that second layer.",
+      "id": "IC-02",
+      "type": "mental-model",
+      "content": "Why does discomfort feel so heavy? Alongside the physical sensation (the first arrow), the mind adds fear, anger, and 'why me?' stories (the second arrow). Mindfulness softens that second layer."
     },
     {
       "title": "Hindrances as Practice",
       "category": "Mindfulness",
       "front": "Are desire, anger, sleepiness, restlessness, and doubt signs of failure?",
-      "back": "No—they are normal visitors in every human mind. Naming and watching them gently turns obstacles into clear teachers."
+      "back": "No—they are normal visitors in every human mind. Naming and watching them gently turns obstacles into clear teachers.",
+      "id": "IC-03",
+      "type": "mental-model",
+      "content": "Are desire, anger, sleepiness, restlessness, and doubt signs of failure? No—they are normal visitors in every human mind. Naming and watching them gently turns obstacles into clear teachers."
     },
     {
       "title": "Heart & Wisdom Together",
       "category": "Balance",
       "front": "Why do vipassana and metta belong side by side?",
-      "back": "Wisdom sees clearly that everything changes; lovingkindness keeps that clarity warm, forgiving, and connected to others."
+      "back": "Wisdom sees clearly that everything changes; lovingkindness keeps that clarity warm, forgiving, and connected to others.",
+      "id": "IC-04",
+      "type": "mental-model",
+      "content": "Why do vipassana and metta belong side by side? Wisdom sees clearly that everything changes; lovingkindness keeps that clarity warm, forgiving, and connected to others."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Two Wings of a Bird",
       "source": "Traditional Insight Teaching",
-      "summary": "Wisdom and compassion are like the two wings of a bird—neither can lift the mind into lasting freedom on its own."
+      "summary": "Wisdom and compassion are like the two wings of a bird—neither can lift the mind into lasting freedom on its own.",
+      "explanation": "Wisdom and compassion are like the two wings of a bird—neither can lift the mind into lasting freedom on its own. (Traditional Insight Teaching)"
     },
     {
       "title": "Watching Clouds Pass",
       "source": "Daily Practice",
-      "summary": "Thoughts and moods move across awareness like weather across the sky; you don't have to fight every cloud to notice the open sky."
+      "summary": "Thoughts and moods move across awareness like weather across the sky; you don't have to fight every cloud to notice the open sky.",
+      "explanation": "Thoughts and moods move across awareness like weather across the sky; you don't have to fight every cloud to notice the open sky. (Daily Practice)"
     }
   ],
   "mindMap": {

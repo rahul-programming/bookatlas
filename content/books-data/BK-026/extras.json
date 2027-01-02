@@ -4,26 +4,36 @@
       "title": "Right vs. Wrong Concentration",
       "category": "Core Principle",
       "front": "What separates healthy Buddhist concentration from tense daydreaming?",
-      "back": "Right concentration is rooted in ethics, relaxation, clarity, and letting go of hindrances—leaving you clearer and kinder afterward."
+      "back": "Right concentration is rooted in ethics, relaxation, clarity, and letting go of hindrances—leaving you clearer and kinder afterward.",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "What separates healthy Buddhist concentration from tense daydreaming? Right concentration is rooted in ethics, relaxation, clarity, and letting go of hindrances—leaving you clearer and kinder afterward."
     },
     {
       "title": "Mindfulness & Concentration Together",
       "category": "Balance",
       "front": "Should you choose between mindfulness and concentration?",
-      "back": "No—mindfulness guards the door and notices what is happening, while concentration steadies the beam so insight penetrates deeply."
+      "back": "No—mindfulness guards the door and notices what is happening, while concentration steadies the beam so insight penetrates deeply.",
+      "id": "IC-02",
+      "type": "mental-model",
+      "content": "Should you choose between mindfulness and concentration? No—mindfulness guards the door and notices what is happening, while concentration steadies the beam so insight penetrates deeply."
     },
     {
       "title": "Letting Go Unlocks Deeper States",
       "category": "Jhanas",
       "front": "How do you move deeper in the jhanas?",
-      "back": "Not by pushing harder, but by gently releasing coarser factors—moving from buzz and excitement toward calm happiness, quiet peace, and bright equanimity."
+      "back": "Not by pushing harder, but by gently releasing coarser factors—moving from buzz and excitement toward calm happiness, quiet peace, and bright equanimity.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "How do you move deeper in the jhanas? Not by pushing harder, but by gently releasing coarser factors—moving from buzz and excitement toward calm happiness, quiet peace, and bright equanimity."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Clear Still Water",
       "source": "Traditional Simile",
-      "summary": "A stirred pool hides what lies beneath; deep concentration settles the ripples so wisdom sees clearly all the way to the bottom."
+      "summary": "A stirred pool hides what lies beneath; deep concentration settles the ripples so wisdom sees clearly all the way to the bottom.",
+      "explanation": "A stirred pool hides what lies beneath; deep concentration settles the ripples so wisdom sees clearly all the way to the bottom. (Traditional Simile)"
     }
   ],
   "mindMap": {
@@ -32,25 +42,43 @@
       {
         "label": "Foundations",
         "children": [
-          {"label": "Faith & Ethics"},
-          {"label": "Five Hindrances"},
-          {"label": "Mindfulness & Clear Knowing"}
+          {
+            "label": "Faith & Ethics"
+          },
+          {
+            "label": "Five Hindrances"
+          },
+          {
+            "label": "Mindfulness & Clear Knowing"
+          }
         ]
       },
       {
         "label": "Material Jhanas (1–4)",
         "children": [
-          {"label": "Rapture & Happiness"},
-          {"label": "Sustained Joy"},
-          {"label": "Peace & Equanimity"}
+          {
+            "label": "Rapture & Happiness"
+          },
+          {
+            "label": "Sustained Joy"
+          },
+          {
+            "label": "Peace & Equanimity"
+          }
         ]
       },
       {
         "label": "Immaterial Jhanas (5–8)",
         "children": [
-          {"label": "Boundless Space"},
-          {"label": "Boundless Consciousness"},
-          {"label": "Nothingness & Subtlety"}
+          {
+            "label": "Boundless Space"
+          },
+          {
+            "label": "Boundless Consciousness"
+          },
+          {
+            "label": "Nothingness & Subtlety"
+          }
         ]
       }
     ]
@@ -61,10 +89,26 @@
       "title": "Refining Factors Across the Four Material Jhanas",
       "caption": "How coarse mental activity gives way to quiet clarity.",
       "data": [
-        {"label": "Jhana 1 (Thinking + Joy)", "value": 95, "color": "amber"},
-        {"label": "Jhana 2 (Joy + Ease)", "value": 70, "color": "emerald"},
-        {"label": "Jhana 3 (Quiet Ease)", "value": 45, "color": "teal"},
-        {"label": "Jhana 4 (Equanimity)", "value": 20, "color": "blue"}
+        {
+          "label": "Jhana 1 (Thinking + Joy)",
+          "value": 95,
+          "color": "amber"
+        },
+        {
+          "label": "Jhana 2 (Joy + Ease)",
+          "value": 70,
+          "color": "emerald"
+        },
+        {
+          "label": "Jhana 3 (Quiet Ease)",
+          "value": 45,
+          "color": "teal"
+        },
+        {
+          "label": "Jhana 4 (Equanimity)",
+          "value": 20,
+          "color": "blue"
+        }
       ]
     }
   ],
@@ -72,11 +116,27 @@
     {
       "title": "Bhante G.'s Key Practice Tips",
       "caption": "Simple habits that keep concentration healthy and joyful.",
-      "headers": ["Quality", "Avoid", "Cultivate"],
+      "headers": [
+        "Quality",
+        "Avoid",
+        "Cultivate"
+      ],
       "rows": [
-        ["Effort", "Grim forcing or impatience", "Steady, gentle relaxation"],
-        ["Hindrances", "Fighting or self-blame", "Clear noticing and letting go"],
-        ["Jhana States", "Clinging to bliss", "Using stillness for wisdom"]
+        [
+          "Effort",
+          "Grim forcing or impatience",
+          "Steady, gentle relaxation"
+        ],
+        [
+          "Hindrances",
+          "Fighting or self-blame",
+          "Clear noticing and letting go"
+        ],
+        [
+          "Jhana States",
+          "Clinging to bliss",
+          "Using stillness for wisdom"
+        ]
       ]
     }
   ]

@@ -98,11 +98,13 @@
   "exercises": [
     {
       "title": "Mapping Your Quiet Attachments",
-      "prompt": "Spend five calm minutes asking yourself: What in my life would genuinely upset me if it changed tomorrow? Notice what comes up—health, relationships, home, routines, reputation, or abilities. Do not judge the list; simply recognize where your sense of comfort is leaning on changing things."
+      "prompt": "Spend five calm minutes asking yourself: What in my life would genuinely upset me if it changed tomorrow? Notice what comes up—health, relationships, home, routines, reputation, or abilities. Do not judge the list; simply recognize where your sense of comfort is leaning on changing things.",
+      "fullText": "Mapping Your Quiet Attachments"
     },
     {
       "title": "Catching Feeling Tone Before Craving",
-      "prompt": "During a few ordinary moments today (drinking tea, hearing traffic, checking your phone), pause right after you notice a sound or sight. Gently name the feeling tone—pleasant, unpleasant, or neutral. Notice whether a subtle push of wanting, resisting, or tuning out tries to follow."
+      "prompt": "During a few ordinary moments today (drinking tea, hearing traffic, checking your phone), pause right after you notice a sound or sight. Gently name the feeling tone—pleasant, unpleasant, or neutral. Notice whether a subtle push of wanting, resisting, or tuning out tries to follow.",
+      "fullText": "Catching Feeling Tone Before Craving"
     }
   ]
 }

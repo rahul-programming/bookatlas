@@ -65,24 +65,50 @@
   "tables": [
     {
       "title": "The Five Hindrances in Everyday Terms",
-      "headers": ["Traditional Name", "Plain Meaning", "What It Feels Like in Meditation"],
+      "headers": [
+        "Traditional Name",
+        "Plain Meaning",
+        "What It Feels Like in Meditation"
+      ],
       "rows": [
-        ["Sense Desire", "Wanting", "Planning pleasant outings, or craving a jhāna right now"],
-        ["Ill Will", "Aversion", "Irritation with noises, knee pain, or a wandering mind"],
-        ["Sloth and Torpor", "Too little energy", "Drowsiness, fog, sinking posture"],
-        ["Restlessness and Remorse", "Too much energy", "Agitation, replay of past mistakes, fidgeting"],
-        ["Doubt", "Uncertainty", "Wondering if you're doing it wrong or if this even works"]
+        [
+          "Sense Desire",
+          "Wanting",
+          "Planning pleasant outings, or craving a jhāna right now"
+        ],
+        [
+          "Ill Will",
+          "Aversion",
+          "Irritation with noises, knee pain, or a wandering mind"
+        ],
+        [
+          "Sloth and Torpor",
+          "Too little energy",
+          "Drowsiness, fog, sinking posture"
+        ],
+        [
+          "Restlessness and Remorse",
+          "Too much energy",
+          "Agitation, replay of past mistakes, fidgeting"
+        ],
+        [
+          "Doubt",
+          "Uncertainty",
+          "Wondering if you're doing it wrong or if this even works"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Try the Notice-Relax-Return Loop",
-      "prompt": "In your next sit, treat every distraction like a tiny victory of awareness. Notice it, drop a quick one-word label if helpful, consciously soften your shoulders and belly, and gently return to your meditation object."
+      "prompt": "In your next sit, treat every distraction like a tiny victory of awareness. Notice it, drop a quick one-word label if helpful, consciously soften your shoulders and belly, and gently return to your meditation object.",
+      "fullText": "Try the Notice-Relax-Return Loop"
     },
     {
       "title": "Nickname a Sticky Distraction",
-      "prompt": "If the same worry or craving keeps interrupting you, give it a silly nickname like 'Rumpelstiltskin.' Next time it arrives, greet it lightly as a visitor who came at the wrong time and return to your practice."
+      "prompt": "If the same worry or craving keeps interrupting you, give it a silly nickname like 'Rumpelstiltskin.' Next time it arrives, greet it lightly as a visitor who came at the wrong time and return to your practice.",
+      "fullText": "Nickname a Sticky Distraction"
     }
   ]
 }

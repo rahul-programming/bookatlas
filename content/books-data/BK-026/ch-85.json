@@ -41,7 +41,8 @@
   "exercises": [
     {
       "title": "The Wordless Check",
-      "prompt": "Next time your mind jumps to a sound or sensation during sitting, pause and silently test it: is it staying the same, or already shifting?"
+      "prompt": "Next time your mind jumps to a sound or sensation during sitting, pause and silently test it: is it staying the same, or already shifting?",
+      "fullText": "The Wordless Check"
     }
   ]
 }

@@ -57,20 +57,39 @@
   "tables": [
     {
       "title": "Opening and Closing Routines at a Glance",
-      "headers": ["Opening Preliminaries", "Closing Reflections"],
+      "headers": [
+        "Opening Preliminaries",
+        "Closing Reflections"
+      ],
       "rows": [
-        ["Gratitude (quiets distraction)", "Recapitulation (spot helpful/unhelpful factors)"],
-        ["Motivation (remember your why)", "Impermanence (notice states rise and fall)"],
-        ["Determination (steady intent, then relax)", "Insights (bring discoveries back to mind)"],
-        ["Mettā (at least 30s for yourself)", "Dedicate merit (for all beings' liberation)"],
-        ["Breath gatha (breathe in calm, breathe out smile)", "Resolve to be mindful as you rise"]
+        [
+          "Gratitude (quiets distraction)",
+          "Recapitulation (spot helpful/unhelpful factors)"
+        ],
+        [
+          "Motivation (remember your why)",
+          "Impermanence (notice states rise and fall)"
+        ],
+        [
+          "Determination (steady intent, then relax)",
+          "Insights (bring discoveries back to mind)"
+        ],
+        [
+          "Mettā (at least 30s for yourself)",
+          "Dedicate merit (for all beings' liberation)"
+        ],
+        [
+          "Breath gatha (breathe in calm, breathe out smile)",
+          "Resolve to be mindful as you rise"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Try the Gap-Counting Aid",
-      "prompt": "At the start of your next sit, breathe in and out naturally at the nostrils, and gently toss a number into the pause right after the out-breath. Count only up to eight, then restart at one whenever you reach eight or drift off."
+      "prompt": "At the start of your next sit, breathe in and out naturally at the nostrils, and gently toss a number into the pause right after the out-breath. Count only up to eight, then restart at one whenever you reach eight or drift off.",
+      "fullText": "Try the Gap-Counting Aid"
     }
   ]
 }

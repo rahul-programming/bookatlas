@@ -92,7 +92,8 @@
             "Pick one ordinary moment from your day—waiting in line, hearing a stranger speak, or making a small mistake.",
             "Pause for ten seconds and ask softly, 'What is this moment showing me about my heart right now?'",
             "Write down a single sentence about how a little extra kindness could change how you meet it."
-          ]
+          ],
+          "fullText": "- Pick one ordinary moment from your day—waiting in line, hearing a stranger speak, or making a small mistake.\n- Pause for ten seconds and ask softly, 'What is this moment showing me about my heart right now?'\n- Write down a single sentence about how a little extra kindness could change how you meet it."
         }
       ],
       "origChars": 1820,
@@ -325,7 +326,8 @@
             "Take two minutes to recall three people who helped shape something good in your life—a teacher, a friend, or a quiet helper.",
             "Notice one specific quality or kindness each person shared with you.",
             "Silently wish them well, or send a short note letting one of them know they mattered."
-          ]
+          ],
+          "fullText": "- Take two minutes to recall three people who helped shape something good in your life—a teacher, a friend, or a quiet helper.\n- Notice one specific quality or kindness each person shared with you.\n- Silently wish them well, or send a short note letting one of them know they mattered."
         }
       ],
       "origChars": 2398,
@@ -416,7 +418,8 @@
             "Think of a moment this week when you felt slightly separate, guarded, or defensive around someone.",
             "Take one gentle breath and notice the heaviness that separation creates in your body.",
             "Ask softly, 'How could I let this circle open just one inch wider today?'—perhaps with patience, curiosity, or a quiet good wish."
-          ]
+          ],
+          "fullText": "- Think of a moment this week when you felt slightly separate, guarded, or defensive around someone.\n- Take one gentle breath and notice the heaviness that separation creates in your body.\n- Ask softly, 'How could I let this circle open just one inch wider today?'—perhaps with patience, curiosity, or a quiet good wish."
         }
       ],
       "origChars": 3090,
@@ -844,26 +847,36 @@
       "title": "Connection Over Perfection",
       "category": "Core Heart",
       "front": "Does lovingkindness mean always feeling warm and sweet?",
-      "back": "No—it means caring honestly and steadily about our shared wish to be happy and free from suffering, even on hard or grumpy days."
+      "back": "No—it means caring honestly and steadily about our shared wish to be happy and free from suffering, even on hard or grumpy days.",
+      "id": "IC-01",
+      "type": "concept",
+      "content": "Does lovingkindness mean always feeling warm and sweet? No—it means caring honestly and steadily about our shared wish to be happy and free from suffering, even on hard or grumpy days."
     },
     {
       "title": "Compassion Without Collapse",
       "category": "Karuna",
       "front": "What keeps compassion from turning into overwhelm or pity?",
-      "back": "Equanimity and clarity: holding pain with a steady, caring heart instead of drowning in it or pushing it away."
+      "back": "Equanimity and clarity: holding pain with a steady, caring heart instead of drowning in it or pushing it away.",
+      "id": "IC-02",
+      "type": "concept",
+      "content": "What keeps compassion from turning into overwhelm or pity? Equanimity and clarity: holding pain with a steady, caring heart instead of drowning in it or pushing it away."
     },
     {
       "title": "Joy for Others",
       "category": "Mudita",
       "front": "Why does Salzberg emphasize sympathetic joy?",
-      "back": "Celebrating another person's good fortune loosens envy and scarcity, reminding us that happiness isn't a zero-sum pie."
+      "back": "Celebrating another person's good fortune loosens envy and scarcity, reminding us that happiness isn't a zero-sum pie.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "Why does Salzberg emphasize sympathetic joy? Celebrating another person's good fortune loosens envy and scarcity, reminding us that happiness isn't a zero-sum pie."
     }
   ],
   "textualAnalogies": [
     {
       "title": "A Heart as Wide as the World",
       "source": "Title Theme",
-      "summary": "Like sky that makes room for both storms and sunshine, a practiced heart widens to hold joy, sorrow, strangers, and ourselves."
+      "summary": "Like sky that makes room for both storms and sunshine, a practiced heart widens to hold joy, sorrow, strangers, and ourselves.",
+      "explanation": "Like sky that makes room for both storms and sunshine, a practiced heart widens to hold joy, sorrow, strangers, and ourselves. (Title Theme)"
     }
   ],
   "mindMap": {

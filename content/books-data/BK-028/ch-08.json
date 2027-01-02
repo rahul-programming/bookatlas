@@ -92,11 +92,13 @@
   "exercises": [
     {
       "title": "Mindfulness of One, Two, and Many Thoughts",
-      "prompt": "Settle on the breath for a couple of minutes. Let go of the breath and watch for a single thought from start to finish, then return to the breath. Next, try watching two thoughts in a row. When that feels steady, try noticing every thought that passes for fifteen seconds, returning gently to the breath whenever you get pulled into a story."
+      "prompt": "Settle on the breath for a couple of minutes. Let go of the breath and watch for a single thought from start to finish, then return to the breath. Next, try watching two thoughts in a row. When that feels steady, try noticing every thought that passes for fifteen seconds, returning gently to the breath whenever you get pulled into a story.",
+      "fullText": "Mindfulness of One, Two, and Many Thoughts"
     },
     {
       "title": "Spotting Selfing in Ordinary Sentences",
-      "prompt": "Listen for moments today when your mind says 'I am...' or 'My...' around a strong mood or body sensation (such as 'I am frustrated' or 'My back hurts'). Quietly rephrase it in your mind without the owner—'frustration is here' or 'tightness in the back is here'—and notice if the feeling becomes even slightly lighter."
+      "prompt": "Listen for moments today when your mind says 'I am...' or 'My...' around a strong mood or body sensation (such as 'I am frustrated' or 'My back hurts'). Quietly rephrase it in your mind without the owner—'frustration is here' or 'tightness in the back is here'—and notice if the feeling becomes even slightly lighter.",
+      "fullText": "Spotting Selfing in Ordinary Sentences"
     }
   ]
 }

@@ -61,12 +61,32 @@
   "tables": [
     {
       "title": "Common First Reactions and Practical Responses",
-      "headers": ["Reaction", "What It Feels Like", "Gentle Shift in Approach"],
+      "headers": [
+        "Reaction",
+        "What It Feels Like",
+        "Gentle Shift in Approach"
+      ],
       "rows": [
-        ["Disbelief", "\"Surely something real must hold it all up.\"", "Keep an open question; test it directly instead of deciding in advance."],
-        ["Fear of meaninglessness", "\"Won't life turn cold, bleak, or pointless?\"", "Go gradually; watch how small releases actually bring warmth and care."],
-        ["Fear of annihilation", "\"Will this wipe out or destroy my self?\"", "Remember nothing is destroyed—we only see what has always been true."],
-        ["Self-doubt", "\"Someone like me can't realize this.\"", "Use kindness (metta), honor your aspirations, and build on small wins."]
+        [
+          "Disbelief",
+          "\"Surely something real must hold it all up.\"",
+          "Keep an open question; test it directly instead of deciding in advance."
+        ],
+        [
+          "Fear of meaninglessness",
+          "\"Won't life turn cold, bleak, or pointless?\"",
+          "Go gradually; watch how small releases actually bring warmth and care."
+        ],
+        [
+          "Fear of annihilation",
+          "\"Will this wipe out or destroy my self?\"",
+          "Remember nothing is destroyed—we only see what has always been true."
+        ],
+        [
+          "Self-doubt",
+          "\"Someone like me can't realize this.\"",
+          "Use kindness (metta), honor your aspirations, and build on small wins."
+        ]
       ]
     }
   ],
@@ -79,7 +99,8 @@
         "Notice how solid it feels in the body right now—where there is tightness or heaviness.",
         "Gently ask: 'Is this truly fixed forever, or is it a view the mind is forming right now?'",
         "Rest for a minute in whatever tiny bit of space, softness, or relief shows up—without forcing a big breakthrough."
-      ]
+      ],
+      "fullText": "- Recall one familiar, unkind story or label you tell about yourself (for example, 'I am always anxious' or 'I am bad at this').\n- Notice how solid it feels in the body right now—where there is tightness or heaviness.\n- Gently ask: 'Is this truly fixed forever, or is it a view the mind is forming right now?'\n- Rest for a minute in whatever tiny bit of space, softness, or relief shows up—without forcing a big breakthrough."
     }
   ]
 }

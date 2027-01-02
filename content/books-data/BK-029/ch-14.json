@@ -105,11 +105,13 @@
   "exercises": [
     {
       "title": "Out of Eclipse",
-      "prompt": "Notice one recurring worry or habit that feels like Rahu's shadow eclipsing your clarity today. What small, practical act would let you step back out into the open sky like Mutta's full moon?"
+      "prompt": "Notice one recurring worry or habit that feels like Rahu's shadow eclipsing your clarity today. What small, practical act would let you step back out into the open sky like Mutta's full moon?",
+      "fullText": "Out of Eclipse"
     },
     {
       "title": "Pausing the Upraised Hand",
-      "prompt": "Recall a moment when anger flared like the tree-spirit's after her home was cut. Before acting, ask: 'What would holding the reins like a charioteer look like right here?'"
+      "prompt": "Recall a moment when anger flared like the tree-spirit's after her home was cut. Before acting, ask: 'What would holding the reins like a charioteer look like right here?'",
+      "fullText": "Pausing the Upraised Hand"
     }
   ]
 }

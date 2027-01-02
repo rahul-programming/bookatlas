@@ -70,12 +70,37 @@
   "tables": [
     {
       "title": "The Four Qualities of Skillful Speech",
-      "headers": ["Wrong Speech", "Skillful Alternative", "Hidden Trap", "Daily Practice"],
+      "headers": [
+        "Wrong Speech",
+        "Skillful Alternative",
+        "Hidden Trap",
+        "Daily Practice"
+      ],
       "rows": [
-        ["Lying", "Truthful speech", "Lying by silence, shrugs, or exaggeration", "Say \"I don't know\" plainly when unsure"],
-        ["Malicious talk", "Uplifting, unifying speech", "True facts shared to hurt or backhanded compliments", "Ask what you hope to gain before repeating a story"],
-        ["Harsh language", "Gentle, sincere speech", "Hollow victories and disguised hypocrisy", "Replace sarcasm and sharp criticism with appreciation"],
-        ["Useless chatter", "Moderate, meaningful speech", "Draining life energy on rumors and idle talk", "Pause and run the five-question test before speaking"]
+        [
+          "Lying",
+          "Truthful speech",
+          "Lying by silence, shrugs, or exaggeration",
+          "Say \"I don't know\" plainly when unsure"
+        ],
+        [
+          "Malicious talk",
+          "Uplifting, unifying speech",
+          "True facts shared to hurt or backhanded compliments",
+          "Ask what you hope to gain before repeating a story"
+        ],
+        [
+          "Harsh language",
+          "Gentle, sincere speech",
+          "Hollow victories and disguised hypocrisy",
+          "Replace sarcasm and sharp criticism with appreciation"
+        ],
+        [
+          "Useless chatter",
+          "Moderate, meaningful speech",
+          "Draining life energy on rumors and idle talk",
+          "Pause and run the five-question test before speaking"
+        ]
       ]
     }
   ],
@@ -87,7 +112,8 @@
         "Pick one everyday setting—work meetings, family dinner, or texting—to practice mindful speech.",
         "Before answering any sensitive comment, pause for one calm breath and check: true, kind, beneficial, harmless, timely?",
         "At bedtime, note one moment you spoke kindly and one moment you caught an unskillful urge early."
-      ]
+      ],
+      "fullText": "- Pick one everyday setting—work meetings, family dinner, or texting—to practice mindful speech.\n- Before answering any sensitive comment, pause for one calm breath and check: true, kind, beneficial, harmless, timely?\n- At bedtime, note one moment you spoke kindly and one moment you caught an unskillful urge early."
     },
     {
       "title": "The Thirty-Breath Reset Under Fire",
@@ -96,7 +122,8 @@
         "When someone provokes you or starts gossiping, resist answering immediately and silently drop the urge to \"win.\"",
         "Take up to thirty slow, steady breaths (or silently count ten) while remembering the other person may be upset or hurting.",
         "Once your heart steadies, respond with one short, gentle sentence—or calmly change the subject."
-      ]
+      ],
+      "fullText": "- When someone provokes you or starts gossiping, resist answering immediately and silently drop the urge to \"win.\"\n- Take up to thirty slow, steady breaths (or silently count ten) while remembering the other person may be upset or hurting.\n- Once your heart steadies, respond with one short, gentle sentence—or calmly change the subject."
     }
   ]
 }

@@ -70,14 +70,49 @@
   "tables": [
     {
       "title": "The Buddha's Layers of Happiness",
-      "headers": ["Layer", "Source", "Strength", "Limitation"],
+      "headers": [
+        "Layer",
+        "Source",
+        "Strength",
+        "Limitation"
+      ],
       "rows": [
-        ["Sensual Pleasure", "Five senses and material thrills", "Immediate excitement", "Fleeting; can trigger addiction and regret"],
-        ["Wholesome Worldly Joy", "Honest wealth, sharing, zero debt, family", "Clear conscience and stability", "Still depends on changing outer conditions"],
-        ["Renunciation & Generosity", "Letting go, giving, quiet solitude", "Immediate relief and warmth", "Requires repeated practice to sustain"],
-        ["Letting Go of Irritants", "Dropping anger, jealousy, and greed early", "Bright, unobstructed mind", "Habits can still reappear under stress"],
-        ["Deep Concentration", "Absorbed stillness in meditation", "No sorrow can arise during it", "Impermanent; you must eventually emerge"],
-        ["Enlightenment", "Full freedom from greed, hatred, and delusion", "Permanent, unshakable peace", "None; the highest lasting happiness"]
+        [
+          "Sensual Pleasure",
+          "Five senses and material thrills",
+          "Immediate excitement",
+          "Fleeting; can trigger addiction and regret"
+        ],
+        [
+          "Wholesome Worldly Joy",
+          "Honest wealth, sharing, zero debt, family",
+          "Clear conscience and stability",
+          "Still depends on changing outer conditions"
+        ],
+        [
+          "Renunciation & Generosity",
+          "Letting go, giving, quiet solitude",
+          "Immediate relief and warmth",
+          "Requires repeated practice to sustain"
+        ],
+        [
+          "Letting Go of Irritants",
+          "Dropping anger, jealousy, and greed early",
+          "Bright, unobstructed mind",
+          "Habits can still reappear under stress"
+        ],
+        [
+          "Deep Concentration",
+          "Absorbed stillness in meditation",
+          "No sorrow can arise during it",
+          "Impermanent; you must eventually emerge"
+        ],
+        [
+          "Enlightenment",
+          "Full freedom from greed, hatred, and delusion",
+          "Permanent, unshakable peace",
+          "None; the highest lasting happiness"
+        ]
       ]
     }
   ],
@@ -89,7 +124,8 @@
         "Pick one small desire today—a snack, a purchase, or wanting the last word.",
         "Pause and trace the sequence quietly: contact, pleasant feeling, craving, story, and tightening.",
         "Take three calm breaths and notice how the urge softens when you do not obey it right away."
-      ]
+      ],
+      "fullText": "- Pick one small desire today—a snack, a purchase, or wanting the last word.\n- Pause and trace the sequence quietly: contact, pleasant feeling, craving, story, and tightening.\n- Take three calm breaths and notice how the urge softens when you do not obey it right away."
     },
     {
       "title": "One-Minute Hourly Breath Check",
@@ -98,7 +134,8 @@
         "Set a gentle watch or phone chime to sound once every hour during your workday.",
         "When it rings, stop where you are, close your eyes, and count fifteen calm breaths at your nostrils.",
         "Before returning to your task, set a friendly intention to enjoy the next quiet minute in an hour."
-      ]
+      ],
+      "fullText": "- Set a gentle watch or phone chime to sound once every hour during your workday.\n- When it rings, stop where you are, close your eyes, and count fifteen calm breaths at your nostrils.\n- Before returning to your task, set a friendly intention to enjoy the next quiet minute in an hour."
     }
   ]
 }

@@ -65,12 +65,32 @@
   "tables": [
     {
       "title": "The Four Immaterial States (Aruppa)",
-      "headers": ["State", "Pali Term", "Common Interpretation vs. Sutta View"],
+      "headers": [
+        "State",
+        "Pali Term",
+        "Common Interpretation vs. Sutta View"
+      ],
       "rows": [
-        ["1. Infinite Space", "akasanancayatana", "Boundless mental experience, not an answer to whether the physical cosmos is infinite"],
-        ["2. Infinite Consciousness", "vinnanancayatana", "Experience perceived as vast, yet consciousness remains dependently arisen"],
-        ["3. Nothingness", "akincannayatana", "Subtle experience of absence, not proof of an external realm of void"],
-        ["4. Neither Perception Nor Nonperception", "nevasannanasannayatana", "Energized, clear, indescribable state; possibly 'neither consciousness nor unconsciousness'"]
+        [
+          "1. Infinite Space",
+          "akasanancayatana",
+          "Boundless mental experience, not an answer to whether the physical cosmos is infinite"
+        ],
+        [
+          "2. Infinite Consciousness",
+          "vinnanancayatana",
+          "Experience perceived as vast, yet consciousness remains dependently arisen"
+        ],
+        [
+          "3. Nothingness",
+          "akincannayatana",
+          "Subtle experience of absence, not proof of an external realm of void"
+        ],
+        [
+          "4. Neither Perception Nor Nonperception",
+          "nevasannanasannayatana",
+          "Energized, clear, indescribable state; possibly 'neither consciousness nor unconsciousness'"
+        ]
       ]
     }
   ],
@@ -78,12 +98,14 @@
     {
       "title": "Contemplate the Body-Mind Connection",
       "duration": "10 minutes",
-      "instructions": "After your mind settles in meditation, turn gentle curiosity to your physical body: notice its warmth, weight, and dependence on food and breath. Then notice how moods, thoughts, and awareness shift right alongside bodily tension or ease. Ask softly: 'Can either of these be a fixed, permanent self?'"
+      "instructions": "After your mind settles in meditation, turn gentle curiosity to your physical body: notice its warmth, weight, and dependence on food and breath. Then notice how moods, thoughts, and awareness shift right alongside bodily tension or ease. Ask softly: 'Can either of these be a fixed, permanent self?'",
+      "fullText": "After your mind settles in meditation, turn gentle curiosity to your physical body: notice its warmth, weight, and dependence on food and breath. Then notice how moods, thoughts, and awareness shift right alongside bodily tension or ease. Ask softly: 'Can either of these be a fixed, permanent self?'"
     },
     {
       "title": "Clear Beryl Check-In",
       "duration": "5 minutes",
-      "instructions": "Recall the simile of a clear beryl crystal with a colored thread inside. Notice whether you are looking 'at' an experience with storytelling and judgment, or simply seeing right 'through' it—spotting the simple fact that it arose, is changing, and will pass."
+      "instructions": "Recall the simile of a clear beryl crystal with a colored thread inside. Notice whether you are looking 'at' an experience with storytelling and judgment, or simply seeing right 'through' it—spotting the simple fact that it arose, is changing, and will pass.",
+      "fullText": "Recall the simile of a clear beryl crystal with a colored thread inside. Notice whether you are looking 'at' an experience with storytelling and judgment, or simply seeing right 'through' it—spotting the simple fact that it arose, is changing, and will pass."
     }
   ]
 }

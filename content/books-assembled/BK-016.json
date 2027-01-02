@@ -331,7 +331,8 @@
             "Before speaking or acting, pause for one slow breath.",
             "Quietly check your motivation: is it rooted in greed, aversion, or care?",
             "Ask yourself: where is this motivation leading, and do I want to go there?"
-          ]
+          ],
+          "fullText": "- Pick one everyday trigger—sending a tense message, reacting in traffic, or starting a debate.\n- Before speaking or acting, pause for one slow breath.\n- Quietly check your motivation: is it rooted in greed, aversion, or care?\n- Ask yourself: where is this motivation leading, and do I want to go there?"
         }
       ],
       "origChars": 10153,
@@ -386,7 +387,8 @@
       "exercises": [
         {
           "title": "The Refrigerator Check",
-          "description": "Once today, right as you reach for food, your phone, or a familiar distraction, pause for three seconds and simply ask: What is driving this, and is it helpful right now?"
+          "description": "Once today, right as you reach for food, your phone, or a familiar distraction, pause for three seconds and simply ask: What is driving this, and is it helpful right now?",
+          "fullText": "Once today, right as you reach for food, your phone, or a familiar distraction, pause for three seconds and simply ask: What is driving this, and is it helpful right now?"
         }
       ],
       "origChars": 3526,
@@ -490,11 +492,13 @@
       "exercises": [
         {
           "title": "Just Seeing in Daily Life",
-          "description": "The next time you walk past shops, scroll a feed, or notice tempting displays, try labeling the experience simply as 'seeing' and feel the difference between reaching out and resting peacefully."
+          "description": "The next time you walk past shops, scroll a feed, or notice tempting displays, try labeling the experience simply as 'seeing' and feel the difference between reaching out and resting peacefully.",
+          "fullText": "The next time you walk past shops, scroll a feed, or notice tempting displays, try labeling the experience simply as 'seeing' and feel the difference between reaching out and resting peacefully."
         },
         {
           "title": "Notice the Cost of a Recurring Thought",
-          "description": "When an irritable or grasping thought keeps looping, gently ask: Does feeding this help me or anyone else, or does it cloud clarity? Watch how quickly its momentum softens."
+          "description": "When an irritable or grasping thought keeps looping, gently ask: Does feeding this help me or anyone else, or does it cloud clarity? Watch how quickly its momentum softens.",
+          "fullText": "When an irritable or grasping thought keeps looping, gently ask: Does feeding this help me or anyone else, or does it cloud clarity? Watch how quickly its momentum softens."
         }
       ],
       "origChars": 14976,
@@ -553,7 +557,8 @@
       "exercises": [
         {
           "title": "Precision Walking",
-          "description": "On a short walk today, shift from simply knowing 'I am walking' to feeling the exact changing sensations of each step: lightness, heaviness, pressure, stiffness, and release."
+          "description": "On a short walk today, shift from simply knowing 'I am walking' to feeling the exact changing sensations of each step: lightness, heaviness, pressure, stiffness, and release.",
+          "fullText": "On a short walk today, shift from simply knowing 'I am walking' to feeling the exact changing sensations of each step: lightness, heaviness, pressure, stiffness, and release."
         }
       ],
       "origChars": 6059,
@@ -642,11 +647,13 @@
       "exercises": [
         {
           "title": "External Mindfulness Without Commentary",
-          "description": "In a public place today, watch someone walk, eat, or pour tea and note only the simple physical motion—no story, no praise, no critique. Smile if your mind slips into judging."
+          "description": "In a public place today, watch someone walk, eat, or pour tea and note only the simple physical motion—no story, no praise, no critique. Smile if your mind slips into judging.",
+          "fullText": "In a public place today, watch someone walk, eat, or pour tea and note only the simple physical motion—no story, no praise, no critique. Smile if your mind slips into judging."
         },
         {
           "title": "Spot Your Dominant View of Change",
-          "description": "During five minutes of sitting, gently notice whether you are catching the beginning of sensations (arising), the end (passing away), or both equally."
+          "description": "During five minutes of sitting, gently notice whether you are catching the beginning of sensations (arising), the end (passing away), or both equally.",
+          "fullText": "During five minutes of sitting, gently notice whether you are catching the beginning of sensations (arising), the end (passing away), or both equally."
         }
       ],
       "origChars": 12443,
@@ -744,7 +751,8 @@
       "exercises": [
         {
           "title": "Five-Minute Single-Word Noting",
-          "instruction": "Sit comfortably and silently label each predominant experience with one gentle word—'in,' 'out,' 'sound,' 'thinking,' or 'tension.' Notice not just the object, but the tone of your inner voice: is it hurried, annoyed, or calm? If things move too fast to label, let the words drop and rest in bare knowing."
+          "instruction": "Sit comfortably and silently label each predominant experience with one gentle word—'in,' 'out,' 'sound,' 'thinking,' or 'tension.' Notice not just the object, but the tone of your inner voice: is it hurried, annoyed, or calm? If things move too fast to label, let the words drop and rest in bare knowing.",
+          "fullText": "Five-Minute Single-Word Noting"
         }
       ],
       "origChars": 16034,
@@ -842,7 +850,8 @@
       "exercises": [
         {
           "title": "Opening Intention & Last-Breath Check",
-          "instruction": "Before meditating, pause for thirty seconds to remind yourself of your intention to be mindful for your own welfare and the welfare of others. Pick one spot where the breath feels clearest (nose, chest, or belly) and follow ten natural breaths without controlling them. Tonight in bed, playfully notice whether you drift off on an in-breath or an out-breath."
+          "instruction": "Before meditating, pause for thirty seconds to remind yourself of your intention to be mindful for your own welfare and the welfare of others. Pick one spot where the breath feels clearest (nose, chest, or belly) and follow ten natural breaths without controlling them. Tonight in bed, playfully notice whether you drift off on an in-breath or an out-breath.",
+          "fullText": "Opening Intention & Last-Breath Check"
         }
       ],
       "origChars": 19667,
@@ -936,7 +945,8 @@
       "exercises": [
         {
           "title": "Slow-Motion Arm Test",
-          "instruction": "Raise and lower one arm very slowly in front of you for one minute. Notice every tiny shift of weight, pulsing, tension, and ease—and watch the intention in your mind just before the arm starts to move."
+          "instruction": "Raise and lower one arm very slowly in front of you for one minute. Notice every tiny shift of weight, pulsing, tension, and ease—and watch the intention in your mind just before the arm starts to move.",
+          "fullText": "Slow-Motion Arm Test"
         }
       ],
       "origChars": 11137,
@@ -1004,7 +1014,8 @@
       "exercises": [
         {
           "title": "Pause Before One Daily Action",
-          "instruction": "Pick one routine action today—opening your phone, pouring tea, or replying to a message. Pause for two seconds and ask: (a) What is my real motive here? (b) Is this useful right now? If a lazy or greedy excuse sounds strangely sweet, smile quietly and say, 'Mara, I see you.'"
+          "instruction": "Pick one routine action today—opening your phone, pouring tea, or replying to a message. Pause for two seconds and ask: (a) What is my real motive here? (b) Is this useful right now? If a lazy or greedy excuse sounds strangely sweet, smile quietly and say, 'Mara, I see you.'",
+          "fullText": "Pause Before One Daily Action"
         }
       ],
       "origChars": 9970,
@@ -1114,7 +1125,8 @@
             "When lifting, notice lightness or warmth (fire element).",
             "When moving forward, feel motion and pressure (air element).",
             "When placing the foot down, feel hardness or softness (earth element)."
-          ]
+          ],
+          "fullText": "- Walk slowly and drop the visual image or label of your 'leg' or 'foot.'\n- When lifting, notice lightness or warmth (fire element).\n- When moving forward, feel motion and pressure (air element).\n- When placing the foot down, feel hardness or softness (earth element)."
         },
         {
           "title": "The Sack of Grain Check-In",
@@ -1122,7 +1134,8 @@
             "Sit quietly and bring attention to a few simple body parts—hair, teeth, skin, breath, warmth.",
             "Notice if your mind leans into pride, dislike, or worry.",
             "Reset to a calm, matter-of-fact tone, as if calmly looking at different grains inside a sack."
-          ]
+          ],
+          "fullText": "- Sit quietly and bring attention to a few simple body parts—hair, teeth, skin, breath, warmth.\n- Notice if your mind leans into pride, dislike, or worry.\n- Reset to a calm, matter-of-fact tone, as if calmly looking at different grains inside a sack."
         }
       ],
       "origChars": 22635,
@@ -1222,7 +1235,8 @@
             "Sit quietly for five minutes and let sounds, body sensations, and thoughts pass through.",
             "Gently note only the bare tone of each moment: 'pleasant,' 'unpleasant,' or 'neutral.'",
             "Notice how quickly tones shift and how little effort it takes when you stop arguing with them."
-          ]
+          ],
+          "fullText": "- Sit quietly for five minutes and let sounds, body sensations, and thoughts pass through.\n- Gently note only the bare tone of each moment: 'pleasant,' 'unpleasant,' or 'neutral.'\n- Notice how quickly tones shift and how little effort it takes when you stop arguing with them."
         },
         {
           "title": "Spotting the Second Dart",
@@ -1230,7 +1244,8 @@
             "When annoyance hits today (like loud noise or a physical ache), pause.",
             "Separate the raw unpleasant feeling (first dart) from your mental commentary (second dart).",
             "Rest attention on the bare sensation and say quietly, 'Just this sound,' or 'Just this tightness.'"
-          ]
+          ],
+          "fullText": "- When annoyance hits today (like loud noise or a physical ache), pause.\n- Separate the raw unpleasant feeling (first dart) from your mental commentary (second dart).\n- Rest attention on the bare sensation and say quietly, 'Just this sound,' or 'Just this tightness.'"
         }
       ],
       "origChars": 15973,
@@ -1330,7 +1345,8 @@
             "Think of one recent pleasant moment fueled by grabbing or consuming, and one fueled by giving, kindness, or simplicity.",
             "Compare how your mind felt right afterward—still restless, or calm and light?",
             "Let that quiet contrast gently guide where you invest your energy tomorrow."
-          ]
+          ],
+          "fullText": "- Think of one recent pleasant moment fueled by grabbing or consuming, and one fueled by giving, kindness, or simplicity.\n- Compare how your mind felt right afterward—still restless, or calm and light?\n- Let that quiet contrast gently guide where you invest your energy tomorrow."
         },
         {
           "title": "Mini-Simplicity Pause",
@@ -1338,7 +1354,8 @@
             "Step into a quiet space away from screens and blinking gadgets for ten minutes.",
             "Notice the relief of not wanting anything new right now.",
             "Appreciate that ease as an unworldly pleasant feeling already available to you."
-          ]
+          ],
+          "fullText": "- Step into a quiet space away from screens and blinking gadgets for ten minutes.\n- Notice the relief of not wanting anything new right now.\n- Appreciate that ease as an unworldly pleasant feeling already available to you."
         }
       ],
       "origChars": 18611,
@@ -1448,7 +1465,8 @@
             "Pause once during your sitting—or during a stressful moment at work.",
             "Ask gently, 'What is the attitude in the mind right now?'",
             "Notice if there is subtle wanting, pushing away, or fog, and let the answer relax you."
-          ]
+          ],
+          "fullText": "- Pause once during your sitting—or during a stressful moment at work.\n- Ask gently, 'What is the attitude in the mind right now?'\n- Notice if there is subtle wanting, pushing away, or fog, and let the answer relax you."
         },
         {
           "title": "Watching the Afterglow",
@@ -1456,7 +1474,8 @@
             "Next time irritation or strong craving passes away, don't immediately jump to your next task.",
             "Spend ten quiet seconds noticing what a mind free of that state feels like.",
             "Register that coolness and ease so the mind learns to recognize wholesome ground."
-          ]
+          ],
+          "fullText": "- Next time irritation or strong craving passes away, don't immediately jump to your next task.\n- Spend ten quiet seconds noticing what a mind free of that state feels like.\n- Register that coolness and ease so the mind learns to recognize wholesome ground."
         }
       ],
       "origChars": 17748,
@@ -1566,7 +1585,8 @@
             "During your next sit, pause any effort to concentrate harder or hunt for sensations.",
             "Silently listen to the ambient sounds around you and notice that hearing happens effortlessly.",
             "Whisper gently to yourself, 'It's already here,' and rest for two minutes in that mirrorlike knowing."
-          ]
+          ],
+          "fullText": "- During your next sit, pause any effort to concentrate harder or hunt for sensations.\n- Silently listen to the ambient sounds around you and notice that hearing happens effortlessly.\n- Whisper gently to yourself, 'It's already here,' and rest for two minutes in that mirrorlike knowing."
         },
         {
           "title": "The Comparison Shift",
@@ -1574,7 +1594,8 @@
             "Next time you notice envy or comparison arising around a friend or coworker's good fortune, pause.",
             "Name it simply as 'comparing' or 'envy' without blaming yourself.",
             "Offer one sincere quiet wish: 'May their happiness and success continue to grow,' and notice the shift in your chest."
-          ]
+          ],
+          "fullText": "- Next time you notice envy or comparison arising around a friend or coworker's good fortune, pause.\n- Name it simply as 'comparing' or 'envy' without blaming yourself.\n- Offer one sincere quiet wish: 'May their happiness and success continue to grow,' and notice the shift in your chest."
         }
       ],
       "origChars": 17154,
@@ -1689,7 +1710,8 @@
             "Choose one everyday craving trigger today—checking your phone, snacking, or daydreaming.",
             "The moment the pull arises, pause and gently say inwardly, 'Mara, I see you.'",
             "Wait five breaths and notice whether the urgency softens simply from being seen."
-          ]
+          ],
+          "fullText": "- Choose one everyday craving trigger today—checking your phone, snacking, or daydreaming.\n- The moment the pull arises, pause and gently say inwardly, 'Mara, I see you.'\n- Wait five breaths and notice whether the urgency softens simply from being seen."
         },
         {
           "title": "Catching the 'In-Order-To' Mind",
@@ -1697,7 +1719,8 @@
             "During meditation, notice if you are watching an itch, thought, or pain hoping it will disappear.",
             "Acknowledge the quiet wish kindly: 'wanting it to be different.'",
             "Drop the hidden agenda for one minute and let the sensation simply be what it is."
-          ]
+          ],
+          "fullText": "- During meditation, notice if you are watching an itch, thought, or pain hoping it will disappear.\n- Acknowledge the quiet wish kindly: 'wanting it to be different.'\n- Drop the hidden agenda for one minute and let the sensation simply be what it is."
         }
       ],
       "origChars": 17492,
@@ -1807,7 +1830,8 @@
             "Next time irritation flares while remembering a past slight or imagining a future argument, pause.",
             "Whisper softly to yourself, 'Painted tiger.'",
             "Notice the difference between what is happening in the room right now and the story playing in your head."
-          ]
+          ],
+          "fullText": "- Next time irritation flares while remembering a past slight or imagining a future argument, pause.\n- Whisper softly to yourself, 'Painted tiger.'\n- Notice the difference between what is happening in the room right now and the story playing in your head."
         },
         {
           "title": "Right vs. Free",
@@ -1815,7 +1839,8 @@
             "Recall a minor frustration from the past week where you felt completely justified in being annoyed.",
             "Ask gently: 'What did holding onto that annoyance actually feel like in my body?'",
             "Practice the question for next time: 'In this moment, do I want to be right, or do I want to be free?'"
-          ]
+          ],
+          "fullText": "- Recall a minor frustration from the past week where you felt completely justified in being annoyed.\n- Ask gently: 'What did holding onto that annoyance actually feel like in my body?'\n- Practice the question for next time: 'In this moment, do I want to be right, or do I want to be free?'"
         }
       ],
       "origChars": 18731,
@@ -1925,7 +1950,8 @@
             "Next time you feel drowsy while sitting, keep your posture upright and widen your attention.",
             "Shift your quiet noting from 'in, out' to 'in, out, sitting, touching'—feeling your hands or the cushion.",
             "Include ambient sound effortlessly for two minutes and notice how brightness returns to the mind."
-          ]
+          ],
+          "fullText": "- Next time you feel drowsy while sitting, keep your posture upright and widen your attention.\n- Shift your quiet noting from 'in, out' to 'in, out, sitting, touching'—feeling your hands or the cushion.\n- Include ambient sound effortlessly for two minutes and notice how brightness returns to the mind."
         },
         {
           "title": "Watching Waves of Sleepiness",
@@ -1933,7 +1959,8 @@
             "If heavy sleepiness rolls in, open your eyes and rest your gaze slightly upward.",
             "Drop the urge to win or judge yourself; simply feel the sensation move through your eyes and body.",
             "Count how many distinct waves rise and dissolve before alertness returns."
-          ]
+          ],
+          "fullText": "- If heavy sleepiness rolls in, open your eyes and rest your gaze slightly upward.\n- Drop the urge to win or judge yourself; simply feel the sensation move through your eyes and body.\n- Count how many distinct waves rise and dissolve before alertness returns."
         }
       ],
       "origChars": 23136,
@@ -2043,7 +2070,8 @@
             "The next time your mind starts grading your meditation or picking apart a past mistake, don't argue with it.",
             "Quietly tally each thought: 'self-judgment one,' 'self-judgment two,' 'self-judgment three.'",
             "Notice the moment the pattern starts to look funny—and let a gentle smile loosen its grip."
-          ]
+          ],
+          "fullText": "- The next time your mind starts grading your meditation or picking apart a past mistake, don't argue with it.\n- Quietly tally each thought: 'self-judgment one,' 'self-judgment two,' 'self-judgment three.'\n- Notice the moment the pattern starts to look funny—and let a gentle smile loosen its grip."
         },
         {
           "title": "Wide-Angle to Zoom Shift",
@@ -2051,7 +2079,8 @@
             "When sitting feels restless, spend one minute with a wide-angle lens: feel the whole body buzzing without changing anything.",
             "Next, zoom tightly into one tiny sensation—air at the nostrils or the sole of a foot touching the floor.",
             "Compare how the mind's energy settles when held cleanly by either lens."
-          ]
+          ],
+          "fullText": "- When sitting feels restless, spend one minute with a wide-angle lens: feel the whole body buzzing without changing anything.\n- Next, zoom tightly into one tiny sensation—air at the nostrils or the sole of a foot touching the floor.\n- Compare how the mind's energy settles when held cleanly by either lens."
         }
       ],
       "origChars": 19380,
@@ -2156,7 +2185,8 @@
             "During your next sit, listen for sneaky, wise-sounding doubts like 'What's the point?' or 'I'm not doing this right.'",
             "Instead of debating the thought, quietly tag it: 'doubting tape.'",
             "Return to the breath or step, and check what the mind feels like once that voice steps back."
-          ]
+          ],
+          "fullText": "- During your next sit, listen for sneaky, wise-sounding doubts like 'What's the point?' or 'I'm not doing this right.'\n- Instead of debating the thought, quietly tag it: 'doubting tape.'\n- Return to the breath or step, and check what the mind feels like once that voice steps back."
         },
         {
           "title": "Salt Water Check",
@@ -2164,7 +2194,8 @@
             "Pick one small daily craving you keep turning to for happiness.",
             "Notice honestly whether it leaves you quenched or thirstier—wholesome or unwholesome.",
             "Use that direct observation, not willpower alone, to build trust in your own discernment."
-          ]
+          ],
+          "fullText": "- Pick one small daily craving you keep turning to for happiness.\n- Notice honestly whether it leaves you quenched or thirstier—wholesome or unwholesome.\n- Use that direct observation, not willpower alone, to build trust in your own discernment."
         }
       ],
       "origChars": 12022,
@@ -2268,7 +2299,8 @@
             "During sitting or daily life, catch a moment of strong liking or disliking.",
             "Instead of just labeling the object, quietly note 'contact, pleasant' or 'contact, unpleasant.'",
             "Notice how spotting the condition loosens the sense that 'I' am the one grabbing or resisting."
-          ]
+          ],
+          "fullText": "- During sitting or daily life, catch a moment of strong liking or disliking.\n- Instead of just labeling the object, quietly note 'contact, pleasant' or 'contact, unpleasant.'\n- Notice how spotting the condition loosens the sense that 'I' am the one grabbing or resisting."
         },
         {
           "title": "Name vs. Raw Experience",
@@ -2276,7 +2308,8 @@
             "Listen to an everyday sound (a car, bird, or fan) and hear the label perception immediately attaches.",
             "For twenty seconds, drop the noun and attend solely to pitch, texture, and changing vibration.",
             "Ask playfully: without the concept, where is the solid 'thing'?"
-          ]
+          ],
+          "fullText": "- Listen to an everyday sound (a car, bird, or fan) and hear the label perception immediately attaches.\n- For twenty seconds, drop the noun and attend solely to pitch, texture, and changing vibration.\n- Ask playfully: without the concept, where is the solid 'thing'?"
         }
       ],
       "origChars": 21081,
@@ -2386,7 +2419,8 @@
             "Before shifting posture, reaching for a cup, or taking a step, pause briefly.",
             "Watch for the thought beforehand, then sense the subtle impulse or command moment that actually launches the movement.",
             "Notice whether anyone 'inside' is pushing—or if intention simply arises when conditions are ripe."
-          ]
+          ],
+          "fullText": "- Before shifting posture, reaching for a cup, or taking a step, pause briefly.\n- Watch for the thought beforehand, then sense the subtle impulse or command moment that actually launches the movement.\n- Notice whether anyone 'inside' is pushing—or if intention simply arises when conditions are ripe."
         },
         {
           "title": "The Passive-Voice Experiment",
@@ -2394,7 +2428,8 @@
             "During five minutes of walking or sitting, quietly replace active phrases ('I'm hearing,' 'I'm feeling') with passive ones.",
             "Notice simply: 'a sound being known,' 'a sensation being known,' 'a thought being known.'",
             "Pay attention to whether the sense of a tight observer behind the eyes softens."
-          ]
+          ],
+          "fullText": "- During five minutes of walking or sitting, quietly replace active phrases ('I'm hearing,' 'I'm feeling') with passive ones.\n- Notice simply: 'a sound being known,' 'a sensation being known,' 'a thought being known.'\n- Pay attention to whether the sense of a tight observer behind the eyes softens."
         }
       ],
       "origChars": 24403,
@@ -2499,7 +2534,8 @@
             "During your next sit, notice when you realize you have been lost in a thought train.",
             "Before rushing back to the breath, pause for two or three seconds inside that moment of waking up.",
             "Feel both how thin and empty the thought suddenly is and how clear the knowing awareness feels."
-          ]
+          ],
+          "fullText": "- During your next sit, notice when you realize you have been lost in a thought train.\n- Before rushing back to the breath, pause for two or three seconds inside that moment of waking up.\n- Feel both how thin and empty the thought suddenly is and how clear the knowing awareness feels."
         },
         {
           "title": "Checking \"What Happens Next?\"",
@@ -2507,7 +2543,8 @@
             "Pick any sensation, sound, or emotion that catches your attention today.",
             "Stay gently curious like Sayadaw U Pandita suggested: watch not just what it is, but how it changes.",
             "Silently notice whether any extra sense of 'I' or 'mine' tries to claim it."
-          ]
+          ],
+          "fullText": "- Pick any sensation, sound, or emotion that catches your attention today.\n- Stay gently curious like Sayadaw U Pandita suggested: watch not just what it is, but how it changes.\n- Silently notice whether any extra sense of 'I' or 'mine' tries to claim it."
         }
       ],
       "origChars": 15870,
@@ -2580,7 +2617,8 @@
             "Take one slow bite of your next meal and notice the tongue moving, tasting, and sensing texture.",
             "Ask yourself: could taste consciousness exist without the food, the tongue, moisture, or attention?",
             "Notice how effortless and impersonal the whole moment becomes when you drop the sense of 'I am tasting.'"
-          ]
+          ],
+          "fullText": "- Take one slow bite of your next meal and notice the tongue moving, tasting, and sensing texture.\n- Ask yourself: could taste consciousness exist without the food, the tongue, moisture, or attention?\n- Notice how effortless and impersonal the whole moment becomes when you drop the sense of 'I am tasting.'"
         },
         {
           "title": "Spotting the Hot Coal",
@@ -2588,7 +2626,8 @@
             "When an annoying sound, tempting food, or pulling thought appears today, pause for one breath.",
             "Feel the physical sensation of the reaction—tightness in the jaw, heat, or leaning forward.",
             "Let the discomfort itself remind you to open your clenched fist and relax into nonpreference."
-          ]
+          ],
+          "fullText": "- When an annoying sound, tempting food, or pulling thought appears today, pause for one breath.\n- Feel the physical sensation of the reaction—tightness in the jaw, heat, or leaning forward.\n- Let the discomfort itself remind you to open your clenched fist and relax into nonpreference."
         }
       ],
       "origChars": 11791,
@@ -2698,7 +2737,8 @@
             "During a ten-minute sit, gently notice sights, sounds, sensations, or thoughts as they hit.",
             "Add a soft two-word mental note: 'contact, pleasant,' 'contact, unpleasant,' or 'contact, neutral.'",
             "Watch how naming the tone unhitches your mind from automatically grabbing or resisting."
-          ]
+          ],
+          "fullText": "- During a ten-minute sit, gently notice sights, sounds, sensations, or thoughts as they hit.\n- Add a soft two-word mental note: 'contact, pleasant,' 'contact, unpleasant,' or 'contact, neutral.'\n- Watch how naming the tone unhitches your mind from automatically grabbing or resisting."
         },
         {
           "title": "Surfing a Small Craving",
@@ -2706,7 +2746,8 @@
             "Catch a minor everyday urge today—checking your phone, grabbing a snack, or pouring more tea.",
             "Pause for sixty seconds without acting on it or scolding yourself; feel the wanting energy in the body.",
             "Notice the exact moment the urge softens or vanishes, proving it never needed to be fed to pass."
-          ]
+          ],
+          "fullText": "- Catch a minor everyday urge today—checking your phone, grabbing a snack, or pouring more tea.\n- Pause for sixty seconds without acting on it or scolding yourself; feel the wanting energy in the body.\n- Notice the exact moment the urge softens or vanishes, proving it never needed to be fed to pass."
         }
       ],
       "origChars": 24947,
@@ -2806,7 +2847,8 @@
             "Sit quietly for five minutes without trying to fix your breath or chase a peaceful feeling.",
             "Receive every sound, sensation, and thought the way you would listen to a brand-new piece of music.",
             "Notice how relaxed and alert bare attention feels when you stop looking for anything special."
-          ]
+          ],
+          "fullText": "- Sit quietly for five minutes without trying to fix your breath or chase a peaceful feeling.\n- Receive every sound, sensation, and thought the way you would listen to a brand-new piece of music.\n- Notice how relaxed and alert bare attention feels when you stop looking for anything special."
         },
         {
           "title": "The Friendly Mentor Test",
@@ -2814,7 +2856,8 @@
             "When a tempting but unskillful fantasy or impulse repeats, pause and picture acting it out.",
             "Imagine briefly telling a trusted friend or teacher what you chose to do.",
             "Notice if wise self-respect (hiri and ottappa) pops up naturally to break the spell without self-hatred."
-          ]
+          ],
+          "fullText": "- When a tempting but unskillful fantasy or impulse repeats, pause and picture acting it out.\n- Imagine briefly telling a trusted friend or teacher what you chose to do.\n- Notice if wise self-respect (hiri and ottappa) pops up naturally to break the spell without self-hatred."
         }
       ],
       "origChars": 14314,
@@ -2914,7 +2957,8 @@
             "Notice a moment today when you compare yourself to someone else or rehearse how you want to look in the future.",
             "Lightly greet it as a passing habit—even give it a playful nickname like 'Was-Am Will-Be.'",
             "Feel the subtle tension drop once you stop claiming the thought as 'me.'"
-          ]
+          ],
+          "fullText": "- Notice a moment today when you compare yourself to someone else or rehearse how you want to look in the future.\n- Lightly greet it as a passing habit—even give it a playful nickname like 'Was-Am Will-Be.'\n- Feel the subtle tension drop once you stop claiming the thought as 'me.'"
         },
         {
           "title": "Name the Exact Emotion",
@@ -2922,7 +2966,8 @@
             "When an uncomfortable mood swirls in, pause before acting on it.",
             "Check closely: is this fear, loneliness, boredom, or hurt?",
             "Acknowledge quietly, 'Yes, this is what's here,' and watch it soften."
-          ]
+          ],
+          "fullText": "- When an uncomfortable mood swirls in, pause before acting on it.\n- Check closely: is this fear, loneliness, boredom, or hurt?\n- Acknowledge quietly, 'Yes, this is what's here,' and watch it soften."
         }
       ],
       "origChars": 12678,
@@ -3026,7 +3071,8 @@
             "During your next meditation or focused work block, pause for one breath and check the string tension.",
             "Ask, 'Is my mind too tight, too loose, or just right?'",
             "Either loosen your shoulders and release expectations, or gently brighten your posture and curiosity."
-          ]
+          ],
+          "fullText": "- During your next meditation or focused work block, pause for one breath and check the string tension.\n- Ask, 'Is my mind too tight, too loose, or just right?'\n- Either loosen your shoulders and release expectations, or gently brighten your posture and curiosity."
         },
         {
           "title": "Exit the Movie Theater",
@@ -3034,7 +3080,8 @@
             "Next time you catch yourself surfacing from a long daydream or worry loop, notice the exact contrast.",
             "Label it warmly as 'coming out of the movie,' appreciating the freshness of the present moment.",
             "Use that brief spark of clarity to re-enter your day with grounded energy."
-          ]
+          ],
+          "fullText": "- Next time you catch yourself surfacing from a long daydream or worry loop, notice the exact contrast.\n- Label it warmly as 'coming out of the movie,' appreciating the freshness of the present moment.\n- Use that brief spark of clarity to re-enter your day with grounded energy."
         }
       ],
       "origChars": 16627,
@@ -3144,7 +3191,8 @@
             "The next time you feel bored during meditation or a routine task, stop trying to change the object.",
             "Ask gently, 'What is the mind knowing right now?' and step your attention in a little closer.",
             "Notice how even a small spark of curiosity shifts dullness into quiet interest."
-          ]
+          ],
+          "fullText": "- The next time you feel bored during meditation or a routine task, stop trying to change the object.\n- Ask gently, 'What is the mind knowing right now?' and step your attention in a little closer.\n- Notice how even a small spark of curiosity shifts dullness into quiet interest."
         },
         {
           "title": "Practice a Quiet 'Sadhu'",
@@ -3152,7 +3200,8 @@
             "Before sleep tonight, recall one small moment today when you acted with kindness, restraint, or generosity.",
             "Notice how it felt before, during, and afterward—without boasting or minimizing it.",
             "Offer a sincere inner 'sadhu' (well done) and let that warmth settle in the chest."
-          ]
+          ],
+          "fullText": "- Before sleep tonight, recall one small moment today when you acted with kindness, restraint, or generosity.\n- Notice how it felt before, during, and afterward—without boasting or minimizing it.\n- Offer a sincere inner 'sadhu' (well done) and let that warmth settle in the chest."
         }
       ],
       "origChars": 21888,
@@ -3225,7 +3274,8 @@
             "Settle into posture and scan from head to toe, softening tight spots on each exhale.",
             "Feel the full length of each breath, simply knowing long as long and short as short.",
             "Whisper inwardly, 'Breathing in, calm the breath; breathing out, calm the breath,' letting effort ease."
-          ]
+          ],
+          "fullText": "- Settle into posture and scan from head to toe, softening tight spots on each exhale.\n- Feel the full length of each breath, simply knowing long as long and short as short.\n- Whisper inwardly, 'Breathing in, calm the breath; breathing out, calm the breath,' letting effort ease."
         },
         {
           "title": "Drop the Forward Lean",
@@ -3233,7 +3283,8 @@
             "While walking to your next task, notice if your chest or attention is tilting ahead toward the destination.",
             "Lean back slightly into the soles of your feet and tell yourself, 'When walking, just walk.'",
             "Feel how much quieter the mind becomes without rushing."
-          ]
+          ],
+          "fullText": "- While walking to your next task, notice if your chest or attention is tilting ahead toward the destination.\n- Lean back slightly into the soles of your feet and tell yourself, 'When walking, just walk.'\n- Feel how much quieter the mind becomes without rushing."
         }
       ],
       "origChars": 13706,
@@ -3337,7 +3388,8 @@
             "When ready, soften your focus on the length or details of the breath.",
             "Shift gentle attention to the simple, ordinary mind that knows the breath is happening.",
             "Let the breath keep moving naturally in the background while resting in calm, everyday awareness."
-          ]
+          ],
+          "fullText": "- Settle with simple mindfulness of breathing until the mind feels reasonably steady.\n- When ready, soften your focus on the length or details of the breath.\n- Shift gentle attention to the simple, ordinary mind that knows the breath is happening.\n- Let the breath keep moving naturally in the background while resting in calm, everyday awareness."
         },
         {
           "title": "The Three-Question Thought Check",
@@ -3347,7 +3399,8 @@
             "Ask quietly: is this thought skillful?",
             "Ask: is it helpful right now?",
             "Ask: is it necessary? If not, gently release it and return to your anchor."
-          ]
+          ],
+          "fullText": "- When you catch yourself lost in a train of thought, pause and label it just thinking—not my thought.\n- Ask quietly: is this thought skillful?\n- Ask: is it helpful right now?\n- Ask: is it necessary? If not, gently release it and return to your anchor."
         }
       ],
       "origChars": 25566,
@@ -3454,7 +3507,8 @@
             "Silently repeat: All beings are the heirs of their own karma. Their happiness or unhappiness depends on their actions, not upon my wishes.",
             "Gradually extend the same phrase to a benefactor, a dear friend, and a difficult person.",
             "Finish by opening the phrase to all beings everywhere, sensing warm, balanced impartiality."
-          ]
+          ],
+          "fullText": "- Bring to mind someone you feel neutral toward—neither close nor difficult.\n- Silently repeat: All beings are the heirs of their own karma. Their happiness or unhappiness depends on their actions, not upon my wishes.\n- Gradually extend the same phrase to a benefactor, a dear friend, and a difficult person.\n- Finish by opening the phrase to all beings everywhere, sensing warm, balanced impartiality."
         }
       ],
       "origChars": 16551,
@@ -3556,7 +3610,8 @@
             "Gently reflect: death could arrive within this very breath.",
             "Notice how quickly future plans and petty worries soften, leaving you fully here.",
             "If any unease or anxiety appears, meet it with the same kindness and quiet curiosity."
-          ]
+          ],
+          "fullText": "- Sit comfortably and notice the natural flow of a single in-breath and out-breath.\n- Gently reflect: death could arrive within this very breath.\n- Notice how quickly future plans and petty worries soften, leaving you fully here.\n- If any unease or anxiety appears, meet it with the same kindness and quiet curiosity."
         },
         {
           "title": "The Five Daily Reflections",
@@ -3565,7 +3620,8 @@
             "Quietly acknowledge: I am subject to old age, illness, and death—none of us are exempt.",
             "Reflect: I will one day be parted from everyone and everything dear to me.",
             "Conclude: I am the heir of my karma; my actions and intentions are my true refuge."
-          ]
+          ],
+          "fullText": "- Quietly acknowledge: I am subject to old age, illness, and death—none of us are exempt.\n- Reflect: I will one day be parted from everyone and everything dear to me.\n- Conclude: I am the heir of my karma; my actions and intentions are my true refuge."
         }
       ],
       "origChars": 22791,
@@ -3662,7 +3718,8 @@
             "Pause and observe which rung you're on: simple wanting, feeling a need, or feeling a must-have urgency.",
             "Gently ask: what is the gratification here, and what is the downside?",
             "Let the feeling linger for three breaths before deciding whether to act."
-          ]
+          ],
+          "fullText": "- Notice a small craving arise—a snack, checking your phone, or getting a quick reassurance.\n- Pause and observe which rung you're on: simple wanting, feeling a need, or feeling a must-have urgency.\n- Gently ask: what is the gratification here, and what is the downside?\n- Let the feeling linger for three breaths before deciding whether to act."
         }
       ],
       "origChars": 18632,
@@ -3773,7 +3830,8 @@
             "Pause for a few seconds and feel what wanting feels like in the body: tightness, leaning forward, restlessness.",
             "Wait until the wanting naturally softens or passes away.",
             "Notice the quiet ease and openness left behind when craving is absent."
-          ]
+          ],
+          "fullText": "- Notice a small, ordinary wanting—checking your phone, grabbing a snack, or wanting someone to agree with you.\n- Pause for a few seconds and feel what wanting feels like in the body: tightness, leaning forward, restlessness.\n- Wait until the wanting naturally softens or passes away.\n- Notice the quiet ease and openness left behind when craving is absent."
         },
         {
           "title": "Looking for the Anxious Mind",
@@ -3782,7 +3840,8 @@
             "When anxiety or restlessness shows up, recall Bodhidharma's question: \"Bring me your mind.\"",
             "Gently look inside experience for a solid \"mind\"—can you see a color, hear a sound, or touch a shape?",
             "Notice that while nothing solid can be found, clear knowing is already present and calm."
-          ]
+          ],
+          "fullText": "- When anxiety or restlessness shows up, recall Bodhidharma's question: \"Bring me your mind.\"\n- Gently look inside experience for a solid \"mind\"—can you see a color, hear a sound, or touch a shape?\n- Notice that while nothing solid can be found, clear knowing is already present and calm."
         }
       ],
       "origChars": 19980,
@@ -3884,7 +3943,8 @@
             "Reflect gently on one moment from your day that challenged you.",
             "Ask: compared with a year ago, were greed, hatred, or delusion a little weaker—and generosity or patience a little stronger?",
             "Let that honest check guide your next small step on the path."
-          ]
+          ],
+          "fullText": "- Set aside any worry about spiritual stages or peak meditative experiences.\n- Reflect gently on one moment from your day that challenged you.\n- Ask: compared with a year ago, were greed, hatred, or delusion a little weaker—and generosity or patience a little stronger?\n- Let that honest check guide your next small step on the path."
         }
       ],
       "origChars": 9756,
@@ -3991,7 +4051,8 @@
             "Notice if your mind immediately starts bargaining (\"Is it too much? Do I have time?\").",
             "Unless it causes harm, act on the generous impulse right away.",
             "Pause for one breath afterward and simply feel the lightness and warmth in the heart."
-          ]
+          ],
+          "fullText": "- Watch for one small generous thought today—leaving a kind note, sharing food, offering help, or tipping a bit more.\n- Notice if your mind immediately starts bargaining (\"Is it too much? Do I have time?\").\n- Unless it causes harm, act on the generous impulse right away.\n- Pause for one breath afterward and simply feel the lightness and warmth in the heart."
         },
         {
           "title": "Planting a Quiet Seed with Family",
@@ -4000,7 +4061,8 @@
             "Bring to mind one parent, caregiver, or close relative—especially if the relationship feels complicated.",
             "Let go of any plan to lecture or convince them about your beliefs.",
             "Choose one simple way to show up with less judgment and more warmth the next time you speak."
-          ]
+          ],
+          "fullText": "- Bring to mind one parent, caregiver, or close relative—especially if the relationship feels complicated.\n- Let go of any plan to lecture or convince them about your beliefs.\n- Choose one simple way to show up with less judgment and more warmth the next time you speak."
         }
       ],
       "origChars": 19957,
@@ -4117,7 +4179,8 @@
             "Whenever something stands out, lightly identify which aggregate is predominant: form (sensation), feeling (pleasant/unpleasant/neutral), perception (naming), formation (mood/reaction), or consciousness (knowing).",
             "Notice how quickly the spotlight shifts from one aggregate to another.",
             "Quietly remind yourself: \"Not mine, not I, not myself.\""
-          ]
+          ],
+          "fullText": "- Take a short, unhurried walk without headphones.\n- Whenever something stands out, lightly identify which aggregate is predominant: form (sensation), feeling (pleasant/unpleasant/neutral), perception (naming), formation (mood/reaction), or consciousness (knowing).\n- Notice how quickly the spotlight shifts from one aggregate to another.\n- Quietly remind yourself: \"Not mine, not I, not myself.\""
         }
       ],
       "origChars": 15705,
@@ -4214,7 +4277,8 @@
             "Pick one tiny autopilot routine—switching tea, waking up fifteen minutes earlier, or skipping one email check.",
             "Notice any surprise resistance or 'inner two-year-old' protests that pop up.",
             "Feel the difference between being driven by the habit and enjoying the freedom of changing it."
-          ]
+          ],
+          "fullText": "- Pick one tiny autopilot routine—switching tea, waking up fifteen minutes earlier, or skipping one email check.\n- Notice any surprise resistance or 'inner two-year-old' protests that pop up.\n- Feel the difference between being driven by the habit and enjoying the freedom of changing it."
         },
         {
           "title": "Two-Question Check-In",
@@ -4223,7 +4287,8 @@
             "When you catch yourself leaning into a craving or spinning a dramatic thought, pause for one breath.",
             "Ask gently: 'Is this necessary?' and 'Is this helpful?'",
             "If the answer is no, practice a warm, relaxed 'No thanks, I'll pass' and notice the relief."
-          ]
+          ],
+          "fullText": "- When you catch yourself leaning into a craving or spinning a dramatic thought, pause for one breath.\n- Ask gently: 'Is this necessary?' and 'Is this helpful?'\n- If the answer is no, practice a warm, relaxed 'No thanks, I'll pass' and notice the relief."
         }
       ],
       "origChars": 16098,
@@ -4320,7 +4385,8 @@
             "On your next walk outside, mentally offer each passing person a simple wish: 'Be happy.'",
             "Notice if any stranger triggers judgment or neutral blankness, and gently change the mental channel to goodwill.",
             "Compare the feel of your mind after ten minutes of sending mettā with your usual distracted walk."
-          ]
+          ],
+          "fullText": "- On your next walk outside, mentally offer each passing person a simple wish: 'Be happy.'\n- Notice if any stranger triggers judgment or neutral blankness, and gently change the mental channel to goodwill.\n- Compare the feel of your mind after ten minutes of sending mettā with your usual distracted walk."
         },
         {
           "title": "Neutral Person Practice",
@@ -4329,7 +4395,8 @@
             "Call to mind someone you see regularly but rarely notice—a cashier, postal worker, or neighbor.",
             "Picture them clearly and repeat softly: 'May you be happy. May you be safe. May you be at ease.'",
             "Watch how your feelings shift the next time you cross paths in person."
-          ]
+          ],
+          "fullText": "- Call to mind someone you see regularly but rarely notice—a cashier, postal worker, or neighbor.\n- Picture them clearly and repeat softly: 'May you be happy. May you be safe. May you be at ease.'\n- Watch how your feelings shift the next time you cross paths in person."
         }
       ],
       "origChars": 16666,
@@ -4430,7 +4497,8 @@
             "Notice one moment today when you encounter pain—yours, someone else's, or a distressing headline.",
             "Watch the first reflex: tightening, rushing past, judging, or turning away.",
             "Take two steady breaths and silently acknowledge: 'This hurts, and just like me, they wish to be free of suffering.'"
-          ]
+          ],
+          "fullText": "- Notice one moment today when you encounter pain—yours, someone else's, or a distressing headline.\n- Watch the first reflex: tightening, rushing past, judging, or turning away.\n- Take two steady breaths and silently acknowledge: 'This hurts, and just like me, they wish to be free of suffering.'"
         },
         {
           "title": "Planting a Small Seed",
@@ -4438,7 +4506,8 @@
           "steps": [
             "Before starting meditation or work, pause to dedicate the effort to the welfare of others, not just yourself.",
             "Choose one tiny, realistic act of care you can offer someone today."
-          ]
+          ],
+          "fullText": "- Before starting meditation or work, pause to dedicate the effort to the welfare of others, not just yourself.\n- Choose one tiny, realistic act of care you can offer someone today."
         }
       ],
       "origChars": 15769,
@@ -4544,7 +4613,8 @@
             "For one full day, gently refrain from speaking to someone about a third person who isn't present.",
             "Notice how much of your usual conversation involves talking about others.",
             "Observe whether your mind grows quieter and less judgmental by evening."
-          ]
+          ],
+          "fullText": "- For one full day, gently refrain from speaking to someone about a third person who isn't present.\n- Notice how much of your usual conversation involves talking about others.\n- Observe whether your mind grows quieter and less judgmental by evening."
         },
         {
           "title": "Pause Before Pointless Talk",
@@ -4553,7 +4623,8 @@
             "When you feel the urge to fill an awkward silence or add an unnecessary comment, pause for two seconds.",
             "Check if it is timely, true, gentle, beneficial, and kind.",
             "Enjoy the small victory of letting unnecessary words simply pass."
-          ]
+          ],
+          "fullText": "- When you feel the urge to fill an awkward silence or add an unnecessary comment, pause for two seconds.\n- Check if it is timely, true, gentle, beneficial, and kind.\n- Enjoy the small victory of letting unnecessary words simply pass."
         }
       ],
       "origChars": 14914,
@@ -4655,7 +4726,8 @@
             "Pause for one quiet breath and ask: do I really need this?",
             "Observe whether the urge comes from genuine need, habit, or restless wanting.",
             "Let even a small choice for contentment feel like a gift of freedom."
-          ]
+          ],
+          "fullText": "- Notice one moment today when you reach to buy, take, or consume something extra.\n- Pause for one quiet breath and ask: do I really need this?\n- Observe whether the urge comes from genuine need, habit, or restless wanting.\n- Let even a small choice for contentment feel like a gift of freedom."
         },
         {
           "title": "Service Inside Ordinary Work",
@@ -4665,7 +4737,8 @@
             "Notice your inner attitude: are you grinding through a chore, or offering attentive care?",
             "Set one gentle intention to make a single interaction slightly kinder or more helpful.",
             "At day's end, notice how that intention shifted the mood of your work."
-          ]
+          ],
+          "fullText": "- Before opening your first task, bring to mind the people who will be touched by your work today.\n- Notice your inner attitude: are you grinding through a chore, or offering attentive care?\n- Set one gentle intention to make a single interaction slightly kinder or more helpful.\n- At day's end, notice how that intention shifted the mood of your work."
         }
       ],
       "origChars": 18859,
@@ -4777,7 +4850,8 @@
             "When you notice your mind has wandered, do not scold yourself—celebrate the wake-up moment.",
             "Notice the crisp difference between being lost in thought (black Lab consciousness) and knowing you are thinking (mindfulness).",
             "Gently return to the present moment and keep noticing each transition."
-          ]
+          ],
+          "fullText": "- Sit quietly and rest attention on the breath or body.\n- When you notice your mind has wandered, do not scold yourself—celebrate the wake-up moment.\n- Notice the crisp difference between being lost in thought (black Lab consciousness) and knowing you are thinking (mindfulness).\n- Gently return to the present moment and keep noticing each transition."
         },
         {
           "title": "Spot Your Beautiful Mental Factors",
@@ -4786,7 +4860,8 @@
             "Recall three small moments today when a wholesome state appeared—patience, kindness, clarity, or calm.",
             "Pause to appreciate them instead of scanning only for mistakes.",
             "Notice how recognizing goodness gently fuels confidence and Right Effort."
-          ]
+          ],
+          "fullText": "- Recall three small moments today when a wholesome state appeared—patience, kindness, clarity, or calm.\n- Pause to appreciate them instead of scanning only for mistakes.\n- Notice how recognizing goodness gently fuels confidence and Right Effort."
         }
       ],
       "origChars": 19044,
@@ -4854,7 +4929,8 @@
             "Recall one moment of genuine mindfulness you experienced recently—a breath, a sound, or catching a thought.",
             "Let that small moment remind you that the mind really can be trained and freed.",
             "Choose one simple, realistic daily commitment that helps you both start and continue tomorrow."
-          ]
+          ],
+          "fullText": "- Recall one moment of genuine mindfulness you experienced recently—a breath, a sound, or catching a thought.\n- Let that small moment remind you that the mind really can be trained and freed.\n- Choose one simple, realistic daily commitment that helps you both start and continue tomorrow."
         }
       ],
       "origChars": 4573,
@@ -4966,7 +5042,8 @@
             "Notice it internally (in yourself), then reflect that others experience this exact same human phenomenon.",
             "Watch for one moment of arising or passing away.",
             "Quietly whisper the refrain's heart: abide independent, clinging to nothing."
-          ]
+          ],
+          "fullText": "- Pick one simple object right now—your breath, a sensation in your hands, or a passing mood.\n- Notice it internally (in yourself), then reflect that others experience this exact same human phenomenon.\n- Watch for one moment of arising or passing away.\n- Quietly whisper the refrain's heart: abide independent, clinging to nothing."
         }
       ],
       "origChars": 23418,
@@ -5326,7 +5403,8 @@
             "Notice the immediate feeling tone (pleasant, unpleasant, or neutral) without judging it.",
             "Check if one of the five hindrances (desire, aversion, sloth, restlessness, or doubt) is quietly visiting.",
             "Gently name one wholesome quality you can invite right now—curiosity, calm, patience, or kindness—and carry it into your next action."
-          ]
+          ],
+          "fullText": "- Pause whatever you are doing and feel one simple anchor in the body—your breath or the contact of your feet.\n- Notice the immediate feeling tone (pleasant, unpleasant, or neutral) without judging it.\n- Check if one of the five hindrances (desire, aversion, sloth, restlessness, or doubt) is quietly visiting.\n- Gently name one wholesome quality you can invite right now—curiosity, calm, patience, or kindness—and carry it into your next action."
         }
       ],
       "origChars": 42569,
@@ -5558,37 +5636,51 @@
       "title": "Bare Knowing",
       "category": "Core Practice",
       "front": "What does 'just knowing' mean in mindfulness practice?",
-      "back": "Knowing an experience—a breath, a pain, a thought—without adding a heavy story of 'I', 'me', or 'mine' on top of it."
+      "back": "Knowing an experience—a breath, a pain, a thought—without adding a heavy story of 'I', 'me', or 'mine' on top of it.",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "What does 'just knowing' mean in mindfulness practice? Knowing an experience—a breath, a pain, a thought—without adding a heavy story of 'I', 'me', or 'mine' on top of it."
     },
     {
       "title": "The Four Qualities",
       "category": "Foundation",
       "front": "Which four qualities work together at the start of the Satipaṭṭhāna Sutta?",
-      "back": "Ardency (gentle, steady energy), clearly knowing (clear comprehension), mindfulness (remembering to be present), and concentration (a collected, steady mind)."
+      "back": "Ardency (gentle, steady energy), clearly knowing (clear comprehension), mindfulness (remembering to be present), and concentration (a collected, steady mind).",
+      "id": "IC-02",
+      "type": "concept",
+      "content": "Which four qualities work together at the start of the Satipaṭṭhāna Sutta? Ardency (gentle, steady energy), clearly knowing (clear comprehension), mindfulness (remembering to be present), and concentration (a collected, steady mind)."
     },
     {
       "title": "Hindrances as Teachers",
       "category": "Working with Difficulty",
       "front": "How should we respond when craving, anger, sleepiness, restlessness, or doubt arise?",
-      "back": "Instead of fighting them or feeling like a failure, recognize them clearly as passing weather in the mind—each one becomes an object of mindfulness itself."
+      "back": "Instead of fighting them or feeling like a failure, recognize them clearly as passing weather in the mind—each one becomes an object of mindfulness itself.",
+      "id": "IC-03",
+      "type": "mental-model",
+      "content": "How should we respond when craving, anger, sleepiness, restlessness, or doubt arise? Instead of fighting them or feeling like a failure, recognize them clearly as passing weather in the mind—each one becomes an object of mindfulness itself."
     },
     {
       "title": "Seven Factors of Awakening",
       "category": "Path",
       "front": "How do the seven awakening factors balance the mind?",
-      "back": "Mindfulness steadies the whole system; investigation, energy, and joy energize a sluggish mind; while calm, concentration, and equanimity settle a restless one."
+      "back": "Mindfulness steadies the whole system; investigation, energy, and joy energize a sluggish mind; while calm, concentration, and equanimity settle a restless one.",
+      "id": "IC-04",
+      "type": "concept",
+      "content": "How do the seven awakening factors balance the mind? Mindfulness steadies the whole system; investigation, energy, and joy energize a sluggish mind; while calm, concentration, and equanimity settle a restless one."
     }
   ],
   "textualAnalogies": [
     {
       "title": "The Unforgettable Refrain",
       "source": "Satipaṭṭhāna Sutta",
-      "summary": "After every single exercise, the Buddha repeats the same chorus—internal, external, arising, passing, and just knowing—so mindfulness deepens from calm noticing into liberating wisdom."
+      "summary": "After every single exercise, the Buddha repeats the same chorus—internal, external, arising, passing, and just knowing—so mindfulness deepens from calm noticing into liberating wisdom.",
+      "explanation": "After every single exercise, the Buddha repeats the same chorus—internal, external, arising, passing, and just knowing—so mindfulness deepens from calm noticing into liberating wisdom. (Satipaṭṭhāna Sutta)"
     },
     {
       "title": "A Gentle, Persistent Fire",
       "source": "Chapter 1 (Ardency)",
-      "summary": "Ardency is not frantic forcing; it is the steady warmth of patient commitment that keeps practice alive through boring or difficult days."
+      "summary": "Ardency is not frantic forcing; it is the steady warmth of patient commitment that keeps practice alive through boring or difficult days.",
+      "explanation": "Ardency is not frantic forcing; it is the steady warmth of patient commitment that keeps practice alive through boring or difficult days. (Chapter 1 (Ardency))"
     }
   ],
   "mindMap": {

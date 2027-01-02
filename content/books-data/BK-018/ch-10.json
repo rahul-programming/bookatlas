@@ -61,12 +61,32 @@
   "tables": [
     {
       "title": "Vitakka and Vicara: Early Suttas vs. Later Commentaries",
-      "headers": ["Aspect", "Early Pali Suttas", "Later Commentaries (Visuddhimagga)"],
+      "headers": [
+        "Aspect",
+        "Early Pali Suttas",
+        "Later Commentaries (Visuddhimagga)"
+      ],
       "rows": [
-        ["Meaning of vitakka & vicara", "Thinking and examining (emphatic pair)", "Initial and sustained attention on the object"],
-        ["Mental activity in 1st jhana", "Light background thinking still possible", "Total absorption; thinking is shut off"],
-        ["Ekaggata (one-pointedness)", "Not listed in standard description", "Required as the fifth factor"],
-        ["Transition to 2nd jhana", "All thinking subsides (noble silence)", "Attention becomes automatic without initial push"]
+        [
+          "Meaning of vitakka & vicara",
+          "Thinking and examining (emphatic pair)",
+          "Initial and sustained attention on the object"
+        ],
+        [
+          "Mental activity in 1st jhana",
+          "Light background thinking still possible",
+          "Total absorption; thinking is shut off"
+        ],
+        [
+          "Ekaggata (one-pointedness)",
+          "Not listed in standard description",
+          "Required as the fifth factor"
+        ],
+        [
+          "Transition to 2nd jhana",
+          "All thinking subsides (noble silence)",
+          "Attention becomes automatic without initial push"
+        ]
       ]
     }
   ],
@@ -74,12 +94,14 @@
     {
       "title": "Check Your Search Image",
       "duration": "5 minutes",
-      "instructions": "Before your next sit, write down two expectations you hold about what the first jhana 'must' feel like. Notice if any of them sound rigid or dramatic (like shutting out all sound or thought), and consciously replace them with a simpler curiosity: 'Let's see what steady, pleasant concentration actually feels like today.'"
+      "instructions": "Before your next sit, write down two expectations you hold about what the first jhana 'must' feel like. Notice if any of them sound rigid or dramatic (like shutting out all sound or thought), and consciously replace them with a simpler curiosity: 'Let's see what steady, pleasant concentration actually feels like today.'",
+      "fullText": "Before your next sit, write down two expectations you hold about what the first jhana 'must' feel like. Notice if any of them sound rigid or dramatic (like shutting out all sound or thought), and consciously replace them with a simpler curiosity: 'Let's see what steady, pleasant concentration actually feels like today.'"
     },
     {
       "title": "Invest in Access Concentration",
       "duration": "15-20 minutes",
-      "instructions": "In your next session, resist jumping quickly into piti or pleasant sensations. Stay comfortably with your breath for an extra five minutes after your mind feels calm, simply letting access concentration thicken before gently shifting your attention."
+      "instructions": "In your next session, resist jumping quickly into piti or pleasant sensations. Stay comfortably with your breath for an extra five minutes after your mind feels calm, simply letting access concentration thicken before gently shifting your attention.",
+      "fullText": "In your next session, resist jumping quickly into piti or pleasant sensations. Stay comfortably with your breath for an extra five minutes after your mind feels calm, simply letting access concentration thicken before gently shifting your attention."
     }
   ]
 }

@@ -59,12 +59,32 @@
     {
       "title": "Overview of the Four Parts",
       "caption": "A quick guide to the main themes and chapters ahead.",
-      "headers": ["Part", "Chapters", "Core Focus"],
+      "headers": [
+        "Part",
+        "Chapters",
+        "Core Focus"
+      ],
       "rows": [
-        ["Part I: The Fundamentals", "A Beginning & Ch. 1–5", "Loving-kindness, healing, daily sitting, and walking meditation"],
-        ["Part II: Promises and Perils", "Ch. 6–11", "Demons, difficult visitors, altered states, Dark Night, and inner trust"],
-        ["Part III: Widening Our Circle", "Ch. 12–20", "Cycles, no self/true self, therapy, teachers, forgiveness, and ethics"],
-        ["Part IV: Spiritual Maturity", "Ch. 21–23 & Appendix", "The Great Song, equanimity, intimacy, ethics code, books, and glossary"]
+        [
+          "Part I: The Fundamentals",
+          "A Beginning & Ch. 1–5",
+          "Loving-kindness, healing, daily sitting, and walking meditation"
+        ],
+        [
+          "Part II: Promises and Perils",
+          "Ch. 6–11",
+          "Demons, difficult visitors, altered states, Dark Night, and inner trust"
+        ],
+        [
+          "Part III: Widening Our Circle",
+          "Ch. 12–20",
+          "Cycles, no self/true self, therapy, teachers, forgiveness, and ethics"
+        ],
+        [
+          "Part IV: Spiritual Maturity",
+          "Ch. 21–23 & Appendix",
+          "The Great Song, equanimity, intimacy, ethics code, books, and glossary"
+        ]
       ]
     }
   ],
@@ -75,7 +95,8 @@
         "Scan the four parts above and notice which single theme speaks most loudly to your life right now.",
         "Write down the chapter or part title that sparks the strongest curiosity—or the strongest resistance.",
         "Keep that landmark in mind as you read forward, knowing you can always return to it whenever you need fresh grounding."
-      ]
+      ],
+      "fullText": "- Scan the four parts above and notice which single theme speaks most loudly to your life right now.\n- Write down the chapter or part title that sparks the strongest curiosity—or the strongest resistance.\n- Keep that landmark in mind as you read forward, knowing you can always return to it whenever you need fresh grounding."
     }
   ]
 }

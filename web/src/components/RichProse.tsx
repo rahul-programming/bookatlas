@@ -85,7 +85,7 @@ export function RichProse({
   onRemoveHighlight: (id: string) => void;
   renderHighlights: HighlightRenderer;
 }) {
-  const lines = content.replace(/\r\n/g, "\n").split("\n");
+  const lines = String(content ?? "").replace(/\r\n/g, "\n").split("\n");
   const blocks: ReactNode[] = [];
   let i = 0;
 

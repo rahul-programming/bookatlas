@@ -61,10 +61,22 @@
   "tables": [
     {
       "title": "First & Second Jhana: Sutta Qualities vs. Abhidhamma Factors",
-      "headers": ["Jhana", "Standard Abhidhamma Factors", "Early Sutta Qualities"],
+      "headers": [
+        "Jhana",
+        "Standard Abhidhamma Factors",
+        "Early Sutta Qualities"
+      ],
       "rows": [
-        ["First Jhana", "vitakka, vicara, piti, sukha, ekaggata", "seclusion, vitakka & vicara, piti, sukha, conscious awareness of them"],
-        ["Second Jhana", "piti, sukha, ekaggata", "inner tranquility, unification of mind, piti, sukha (no thinking)"]
+        [
+          "First Jhana",
+          "vitakka, vicara, piti, sukha, ekaggata",
+          "seclusion, vitakka & vicara, piti, sukha, conscious awareness of them"
+        ],
+        [
+          "Second Jhana",
+          "piti, sukha, ekaggata",
+          "inner tranquility, unification of mind, piti, sukha (no thinking)"
+        ]
       ]
     }
   ],
@@ -72,7 +84,8 @@
     {
       "title": "Notice Your Own 'Thorns'",
       "duration": "10 minutes",
-      "instructions": "During a calm meditation sit, notice what actually tugs your attention—maybe an outside sound, a passing commentary thought, or overly bouncy energy. Instead of treating it as a failure, simply label it gently ('oh, a thorn for this state') and relax back toward your pleasant anchor."
+      "instructions": "During a calm meditation sit, notice what actually tugs your attention—maybe an outside sound, a passing commentary thought, or overly bouncy energy. Instead of treating it as a failure, simply label it gently ('oh, a thorn for this state') and relax back toward your pleasant anchor.",
+      "fullText": "During a calm meditation sit, notice what actually tugs your attention—maybe an outside sound, a passing commentary thought, or overly bouncy energy. Instead of treating it as a failure, simply label it gently ('oh, a thorn for this state') and relax back toward your pleasant anchor."
     }
   ]
 }

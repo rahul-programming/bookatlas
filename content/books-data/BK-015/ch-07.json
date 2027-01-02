@@ -91,11 +91,13 @@
   "exercises": [
     {
       "title": "Acting From a Fading Insight",
-      "prompt": "Pick one insight you have tasted before that now feels distant or faint. In a small decision today, pause and ask: 'If that insight were true and I really knew it, how would I act or respond right here?' Notice whether acting on it quietly brings the insight back to life."
+      "prompt": "Pick one insight you have tasted before that now feels distant or faint. In a small decision today, pause and ask: 'If that insight were true and I really knew it, how would I act or respond right here?' Notice whether acting on it quietly brings the insight back to life.",
+      "fullText": "Acting From a Fading Insight"
     },
     {
       "title": "Catching Tightness Early",
-      "prompt": "During your next sitting, keep a light background awareness of the whole body while staying with your breath or mettā. Whenever you spot subtle tension, treat it as a friendly dashboard light and experiment with easing your effort back by ten percent."
+      "prompt": "During your next sitting, keep a light background awareness of the whole body while staying with your breath or mettā. Whenever you spot subtle tension, treat it as a friendly dashboard light and experiment with easing your effort back by ten percent.",
+      "fullText": "Catching Tightness Early"
     }
   ]
 }

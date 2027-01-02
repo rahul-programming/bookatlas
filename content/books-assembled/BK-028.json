@@ -762,11 +762,13 @@
       "exercises": [
         {
           "title": "Mapping Your Quiet Attachments",
-          "prompt": "Spend five calm minutes asking yourself: What in my life would genuinely upset me if it changed tomorrow? Notice what comes up—health, relationships, home, routines, reputation, or abilities. Do not judge the list; simply recognize where your sense of comfort is leaning on changing things."
+          "prompt": "Spend five calm minutes asking yourself: What in my life would genuinely upset me if it changed tomorrow? Notice what comes up—health, relationships, home, routines, reputation, or abilities. Do not judge the list; simply recognize where your sense of comfort is leaning on changing things.",
+          "fullText": "Mapping Your Quiet Attachments"
         },
         {
           "title": "Catching Feeling Tone Before Craving",
-          "prompt": "During a few ordinary moments today (drinking tea, hearing traffic, checking your phone), pause right after you notice a sound or sight. Gently name the feeling tone—pleasant, unpleasant, or neutral. Notice whether a subtle push of wanting, resisting, or tuning out tries to follow."
+          "prompt": "During a few ordinary moments today (drinking tea, hearing traffic, checking your phone), pause right after you notice a sound or sight. Gently name the feeling tone—pleasant, unpleasant, or neutral. Notice whether a subtle push of wanting, resisting, or tuning out tries to follow.",
+          "fullText": "Catching Feeling Tone Before Craving"
         }
       ],
       "origChars": 18812,
@@ -868,11 +870,13 @@
       "exercises": [
         {
           "title": "Mindfulness of One, Two, and Many Thoughts",
-          "prompt": "Settle on the breath for a couple of minutes. Let go of the breath and watch for a single thought from start to finish, then return to the breath. Next, try watching two thoughts in a row. When that feels steady, try noticing every thought that passes for fifteen seconds, returning gently to the breath whenever you get pulled into a story."
+          "prompt": "Settle on the breath for a couple of minutes. Let go of the breath and watch for a single thought from start to finish, then return to the breath. Next, try watching two thoughts in a row. When that feels steady, try noticing every thought that passes for fifteen seconds, returning gently to the breath whenever you get pulled into a story.",
+          "fullText": "Mindfulness of One, Two, and Many Thoughts"
         },
         {
           "title": "Spotting Selfing in Ordinary Sentences",
-          "prompt": "Listen for moments today when your mind says 'I am...' or 'My...' around a strong mood or body sensation (such as 'I am frustrated' or 'My back hurts'). Quietly rephrase it in your mind without the owner—'frustration is here' or 'tightness in the back is here'—and notice if the feeling becomes even slightly lighter."
+          "prompt": "Listen for moments today when your mind says 'I am...' or 'My...' around a strong mood or body sensation (such as 'I am frustrated' or 'My back hurts'). Quietly rephrase it in your mind without the owner—'frustration is here' or 'tightness in the back is here'—and notice if the feeling becomes even slightly lighter.",
+          "fullText": "Spotting Selfing in Ordinary Sentences"
         }
       ],
       "origChars": 18916,
@@ -972,11 +976,13 @@
       "exercises": [
         {
           "title": "A Friend in Two Views",
-          "prompt": "Bring a dear friend to mind with warmth. First recall their full life story—work, family, strengths, struggles, past, and future (the conventional view). Pause, take a few calm breaths, and picture meeting them for the first time as simply a living body and bright consciousness shining through their eyes (the fundamental view). Compare which view feels lighter and freer."
+          "prompt": "Bring a dear friend to mind with warmth. First recall their full life story—work, family, strengths, struggles, past, and future (the conventional view). Pause, take a few calm breaths, and picture meeting them for the first time as simply a living body and bright consciousness shining through their eyes (the fundamental view). Compare which view feels lighter and freer.",
+          "fullText": "A Friend in Two Views"
         },
         {
           "title": "Yourself in the Moment",
-          "prompt": "Repeat the same two steps for yourself. Hold your full conventional story with kindness, without praise or blame. Then release the story and feel only this sitting body and this alert knowing right now. Notice what shifts when past and future drop into the background."
+          "prompt": "Repeat the same two steps for yourself. Hold your full conventional story with kindness, without praise or blame. Then release the story and feel only this sitting body and this alert knowing right now. Notice what shifts when past and future drop into the background.",
+          "fullText": "Yourself in the Moment"
         }
       ],
       "origChars": 18301,
@@ -1086,7 +1092,8 @@
             "Sit comfortably and notice the pace of your thoughts right now, without trying to stop them.",
             "Take a slightly softer breath and gently feel the pause between thoughts and sounds.",
             "As body and breath settle, ask lightly: \"Does there need to be a heavy 'me' managing this moment, or can experience simply unfold?\""
-          ]
+          ],
+          "fullText": "- Sit comfortably and notice the pace of your thoughts right now, without trying to stop them.\n- Take a slightly softer breath and gently feel the pause between thoughts and sounds.\n- As body and breath settle, ask lightly: \"Does there need to be a heavy 'me' managing this moment, or can experience simply unfold?\""
         },
         {
           "title": "Curious Seeing Without Naming",
@@ -1095,7 +1102,8 @@
             "Let your gaze rest on something simple—a tree, a wall, or a cup on a table.",
             "Notice the colors, shapes, and light directly, pausing before naming the object.",
             "See if you can sense a brief moment where there is just seeing—without a separate watcher standing behind your eyes."
-          ]
+          ],
+          "fullText": "- Let your gaze rest on something simple—a tree, a wall, or a cup on a table.\n- Notice the colors, shapes, and light directly, pausing before naming the object.\n- See if you can sense a brief moment where there is just seeing—without a separate watcher standing behind your eyes."
         }
       ],
       "origChars": 18281,
@@ -1200,7 +1208,8 @@
             "Close your eyes and connect softly with your body and mood. Silently repeat: \"May I be well, happy, and peaceful,\" feeling a genuine wish for your own care.",
             "Bring to mind someone you naturally love or appreciate. Picture them clearly and repeat: \"May you be well, happy, and peaceful\" for a few minutes.",
             "Expand your goodwill in all directions to include all beings everywhere, repeating: \"May all beings be well, happy, and peaceful,\" noticing if the line between self and others softens even slightly."
-          ]
+          ],
+          "fullText": "- Close your eyes and connect softly with your body and mood. Silently repeat: \"May I be well, happy, and peaceful,\" feeling a genuine wish for your own care.\n- Bring to mind someone you naturally love or appreciate. Picture them clearly and repeat: \"May you be well, happy, and peaceful\" for a few minutes.\n- Expand your goodwill in all directions to include all beings everywhere, repeating: \"May all beings be well, happy, and peaceful,\" noticing if the line between self and others softens even slightly."
         },
         {
           "title": "The Salt-in-a-Lake Check",
@@ -1209,7 +1218,8 @@
             "Notice one small irritation or worry present in your mind right now—feel its tight flavor like salt in a glass.",
             "Imagine the awareness around that feeling widening to include the whole room, the street, and the open sky outside.",
             "Sense whether the feeling becomes a little lighter when held inside a larger space."
-          ]
+          ],
+          "fullText": "- Notice one small irritation or worry present in your mind right now—feel its tight flavor like salt in a glass.\n- Imagine the awareness around that feeling widening to include the whole room, the street, and the open sky outside.\n- Sense whether the feeling becomes a little lighter when held inside a larger space."
         }
       ],
       "origChars": 18091,
@@ -1314,7 +1324,8 @@
             "Sit comfortably and bring to mind one everyday difficulty you are carrying right now. Feel tender care for it and repeat: \"May I be free from my suffering.\"",
             "Bring to mind someone you care about and remember both their goodness and their struggles. Silently repeat: \"May you be free from your suffering.\"",
             "Open your awareness to all beings everywhere, knowing everyone shares a mix of joy and pain, and repeat: \"May all beings be free from their suffering.\""
-          ]
+          ],
+          "fullText": "- Sit comfortably and bring to mind one everyday difficulty you are carrying right now. Feel tender care for it and repeat: \"May I be free from my suffering.\"\n- Bring to mind someone you care about and remember both their goodness and their struggles. Silently repeat: \"May you be free from your suffering.\"\n- Open your awareness to all beings everywhere, knowing everyone shares a mix of joy and pain, and repeat: \"May all beings be free from their suffering.\""
         },
         {
           "title": "Spotting the Intention Before You Speak",
@@ -1323,7 +1334,8 @@
             "Pick one conversation or message today to pause for two seconds before responding.",
             "Ask gently: \"Is this impulse coming from impatience and ego, or from kindness and clarity?\"",
             "Notice the quiet feeling left behind in your mind right after choosing the kinder intention."
-          ]
+          ],
+          "fullText": "- Pick one conversation or message today to pause for two seconds before responding.\n- Ask gently: \"Is this impulse coming from impatience and ego, or from kindness and clarity?\"\n- Notice the quiet feeling left behind in your mind right after choosing the kinder intention."
         }
       ],
       "origChars": 18132,
@@ -1429,7 +1441,8 @@
             "Before sending a tricky email, text, or comment, pause for three slow breaths and scan your chest and stomach.",
             "Notice whether there is a quiet sense of ease or a knot of subtle unease, defensiveness, or desire to win.",
             "Ask gently: \"What intention is actually behind this message?\" If it feels sharp or reactive, wait or choose a warmer, more direct way to connect."
-          ]
+          ],
+          "fullText": "- Before sending a tricky email, text, or comment, pause for three slow breaths and scan your chest and stomach.\n- Notice whether there is a quiet sense of ease or a knot of subtle unease, defensiveness, or desire to win.\n- Ask gently: \"What intention is actually behind this message?\" If it feels sharp or reactive, wait or choose a warmer, more direct way to connect."
         },
         {
           "title": "Mindful Breakdown of One Everyday Gesture",
@@ -1438,7 +1451,8 @@
             "Choose a simple action—pouring tea, opening a window, or adjusting your chair—and move through it slowly.",
             "Notice the sequence: body sensation, pleasant or unpleasant feeling tone, memory or urge, intention to move, and movement itself.",
             "Rest lightly in the discovery that all these steps link together naturally without needing a separate controller."
-          ]
+          ],
+          "fullText": "- Choose a simple action—pouring tea, opening a window, or adjusting your chair—and move through it slowly.\n- Notice the sequence: body sensation, pleasant or unpleasant feeling tone, memory or urge, intention to move, and movement itself.\n- Rest lightly in the discovery that all these steps link together naturally without needing a separate controller."
         }
       ],
       "origChars": 18312,
@@ -1539,7 +1553,8 @@
             "Think of one small recurring sticking point with a partner, friend, or family member.",
             "Notice the usual loop: what they do, what reactive feeling rises in you, and how you typically respond.",
             "Picture one tiny, kinder shift—listening a breath longer, lowering your tone, or naming your fear softly—and try it once this week."
-          ]
+          ],
+          "fullText": "- Think of one small recurring sticking point with a partner, friend, or family member.\n- Notice the usual loop: what they do, what reactive feeling rises in you, and how you typically respond.\n- Picture one tiny, kinder shift—listening a breath longer, lowering your tone, or naming your fear softly—and try it once this week."
         },
         {
           "title": "Holding a Big Question Gently",
@@ -1548,7 +1563,8 @@
             "Sit quietly and call to mind the question of rebirth (or any deep uncertainty you carry).",
             "Notice the mind's urge to rush to either firm belief or firm dismissal.",
             "Practice saying softly, \"I don't know for sure—and I can stay open and live kindly right now.\" Feel the calm space that opens up."
-          ]
+          ],
+          "fullText": "- Sit quietly and call to mind the question of rebirth (or any deep uncertainty you carry).\n- Notice the mind's urge to rush to either firm belief or firm dismissal.\n- Practice saying softly, \"I don't know for sure—and I can stay open and live kindly right now.\" Feel the calm space that opens up."
         }
       ],
       "origChars": 18374,
@@ -1654,7 +1670,8 @@
             "Write down one recurring label you hand yourself—like \"I'm impatient,\" \"I'm always worried,\" or \"I have to fix everything.\"",
             "Gently rewrite it as a flowing river pattern: \"Impatience visits sometimes, driven by old habits—not a fixed part of me.\"",
             "Notice how much lighter and more workable the pattern feels when seen as weather rather than identity."
-          ]
+          ],
+          "fullText": "- Write down one recurring label you hand yourself—like \"I'm impatient,\" \"I'm always worried,\" or \"I have to fix everything.\"\n- Gently rewrite it as a flowing river pattern: \"Impatience visits sometimes, driven by old habits—not a fixed part of me.\"\n- Notice how much lighter and more workable the pattern feels when seen as weather rather than identity."
         },
         {
           "title": "Planting One Small Tributary Today",
@@ -1663,7 +1680,8 @@
             "Pick one simple wholesome intention for today—such as listening without interrupting, speaking softly, or offering silent kindness.",
             "Each time you catch the habit loop wanting to rush in, take one quiet breath and steer gently back toward that intention.",
             "At evening, thank yourself warmly for every tiny moment you chose the rudder over autopilot."
-          ]
+          ],
+          "fullText": "- Pick one simple wholesome intention for today—such as listening without interrupting, speaking softly, or offering silent kindness.\n- Each time you catch the habit loop wanting to rush in, take one quiet breath and steer gently back toward that intention.\n- At evening, thank yourself warmly for every tiny moment you chose the rudder over autopilot."
         }
       ],
       "origChars": 18148,
@@ -3354,26 +3372,36 @@
       "title": "Openness, Not Void",
       "category": "Core View",
       "front": "What does 'emptiness' actually mean in Buddhist practice?",
-      "back": "Not that things don't exist at all, but that nothing exists separately, solidly, or permanently on its own—everything arises together in dependence."
+      "back": "Not that things don't exist at all, but that nothing exists separately, solidly, or permanently on its own—everything arises together in dependence.",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "What does 'emptiness' actually mean in Buddhist practice? Not that things don't exist at all, but that nothing exists separately, solidly, or permanently on its own—everything arises together in dependence."
     },
     {
       "title": "Emptiness of Self & World",
       "category": "Insight",
       "front": "What happens when we stop assuming a fixed, isolated 'me' inside?",
-      "back": "Defensiveness, fear, and clinging soften naturally, leaving room for ease, humor, and genuine connection."
+      "back": "Defensiveness, fear, and clinging soften naturally, leaving room for ease, humor, and genuine connection.",
+      "id": "IC-02",
+      "type": "concept",
+      "content": "What happens when we stop assuming a fixed, isolated 'me' inside? Defensiveness, fear, and clinging soften naturally, leaving room for ease, humor, and genuine connection."
     },
     {
       "title": "The Three Doors",
       "category": "Practice",
       "front": "Which three traditional doors lead toward liberation?",
-      "back": "Emptiness (not-self), signlessness (impermanence), and wishlessness (letting go of craving)."
+      "back": "Emptiness (not-self), signlessness (impermanence), and wishlessness (letting go of craving).",
+      "id": "IC-03",
+      "type": "mental-model",
+      "content": "Which three traditional doors lead toward liberation? Emptiness (not-self), signlessness (impermanence), and wishlessness (letting go of craving)."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Space in a Room",
       "source": "Traditional Simile",
-      "summary": "Emptiness is not an empty hole—it is the open room that makes everything possible, like clear space allowing sound, light, and movement."
+      "summary": "Emptiness is not an empty hole—it is the open room that makes everything possible, like clear space allowing sound, light, and movement.",
+      "explanation": "Emptiness is not an empty hole—it is the open room that makes everything possible, like clear space allowing sound, light, and movement. (Traditional Simile)"
     }
   ],
   "mindMap": {

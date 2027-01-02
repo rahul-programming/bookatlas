@@ -90,11 +90,13 @@
   "exercises": [
     {
       "title": "A Friend in Two Views",
-      "prompt": "Bring a dear friend to mind with warmth. First recall their full life story—work, family, strengths, struggles, past, and future (the conventional view). Pause, take a few calm breaths, and picture meeting them for the first time as simply a living body and bright consciousness shining through their eyes (the fundamental view). Compare which view feels lighter and freer."
+      "prompt": "Bring a dear friend to mind with warmth. First recall their full life story—work, family, strengths, struggles, past, and future (the conventional view). Pause, take a few calm breaths, and picture meeting them for the first time as simply a living body and bright consciousness shining through their eyes (the fundamental view). Compare which view feels lighter and freer.",
+      "fullText": "A Friend in Two Views"
     },
     {
       "title": "Yourself in the Moment",
-      "prompt": "Repeat the same two steps for yourself. Hold your full conventional story with kindness, without praise or blame. Then release the story and feel only this sitting body and this alert knowing right now. Notice what shifts when past and future drop into the background."
+      "prompt": "Repeat the same two steps for yourself. Hold your full conventional story with kindness, without praise or blame. Then release the story and feel only this sitting body and this alert knowing right now. Notice what shifts when past and future drop into the background.",
+      "fullText": "Yourself in the Moment"
     }
   ]
 }

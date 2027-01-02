@@ -4,26 +4,36 @@
       "title": "Joy of Letting Go",
       "category": "Core Principle",
       "front": "Why does Shaila Catherine emphasize happiness and seclusion before jhana?",
-      "back": "Because deep concentration grows out of contentment and safety—letting go of constant stimulation naturally frees joy."
+      "back": "Because deep concentration grows out of contentment and safety—letting go of constant stimulation naturally frees joy.",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "Why does Shaila Catherine emphasize happiness and seclusion before jhana? Because deep concentration grows out of contentment and safety—letting go of constant stimulation naturally frees joy."
     },
     {
       "title": "Effort With Ease",
       "category": "Balance",
       "front": "What ruins concentration faster than distraction?",
-      "back": "Tight, impatient forcing. Steady attention grows best from relaxed, consistent intention."
+      "back": "Tight, impatient forcing. Steady attention grows best from relaxed, consistent intention.",
+      "id": "IC-02",
+      "type": "mental-model",
+      "content": "What ruins concentration faster than distraction? Tight, impatient forcing. Steady attention grows best from relaxed, consistent intention."
     },
     {
       "title": "Fearless Stillness",
       "category": "Jhanas",
       "front": "Why are the jhanas called 'fearless abidings'?",
-      "back": "When the mind temporarily sets down greed, hatred, and worry, it discovers an unshakable ease right inside present-moment awareness."
+      "back": "When the mind temporarily sets down greed, hatred, and worry, it discovers an unshakable ease right inside present-moment awareness.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "Why are the jhanas called 'fearless abidings'? When the mind temporarily sets down greed, hatred, and worry, it discovers an unshakable ease right inside present-moment awareness."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Drenched in Cool Water",
       "source": "Traditional Jhana Similes",
-      "summary": "Like cool water saturating a lake from an underground spring, the joy of deeper jhana wells up naturally from within rather than from outside pleasure."
+      "summary": "Like cool water saturating a lake from an underground spring, the joy of deeper jhana wells up naturally from within rather than from outside pleasure.",
+      "explanation": "Like cool water saturating a lake from an underground spring, the joy of deeper jhana wells up naturally from within rather than from outside pleasure. (Traditional Jhana Similes)"
     }
   ],
   "mindMap": {
@@ -32,25 +42,43 @@
       {
         "label": "Preparation",
         "children": [
-          {"label": "Seclusion & Happiness"},
-          {"label": "Equanimity & Letting Go"},
-          {"label": "Effort With Ease"}
+          {
+            "label": "Seclusion & Happiness"
+          },
+          {
+            "label": "Equanimity & Letting Go"
+          },
+          {
+            "label": "Effort With Ease"
+          }
         ]
       },
       {
         "label": "The Four Jhanas",
         "children": [
-          {"label": "1st: Fearless Abiding"},
-          {"label": "2nd: Drenched in Delight"},
-          {"label": "3rd & 4th: Joy & Radiant Calm"}
+          {
+            "label": "1st: Fearless Abiding"
+          },
+          {
+            "label": "2nd: Drenched in Delight"
+          },
+          {
+            "label": "3rd & 4th: Joy & Radiant Calm"
+          }
         ]
       },
       {
         "label": "Insight & Freedom",
         "children": [
-          {"label": "Three Doorways"},
-          {"label": "Without Boundaries"},
-          {"label": "Realizing Emptiness"}
+          {
+            "label": "Three Doorways"
+          },
+          {
+            "label": "Without Boundaries"
+          },
+          {
+            "label": "Realizing Emptiness"
+          }
         ]
       }
     ]
@@ -61,10 +89,26 @@
       "title": "Refining Stillness Across Chapters 11–14",
       "caption": "Relative excitement (rapture) vs. radiant calm across the four material jhanas.",
       "data": [
-        {"label": "1st Jhana", "value": 95, "color": "amber"},
-        {"label": "2nd Jhana", "value": 75, "color": "emerald"},
-        {"label": "3rd Jhana", "value": 45, "color": "teal"},
-        {"label": "4th Jhana", "value": 15, "color": "blue"}
+        {
+          "label": "1st Jhana",
+          "value": 95,
+          "color": "amber"
+        },
+        {
+          "label": "2nd Jhana",
+          "value": 75,
+          "color": "emerald"
+        },
+        {
+          "label": "3rd Jhana",
+          "value": 45,
+          "color": "teal"
+        },
+        {
+          "label": "4th Jhana",
+          "value": 15,
+          "color": "blue"
+        }
       ]
     }
   ],
@@ -72,12 +116,32 @@
     {
       "title": "The Four Material Jhanas in Focused and Fearless",
       "caption": "Catherine's memorable descriptions of each absorption.",
-      "headers": ["Jhana", "Book Phrase", "Key Shift"],
+      "headers": [
+        "Jhana",
+        "Book Phrase",
+        "Key Shift"
+      ],
       "rows": [
-        ["First", "Fearless Abiding", "Hindrances drop; joy & rapture rise"],
-        ["Second", "Drenched in Delight", "Thinking quiets into warm confidence"],
-        ["Third", "Absorbed in Joy", "Buzzing rapture settles into deep ease"],
-        ["Fourth", "Radiant Calm", "Balanced equanimity, bright and still"]
+        [
+          "First",
+          "Fearless Abiding",
+          "Hindrances drop; joy & rapture rise"
+        ],
+        [
+          "Second",
+          "Drenched in Delight",
+          "Thinking quiets into warm confidence"
+        ],
+        [
+          "Third",
+          "Absorbed in Joy",
+          "Buzzing rapture settles into deep ease"
+        ],
+        [
+          "Fourth",
+          "Radiant Calm",
+          "Balanced equanimity, bright and still"
+        ]
       ]
     }
   ]

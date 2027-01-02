@@ -104,11 +104,13 @@
   "exercises": [
     {
       "title": "The Mustard Seed Pause",
-      "prompt": "Bring to mind one personal disappointment or sorrow that feels sharp and lonely today. Gently ask yourself: 'How many other homes in my neighborhood, or across the world, know a version of this same ache?' Notice whether widening the frame softens the isolation even slightly."
+      "prompt": "Bring to mind one personal disappointment or sorrow that feels sharp and lonely today. Gently ask yourself: 'How many other homes in my neighborhood, or across the world, know a version of this same ache?' Notice whether widening the frame softens the isolation even slightly.",
+      "fullText": "The Mustard Seed Pause"
     },
     {
       "title": "Naming the Arrow",
-      "prompt": "Ubbiri and Kisagotami both speak of an arrow lodged in the heart. Take five quiet minutes to write one sentence naming the exact loss or fear you still carry—and one sentence acknowledging what remains steady around you today."
+      "prompt": "Ubbiri and Kisagotami both speak of an arrow lodged in the heart. Take five quiet minutes to write one sentence naming the exact loss or fear you still carry—and one sentence acknowledging what remains steady around you today.",
+      "fullText": "Naming the Arrow"
     }
   ]
 }

@@ -145,7 +145,8 @@
       "exercises": [
         {
           "title": "Reframe Concentration as Indistractability",
-          "prompt": "During your next sit, notice if you associate 'concentration' with clenching your jaw or tightening your forehead. Whenever you catch tension, gently soften your face and remind yourself that samādhi simply means calmly noticing what you chose to notice."
+          "prompt": "During your next sit, notice if you associate 'concentration' with clenching your jaw or tightening your forehead. Whenever you catch tension, gently soften your face and remind yourself that samādhi simply means calmly noticing what you chose to notice.",
+          "fullText": "Reframe Concentration as Indistractability"
         }
       ],
       "origChars": 20451,
@@ -257,11 +258,13 @@
       "exercises": [
         {
           "title": "Try the Notice-Relax-Return Loop",
-          "prompt": "In your next sit, treat every distraction like a tiny victory of awareness. Notice it, drop a quick one-word label if helpful, consciously soften your shoulders and belly, and gently return to your meditation object."
+          "prompt": "In your next sit, treat every distraction like a tiny victory of awareness. Notice it, drop a quick one-word label if helpful, consciously soften your shoulders and belly, and gently return to your meditation object.",
+          "fullText": "Try the Notice-Relax-Return Loop"
         },
         {
           "title": "Nickname a Sticky Distraction",
-          "prompt": "If the same worry or craving keeps interrupting you, give it a silly nickname like 'Rumpelstiltskin.' Next time it arrives, greet it lightly as a visitor who came at the wrong time and return to your practice."
+          "prompt": "If the same worry or craving keeps interrupting you, give it a silly nickname like 'Rumpelstiltskin.' Next time it arrives, greet it lightly as a visitor who came at the wrong time and return to your practice.",
+          "fullText": "Nickname a Sticky Distraction"
         }
       ],
       "origChars": 19105,
@@ -364,11 +367,13 @@
       "exercises": [
         {
           "title": "Practice Letting Go of the Key",
-          "prompt": "After ten quiet minutes with your natural breath, check whether a mild pleasant sensation is resting in your hands, face, or chest. Intentionally let go of the breath for a minute and rest solely on the pleasant quality—not its shape or location."
+          "prompt": "After ten quiet minutes with your natural breath, check whether a mild pleasant sensation is resting in your hands, face, or chest. Intentionally let go of the breath for a minute and rest solely on the pleasant quality—not its shape or location.",
+          "fullText": "Practice Letting Go of the Key"
         },
         {
           "title": "Test the Gentle Half-Smile",
-          "prompt": "At the start of a sit, place the faintest hint of a smile on your lips, just like a Buddha statue. If it fades, gently put it back. Notice whether it eventually feels warm and natural once your mind settles."
+          "prompt": "At the start of a sit, place the faintest hint of a smile on your lips, just like a Buddha statue. If it fades, gently put it back. Notice whether it eventually feels warm and natural once your mind settles.",
+          "fullText": "Test the Gentle Half-Smile"
         }
       ],
       "origChars": 19118,
@@ -477,7 +482,8 @@
             "Settle into quiet breathing until your mind feels reasonably calm and steady.",
             "Scan gently for a pleasant bodily sensation; if none appears, shift to silent wishes of loving-kindness (mettā) around the heart.",
             "Notice whether warmth or ease shows up, then rest on the feeling itself while letting words drop away."
-          ]
+          ],
+          "fullText": "- Settle into quiet breathing until your mind feels reasonably calm and steady.\n- Scan gently for a pleasant bodily sensation; if none appears, shift to silent wishes of loving-kindness (mettā) around the heart.\n- Notice whether warmth or ease shows up, then rest on the feeling itself while letting words drop away."
         },
         {
           "title": "Attention Sweep for Stuck-Pīti Tension",
@@ -486,7 +492,8 @@
             "If a headache gathers in the center of your forehead or crown, first soften your gaze so your eyes are not straining.",
             "Sweep just your attention from your tailbone up the spine and out through the tense spot in about half a second, speeding up slightly at the end.",
             "Repeat 10 to 12 times, then pause and return lightly to your meditation object."
-          ]
+          ],
+          "fullText": "- If a headache gathers in the center of your forehead or crown, first soften your gaze so your eyes are not straining.\n- Sweep just your attention from your tailbone up the spine and out through the tense spot in about half a second, speeding up slightly at the end.\n- Repeat 10 to 12 times, then pause and return lightly to your meditation object."
         }
       ],
       "origChars": 19255,
@@ -594,7 +601,8 @@
             "Once pīti and sukha feel stable in the first jhāna, ease back your attention just slightly so the intensity softens.",
             "Hold that quieter level for a breath or two, then gently place full attention back on the feeling to bring it up again.",
             "Notice how attention itself acts like a simple volume control—no forcing required."
-          ]
+          ],
+          "fullText": "- Once pīti and sukha feel stable in the first jhāna, ease back your attention just slightly so the intensity softens.\n- Hold that quieter level for a breath or two, then gently place full attention back on the feeling to bring it up again.\n- Notice how attention itself acts like a simple volume control—no forcing required."
         },
         {
           "title": "Stepping Into the Second Jhāna",
@@ -603,7 +611,8 @@
             "From a steady first jhāna, take one slow, deep breath in.",
             "Exhale completely and relax, letting the fizzy pīti drop down into the background.",
             "Keep your attention on the warm emotional happiness (sukha) that stays behind."
-          ]
+          ],
+          "fullText": "- From a steady first jhāna, take one slow, deep breath in.\n- Exhale completely and relax, letting the fizzy pīti drop down into the background.\n- Keep your attention on the warm emotional happiness (sukha) that stays behind."
         }
       ],
       "origChars": 18605,
@@ -706,7 +715,8 @@
             "From a settled second jhāna, take a deep breath in and exhale completely while softening the bubbly joy.",
             "Briefly recall a moment of total contentment—like finishing a great meal with no dishes to wash—for just a fraction of a second.",
             "Let go of the story, catch the bare feeling of contentment, and rest there until all movement of pīti vanishes."
-          ]
+          ],
+          "fullText": "- From a settled second jhāna, take a deep breath in and exhale completely while softening the bubbly joy.\n- Briefly recall a moment of total contentment—like finishing a great meal with no dishes to wash—for just a fraction of a second.\n- Let go of the story, catch the bare feeling of contentment, and rest there until all movement of pīti vanishes."
         },
         {
           "title": "Up-and-Down Jhāna Ladder",
@@ -715,7 +725,8 @@
             "Move steadily through the sequence 1–2–3 at your own relaxed pace.",
             "From the third jhāna, add a touch of excitement to rise back into second-jhāna joy; let joy grow giddy to pop briefly back to first.",
             "Finish by settling quietly back down into the third jhāna and noticing how each shift feels physically."
-          ]
+          ],
+          "fullText": "- Move steadily through the sequence 1–2–3 at your own relaxed pace.\n- From the third jhāna, add a touch of excitement to rise back into second-jhāna joy; let joy grow giddy to pop briefly back to first.\n- Finish by settling quietly back down into the third jhāna and noticing how each shift feels physically."
         }
       ],
       "origChars": 19544,
@@ -824,7 +835,8 @@
             "Establish a calm, stable third jhana and notice whether a faint smile rests on your face.",
             "Gently relax the muscles around your eyes, cheeks, and mouth, releasing any subtle clinging to pleasantness.",
             "As the feeling drops downward like drifting to the bottom of a pool, let your attention rest softly in quiet stillness for 10 to 15 minutes."
-          ]
+          ],
+          "fullText": "- Establish a calm, stable third jhana and notice whether a faint smile rests on your face.\n- Gently relax the muscles around your eyes, cheeks, and mouth, releasing any subtle clinging to pleasantness.\n- As the feeling drops downward like drifting to the bottom of a pool, let your attention rest softly in quiet stillness for 10 to 15 minutes."
         }
       ],
       "origChars": 20876,
@@ -933,7 +945,8 @@
             "Choose a simple object in your room and rest your eyes on it steadily for about ten seconds.",
             "Without moving your eyes, shift your attention slightly backward to become aware of your awareness of that object.",
             "Repeat a few times until the difference between noticing the object and noticing the knowing feels unmistakable."
-          ]
+          ],
+          "fullText": "- Choose a simple object in your room and rest your eyes on it steadily for about ten seconds.\n- Without moving your eyes, shift your attention slightly backward to become aware of your awareness of that object.\n- Repeat a few times until the difference between noticing the object and noticing the knowing feels unmistakable."
         }
       ],
       "origChars": 18581,
@@ -1047,7 +1060,8 @@
             "If meditation ever suddenly drops into stark blackness or a total lack of objects, pause before labeling it scary.",
             "Remind yourself gently: 'Nothing is here, which means there is nothing here that can harm me.'",
             "Rest calmly with the stillness for a few moments, or drop back comfortably to a familiar pleasant jhana or the breath."
-          ]
+          ],
+          "fullText": "- If meditation ever suddenly drops into stark blackness or a total lack of objects, pause before labeling it scary.\n- Remind yourself gently: 'Nothing is here, which means there is nothing here that can harm me.'\n- Rest calmly with the stillness for a few moments, or drop back comfortably to a familiar pleasant jhana or the breath."
         }
       ],
       "origChars": 19248,
@@ -1151,12 +1165,14 @@
         {
           "title": "Check Your Search Image",
           "duration": "5 minutes",
-          "instructions": "Before your next sit, write down two expectations you hold about what the first jhana 'must' feel like. Notice if any of them sound rigid or dramatic (like shutting out all sound or thought), and consciously replace them with a simpler curiosity: 'Let's see what steady, pleasant concentration actually feels like today.'"
+          "instructions": "Before your next sit, write down two expectations you hold about what the first jhana 'must' feel like. Notice if any of them sound rigid or dramatic (like shutting out all sound or thought), and consciously replace them with a simpler curiosity: 'Let's see what steady, pleasant concentration actually feels like today.'",
+          "fullText": "Before your next sit, write down two expectations you hold about what the first jhana 'must' feel like. Notice if any of them sound rigid or dramatic (like shutting out all sound or thought), and consciously replace them with a simpler curiosity: 'Let's see what steady, pleasant concentration actually feels like today.'"
         },
         {
           "title": "Invest in Access Concentration",
           "duration": "15-20 minutes",
-          "instructions": "In your next session, resist jumping quickly into piti or pleasant sensations. Stay comfortably with your breath for an extra five minutes after your mind feels calm, simply letting access concentration thicken before gently shifting your attention."
+          "instructions": "In your next session, resist jumping quickly into piti or pleasant sensations. Stay comfortably with your breath for an extra five minutes after your mind feels calm, simply letting access concentration thicken before gently shifting your attention.",
+          "fullText": "In your next session, resist jumping quickly into piti or pleasant sensations. Stay comfortably with your breath for an extra five minutes after your mind feels calm, simply letting access concentration thicken before gently shifting your attention."
         }
       ],
       "origChars": 20425,
@@ -1250,7 +1266,8 @@
         {
           "title": "Notice Your Own 'Thorns'",
           "duration": "10 minutes",
-          "instructions": "During a calm meditation sit, notice what actually tugs your attention—maybe an outside sound, a passing commentary thought, or overly bouncy energy. Instead of treating it as a failure, simply label it gently ('oh, a thorn for this state') and relax back toward your pleasant anchor."
+          "instructions": "During a calm meditation sit, notice what actually tugs your attention—maybe an outside sound, a passing commentary thought, or overly bouncy energy. Instead of treating it as a failure, simply label it gently ('oh, a thorn for this state') and relax back toward your pleasant anchor.",
+          "fullText": "During a calm meditation sit, notice what actually tugs your attention—maybe an outside sound, a passing commentary thought, or overly bouncy energy. Instead of treating it as a failure, simply label it gently ('oh, a thorn for this state') and relax back toward your pleasant anchor."
         }
       ],
       "origChars": 18894,
@@ -1368,12 +1385,14 @@
         {
           "title": "Spot the Flavor of Equanimity",
           "duration": "10 minutes",
-          "instructions": "During the final minutes of your meditation sit, practice 'gazing upon' (upekkha) whatever feeling tone is present—pleasant, unpleasant, or neutral. Notice the difference between zoning out and resting in clear, friendly balance that doesn't grab or push away."
+          "instructions": "During the final minutes of your meditation sit, practice 'gazing upon' (upekkha) whatever feeling tone is present—pleasant, unpleasant, or neutral. Notice the difference between zoning out and resting in clear, friendly balance that doesn't grab or push away.",
+          "fullText": "During the final minutes of your meditation sit, practice 'gazing upon' (upekkha) whatever feeling tone is present—pleasant, unpleasant, or neutral. Notice the difference between zoning out and resting in clear, friendly balance that doesn't grab or push away."
         },
         {
           "title": "Trace the Gladness Spark",
           "duration": "10 minutes",
-          "instructions": "Next time your mind settles down in access concentration, pause to notice the subtle relief of being free from the five hindrances. Let a gentle smile or quiet gladness (pamojja) register for a moment before deciding whether to shift attention to a pleasant sensation."
+          "instructions": "Next time your mind settles down in access concentration, pause to notice the subtle relief of being free from the five hindrances. Let a gentle smile or quiet gladness (pamojja) register for a moment before deciding whether to shift attention to a pleasant sensation.",
+          "fullText": "Next time your mind settles down in access concentration, pause to notice the subtle relief of being free from the five hindrances. Let a gentle smile or quiet gladness (pamojja) register for a moment before deciding whether to shift attention to a pleasant sensation."
         }
       ],
       "origChars": 19711,
@@ -1481,12 +1500,14 @@
         {
           "title": "Contemplate the Body-Mind Connection",
           "duration": "10 minutes",
-          "instructions": "After your mind settles in meditation, turn gentle curiosity to your physical body: notice its warmth, weight, and dependence on food and breath. Then notice how moods, thoughts, and awareness shift right alongside bodily tension or ease. Ask softly: 'Can either of these be a fixed, permanent self?'"
+          "instructions": "After your mind settles in meditation, turn gentle curiosity to your physical body: notice its warmth, weight, and dependence on food and breath. Then notice how moods, thoughts, and awareness shift right alongside bodily tension or ease. Ask softly: 'Can either of these be a fixed, permanent self?'",
+          "fullText": "After your mind settles in meditation, turn gentle curiosity to your physical body: notice its warmth, weight, and dependence on food and breath. Then notice how moods, thoughts, and awareness shift right alongside bodily tension or ease. Ask softly: 'Can either of these be a fixed, permanent self?'"
         },
         {
           "title": "Clear Beryl Check-In",
           "duration": "5 minutes",
-          "instructions": "Recall the simile of a clear beryl crystal with a colored thread inside. Notice whether you are looking 'at' an experience with storytelling and judgment, or simply seeing right 'through' it—spotting the simple fact that it arose, is changing, and will pass."
+          "instructions": "Recall the simile of a clear beryl crystal with a colored thread inside. Notice whether you are looking 'at' an experience with storytelling and judgment, or simply seeing right 'through' it—spotting the simple fact that it arose, is changing, and will pass.",
+          "fullText": "Recall the simile of a clear beryl crystal with a colored thread inside. Notice whether you are looking 'at' an experience with storytelling and judgment, or simply seeing right 'through' it—spotting the simple fact that it arose, is changing, and will pass."
         }
       ],
       "origChars": 20550,
@@ -1585,12 +1606,14 @@
         {
           "title": "Spot the 'Intoxicant' of the Day",
           "duration": "5 minutes",
-          "instructions": "At the end of the day, check gently which of the three main asavas pulled you most strongly: chasing a pleasant sense experience (sensual desire), wanting to become or protect a certain image (becoming), or reacting on autopilot without seeing clearly (ignorance). Just name it warmly—noticing is the first step to sobering up."
+          "instructions": "At the end of the day, check gently which of the three main asavas pulled you most strongly: chasing a pleasant sense experience (sensual desire), wanting to become or protect a certain image (becoming), or reacting on autopilot without seeing clearly (ignorance). Just name it warmly—noticing is the first step to sobering up.",
+          "fullText": "At the end of the day, check gently which of the three main asavas pulled you most strongly: chasing a pleasant sense experience (sensual desire), wanting to become or protect a certain image (becoming), or reacting on autopilot without seeing clearly (ignorance). Just name it warmly—noticing is the first step to sobering up."
         },
         {
           "title": "Notice the 'Bridge Upstream'",
           "duration": "5 minutes",
-          "instructions": "Think of one area in your meditation or personal life where you are trying to do something dramatic, impressive, or overly complicated. Ask yourself: 'Is there a simpler, direct bridge upstream—like steady kindness, basic mindfulness, or letting go?'"
+          "instructions": "Think of one area in your meditation or personal life where you are trying to do something dramatic, impressive, or overly complicated. Ask yourself: 'Is there a simpler, direct bridge upstream—like steady kindness, basic mindfulness, or letting go?'",
+          "fullText": "Think of one area in your meditation or personal life where you are trying to do something dramatic, impressive, or overly complicated. Ask yourself: 'Is there a simpler, direct bridge upstream—like steady kindness, basic mindfulness, or letting go?'"
         }
       ],
       "origChars": 20029,
@@ -1699,12 +1722,14 @@
         {
           "title": "Drop the Expectations Test",
           "duration": "10 minutes",
-          "instructions": "At the start of your next sit, notice any quiet expectation—like 'my focus has to be rock-solid' or 'I should feel bliss today.' Smile at it and set it aside. Aim simply for gentle indistractability: returning kindly whenever the mind wanders."
+          "instructions": "At the start of your next sit, notice any quiet expectation—like 'my focus has to be rock-solid' or 'I should feel bliss today.' Smile at it and set it aside. Aim simply for gentle indistractability: returning kindly whenever the mind wanders.",
+          "fullText": "At the start of your next sit, notice any quiet expectation—like 'my focus has to be rock-solid' or 'I should feel bliss today.' Smile at it and set it aside. Aim simply for gentle indistractability: returning kindly whenever the mind wanders."
         },
         {
           "title": "Notice Wholesome vs. Chased Pleasure",
           "duration": "5 minutes",
-          "instructions": "During the day, compare two kinds of pleasant moments: one you chased (scrolling, snacking, buying) and one that arose quietly from settling down (deep breath, sunshine, quiet stillness). Notice which one leaves your mind calmer and less hungry afterward."
+          "instructions": "During the day, compare two kinds of pleasant moments: one you chased (scrolling, snacking, buying) and one that arose quietly from settling down (deep breath, sunshine, quiet stillness). Notice which one leaves your mind calmer and less hungry afterward.",
+          "fullText": "During the day, compare two kinds of pleasant moments: one you chased (scrolling, snacking, buying) and one that arose quietly from settling down (deep breath, sunshine, quiet stillness). Notice which one leaves your mind calmer and less hungry afterward."
         }
       ],
       "origChars": 18439,
@@ -1807,7 +1832,8 @@
       "exercises": [
         {
           "title": "Handle Distracting Body Sensations Lightly",
-          "prompt": "During your next quiet sit, if saliva builds up or you need to shift slightly, pause for a beat to notice the simple intention ('swallowing' or 'adjusting'), take care of it smoothly, and return straight to your anchor without frustration."
+          "prompt": "During your next quiet sit, if saliva builds up or you need to shift slightly, pause for a beat to notice the simple intention ('swallowing' or 'adjusting'), take care of it smoothly, and return straight to your anchor without frustration.",
+          "fullText": "Handle Distracting Body Sensations Lightly"
         }
       ],
       "origChars": 20098,
@@ -1905,7 +1931,8 @@
       "exercises": [
         {
           "title": "Try the Gap-Counting Aid",
-          "prompt": "At the start of your next sit, breathe in and out naturally at the nostrils, and gently toss a number into the pause right after the out-breath. Count only up to eight, then restart at one whenever you reach eight or drift off."
+          "prompt": "At the start of your next sit, breathe in and out naturally at the nostrils, and gently toss a number into the pause right after the out-breath. Count only up to eight, then restart at one whenever you reach eight or drift off.",
+          "fullText": "Try the Gap-Counting Aid"
         }
       ],
       "origChars": 18783,
@@ -2003,7 +2030,8 @@
       "exercises": [
         {
           "title": "Practice the Potter's Flywheel with Mettā",
-          "prompt": "Spend five minutes wishing yourself well using four short phrases (happy, healthy, safe, at peace). As soon as the feeling turns warm and steady, stop repeating the full lines and drop in a single keyword only when the warmth begins to fade."
+          "prompt": "Spend five minutes wishing yourself well using four short phrases (happy, healthy, safe, at peace). As soon as the feeling turns warm and steady, stop repeating the full lines and drop in a single keyword only when the warmth begins to fade.",
+          "fullText": "Practice the Potter's Flywheel with Mettā"
         }
       ],
       "origChars": 20611,
@@ -2100,7 +2128,8 @@
             "Spend 15 to 20 minutes testing either the quiet inner sound (if you naturally hear it) or a short, gentle mantra.",
             "Notice whether the anchor feels soothing and absorbing or irritating—drop it kindly if it creates tension.",
             "If it feels steady and effortless, shift your attention to a pleasant bodily sensation and rest there without forcing."
-          ]
+          ],
+          "fullText": "- Sit comfortably and do your brief opening preliminaries.\n- Spend 15 to 20 minutes testing either the quiet inner sound (if you naturally hear it) or a short, gentle mantra.\n- Notice whether the anchor feels soothing and absorbing or irritating—drop it kindly if it creates tension.\n- If it feels steady and effortless, shift your attention to a pleasant bodily sensation and rest there without forcing."
         },
         {
           "title": "Post-Sitting Key-Check Reflection",
@@ -2108,7 +2137,8 @@
             "Right after emerging from meditation, sit quietly for two minutes before standing up.",
             "Ask: Where in ordinary life did craving or clinging actually trip me up today?",
             "Notice that real-world spot with the same calm curiosity you brought to your meditation object."
-          ]
+          ],
+          "fullText": "- Right after emerging from meditation, sit quietly for two minutes before standing up.\n- Ask: Where in ordinary life did craving or clinging actually trip me up today?\n- Notice that real-world spot with the same calm curiosity you brought to your meditation object."
         }
       ],
       "origChars": 18234,
@@ -2206,7 +2236,8 @@
             "During your next sit, notice the exact moment you catch your mind wandering.",
             "Before jumping back to the breath, pause for one second and deliberately soften your shoulders, forehead, and jaw.",
             "Return to your breath with that relaxed, friendly feeling instead of stern effort."
-          ]
+          ],
+          "fullText": "- During your next sit, notice the exact moment you catch your mind wandering.\n- Before jumping back to the breath, pause for one second and deliberately soften your shoulders, forehead, and jaw.\n- Return to your breath with that relaxed, friendly feeling instead of stern effort."
         },
         {
           "title": "Map Your Own Noble Friends",
@@ -2214,7 +2245,8 @@
             "Write down two or three people, teachers, or authors whose honesty encourages your practice.",
             "Reach out to one friend or group this week for a simple conversation about what you are noticing in daily life.",
             "Notice how much lighter practice feels when you stop treating it as a solitary project."
-          ]
+          ],
+          "fullText": "- Write down two or three people, teachers, or authors whose honesty encourages your practice.\n- Reach out to one friend or group this week for a simple conversation about what you are noticing in daily life.\n- Notice how much lighter practice feels when you stop treating it as a solitary project."
         }
       ],
       "origChars": 18474,
@@ -2282,7 +2314,8 @@
             "Pick one simple tool from this book that feels most welcoming right now—smiling, body-scanning, relaxing after distraction, or focusing on pleasantness.",
             "Commit to practicing that one tiny habit during your sits for the next two weeks without adding pressure.",
             "At the end of two weeks, ask honestly: is my mind a little kinder, steadier, and less tangled up in craving?"
-          ]
+          ],
+          "fullText": "- Pick one simple tool from this book that feels most welcoming right now—smiling, body-scanning, relaxing after distraction, or focusing on pleasantness.\n- Commit to practicing that one tiny habit during your sits for the next two weeks without adding pressure.\n- At the end of two weeks, ask honestly: is my mind a little kinder, steadier, and less tangled up in craving?"
         }
       ],
       "origChars": 11076,
@@ -2296,37 +2329,51 @@
       "title": "Access Concentration",
       "category": "Foundation",
       "front": "What happens right before entering the first jhana?",
-      "back": "The mind stays steadily with the meditation object (often the breath or metta) without wandering off into long trains of thought—the five hindrances temporarily drop away."
+      "back": "The mind stays steadily with the meditation object (often the breath or metta) without wandering off into long trains of thought—the five hindrances temporarily drop away.",
+      "id": "IC-01",
+      "type": "concept",
+      "content": "What happens right before entering the first jhana? The mind stays steadily with the meditation object (often the breath or metta) without wandering off into long trains of thought—the five hindrances temporarily drop away."
     },
     {
       "title": "Shifting to Pleasantness",
       "category": "First Jhana",
       "front": "What is the key move into the first jhana in Brasington's approach?",
-      "back": "Once access concentration is steady, shift attention gently from the breath to a subtle pleasant physical sensation (often a smile or warmth in the hands/heart) and let piti arise naturally."
+      "back": "Once access concentration is steady, shift attention gently from the breath to a subtle pleasant physical sensation (often a smile or warmth in the hands/heart) and let piti arise naturally.",
+      "id": "IC-02",
+      "type": "concept",
+      "content": "What is the key move into the first jhana in Brasington's approach? Once access concentration is steady, shift attention gently from the breath to a subtle pleasant physical sensation (often a smile or warmth in the hands/heart) and let piti arise naturally."
     },
     {
       "title": "The Ladder of Letting Go",
       "category": "Progression",
       "front": "How do you move from jhana 1 to jhana 4?",
-      "back": "Each step lets go of a coarser feeling: from electric rapture (1) to calm happiness (2), to quiet contentment (3), to bright, balanced equanimity (4)."
+      "back": "Each step lets go of a coarser feeling: from electric rapture (1) to calm happiness (2), to quiet contentment (3), to bright, balanced equanimity (4).",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "How do you move from jhana 1 to jhana 4? Each step lets go of a coarser feeling: from electric rapture (1) to calm happiness (2), to quiet contentment (3), to bright, balanced equanimity (4)."
     },
     {
       "title": "Concentration Serves Insight",
       "category": "Purpose",
       "front": "Why bother learning jhana at all?",
-      "back": "Because coming out of deep calm leaves the mind extraordinarily clear, steady, and malleable—ideal for seeing impermanence, clinging, and not-self directly."
+      "back": "Because coming out of deep calm leaves the mind extraordinarily clear, steady, and malleable—ideal for seeing impermanence, clinging, and not-self directly.",
+      "id": "IC-04",
+      "type": "concept",
+      "content": "Why bother learning jhana at all? Because coming out of deep calm leaves the mind extraordinarily clear, steady, and malleable—ideal for seeing impermanence, clinging, and not-self directly."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Bath Powder & Water",
       "source": "Early Buddhist Suttas",
-      "summary": "First jhana is like kneading bath powder with water so moisture spreads everywhere; second jhana is a cool spring welling up from within a pond."
+      "summary": "First jhana is like kneading bath powder with water so moisture spreads everywhere; second jhana is a cool spring welling up from within a pond.",
+      "explanation": "First jhana is like kneading bath powder with water so moisture spreads everywhere; second jhana is a cool spring welling up from within a pond. (Early Buddhist Suttas)"
     },
     {
       "title": "Cleaning the Telescope",
       "source": "Practice Reflections",
-      "summary": "Deep concentration doesn't invent wisdom—it steadies and sharpens the mind's lens so insight sees clearly without shaking."
+      "summary": "Deep concentration doesn't invent wisdom—it steadies and sharpens the mind's lens so insight sees clearly without shaking.",
+      "explanation": "Deep concentration doesn't invent wisdom—it steadies and sharpens the mind's lens so insight sees clearly without shaking. (Practice Reflections)"
     }
   ],
   "mindMap": {

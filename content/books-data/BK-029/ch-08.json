@@ -93,11 +93,13 @@
   "exercises": [
     {
       "title": "Naming Your Own Mentors",
-      "prompt": "Just as Buddhist nuns rarely awoke in a vacuum, write down two or three people—living or historical—whose courage or clarity helped you believe growth was possible. What specific quality did each one show you?"
+      "prompt": "Just as Buddhist nuns rarely awoke in a vacuum, write down two or three people—living or historical—whose courage or clarity helped you believe growth was possible. What specific quality did each one show you?",
+      "fullText": "Naming Your Own Mentors"
     },
     {
       "title": "Practicing Dhammadinna's Four Questions",
-      "prompt": "Pause for five minutes and ask yourself Dhammadinna's practical check-in: What is my heart focused on right now? What am I paying attention to? What small right effort is needed next? Then simply practice it once."
+      "prompt": "Pause for five minutes and ask yourself Dhammadinna's practical check-in: What is my heart focused on right now? What am I paying attention to? What small right effort is needed next? Then simply practice it once.",
+      "fullText": "Practicing Dhammadinna's Four Questions"
     }
   ]
 }

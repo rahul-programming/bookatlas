@@ -4,26 +4,36 @@
       "title": "The Laundry Comes Back",
       "category": "Core Truth",
       "front": "Why doesn't one big awakening experience fix every problem forever?",
-      "back": "Because deep openings reveal truth, while everyday habits, relationships, and old wounds still take patient, loving work to unwind."
+      "back": "Because deep openings reveal truth, while everyday habits, relationships, and old wounds still take patient, loving work to unwind.",
+      "id": "IC-01",
+      "type": "concept",
+      "content": "Why doesn't one big awakening experience fix every problem forever? Because deep openings reveal truth, while everyday habits, relationships, and old wounds still take patient, loving work to unwind."
     },
     {
       "title": "The Myth of Perfection",
       "category": "Humility",
       "front": "What did Kornfield discover interviewing spiritual masters across traditions?",
-      "back": "Even deeply awakened teachers still experience sadness, impatience, illness, and confusion—maturity is how honestly and kindly they meet it."
+      "back": "Even deeply awakened teachers still experience sadness, impatience, illness, and confusion—maturity is how honestly and kindly they meet it.",
+      "id": "IC-02",
+      "type": "concept",
+      "content": "What did Kornfield discover interviewing spiritual masters across traditions? Even deeply awakened teachers still experience sadness, impatience, illness, and confusion—maturity is how honestly and kindly they meet it."
     },
     {
       "title": "Disappointment as a Teacher",
       "category": "Growth",
       "front": "What good is the letdown after a retreat high?",
-      "back": "It strips away fantasy spirituality and turns our attention to the real, grounded practice of living wisely right where we are."
+      "back": "It strips away fantasy spirituality and turns our attention to the real, grounded practice of living wisely right where we are.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "What good is the letdown after a retreat high? It strips away fantasy spirituality and turns our attention to the real, grounded practice of living wisely right where we are."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Before & After Enlightenment",
       "source": "Classic Zen Saying",
-      "summary": "Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water—only now with a clearer, kinder heart."
+      "summary": "Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water—only now with a clearer, kinder heart.",
+      "explanation": "Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water—only now with a clearer, kinder heart. (Classic Zen Saying)"
     }
   ],
   "mindMap": {
@@ -32,25 +42,43 @@
       {
         "label": "The Opening",
         "children": [
-          {"label": "Longing & Seeking"},
-          {"label": "Moments of Grace"},
-          {"label": "After the High"}
+          {
+            "label": "Longing & Seeking"
+          },
+          {
+            "label": "Moments of Grace"
+          },
+          {
+            "label": "After the High"
+          }
         ]
       },
       {
         "label": "The Middle Ground",
         "children": [
-          {"label": "Disappointment & Doubt"},
-          {"label": "Shadow & Pride"},
-          {"label": "Relationships & Conflict"}
+          {
+            "label": "Disappointment & Doubt"
+          },
+          {
+            "label": "Shadow & Pride"
+          },
+          {
+            "label": "Relationships & Conflict"
+          }
         ]
       },
       {
         "label": "Ripening Wisdom",
         "children": [
-          {"label": "Aging & Loss"},
-          {"label": "Humor & Humility"},
-          {"label": "Ordinary Love"}
+          {
+            "label": "Aging & Loss"
+          },
+          {
+            "label": "Humor & Humility"
+          },
+          {
+            "label": "Ordinary Love"
+          }
         ]
       }
     ]
@@ -61,10 +89,26 @@
       "title": "Themes in After the Ecstasy, the Laundry",
       "caption": "Balance across Kornfield's cross-tradition interviews and reflections.",
       "data": [
-        {"label": "Integration & Daily Life", "value": 35, "color": "emerald"},
-        {"label": "Breakthroughs & Openings", "value": 25, "color": "blue"},
-        {"label": "Challenges & Shadow", "value": 25, "color": "amber"},
-        {"label": "Humility & Service", "value": 15, "color": "teal"}
+        {
+          "label": "Integration & Daily Life",
+          "value": 35,
+          "color": "emerald"
+        },
+        {
+          "label": "Breakthroughs & Openings",
+          "value": 25,
+          "color": "blue"
+        },
+        {
+          "label": "Challenges & Shadow",
+          "value": 25,
+          "color": "amber"
+        },
+        {
+          "label": "Humility & Service",
+          "value": 15,
+          "color": "teal"
+        }
       ]
     }
   ],
@@ -72,11 +116,23 @@
     {
       "title": "Fantasy Awakening vs. Real Awakening",
       "caption": "How realized teachers describe what actually changes.",
-      "headers": ["Fantasy", "Lived Reality"],
+      "headers": [
+        "Fantasy",
+        "Lived Reality"
+      ],
       "rows": [
-        ["Never feel anger or grief again", "Feel emotions fully without clinging"],
-        ["Float above chores and family", "Bring presence into laundry and love"],
-        ["Become flawless and all-knowing", "Grow humbler, funnier, and kinder"]
+        [
+          "Never feel anger or grief again",
+          "Feel emotions fully without clinging"
+        ],
+        [
+          "Float above chores and family",
+          "Bring presence into laundry and love"
+        ],
+        [
+          "Become flawless and all-knowing",
+          "Grow humbler, funnier, and kinder"
+        ]
       ]
     }
   ]

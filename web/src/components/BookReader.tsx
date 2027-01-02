@@ -942,7 +942,12 @@ export function BookReader({
                       <h3 style={{ margin: "0 0 10px", fontSize: "1.02rem" }}>{ex.title}</h3>
                       <div style={{ fontSize: "0.95rem" }}>
                         <RichProse
-                          content={ex.fullText}
+                          content={
+                            ex.fullText ||
+                            (Array.isArray((ex as { steps?: string[] }).steps)
+                              ? (ex as { steps: string[] }).steps.map((s) => `- ${s}`).join("\n")
+                              : "")
+                          }
                           highlights={[]}
                           onRemoveHighlight={() => {}}
                           renderHighlights={(text) => text}

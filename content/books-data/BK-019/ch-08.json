@@ -66,23 +66,45 @@
   "tables": [
     {
       "title": "Anchors for Sustaining Mindfulness at Home",
-      "headers": ["Daily Support", "Practical Guideline", "Common Trap to Avoid"],
+      "headers": [
+        "Daily Support",
+        "Practical Guideline",
+        "Common Trap to Avoid"
+      ],
       "rows": [
-        ["Daily Sitting", "Aim for morning and evening; even 3 minutes counts before bed", "Quitting when the mind feels restless or sleepy"],
-        ["Walking & Eating", "Walk mindfully between tasks; eat one slow, silent meal occasionally", "Treating practice as rigid judgment instead of humor"],
-        ["Sangha & Retreats", "Sit with local groups and take quiet days in nature or retreats", "Trying to sustain deep awareness completely alone"],
-        ["Life Review", "Periodically check work, health, relationships, and service", "Assuming retreat calm fixes every life area automatically"]
+        [
+          "Daily Sitting",
+          "Aim for morning and evening; even 3 minutes counts before bed",
+          "Quitting when the mind feels restless or sleepy"
+        ],
+        [
+          "Walking & Eating",
+          "Walk mindfully between tasks; eat one slow, silent meal occasionally",
+          "Treating practice as rigid judgment instead of humor"
+        ],
+        [
+          "Sangha & Retreats",
+          "Sit with local groups and take quiet days in nature or retreats",
+          "Trying to sustain deep awareness completely alone"
+        ],
+        [
+          "Life Review",
+          "Periodically check work, health, relationships, and service",
+          "Assuming retreat calm fixes every life area automatically"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Three-Minute Evening Anchor",
-      "prompt": "If a busy day leaves no time for your usual sit, pause at the edge of your bed or on the floor for just three minutes before sleeping. Notice your breath and let go of judging the day."
+      "prompt": "If a busy day leaves no time for your usual sit, pause at the edge of your bed or on the floor for just three minutes before sleeping. Notice your breath and let go of judging the day.",
+      "fullText": "Three-Minute Evening Anchor"
     },
     {
       "title": "Eat One Apple Mindfully",
-      "prompt": "Take one ordinary piece of food—like an apple—and eat it slowly in silence. Notice its colors, scent, texture, and taste, as well as any urges to rush or plan what comes next."
+      "prompt": "Take one ordinary piece of food—like an apple—and eat it slowly in silence. Notice its colors, scent, texture, and taste, as well as any urges to rush or plan what comes next.",
+      "fullText": "Eat One Apple Mindfully"
     }
   ]
 }

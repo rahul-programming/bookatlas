@@ -49,10 +49,22 @@
   "tables": [
     {
       "title": "Two Ways of Meeting Present Experience",
-      "headers": ["Experience", "Reactive Habit (New Karma)", "Mindful Presence (Freedom)"],
+      "headers": [
+        "Experience",
+        "Reactive Habit (New Karma)",
+        "Mindful Presence (Freedom)"
+      ],
       "rows": [
-        ["Painful feeling", "Aversion, hatred, resistance", "Openness, softness, equanimity"],
-        ["Pleasant feeling", "Clinging, grasping, fear of loss", "Appreciation without holding on"]
+        [
+          "Painful feeling",
+          "Aversion, hatred, resistance",
+          "Openness, softness, equanimity"
+        ],
+        [
+          "Pleasant feeling",
+          "Clinging, grasping, fear of loss",
+          "Appreciation without holding on"
+        ]
       ]
     }
   ],
@@ -63,7 +75,8 @@
         "During meditation, notice one mild discomfort (an itch, ache, or impatient thought).",
         "Instead of judging it or fighting it, soften around the sensation and simply feel its texture.",
         "Notice how calm the moment stays when you experience discomfort without adding aversion."
-      ]
+      ],
+      "fullText": "- During meditation, notice one mild discomfort (an itch, ache, or impatient thought).\n- Instead of judging it or fighting it, soften around the sensation and simply feel its texture.\n- Notice how calm the moment stays when you experience discomfort without adding aversion."
     }
   ]
 }

@@ -4,26 +4,36 @@
       "title": "Three Groups, One Path",
       "category": "Structure",
       "front": "How are the eight steps grouped?",
-      "back": "Wisdom (Understanding & Thinking), Ethics (Speech, Action, Livelihood), and Mental Cultivation (Effort, Mindfulness, Concentration)."
+      "back": "Wisdom (Understanding & Thinking), Ethics (Speech, Action, Livelihood), and Mental Cultivation (Effort, Mindfulness, Concentration).",
+      "id": "IC-01",
+      "type": "concept",
+      "content": "How are the eight steps grouped? Wisdom (Understanding & Thinking), Ethics (Speech, Action, Livelihood), and Mental Cultivation (Effort, Mindfulness, Concentration)."
     },
     {
       "title": "Skillful, Not Rigid",
       "category": "Approach",
       "front": "Why does Bhante G. translate 'samma' as 'skillful' rather than 'right'?",
-      "back": "Because 'skillful' feels practical, kind, and trainable—focusing on what genuinely reduces suffering instead of moral perfectionism."
+      "back": "Because 'skillful' feels practical, kind, and trainable—focusing on what genuinely reduces suffering instead of moral perfectionism.",
+      "id": "IC-02",
+      "type": "mental-model",
+      "content": "Why does Bhante G. translate 'samma' as 'skillful' rather than 'right'? Because 'skillful' feels practical, kind, and trainable—focusing on what genuinely reduces suffering instead of moral perfectionism."
     },
     {
       "title": "Ethics Fuels Peace",
       "category": "Foundation",
       "front": "Why do speech, action, and livelihood matter for meditation?",
-      "back": "A mind free of regret, harm, and deceit settles far more easily into calm concentration and clear insight."
+      "back": "A mind free of regret, harm, and deceit settles far more easily into calm concentration and clear insight.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "Why do speech, action, and livelihood matter for meditation? A mind free of regret, harm, and deceit settles far more easily into calm concentration and clear insight."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Eight Spokes of One Wheel",
       "source": "Traditional Buddhist Simile",
-      "summary": "Each of the eight steps supports the others like spokes in a wheel—strengthening one naturally steadies the whole path."
+      "summary": "Each of the eight steps supports the others like spokes in a wheel—strengthening one naturally steadies the whole path.",
+      "explanation": "Each of the eight steps supports the others like spokes in a wheel—strengthening one naturally steadies the whole path. (Traditional Buddhist Simile)"
     }
   ],
   "mindMap": {
@@ -32,24 +42,40 @@
       {
         "label": "Wisdom",
         "children": [
-          {"label": "Skillful Understanding"},
-          {"label": "Skillful Thinking"}
+          {
+            "label": "Skillful Understanding"
+          },
+          {
+            "label": "Skillful Thinking"
+          }
         ]
       },
       {
         "label": "Ethics",
         "children": [
-          {"label": "Skillful Speech"},
-          {"label": "Skillful Action"},
-          {"label": "Skillful Livelihood"}
+          {
+            "label": "Skillful Speech"
+          },
+          {
+            "label": "Skillful Action"
+          },
+          {
+            "label": "Skillful Livelihood"
+          }
         ]
       },
       {
         "label": "Mental Cultivation",
         "children": [
-          {"label": "Skillful Effort"},
-          {"label": "Skillful Mindfulness"},
-          {"label": "Skillful Concentration"}
+          {
+            "label": "Skillful Effort"
+          },
+          {
+            "label": "Skillful Mindfulness"
+          },
+          {
+            "label": "Skillful Concentration"
+          }
         ]
       }
     ]
@@ -60,9 +86,21 @@
       "title": "Three Pillars of the Noble Eightfold Path",
       "caption": "Grouping Bhante G.'s eight steps into Wisdom, Ethics, and Meditation.",
       "data": [
-        {"label": "Wisdom (2 Steps)", "value": 2, "color": "blue"},
-        {"label": "Ethics (3 Steps)", "value": 3, "color": "emerald"},
-        {"label": "Meditation (3 Steps)", "value": 3, "color": "teal"}
+        {
+          "label": "Wisdom (2 Steps)",
+          "value": 2,
+          "color": "blue"
+        },
+        {
+          "label": "Ethics (3 Steps)",
+          "value": 3,
+          "color": "emerald"
+        },
+        {
+          "label": "Meditation (3 Steps)",
+          "value": 3,
+          "color": "teal"
+        }
       ]
     }
   ],
@@ -70,16 +108,52 @@
     {
       "title": "The Eight Mindful Steps at a Glance",
       "caption": "Simple cheat sheet for walking the Buddha's path daily.",
-      "headers": ["Step", "Group", "Plain Daily Focus"],
+      "headers": [
+        "Step",
+        "Group",
+        "Plain Daily Focus"
+      ],
       "rows": [
-        ["Understanding", "Wisdom", "See cause, effect, and the 4 Truths"],
-        ["Thinking", "Wisdom", "Let go, wish well, avoid harm"],
-        ["Speech", "Ethics", "Speak truthfully, kindly, helpfully"],
-        ["Action", "Ethics", "Keep the Five Precepts gently"],
-        ["Livelihood", "Ethics", "Earn a living without harm"],
-        ["Effort", "Meditation", "Grow helpful habits, drop harmful ones"],
-        ["Mindfulness", "Meditation", "Stay awake to body, feelings, mind"],
-        ["Concentration", "Meditation", "Cultivate calm, steady stillness"]
+        [
+          "Understanding",
+          "Wisdom",
+          "See cause, effect, and the 4 Truths"
+        ],
+        [
+          "Thinking",
+          "Wisdom",
+          "Let go, wish well, avoid harm"
+        ],
+        [
+          "Speech",
+          "Ethics",
+          "Speak truthfully, kindly, helpfully"
+        ],
+        [
+          "Action",
+          "Ethics",
+          "Keep the Five Precepts gently"
+        ],
+        [
+          "Livelihood",
+          "Ethics",
+          "Earn a living without harm"
+        ],
+        [
+          "Effort",
+          "Meditation",
+          "Grow helpful habits, drop harmful ones"
+        ],
+        [
+          "Mindfulness",
+          "Meditation",
+          "Stay awake to body, feelings, mind"
+        ],
+        [
+          "Concentration",
+          "Meditation",
+          "Cultivate calm, steady stillness"
+        ]
       ]
     }
   ]

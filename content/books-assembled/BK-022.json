@@ -142,7 +142,8 @@
             "Next time you stand in a checkout line or wait at a traffic light, pause your inner to-do list for thirty seconds.",
             "Silently send a simple wish to yourself first: 'May I be happy, may I be peaceful, may I be free of suffering.'",
             "Quietly pass the same wish to two strangers nearby, noticing any gentle softening in your chest or shoulders."
-          ]
+          ],
+          "fullText": "- Next time you stand in a checkout line or wait at a traffic light, pause your inner to-do list for thirty seconds.\n- Silently send a simple wish to yourself first: 'May I be happy, may I be peaceful, may I be free of suffering.'\n- Quietly pass the same wish to two strangers nearby, noticing any gentle softening in your chest or shoulders."
         },
         {
           "title": "Befriending a Neutral Person",
@@ -150,7 +151,8 @@
             "Think of someone you see regularly but barely know—a coworker, neighbor, or clerk.",
             "For one minute a day this week, hold their face gently in mind and wish them peace and well-being.",
             "Notice how your feeling toward them shifts even if nothing about them changes."
-          ]
+          ],
+          "fullText": "- Think of someone you see regularly but barely know—a coworker, neighbor, or clerk.\n- For one minute a day this week, hold their face gently in mind and wish them peace and well-being.\n- Notice how your feeling toward them shifts even if nothing about them changes."
         }
       ],
       "origChars": 18290,
@@ -254,7 +256,8 @@
             "When a mild discomfort shows up today—impatience, boredom, or a tense shoulder—pause before reaching for a distraction.",
             "Notice if your mind is quietly trying to bargain it away.",
             "Silently say, 'Even if this stays for a little while, it's okay,' and simply feel it with gentle, curious breath."
-          ]
+          ],
+          "fullText": "- When a mild discomfort shows up today—impatience, boredom, or a tense shoulder—pause before reaching for a distraction.\n- Notice if your mind is quietly trying to bargain it away.\n- Silently say, 'Even if this stays for a little while, it's okay,' and simply feel it with gentle, curious breath."
         },
         {
           "title": "Morning Bodhichitta Seed",
@@ -262,7 +265,8 @@
             "Before checking your phone tomorrow morning, sit still for ten seconds.",
             "Choose one honest sentence that inspires you, such as: 'May my actions today ease someone's burden and bring a little peace.'",
             "When frustration rises later in the day, quietly wish: 'May everyone here be free of hatred and enmity.'"
-          ]
+          ],
+          "fullText": "- Before checking your phone tomorrow morning, sit still for ten seconds.\n- Choose one honest sentence that inspires you, such as: 'May my actions today ease someone's burden and bring a little peace.'\n- When frustration rises later in the day, quietly wish: 'May everyone here be free of hatred and enmity.'"
         }
       ],
       "origChars": 18197,
@@ -586,26 +590,36 @@
       "title": "Small Moments Matter",
       "category": "Daily Practice",
       "front": "Do you need hours on a cushion to build a peaceful heart?",
-      "back": "No—brief, honest pauses of kindness, patience, and presence throughout the day steadily reshape the mind's habits."
+      "back": "No—brief, honest pauses of kindness, patience, and presence throughout the day steadily reshape the mind's habits.",
+      "id": "IC-01",
+      "type": "mental-model",
+      "content": "Do you need hours on a cushion to build a peaceful heart? No—brief, honest pauses of kindness, patience, and presence throughout the day steadily reshape the mind's habits."
     },
     {
       "title": "Softening Reactivity",
       "category": "Peace",
       "front": "What turns an ordinary irritation into lasting conflict?",
-      "back": "Adding judgment, blame, and rehearsing the story. Pausing to feel the body and breathe opens room for a wiser response."
+      "back": "Adding judgment, blame, and rehearsing the story. Pausing to feel the body and breathe opens room for a wiser response.",
+      "id": "IC-02",
+      "type": "concept",
+      "content": "What turns an ordinary irritation into lasting conflict? Adding judgment, blame, and rehearsing the story. Pausing to feel the body and breathe opens room for a wiser response."
     },
     {
       "title": "Kindness Toward Yourself Too",
       "category": "Compassion",
       "front": "Who is often left out of compassion practice?",
-      "back": "Ourselves. A genuinely peaceful heart includes our own mistakes and limits with gentle understanding."
+      "back": "Ourselves. A genuinely peaceful heart includes our own mistakes and limits with gentle understanding.",
+      "id": "IC-03",
+      "type": "concept",
+      "content": "Who is often left out of compassion practice? Ourselves. A genuinely peaceful heart includes our own mistakes and limits with gentle understanding."
     }
   ],
   "textualAnalogies": [
     {
       "title": "Balancing a Boat in Waves",
       "source": "Heart Teachings",
-      "summary": "Peace isn't stopping the ocean from moving; it's learning to keep a steady, open keel as the waves rise and fall."
+      "summary": "Peace isn't stopping the ocean from moving; it's learning to keep a steady, open keel as the waves rise and fall.",
+      "explanation": "Peace isn't stopping the ocean from moving; it's learning to keep a steady, open keel as the waves rise and fall. (Heart Teachings)"
     }
   ],
   "mindMap": {

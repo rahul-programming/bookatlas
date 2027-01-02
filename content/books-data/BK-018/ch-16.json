@@ -66,18 +66,35 @@
   "tables": [
     {
       "title": "Comparing the Order of Qualities in Key Texts",
-      "headers": ["Text Reference", "Sequence of Qualities", "Key Observation"],
+      "headers": [
+        "Text Reference",
+        "Sequence of Qualities",
+        "Key Observation"
+      ],
       "rows": [
-        ["Mindfulness of Breathing (MN 118.18, steps 5–12)", "Pīti, sukha, mental formation, tranquilizing, mind, gladdening, concentrating, liberating", "Gladdening appears late; tranquility follows sukha"],
-        ["Upanisā Sutta (SN 12.23) & Jhāna Summary", "Gladness, pīti, tranquility, sukha, concentration", "Gladness comes first; tranquility sits between pīti and sukha"],
-        ["Seven Factors of Awakening", "Mindfulness, investigation, energy, rapture, tranquility, concentration, equanimity", "Related to jhānas, though not strictly identical"]
+        [
+          "Mindfulness of Breathing (MN 118.18, steps 5–12)",
+          "Pīti, sukha, mental formation, tranquilizing, mind, gladdening, concentrating, liberating",
+          "Gladdening appears late; tranquility follows sukha"
+        ],
+        [
+          "Upanisā Sutta (SN 12.23) & Jhāna Summary",
+          "Gladness, pīti, tranquility, sukha, concentration",
+          "Gladness comes first; tranquility sits between pīti and sukha"
+        ],
+        [
+          "Seven Factors of Awakening",
+          "Mindfulness, investigation, energy, rapture, tranquility, concentration, equanimity",
+          "Related to jhānas, though not strictly identical"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Handle Distracting Body Sensations Lightly",
-      "prompt": "During your next quiet sit, if saliva builds up or you need to shift slightly, pause for a beat to notice the simple intention ('swallowing' or 'adjusting'), take care of it smoothly, and return straight to your anchor without frustration."
+      "prompt": "During your next quiet sit, if saliva builds up or you need to shift slightly, pause for a beat to notice the simple intention ('swallowing' or 'adjusting'), take care of it smoothly, and return straight to your anchor without frustration.",
+      "fullText": "Handle Distracting Body Sensations Lightly"
     }
   ]
 }

@@ -57,22 +57,40 @@
   "tables": [
     {
       "title": "The Three Closing Mindfulness Exercises",
-      "headers": ["Exercise", "Time Frame", "Core Practice"],
+      "headers": [
+        "Exercise",
+        "Time Frame",
+        "Core Practice"
+      ],
       "rows": [
-        ["Daily Sitting Log", "1–2 months", "Track sit length, one sentence on the sit, and one or two on the day to spot cycles"],
-        ["Reminders to Pay Attention", "1 month (ongoing)", "Add one mindful 'automatic pilot' habit per week with a two-second pause beforehand"],
-        ["Voluntary Simplicity Check", "After a quiet day", "Review life areas and ask how simplifying them would feel and whether it brings happiness"]
+        [
+          "Daily Sitting Log",
+          "1–2 months",
+          "Track sit length, one sentence on the sit, and one or two on the day to spot cycles"
+        ],
+        [
+          "Reminders to Pay Attention",
+          "1 month (ongoing)",
+          "Add one mindful 'automatic pilot' habit per week with a two-second pause beforehand"
+        ],
+        [
+          "Voluntary Simplicity Check",
+          "After a quiet day",
+          "Review life areas and ask how simplifying them would feel and whether it brings happiness"
+        ]
       ]
     }
   ],
   "exercises": [
     {
       "title": "Week-by-Week Wakefulness Anchor",
-      "prompt": "Pick one routine action you normally do on autopilot—such as making tea, brushing your teeth, or opening doors. Pause for two seconds beforehand, then perform it with full, gentle attention all week."
+      "prompt": "Pick one routine action you normally do on autopilot—such as making tea, brushing your teeth, or opening doors. Pause for two seconds beforehand, then perform it with full, gentle attention all week.",
+      "fullText": "Week-by-Week Wakefulness Anchor"
     },
     {
       "title": "Two-Question Simplicity Review",
-      "prompt": "In a quiet moment, look over your schedule, home, work, possessions, and relationships. For each area ask: 'What would it be like to greatly simplify this?' and 'If it became simpler, would I be happy?'"
+      "prompt": "In a quiet moment, look over your schedule, home, work, possessions, and relationships. For each area ask: 'What would it be like to greatly simplify this?' and 'If it became simpler, would I be happy?'",
+      "fullText": "Two-Question Simplicity Review"
     }
   ]
 }
