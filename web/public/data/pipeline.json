@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:43:43.551941+00:00",
+  "generatedAt": "2027-01-02T08:46:11.694765+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 32,
+    "verified": 33,
     "inProgress": 0,
     "paused": 0,
-    "pending": 19,
-    "chaptersDone": 982,
+    "pending": 18,
+    "chaptersDone": 988,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-033",
-      "title": "and Your Life - Kabat-Zinn, Jon",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 6,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-034",
       "title": "A Meditators Handbook (Ajahn Brahm, Jack Kornfield)",

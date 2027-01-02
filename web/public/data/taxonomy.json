@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-02T08:43:43.146225+00:00",
+  "generatedAt": "2027-01-02T08:46:11.298637+00:00",
   "totalBooks": 51,
   "domains": [
     {
       "slug": "philosophy-contemplative",
       "name": "Philosophy & Contemplative",
       "description": "Classical and modern philosophy, ethics, epistemology, and contemplative traditions.",
-      "bookCount": 49,
+      "bookCount": 50,
       "subtopics": [
         {
           "name": "Mental Cultivation & Practice",
-          "count": 26,
+          "count": 27,
           "books": [
             {
               "id": "BK-002",
@@ -96,6 +96,11 @@
               "id": "BK-032",
               "title": "Lovingkindness: The Revolutionary Art of Happiness",
               "author": "Sharon Salzberg"
+            },
+            {
+              "id": "BK-033",
+              "title": "Mindfulness for Beginners: Reclaiming the Present Moment — and Your Life",
+              "author": "Jon Kabat-Zinn"
             },
             {
               "id": "BK-034",
@@ -298,25 +303,6 @@
               "id": "BK-001",
               "title": "Happiness: A Guide to Developing Life's Most Important Skill",
               "author": "Matthieu Ricard"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "health-longevity",
-      "name": "Health & Longevity",
-      "description": "Nutrition, exercise physiology, sleep science, medicine, and mental health.",
-      "bookCount": 1,
-      "subtopics": [
-        {
-          "name": "Sleep & Recovery",
-          "count": 1,
-          "books": [
-            {
-              "id": "BK-033",
-              "title": "and Your Life - Kabat-Zinn, Jon",
-              "author": "Mindfulness for Beginners Reclaiming the Present Moment"
             }
           ]
         }

@@ -1,0 +1,122 @@
+{
+  "ideaCards": [
+    {
+      "id": "BK-033-ic-01",
+      "type": "concept",
+      "title": "Beginner's Mind",
+      "content": "Seeing each moment—even a familiar breath, meal, or conversation—as if for the very first time, free from the fog of assumptions and past opinions."
+    },
+    {
+      "id": "BK-033-ic-02",
+      "type": "mental-model",
+      "title": "Doing Mode vs. Being Mode",
+      "content": "Our default setting is 'doing mode'—fixing, judging, planning, and chasing results. Mindfulness shifts us into 'being mode,' where we rest in open, direct awareness of what is already here."
+    },
+    {
+      "id": "BK-033-ic-03",
+      "type": "concept",
+      "title": "Selfing and Personal Pronouns",
+      "content": "Kabat-Zinn highlights how our minds weave a constant story around 'I, me, and mine.' Noticing thoughts as passing mental events—rather than absolute truths about who we are—creates instant spaciousness."
+    },
+    {
+      "id": "BK-033-ic-04",
+      "type": "mental-model",
+      "title": "Non-Judging as Intelligence and Kindness",
+      "content": "Suspending snap judgments of 'good' and 'bad' is not passive indifference. It is a clear, affectionate way of seeing reality accurately before deciding how to act."
+    },
+    {
+      "id": "BK-033-ic-05",
+      "type": "cross-stream",
+      "title": "MBSR: Bridging Medicine and Contemplation",
+      "content": "Through Mindfulness-Based Stress Reduction (MBSR), Kabat-Zinn brought ancient meditative practices into hospitals and clinics worldwide, showing that awareness itself is a universal human capacity."
+    },
+    {
+      "id": "BK-033-ic-06",
+      "type": "concept",
+      "title": "The Seven Attitudinal Foundations",
+      "content": "Formal and informal mindfulness are nourished by non-judging, patience, beginner's mind, trust, non-striving, acceptance, and letting go."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Awareness as a Big Container",
+      "explanation": "Thoughts, emotions, and physical sensations can feel overwhelming in a tight room, yet inside the wide, open container of awareness they have room to rise, shift, and dissolve naturally."
+    },
+    {
+      "title": "Waves on the Surface of the Ocean",
+      "explanation": "Stormy thoughts and changing moods are like surface waves. Beneath the chop, the deep ocean of awareness remains calm, whole, and undisturbed."
+    },
+    {
+      "title": "Calibrating Your Instrument",
+      "explanation": "Before a musician plays, they tune the instrument. Daily mindfulness practice calibrates the mind and body so we can meet life's demands with steadiness instead of reactivity."
+    },
+    {
+      "title": "The Full Catastrophe",
+      "explanation": "Borrowed from Zorba the Greek, this phrase captures the rich, messy, unpredictable whole of human life—joy and grief alike—which mindfulness invites us to embrace rather than fight."
+    }
+  ],
+  "mindMap": {
+    "label": "Mindfulness for Beginners",
+    "children": [
+      {
+        "label": "Entering Practice",
+        "children": [
+          { "label": "Beginner's Mind" },
+          { "label": "The Breath" },
+          { "label": "Doing vs. Being Mode" },
+          { "label": "Befriending Thinking" }
+        ]
+      },
+      {
+        "label": "Sustaining Awareness",
+        "children": [
+          { "label": "MBSR Foundations" },
+          { "label": "All Five Senses & Body" },
+          { "label": "Questioning Our Narrative" }
+        ]
+      },
+      {
+        "label": "Deepening & Ripening",
+        "children": [
+          { "label": "Non-Judging & Kindness" },
+          { "label": "Embodied Knowing" },
+          { "label": "The Full Catastrophe" }
+        ]
+      },
+      {
+        "label": "Everyday Practice",
+        "children": [
+          { "label": "Formal Sitting" },
+          { "label": "Body Scan & Walking" },
+          { "label": "Informal Living" }
+        ]
+      }
+    ]
+  },
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "Doing Mode vs. Being Mode",
+      "headers": ["Dimension", "Doing Mode (Autopilot)", "Being Mode (Mindful Awareness)"],
+      "rows": [
+        ["Primary Focus", "Solving, fixing, comparing", "Directly sensing what is happening now"],
+        ["Relationship to Thoughts", "Treated as facts and urgent commands", "Seen as passing mental events in awareness"],
+        ["Time Orientation", "Pulled toward past regrets or future plans", "Grounded in the living present moment"],
+        ["Emotional Tone", "Driven, restless, self-critical", "Curious, spacious, affectionate"]
+      ]
+    },
+    {
+      "title": "The Seven Attitudinal Foundations",
+      "headers": ["Attitude", "Everyday Meaning"],
+      "rows": [
+        ["Non-judging", "Witness experience without immediate 'good/bad' labels"],
+        ["Patience", "Let life unfold in its own time without rushing"],
+        ["Beginner's Mind", "Meet familiar moments with fresh curiosity"],
+        ["Trust", "Honor your own direct experience and inner wisdom"],
+        ["Non-striving", "Stop trying to force a special meditation state"],
+        ["Acceptance", "See things clearly as they actually are right now"],
+        ["Letting Go", "Release the habit of clinging or pushing away"]
+      ]
+    }
+  ]
+}
