@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:46:01.981890+00:00",
+  "generatedAt": "2027-01-02T03:51:53.163131+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 27,
+    "verified": 28,
     "inProgress": 0,
     "paused": 0,
-    "pending": 24,
-    "chaptersDone": 836,
+    "pending": 23,
+    "chaptersDone": 868,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-028",
-      "title": "Emptiness: A Practical Guide for Meditators",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 32,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-029",
       "title": "First Buddhist Women",

@@ -1,0 +1,83 @@
+{
+  "ideaCards": [
+    {
+      "title": "Openness, Not Void",
+      "category": "Core View",
+      "front": "What does 'emptiness' actually mean in Buddhist practice?",
+      "back": "Not that things don't exist at all, but that nothing exists separately, solidly, or permanently on its own—everything arises together in dependence."
+    },
+    {
+      "title": "Emptiness of Self & World",
+      "category": "Insight",
+      "front": "What happens when we stop assuming a fixed, isolated 'me' inside?",
+      "back": "Defensiveness, fear, and clinging soften naturally, leaving room for ease, humor, and genuine connection."
+    },
+    {
+      "title": "The Three Doors",
+      "category": "Practice",
+      "front": "Which three traditional doors lead toward liberation?",
+      "back": "Emptiness (not-self), signlessness (impermanence), and wishlessness (letting go of craving)."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Space in a Room",
+      "source": "Traditional Simile",
+      "summary": "Emptiness is not an empty hole—it is the open room that makes everything possible, like clear space allowing sound, light, and movement."
+    }
+  ],
+  "mindMap": {
+    "label": "Emptiness: A Practical Guide",
+    "children": [
+      {
+        "label": "Foundations",
+        "children": [
+          {"label": "Clearing Misconceptions"},
+          {"label": "Early Sutta Teachings"},
+          {"label": "Not-Self & Impermanence"}
+        ]
+      },
+      {
+        "label": "Deepening Insight",
+        "children": [
+          {"label": "Dependent Arising"},
+          {"label": "Concepts vs. Reality"},
+          {"label": "Three Doors to Freedom"}
+        ]
+      },
+      {
+        "label": "Living Emptiness",
+        "children": [
+          {"label": "Heart Sutra & Mahayana"},
+          {"label": "Abiding in Emptiness"},
+          {"label": "Compassion & Ease"}
+        ]
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "donut",
+      "title": "Core Perspectives in Emptiness",
+      "caption": "How Armstrong weaves early insight, Mahayana wisdom, and daily practice.",
+      "data": [
+        {"label": "Practical Meditation", "value": 40, "color": "teal"},
+        {"label": "Early Theravada", "value": 25, "color": "blue"},
+        {"label": "Mahayana Integration", "value": 20, "color": "purple"},
+        {"label": "Heart & Daily Life", "value": 15, "color": "emerald"}
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "Common Myths vs. Practical Emptiness",
+      "caption": "Simple reframes from Guy Armstrong's guide.",
+      "headers": ["Myth", "Actual Teaching"],
+      "rows": [
+        ["Nothing matters / nihilism", "Everything is deeply connected and alive"],
+        ["Cold, detached numbness", "Spacious freedom paired with warm care"],
+        ["Only for scholars or monks", "Directly testable in ordinary meditation"]
+      ]
+    }
+  ]
+}

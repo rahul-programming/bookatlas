@@ -1,6 +1,6 @@
 {
   "totalBooks": 51,
-  "verifiedBooks": 27,
+  "verifiedBooks": 28,
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "books": [
     {
@@ -834,17 +834,17 @@
       "author": "Guy Armstrong",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local MOBI (32 chapters).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/Emptiness A Practical Guide for Meditators (Guy Armstrong, Joseph Goldstein).mobi",
       "estimatedOrigChars": 583938,
       "minTargetChars": 175182,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 206224,
+      "actualChars": 303315,
+      "pctOfOriginal": 35.3,
       "targetChapters": 32,
-      "chaptersDone": 0,
-      "contentHash": ""
+      "chaptersDone": 32,
+      "contentHash": "4b032d4407320bc7"
     },
     {
       "id": "BK-029",
