@@ -1,0 +1,89 @@
+{
+  "ideaCards": [
+    {
+      "id": "BK-035-ic-01",
+      "type": "mental-model",
+      "title": "Suffering = Pain × Resistance",
+      "content": "Shinzen Young's signature formula: raw physical discomfort (Pain) multiplied by how much we tighten against it (Resistance) equals Suffering. When resistance drops toward zero, even intense pain becomes remarkably workable."
+    },
+    {
+      "id": "BK-035-ic-02",
+      "type": "concept",
+      "title": "Break Pain into Its Sensory Components",
+      "content": "Instead of treating pain as one solid monster, mindfulness zooms in on its changing parts: physical sensations (sharp, hot, throbbing), emotional flavor (fear, anger), and mental images or stories."
+    },
+    {
+      "id": "BK-035-ic-03",
+      "type": "mental-model",
+      "title": "Concentration, Clarity, and Equanimity",
+      "content": "Three trainable attention skills work together to soothe pain: Concentration holds focus steady, Clarity sees exact details of sensation, and Equanimity lets those sensations flow without clamping down."
+    },
+    {
+      "id": "BK-035-ic-04",
+      "type": "concept",
+      "title": "Pain as Flowing Energy",
+      "content": "When observed closely with high clarity and low resistance, a rigid ache often breaks up into pulsing waves, vibrations, and shifting boundaries—less like a brick wall and more like weather moving through."
+    },
+    {
+      "id": "BK-035-ic-05",
+      "type": "cross-stream",
+      "title": "Mindfulness Meets Pain Science",
+      "content": "Modern gate-control theory and affective neuroscience confirm that attention, threat appraisal, and relaxation directly modulate how intensely the brain amplifies pain signals."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Multiplication Equation",
+      "explanation": "If physical pain is a 10 and resistance is a 10, suffering is 100. If resistance falls to 1, suffering drops to 10—even before the physical sensation changes."
+    },
+    {
+      "title": "Solid Ice Melting into Flowing Water",
+      "explanation": "Resisted pain feels like a frozen block inside the body. Close, gentle, non-judging observation warms and softens it into moving energy that flows more freely."
+    },
+    {
+      "title": "Turning Down the Amplifier",
+      "explanation": "Panic, catastrophic thoughts, and muscle bracing act like an amplifier cranking pain louder. Equanimity turns the volume knob back down to the actual raw signal."
+    }
+  ],
+  "mindMap": {
+    "label": "Natural Pain Relief",
+    "children": [
+      {
+        "label": "Core Formula",
+        "children": [
+          { "label": "Pain vs. Suffering" },
+          { "label": "Role of Resistance" },
+          { "label": "Equanimity Multiplier" }
+        ]
+      },
+      {
+        "label": "Deconstructing Pain",
+        "children": [
+          { "label": "Physical Sensations" },
+          { "label": "Mental Talk & Worry" },
+          { "label": "Mental Images" }
+        ]
+      },
+      {
+        "label": "Practical Techniques",
+        "children": [
+          { "label": "Zooming In & Out" },
+          { "label": "Body Scan & Breath" },
+          { "label": "Working with Movement" }
+        ]
+      }
+    ]
+  },
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "The Three Core Mindfulness Skills for Pain Relief",
+      "headers": ["Skill", "What It Means", "How It Helps Pain"],
+      "rows": [
+        ["Concentration Power", "Focusing cleanly on what matters", "Prevents the mind from spiraling into worry loops"],
+        ["Sensory Clarity", "Tracking exact qualities and locations", "Breaks a scary solid lump into small manageable waves"],
+        ["Equanimity", "Allowing sensations to flow without bracing", "Drastically lowers the resistance multiplier in Suffering = Pain × Resistance"]
+      ]
+    }
+  ]
+}

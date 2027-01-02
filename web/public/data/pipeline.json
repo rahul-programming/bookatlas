@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:52:23.457115+00:00",
+  "generatedAt": "2027-01-02T08:54:45.080138+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 34,
+    "verified": 35,
     "inProgress": 0,
     "paused": 0,
-    "pending": 17,
-    "chaptersDone": 1021,
+    "pending": 16,
+    "chaptersDone": 1029,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-035",
-      "title": "Natural pain relief how to soothe dissolve physical pain with mindfulness (Young, Shinzen, Young etc.)",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 8,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-036",
       "title": "The emerging Western Buddhism (Joseph Goldstein)",
