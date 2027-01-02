@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-83",
+  "order": 83,
+  "headline": "Seven Stepping-Stones From First Jhana to Awakening",
+  "sectionScope": "The Seven Factors of Awakening (Intro)",
+  "content": "### An Unbreakable Sequence\n\nOne of the greatest gifts of reaching the first jhana is that you now step onto a clear path of seven stages leading toward liberation. ==Every stage grows naturally out of the one before it, in the exact same order, and nobody skips a step.==\n\n### Where the Path Leads\n\nAt each stage you cultivate one factor of awakening, carrying you step by step toward sotapanna—'stream entry,' the very first stage of lasting enlightenment. ==Think of the first jhana not as the finish line, but as the starting gate for genuine awakening.==",
+  "keyTerms": [
+    {
+      "term": "Sotapanna",
+      "meaning": "Stream entry—the first stage of lasting enlightenment where awakening becomes certain."
+    },
+    {
+      "term": "Factor of Awakening",
+      "meaning": "One of seven connected mental qualities that unfold in order to lead the mind to liberation."
+    }
+  ],
+  "crossStreamParallels": "Like climbing a sturdy staircase, each step naturally supports your foot for the next—you cannot leap from the bottom floor straight to the roof.",
+  "keyTakeaway": "From the first jhana onward, seven connected factors of awakening unfold in exact order to carry you toward stream entry.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Awakening Sequence",
+    "nodes": [
+      {
+        "label": "First Jhana",
+        "description": "Mind gains steady inner calm and clarity.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Seven Factors Unfold",
+        "description": "Each awakening factor grows naturally from the previous one.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Stream Entry (Sotapanna)",
+        "description": "First irreversible stage of genuine enlightenment.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

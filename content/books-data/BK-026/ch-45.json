@@ -1,0 +1,77 @@
+{
+  "id": "BK-026-ch-45",
+  "order": 45,
+  "headline": "Five Everyday Chains That Keep Us Tangled",
+  "sectionScope": "The Ten Fetters — The Five Lower Fetters",
+  "content": "### Looking at the Lower Five\n\nThe five lower fetters are the everyday habits of mind that keep us chasing comfort, arguing with life, and looking outside ourselves for rescue:\n\n- Self-view: Believing there is a solid, permanent \"me\" at the center of everything, and that life will finally be okay once \"I\" get more or fix myself.\n- Doubt: Deep uncertainty about the core teachings—the Buddha, Dhamma, Sangha, ethics, kamma, and rebirth.\n- Clinging to rites and rituals: Hoping set formulas or outer ceremonies can do the inner work for you. ==It is not the ritual itself that traps you, but hanging onto it as a substitute for your own honest effort.==\n- Addiction to sensual pleasures: Expecting a pleasant object or person to erase life's built-in uneasiness.\n- Dependence upon hatred: Assuming you can make things right by pushing away or attacking what bothers you.\n\n==Seeing these five patterns plainly helps you notice where you have been searching for peace in the wrong places.==",
+  "keyTerms": [
+    {
+      "term": "Five Lower Fetters",
+      "meaning": "The first five deep mental bindings: self-view, doubt, clinging to rites and rituals, sensual craving, and hatred."
+    },
+    {
+      "term": "Rebirth",
+      "meaning": "The Buddhist teaching of continuity from kamma, which Bhante G. notes should not be confused with reincarnation of a permanent soul."
+    }
+  ],
+  "crossStreamParallels": [
+    "Modern attachment theory similarly notices how people lean on rigid roles, external validation, or defensive anger to avoid feeling vulnerable."
+  ],
+  "keyTakeaway": "The five lower fetters trap us by promising lasting peace through a fixed self, outer formulas, pleasure-chasing, or anger.",
+  "diagram": {
+    "type": "flow",
+    "title": "How the Lower Fetters Pull the Mind",
+    "caption": "Three familiar traps tied to the five lower fetters.",
+    "nodes": [
+      {
+        "label": "Fixed Self & Doubt",
+        "description": "Believing in a solid 'me' while doubting the path that frees you.",
+        "color": "#6366f1"
+      },
+      {
+        "label": "Outer Shortcuts",
+        "description": "Clinging to rites and rituals instead of doing your own inner work.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Push and Pull",
+        "description": "Chasing sensual pleasure or leaning on hatred to feel in control.",
+        "color": "#ef4444"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Five Lower Fetters at a Glance",
+      "caption": "Each lower fetter rests on a mistaken hope about where safety comes from.",
+      "headers": [
+        "Fetter",
+        "What It Looks Like"
+      ],
+      "rows": [
+        [
+          "Self",
+          "Believing a permanent 'you' will be fine once it gets or changes enough."
+        ],
+        [
+          "Doubt",
+          "Deep skepticism toward the teachings, morality, kamma, and rebirth."
+        ],
+        [
+          "Rites and rituals",
+          "Attaching to set formulas to do your spiritual work for you."
+        ],
+        [
+          "Sensual addiction",
+          "Expecting some pleasure or person to cure all ordinary uneasiness."
+        ],
+        [
+          "Dependence on hatred",
+          "Trying to fix life by rejecting and attacking what you dislike."
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "BK-026-ch-86",
+  "order": 86,
+  "headline": "The Third Factor: Energy That Never Gets Tired",
+  "sectionScope": "The Seven Factors of Awakening — Energy",
+  "content": "### Urgency Without Burnout\n\nOut of investigation comes energy. ==The deeper you look, the more natural effort rises to spot tiny changes in body and breath.==\n\n### Carrying It Into Daily Life\n\nBecause this drive grows from spiritual urgency rather than force, your mindfulness does not tire out. ==The lively steadiness you discover in jhana spills right back into ordinary life.==",
+  "keyTerms": [
+    {
+      "term": "Energy (viriya)",
+      "meaning": "The third factor of awakening: steady, natural vigor aroused by seeing change directly."
+    }
+  ],
+  "crossStreamParallels": [
+    "Curiosity-driven effort in any craft feels light and self-sustaining compared to pushing yourself through sheer willpower."
+  ],
+  "keyTakeaway": "Genuine investigation wakes up a natural, untiring energy that fuels both deep meditation and everyday living.",
+  "diagram": {
+    "type": "flow",
+    "title": "Fueling Steady Effort",
+    "caption": "How insight turns into lasting energy.",
+    "nodes": [
+      {
+        "label": "Investigation",
+        "description": "Spots impermanence in body, feelings, and thoughts.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Natural Energy",
+        "description": "Rises from urgency rather than tense willpower.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Subtle Seeing",
+        "description": "Notices tiny, even molecular shifts in the breath.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Daily Carryover",
+        "description": "Brings quiet vigor into normal life.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

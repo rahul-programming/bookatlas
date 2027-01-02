@@ -1,0 +1,61 @@
+{
+  "id": "BK-026-ch-104",
+  "order": 104,
+  "headline": "Putting the Fourth Jhana to Work",
+  "sectionScope": "Chapter 12 — Using the Fourth Jhana",
+  "content": "### Watching Change Right While It Happens\n\nYou pause in the fourth jhana instead of rushing off to higher states. Even though the Buddha was always mindful and peaceful, he still entered the fourth jhana to sharpen his focus to a fine point. Here, words and concepts stop, yet the flow of change goes on right in front of you. You see suffering clearly without suffering from it. Every feeling, thought, and perception simply flows through awareness without snagging. ==You protect what you have won without clinging to a single piece of it.==\n\nGetting to this level takes steady groundwork:\n\n- Virtue, sense restraint, and contentment.\n- Mindfulness, clear comprehension, and honest effort.\n- Seclusion and a warm practice of metta.\n\n### Burning Defilements in Real Time\n\nWhen you step out of jhana and review what happened, you are only thinking about the past with logic. That is fine, yet real seeing happens while you are actually inside the experience. The great teacher Venerable Buddhaghosa pointed out that one meaning of jhana is to \"burn up\" opposing mental habits. You cannot burn something that is not present.\n\nDefilements have deep roots—influxes that brew quietly underneath and outfluxes that spill into harsh words and upset actions. Inside the calm, steady light of jhana, small traces of these habits rise to the surface without triggering an emotional storm. That is the exact moment to uproot them.\n\n### A Window Into Stream Entry\n\nSometimes deep focus arrives even outside formal sitting—while listening closely to a Dhamma talk. Just as you might daydream mid-lecture and briefly lose track of the speaker, your mind can plunge straight into the living truth behind the words. Greed, hatred, and delusion drop away for a clear moment, doubt vanishes, and ==you catch a bright window into the purity of the Dhamma—the doorway of stream entry.==",
+  "keyTerms": [
+    {
+      "term": "Visuddhimagga",
+      "meaning": "The Path to Purification, Venerable Buddhaghosa's classic guide explaining jhana as burning up opposing hindrances."
+    },
+    {
+      "term": "Influxes and outfluxes",
+      "meaning": "Hidden defilements that brew beneath the surface and erupt into harsh speech, harmful acts, and emotional storms."
+    },
+    {
+      "term": "Stream entry",
+      "meaning": "The first stage of awakening, where doubt vanishes and the mind sees the truth of the Dhamma directly."
+    }
+  ],
+  "crossStreamParallels": "Trying to uproot deep habits outside jhana is like trying to weed a garden in the dark by debating about weeds; inside jhana, you see the sprout clearly and pull it right as it appears.",
+  "keyTakeaway": "The fourth jhana is not a resting place to cling to—it is the bright, quiet workshop where you watch change live and burn away subtle defilements as they arise.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Fourth Jhana Clears Deep Habits",
+    "nodes": [
+      {
+        "label": "Steady Groundwork",
+        "description": "Virtue, mindfulness, seclusion, and metta build pure calm.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Fourth Jhana Clarity",
+        "description": "Subtle defilements surface without emotional storms.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Burned in Real Time",
+        "description": "Seeing them live uproots them directly—not just in thought.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Window of Truth",
+        "description": "Doubt vanishes, opening the doorway to stream entry.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Thinking After Jhana vs. Seeing Inside Jhana",
+      "headers": ["Approach", "When It Happens", "Result"],
+      "rows": [
+        ["Reviewing Afterward", "Once jhana has already ended", "Helpful logic, but memory only"],
+        ["Seeing Live in Jhana", "Right while factors are active", "Direct uprooting of subtle defilements"]
+      ]
+    }
+  ],
+  "exercises": []
+}

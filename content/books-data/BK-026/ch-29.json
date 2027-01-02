@@ -1,0 +1,56 @@
+{
+  "id": "BK-026-ch-29",
+  "order": 29,
+  "headline": "Breath Meditation: One Simple Point of Focus",
+  "sectionScope": "Chapter 5 — Breath Meditation",
+  "content": "### Returning to the Breath\n\nAlong with loving-friendliness, breath meditation builds a steady base for jhana. Start with your chest or belly if helpful, then move to the nostrils or upper lip for one clear point of touch. ==Stay with that single sensation of breathing.==\n\n### Letting Distractions Teach You\n\nWhen thoughts pull you away, notice just enough to see them rise and fade. Every distraction becomes a stepping-stone. If the same one keeps returning, spot which hindrance is active and apply its remedy.\n\n### The Muddy Cup\n\nA busy mind is like a cup of muddy water. Set it down on flat ground, and the sediment sinks while clear water rises. When your mind settles, aim to sit steady for an hour and let ordinary aches fade into the background.\n\n### Keep It Whole\n\n- Do not analyze details of the breath.\n- Avoid labeling or categorizing.\n- Rest in one smooth, flowing process.\n\n==Stop thinking about the breath, and the mind drops into pure concentration on its own.==",
+  "keyTerms": [
+    {
+      "term": "Single point of sensation",
+      "meaning": "The spot at the nostrils or upper lip where the touch of breathing feels clear and steady."
+    },
+    {
+      "term": "Muddy water simile",
+      "meaning": "A picture of how the mind clears naturally when we stop agitating it and simply let things settle."
+    }
+  ],
+  "crossStreamParallels": [
+    "In performance training and sports psychology, athletes find that over-analyzing a smooth movement breaks flow, while trusting one simple sensory cue steadies focus."
+  ],
+  "keyTakeaway": "Concentration grows when you rest gently on the single touch of the breath and let mental mud settle without forcing or overthinking.",
+  "diagram": {
+    "type": "flow",
+    "title": "Letting the Mind Settle on the Breath",
+    "caption": "The simple progression from busy mind to steady concentration.",
+    "nodes": [
+      {
+        "label": "Anchor at Nostrils",
+        "description": "Rest attention on one clear point where air touches the skin.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "See Impermanence",
+        "description": "Notice distractions rise and fade without chasing them.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Let Mud Settle",
+        "description": "Sit still and allow restless thoughts to sink into the background.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Pure Concentration",
+        "description": "Drop analysis and stay with the breath as one smooth flow.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "One-Spot Breath Settling",
+      "description": "Set aside 15 to 30 minutes to sit quietly and feel the breath only at the nostrils or upper lip. Whenever a thought grabs you, pause just long enough to notice it fading away, then return to the whole, flowing touch of the breath without labeling it."
+    }
+  ]
+}

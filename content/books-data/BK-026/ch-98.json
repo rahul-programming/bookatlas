@@ -1,0 +1,56 @@
+{
+  "id": "BK-026-ch-98",
+  "order": 98,
+  "headline": "Joining Both: Where Two Mighty Rivers Meet",
+  "sectionScope": "The Fourth Jhana — Tranquility and Insight United",
+  "content": "### When Tranquility and Insight Shake Hands\n\nIn the fourth jhana, concentrated mind slices straight through the illusion of permanence, lasting pleasure, and a solid self. It sees craving, conceit, and wrong view right out in the open. Tranquility and insight finally shake hands.\n\nBhante G. shares something he saw in Brazil. At Manaus, the River Solimoes and the River Negro—two huge, differently colored rivers—meet to form the Amazon. For nearly six kilometers they flow side by side before blending into one mighty river. ==In the fourth jhana, mindfulness and concentration unite just like those two rivers.==\n\n### Don't Leave It Behind—Use It\n\nWith earlier jhanas, you kept letting go to climb higher. ==The fourth jhana is different: you do not abandon it, you put it to work for insight.== Known as \"Purification of Mind,\" it lets calm, wordless awareness reach the deepest, oldest roots of your mental habits and weaken the fetters so higher wisdom can clear them out completely.\n\nHere pleasure and pain drop away, leaving pure neutral equanimity. You stay as long as you resolve to stay, undisturbed by the world, able to re-enter at will once mastered.",
+  "keyTerms": [
+    {
+      "term": "Joining both",
+      "meaning": "The fourth-jhana union where tranquility (concentration) and insight (mindfulness) blend together like two mighty rivers."
+    },
+    {
+      "term": "Purification of Mind",
+      "meaning": "The traditional name for the fourth jhana, which clears the ground so deep wisdom can arise and uproot underlying habits."
+    }
+  ],
+  "crossStreamParallels": [
+    "Like the meeting of the Solimoes and Negro rivers forming the Amazon, calm focus and sharp curiosity multiply each other's strength when joined."
+  ],
+  "keyTakeaway": "Don't throw away the fourth jhana to chase something else—it is where tranquility and insight merge into one mighty river for deep liberating wisdom.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Meeting of Two Rivers",
+    "caption": "Tranquility and insight blending in the fourth jhana.",
+    "nodes": [
+      {
+        "label": "Concentration",
+        "description": "Deep, spotless stillness and neutral equanimity.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Mindfulness",
+        "description": "Sharp, wordless awareness of change and habits.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Amazon Union",
+        "description": "Both flow together as 'joining both.'",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Root Insight",
+        "description": "Weakens deep fetters so wisdom can free the mind.",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Pair Calm With Curiosity",
+      "prompt": "Sit for three quiet breaths to settle the body (calm), then spend three more breaths simply noticing every tiny shift in sensation (insight). Feel how naturally they work together."
+    }
+  ]
+}

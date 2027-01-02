@@ -1,0 +1,42 @@
+{
+  "id": "BK-026-ch-35",
+  "order": 35,
+  "headline": "Partners in Focus: Blocking the Hindrances",
+  "sectionScope": "Chapter 6 — Concentration and Mindfulness Block Hindrances",
+  "content": "### Working Together\n\nConcentration holds hindrances back, yet mindfulness must clear the door first. ==They never vanish on their own.== Once blocked, relief grows into joy.\n\n### Five Things to Spot\n\n- When a hindrance is present.\n- When it is absent.\n- How it arises.\n- How to let it go.\n- How to prevent it later.\n\n==Mindfulness clears the doorway; concentration keeps it steady.==",
+  "keyTerms": [
+    {
+      "term": "Temporary blocking",
+      "meaning": "Setting the five hindrances aside during meditation so steady concentration and relief can grow."
+    }
+  ],
+  "crossStreamParallels": [
+    "In cognitive control research, noticing an error quickly (monitoring) and maintaining task focus (executive stability) work as a paired loop."
+  ],
+  "keyTakeaway": "Mindfulness and concentration work as a team: mindfulness recognizes and releases the five hindrances so concentration can build relief and joy.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Mindfulness and Concentration Team",
+    "caption": "How insight tools clear the way for deep stillness.",
+    "nodes": [
+      {
+        "label": "Spot Hindrance",
+        "description": "Mindfulness notices whether an obstacle is present or absent.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Understand & Release",
+        "description": "See how it arose, let it go, and learn to prevent it.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Relief & Joy",
+        "description": "Clearing the five obstacles brings ease that deepens into joy.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

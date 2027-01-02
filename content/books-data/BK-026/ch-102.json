@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-102",
+  "order": 102,
+  "headline": "Wiping the Dust From the Wisdom-Eye",
+  "sectionScope": "Chapter 12 — Light and Vision",
+  "content": "### The Mind Shines Brightly\n\nAt the very start of this book, Bhante G. told us that the mind is naturally luminous. In the fourth jhana, you finally see that brightness for yourself. The Buddha described this mind as soft, workable, pure, bright, unblemished, and free from defilement. Effort, mindfulness, and concentration team up to open the wisdom-eye. ==As long as you stay in right jhana, both inner light and clear vision are present.==\n\nThe early texts love the image of seeing. When the Buddha awakened, he said, \"Eye arose in me.\" A person who reaches stream entry is called one who has entered the vision. Seeing truth is not guessing or arguing—it is looking straight at reality with a clean mind.\n\n### Why Even One Speck Matters\n\nEven a tiny speck of dust can blur a powerful telescope lens. Your mind works the same way. When the Buddha first practiced jhana, his light and vision appeared, then vanished. Checking why, he saw a small imperfection had slipped in and weakened his focus. He returned to mindfulness until clarity came back.\n\n### Staying on the Mountaintop\n\nThe fourth jhana gives you three big gifts while it lasts:\n\n- Sharp, steady light and unclouded vision.\n- Full strength in equanimity, mindfulness, and one-pointedness.\n- The power to see deep truths—and even destroy defilements.\n\nThink of climbing to a mountaintop. From the peak, the whole valley opens wide. ==Step down even a little, and your view narrows; the longer you stay out of jhana, the weaker its clarity becomes.== Hindrances eventually return, leaving only a gentle memory of that wide, bright view.",
+  "keyTerms": [
+    {
+      "term": "Luminous mind",
+      "meaning": "The mind's natural brightness and purity, uncovered when defilements settle in the fourth jhana."
+    },
+    {
+      "term": "Wisdom-eye",
+      "meaning": "Direct inner seeing—opened by effort, mindfulness, and concentration—that perceives impermanence and truth firsthand."
+    }
+  ],
+  "crossStreamParallels": "Like a high-powered telescope after a technician polishes away every speck of dust, a purified fourth-jhana mind reveals vast truth that ordinary vision misses.",
+  "keyTakeaway": "Light and vision shine brightly inside the fourth jhana, giving you a mountaintop view of truth that gradually fades once you step back down.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Light and Vision Stay Clear",
+    "nodes": [
+      {
+        "label": "Dust Cleared",
+        "description": "Imperfections and hindrances settle out of the mind.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Mountaintop View",
+        "description": "Fourth jhana brings pure brightness, light, and clear vision.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Stepping Down",
+        "description": "Leaving jhana gradually narrows clarity as hindrances return.",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

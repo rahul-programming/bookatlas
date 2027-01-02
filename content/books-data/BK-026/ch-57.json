@@ -1,0 +1,44 @@
+{
+  "id": "BK-026-ch-57",
+  "order": 57,
+  "headline": "Why Words Fall Short When You Step Beyond the Senses",
+  "sectionScope": "Chapter 8 — The Jhana States (Overview)",
+  "content": "### Reaching Beyond Ordinary Perception\n\nAs you keep practicing jhana meditation, your mind moves through states that grow quieter and more subtle one after another. You begin right where you are today and gradually travel far beyond ordinary concepts and sense impressions.\n\nEvery everyday word we use is wired to our senses—especially seeing and hearing. When someone understands an idea, they say, \"I see what you mean\" or \"I hear you.\" ==So when we try to talk about states that sit past sight, sound, and touch, words can only act as metaphors.== They point in the right direction, never replacing the actual experience.\n\n### Three Families of Jhana\n\nTo help us keep the map clear, Bhante G. lays out three broad groups:\n\n- Material (fine material) jhanas: Four numbered states (first through fourth). People who reach them are called \"those who live happily in this very life.\"\n- Immaterial jhanas: Purely conceptual subjects taken deep until they open into direct, non-conceptual experience. People who reach them are called \"those who are liberated and live in peace.\"\n- Supramundane jhanas: The highest states beyond ordinary existence, explored later in chapter 14.\n\n==Keep this gentle reminder close as you read the descriptions ahead: only the lived experience itself can tell you the full truth.==",
+  "keyTerms": [
+    {
+      "term": "Material (fine material) jhanas",
+      "meaning": "The first four numbered jhana states, still loosely tied to the sensory world."
+    },
+    {
+      "term": "Immaterial jhanas",
+      "meaning": "Subtle meditative states whose starting focus is a pure concept rather than a physical sense object."
+    }
+  ],
+  "crossStreamParallels": "Like trying to describe the color blue or the taste of mango to someone who has never encountered it, mystical and contemplative traditions everywhere agree that language is a signpost, not the destination.",
+  "keyTakeaway": "Words about deep jhana are only helpful metaphors; the states move progressively past ordinary sight, sound, and concepts into direct experience.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Three Categories of Jhana",
+    "caption": "From subtle sensory stillness to supramundane awakening.",
+    "nodes": [
+      {
+        "label": "Material Jhanas (1–4)",
+        "description": "Four subtle states where one lives happily in this very life.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Immaterial Jhanas",
+        "description": "Focus shifts to pure concepts, opening non-conceptual peace.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Supramundane Jhanas",
+        "description": "The final liberating states introduced later in chapter 14.",
+        "color": "#D99B52"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

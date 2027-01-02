@@ -1,0 +1,42 @@
+{
+  "id": "BK-026-ch-41",
+  "order": 41,
+  "headline": "Stepping Past Nagging Doubt",
+  "sectionScope": "Chapter 6 — Doubt",
+  "content": "### Questions vs. Loops\n\nHaving doubts is natural. ==What stalls practice is dwelling on doubts until peace disappears.== Meet unmindful doubt with mindful reflection.\n\n### Three Steady Anchors\n\n- The Buddha, Dhamma, and Sangha and their wholesome qualities.\n- Direct testing: watch how Dhamma works in daily life.\n- Past wins: recall overcoming greed, anger, restlessness, or fog.\n\n==Real experience dissolves doubt one small win at a time.==",
+  "keyTerms": [
+    {
+      "term": "Doubt (hindrance)",
+      "meaning": "Dwelling on uncertainty and indecision so heavily that you lose trust in the practice and stall out."
+    }
+  ],
+  "crossStreamParallels": [
+    "Self-efficacy theory notes that reviewing concrete past successes and running small real-world experiments dissolve hesitation better than chasing total certainty."
+  ],
+  "keyTakeaway": "Questions are healthy, but endlessly dwelling on them stalls practice; test the teachings in your own life and remember the wins you have already earned.",
+  "diagram": {
+    "type": "flow",
+    "title": "Replacing Doubt with Trust",
+    "caption": "Building steady confidence through reflection and proof.",
+    "nodes": [
+      {
+        "label": "Notice Doubt",
+        "description": "Catch repetitive second-guessing before it freezes action.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Reflect Mindfully",
+        "description": "Recall the qualities of the Buddha, Dhamma, and Sangha.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Check Real Proof",
+        "description": "Remember past moments when practice cleared greed, anger, or fog.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

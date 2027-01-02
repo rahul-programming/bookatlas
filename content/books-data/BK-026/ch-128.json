@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-128",
+  "order": 128,
+  "headline": "Glossary I: Impermanence, Ignorance, and Clear Intentions",
+  "sectionScope": "Index — I",
+  "content": "### Seeing Change Before It Hurts\n\nThe I entries point straight to the heart of Bhante G.'s teaching: seeing things as they truly are. ==Impermanence is not sad news—it is the doorway to equanimity and peace.==\n\n- Ignorance: the fog cleared by mindfulness and inner luminosity.\n- Ill will: cooled by renunciation and gentle care.\n- Impermanence: seen in the breath, feelings, and every jhana state.\n- Intentions and intoxicants: steady vows protect a clear mind.\n\n### Curiosity Over Guessing\n\n==Investigation trades blind guessing for direct, honest seeing.==",
+  "keyTerms": [
+    {
+      "term": "Impermanence",
+      "meaning": "The simple truth that every thought, feeling, and jhana state arises, shifts, and fades away."
+    },
+    {
+      "term": "Investigation",
+      "meaning": "Friendly curiosity about what is happening right now, free from judgment."
+    }
+  ],
+  "crossStreamParallels": "Watching impermanence is like sitting by a river: you stop trying to freeze the water and learn to enjoy the flow.",
+  "keyTakeaway": "Clear intentions, steady investigation, and direct seeing of impermanence gradually melt away ignorance and ill will.",
+  "diagram": {
+    "type": "flow",
+    "title": "Clearing Fog With Direct Seeing",
+    "nodes": [
+      {
+        "label": "Clear Intentions",
+        "description": "Keep vows simple and protect the mind from clouding.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Friendly Investigation",
+        "description": "Look closely at change inside breath and feeling.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "See Impermanence",
+        "description": "Notice how every state shifts, easing ill will and ignorance.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

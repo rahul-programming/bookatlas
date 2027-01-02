@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-64",
+  "order": 64,
+  "headline": "Turning From the Signal to the Carrier Wave",
+  "sectionScope": "Chapter 8 — The Fifth Jhana: Base of Infinite Space",
+  "content": "### Watching the Space Instead of the Objects\n\nEvery mental event happens somewhere, as if floating inside a wide mental space. In the fifth jhana, you stop studying the features of whatever appears in the mind and ==turn your attention straight toward the boundless space holding it.==\n\nBhante G. gives a handy radio analogy: treat each thought or impression like a signal riding on a carrier wave. You shift focus off the signal and onto the carrier wave itself—the mind as open space, medium, or channel.\n\n### Beyond Form, Yet Gently Guarded\n\nEquanimity and one-pointedness reach full maturity here, and every perception of form disappears. Outside noise cannot shake you, ==though the faintest whisper of physical sensation still lingers—if you turn toward it, the jhana drops away.==",
+  "keyTerms": [
+    {
+      "term": "Base of infinite space",
+      "meaning": "The first formless jhana, where attention shifts from mental objects to the boundless space that contains them."
+    },
+    {
+      "term": "Carrier wave analogy",
+      "meaning": "Comparing mental content to a broadcast signal and the open mind to the channel carrying it."
+    }
+  ],
+  "crossStreamParallels": "Like stepping back from individual paintings to admire the open gallery room holding them, attention widens from content to context.",
+  "keyTakeaway": "In the base of infinite space, you shift attention from the mental signal to the open carrier wave—ignoring any faint tug of physical senses.",
+  "diagram": {
+    "type": "flow",
+    "title": "Shifting From Signal to Space",
+    "nodes": [
+      {
+        "label": "Mental Signal",
+        "description": "Notice the usual objects and shapes appearing inside awareness.",
+        "color": "#64748b"
+      },
+      {
+        "label": "Carrier Wave",
+        "description": "Turn attention off the content and toward the open medium.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Infinite Space",
+        "description": "All perception of form stops; mature equanimity steadies the mind.",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

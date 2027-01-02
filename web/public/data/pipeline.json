@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:08:45.890124+00:00",
+  "generatedAt": "2027-01-02T03:41:33.454243+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 25,
+    "verified": 26,
     "inProgress": 0,
     "paused": 0,
-    "pending": 26,
-    "chaptersDone": 676,
+    "pending": 25,
+    "chaptersDone": 815,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-026",
-      "title": "B003X27ORE EBOK",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 139,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-027",
       "title": "Eight Mindful Steps to Happiness: Walking the Buddha's Path",

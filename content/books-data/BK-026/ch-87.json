@@ -1,0 +1,74 @@
+{
+  "id": "BK-026-ch-87",
+  "order": 87,
+  "headline": "The Fourth Factor: Cool, Quiet Joy Like a Desert Lake",
+  "sectionScope": "The Seven Factors of Awakening — Joy",
+  "content": "### Finding Water in the Desert\n\nOut of energy comes joy. Imagine crossing a desert hungry, thirsty, and worn out with worry. You meet someone whose hair and clothes are dripping wet. He points toward a forest clearing with a natural lake. As you walk that way, birdsong and splashing grow louder, and when you finally dive in, drink deeply, and rest on the bank, relief pours through you.\n\nIn meditation, joy builds in the same gentle stages:\n\n- Hearing the sounds: gladness rises as you sense peace ahead.\n- Jumping into the lake: deep delight fills the mind.\n- Eating lotus roots: joy settles into cool tranquility.\n- Resting on the bank: you feel safe, relaxed, and deeply content.\n\n### Not Your Usual Excitement\n\nNormally we call excitement happiness—laughing, jumping, hugging, talking fast, or dancing. ==Jhanic joy is almost the opposite: calm, smooth, and quietly concentrating.== Even if tears well up, mindfulness lets you feel that fullness without moving or making a sound.\n\n### Joy That Spreads to Others\n\nWhen this factor ripens, loving-friendliness and compassion appear on their own. You naturally wish, \"May all living beings live in peace and harmony!\" You appreciate what you have, rejoice in what others enjoy, and feel deeply grateful. ==This quiet joy does not stay on the cushion; it becomes energy that nourishes your everyday life.==",
+  "keyTerms": [
+    {
+      "term": "Joy (piti)",
+      "meaning": "The fourth factor of awakening: a calm, cooling gladness in meditation that softens into tranquility rather than noisy excitement."
+    }
+  ],
+  "crossStreamParallels": [
+    "Psychologists distinguish high-arousal excitement from low-arousal contentment—deep calm restores the nervous system instead of draining it."
+  ],
+  "keyTakeaway": "Spiritual joy feels like finding a cool forest lake in a desert: smooth, quiet, grateful, and naturally overflowing with kindness for others.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Desert Lake of Joy",
+    "caption": "How meditation joy deepens step by step.",
+    "nodes": [
+      {
+        "label": "Weary Search",
+        "description": "Walking dry and doubtful until pointing toward water.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Rising Gladness",
+        "description": "Hearing birds and water as calm draws near.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Deep Delight",
+        "description": "Immersing in quiet, refreshing joy.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Content Rest",
+        "description": "Relaxing calmly and sharing goodwill with all beings.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "headers": [
+        "Ordinary Happiness",
+        "Jhanic Joy"
+      ],
+      "rows": [
+        [
+          "Noisy excitement, jumping, laughing",
+          "Calm, peaceful, smooth stillness"
+        ],
+        [
+          "Depends on getting something outside",
+          "Arises inside from energy and letting go"
+        ],
+        [
+          "Often restless or tiring",
+          "Settles naturally into tranquility and kindness"
+        ]
+      ],
+      "title": "The Fourth Factor: Cool, Quiet Joy Like a Desert Lake — Quick Table"
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Notice Calm Gladness",
+      "prompt": "After a few steady breaths today, pause and look for any small feeling of relief or cool ease—even a quiet one—and let it spread without chasing excitement."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "BK-026-ch-134",
+  "order": 134,
+  "headline": "Glossary S: Self, Senses, Speech, and Suffering",
+  "sectionScope": "Index — S",
+  "content": "### Guarding the Doors of Daily Life\n\nThe S entries form the longest section of the index because they touch almost every corner of practice. ==Seeing the senses clearly turns constant chasing into quiet freedom.==\n\n- Senses: called oceans in the suttas; guarding them protects concentration.\n- Right speech: avoiding false, harsh, or divisive words softens the heart.\n- Seclusion and noble silence: quiet space where steady mindfulness grows.\n- Sloth and sleepiness: dull habits brightened by energy and clear interest.\n\n### Letting Go of the Fixed Self\n\nBhante G. also gathers core teachings on how suffering arises and ends:\n\n- Self and self-talk: loosening the false idea of a permanent owner.\n- Suffering: seen directly in birth, sickness, separation, and clinging.\n- Stream entry and Supramundane Noble Path: the first decisive breakthrough.\n- Key suttas: Samannaphala Sutta, Satipatthana Sutta, and the Sword Simile.\n\n==Equanimity grows when you stop treating every passing feeling as a permanent self.==",
+  "keyTerms": [
+    {
+      "term": "Right speech",
+      "meaning": "Speaking truthfully, kindly, and usefully—avoiding harsh, false, or divisive words."
+    },
+    {
+      "term": "Stream entry",
+      "meaning": "The first stage of the Supramundane Noble Path, where deep doubt and belief in a fixed self fall away."
+    },
+    {
+      "term": "Noble silence",
+      "meaning": "Quiet stillness of speech and inner chatter that deepens concentration and clarity."
+    }
+  ],
+  "crossStreamParallels": "Guarding the five senses is like keeping a gentle screen door closed during a storm: fresh air still moves through, but the wind stops scattering papers everywhere.",
+  "keyTakeaway": "Kind speech, guarded senses, and honest seeing of suffering gradually dissolve the illusion of a fixed self.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Guarded Senses to Freedom",
+    "nodes": [
+      {
+        "label": "Right Speech",
+        "description": "Speak kindly and truthfully to keep the heart calm.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Guard the Senses",
+        "description": "Notice sights and sounds without chasing or fighting them.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "See Suffering & Self",
+        "description": "Watch clinging fade inside stillness and vipassana.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Stream Entry",
+        "description": "Step onto the supramundane path with clear confidence.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Core S-Section Pillars",
+      "headers": [
+        "Area",
+        "Practice Focus"
+      ],
+      "rows": [
+        [
+          "Speech & Senses",
+          "Gentle words, noble silence, and restrained reactions"
+        ],
+        [
+          "Mind & Self",
+          "Dropping self-talk and loosening the fixed ego view"
+        ],
+        [
+          "Classic Texts",
+          "Satipatthana Sutta, Samannaphala Sutta, Sword Simile"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

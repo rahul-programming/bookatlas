@@ -1,0 +1,77 @@
+{
+  "id": "BK-026-ch-16",
+  "order": 16,
+  "headline": "Morality: The Steady Foundation",
+  "sectionScope": "Chapter 3 — Morality",
+  "content": "### Ethics Without Blind Rules\n\nThe first preliminary is morality, and it is the strongest foundation on the spiritual path. Bhante G. reminds us that Buddhist ethics are not a list of rigid Thou Shalt Nots. Instead, we practice them with clear understanding and steady determination so we can clear away what blocks deep calm.\n\nTo reshape old habits, we use a simple fourfold effort:\n\n- Prevent harmful habits that have not shown up yet.\n- Let go of unhealthy habits that are already here.\n- Grow new, wholesome habits we do not have yet.\n- Keep and strengthen those positive habits over time.\n\n### Two Sides of the Five Precepts\n\nOn the cushion we step away from hindrances, and off the cushion we avoid the words and deeds that feed them. ==The simplest moral guide for laypeople is the five precepts, and each one has two sides to live out.==\n\nFirst, we abstain from five harmful actions:\n\n- Killing living beings\n- Taking what is not freely given\n- Misconduct in sense pleasures\n- Speaking falsely\n- Taking intoxicants\n\nSecond, we actively practice seven wholesome qualities:\n\n- Friendliness and compassion\n- Generosity and truthfulness\n- Appreciative joy in others' good fortune\n- A sober, clear state of mind\n- Steady equanimity\n\n### Contentment and Quiet Humility\n\nJhana grows out of living right here, not chasing a fantasy future. You need enough contentment with your food, clothes, home, and present situation to stop constantly yearning. ==As ethics take root, greed, hatred, and confusion fade—and you notice quietly, without pride, that a clean mind concentrates far more easily than a troubled one.==",
+  "keyTerms": [
+    {
+      "term": "Fourfold effort",
+      "meaning": "The balanced practice of preventing new bad habits, dropping old ones, growing good habits, and keeping them strong."
+    },
+    {
+      "term": "Five precepts",
+      "meaning": "The five core ethical commitments for laypeople: avoiding killing, stealing, sensual misconduct, lying, and intoxicants."
+    },
+    {
+      "term": "Appreciative joy",
+      "meaning": "Genuinely feeling glad when other people experience good fortune or show good qualities."
+    }
+  ],
+  "crossStreamParallels": [
+    "Cognitive psychology confirms that aligning behavior with personal values reduces inner conflict and frees up mental bandwidth for focus."
+  ],
+  "keyTakeaway": "Morality is not about rigid rules or pride; it is practical care that quiets inner friction so the mind naturally settles toward peace.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Fourfold Effort",
+    "caption": "How wholesome habits replace unwholesome ones over time.",
+    "nodes": [
+      {
+        "label": "Prevent",
+        "description": "Spot and stop harmful habits before they take root.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Overcome",
+        "description": "Gently release unhealthy patterns already present.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Cultivate",
+        "description": "Grow fresh, wholesome habits of thought and deed.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Maintain",
+        "description": "Protect and polish those positive habits until they stick.",
+        "color": "#3b82f6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Two Sides of Buddhist Morality",
+      "caption": "Ethics means both stepping back from harm and actively growing kindness.",
+      "headers": [
+        "Side of Practice",
+        "Focus",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "Abstaining",
+          "Avoid actions that stir up guilt and hindrances",
+          "No killing, stealing, sensual misconduct, lying, or intoxicants"
+        ],
+        [
+          "Cultivating",
+          "Build habits that naturally calm and open the heart",
+          "Friendliness, compassion, generosity, honesty, appreciative joy, sobriety, equanimity"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

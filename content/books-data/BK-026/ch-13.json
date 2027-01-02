@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-13",
+  "order": 13,
+  "headline": "Why the Jhanas Are Worth the Effort",
+  "sectionScope": "Chapter 2: The Benefits of Jhana",
+  "content": "### A Taste of Real Relief\n\nSome teachers call the jhanas optional—nice extras for advanced sitters. Even if someone can technically reach freedom without them, Bhante G. shares three big reasons they help so deeply:\n\n- Deep peace and joy that gently spill over into your everyday life\n- Vivid proof that your own mind really holds the seeds of freedom\n- Strong, steady concentration that sharpens vipassana insight\n\n### Confidence You Can Feel\n\nThe jhanas themselves are not final liberation because they eventually end and ordinary habits wander back. ==Still, they give you a real, unforgettable taste of what freedom feels like.== That direct proof fuels your energy: freedom stops being a nice story for monks and becomes something you know is possible for you.\n\n### Fuel for Clear Seeing\n\n==Above all, the jhanas—especially the fourth jhana—give insight meditation its sharpest lens.== With that steady calm, seeing impermanence, suffering, and selflessness becomes vivid, direct, and deeply freeing.",
+  "keyTerms": [
+    {
+      "term": "Fourth Jhana",
+      "meaning": "A deeply calm, balanced state of equanimity especially helpful for turning toward vipassana insight."
+    }
+  ],
+  "crossStreamParallels": "Just as tasting a ripe fruit beats only reading about it, a brief experience of deep stillness gives you lasting confidence to keep practicing.",
+  "keyTakeaway": "Though temporary, the jhanas bring deep peace into daily life, prove freedom is possible, and power sharp insight.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Gifts of Jhana Practice",
+    "nodes": [
+      {
+        "label": "Daily Calm",
+        "description": "Vast peace and joy seep into ordinary hours.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Living Proof",
+        "description": "Confidence that freedom lives inside your mind.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Sharper Insight",
+        "description": "Steady focus fuels deep vipassana seeing.",
+        "color": "#4A90A4"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

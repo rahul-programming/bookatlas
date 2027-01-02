@@ -1,0 +1,48 @@
+{
+  "id": "BK-026-ch-77",
+  "order": 77,
+  "headline": "Guarding Your Peace Like Holding a Baby",
+  "sectionScope": "Right Thoughts (Intro to the Three Vitakkas)",
+  "content": "### Three Friendly Guardians\n\nIn the first jhana, applied thought (vitakka) and sustained thought (vicara) work with three wholesome habits: renunciation, loving-friendliness (metta), and non-cruelty (compassion). ==These three right thoughts act like gentle buffers that keep the hindrances from sneaking back in.==\n\n### Hold Without Grasping\n\nNotice how Bhante G. describes this guarding. It is not clutching something tightly to your chest so nobody steals it—that would just be greed. ==Instead, you guard your own greedlessness softly and tenderly, the way you cradle a sleeping baby.== Over time, these three quiet thoughts grow perfectly pure as you move toward lasting awakening.",
+  "keyTerms": [
+    {
+      "term": "Right Thoughts",
+      "meaning": "The three wholesome directions of mind: renunciation, loving-friendliness, and non-cruelty."
+    },
+    {
+      "term": "Non-Grasping",
+      "meaning": "Protecting a calm, healthy state gently without clinging to it out of fear or greed."
+    }
+  ],
+  "crossStreamParallels": "Like holding a baby bird in cupped hands—too tight and you hurt it, too loose and it slips away—gentle care protects your inner stillness.",
+  "keyTakeaway": "Renunciation, loving-friendliness, and compassion gently shield the first jhana from hindrances when held with soft care rather than tight clinging.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Right Thoughts Guard Jhana",
+    "nodes": [
+      {
+        "label": "Renunciation",
+        "description": "Lets go of craving and pulling things inward.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Loving-Friendliness",
+        "description": "Replaces anger and ill will with warmth.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Non-Cruelty",
+        "description": "Turns away from harm into steady compassion.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Peaceful Buffer",
+        "description": "Gently keeps hindrances out without tight clinging.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

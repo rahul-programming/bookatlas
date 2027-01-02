@@ -1,0 +1,92 @@
+{
+  "id": "BK-026-ch-95",
+  "order": 95,
+  "headline": "The Five Steps of Mastering Jhana",
+  "sectionScope": "The Second and Third Jhanas — Steps of Mastery",
+  "content": "### Building Skill One Step at a Time\n\nMastery does not arrive all at once. Bhante G. lays out five practical steps so you can steady each jhana calmly and thoroughly:\n\n- Step 1 — Adverting: right after emerging, turn your attention mindfully to the jhanic factors one by one. Remember, hindrances are only restrained, not dead—spot whichever one broke your focus and subdue it again.\n- Step 2 — Attaining: practice entering jhana quickly while the memory is fresh. Strike while the iron is hot instead of letting the mind forget how.\n- Step 3 — Resolving: decide ahead of time how long to stay. In jhanas lower than the fourth, hindrances still sneak in, so when you lose it, find which impurity slipped through and resolve to guard against it.\n- Step 4 — Emerging: come out right at the time you set, at will, instead of waiting until focus collapses.\n- Step 5 — Reviewing: look back with calm clarity on what helped you enter, what benefits arose, which defilements softened, and what still remains to work on.\n\n### Mindfulness Inside and Out\n\nThese steps show the double job of mindfulness in deep meditation. ==Outside jhana, mindfulness acts like a detective—spotting which hindrance slipped in and tripped you up.== ==Inside jhana, mindfulness acts like a guardian—protecting the balanced state that keeps concentration alive.==",
+  "keyTerms": [
+    {
+      "term": "Adverting",
+      "meaning": "Turning mindful attention toward the jhanic factors one by one right after coming out of meditation."
+    },
+    {
+      "term": "Resolving",
+      "meaning": "Setting a clear intention beforehand to remain in jhana for a chosen length of time and guard against disturbances."
+    }
+  ],
+  "crossStreamParallels": [
+    "Athletes and pilots use the same loop: enter cleanly, hold steady for a set window, exit on plan, and debrief right afterward."
+  ],
+  "keyTakeaway": "Mastery follows five repeatable habits—adverting, attaining, resolving, emerging, and reviewing—with mindfulness working both inside and outside the sitting.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Five Steps of Mastery",
+    "caption": "A steady loop for strengthening any jhana.",
+    "nodes": [
+      {
+        "label": "Adverting & Reviewing",
+        "description": "Look at jhanic factors and see what helped or broke focus.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Attaining",
+        "description": "Re-enter jhana promptly while the skill is fresh.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Resolving",
+        "description": "Decide to stay for a set time and block hindrances.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Emerging",
+        "description": "Exit cleanly at the exact planned moment.",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "headers": [
+        "Step",
+        "Core Ability",
+        "What It Builds"
+      ],
+      "rows": [
+        [
+          "1. Adverting",
+          "Turn attention to jhanic factors",
+          "Spots subtle hindrances early"
+        ],
+        [
+          "2. Attaining",
+          "Enter jhana promptly",
+          "Keeps the path fresh in memory"
+        ],
+        [
+          "3. Resolving",
+          "Hold for a planned duration",
+          "Grows steadiness and resolve"
+        ],
+        [
+          "4. Emerging",
+          "Exit cleanly at will",
+          "Prevents collapsing out of focus"
+        ],
+        [
+          "5. Reviewing",
+          "Reflect on progress and gaps",
+          "Turns experience into clear wisdom"
+        ]
+      ],
+      "title": "The Five Steps of Mastering Jhana — Quick Table"
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Two-Minute Post-Sit Review",
+      "prompt": "Right after your next meditation, sit quietly for two minutes and ask: What helped my mind settle today? What pulled it away?"
+    }
+  ]
+}

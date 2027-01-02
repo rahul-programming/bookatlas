@@ -1,0 +1,62 @@
+{
+  "id": "BK-026-ch-82",
+  "order": 82,
+  "headline": "Why 'Thought' in Jhana Means Something Much Subtler",
+  "sectionScope": "“Thought” in Jhana (Learning Sign & Counterpart Sign)",
+  "content": "### Beyond Grocery-List Thinking\n\nIn English, 'thought' usually means ordinary planning, like deciding what to buy at the store. Pali uses many finer words for subtle mental moves inside meditation. ==To understand jhanic thought, it helps to trace how a visual object (a kasina) turns into a pure mental image.==\n\n### Learning Sign vs. Counterpart Sign\n\nFirst, you look at a physical disk, then close your eyes and picture it clearly—any flaws still visible. That clear memory is the learning sign. By gently aiming at it with vitakka and holding it with vicara, it transforms into a dazzlingly clean counterpart sign:\n\n- Polished and spotless, like a mirror pulled from its case or the moon clearing a cloud\n- Without ordinary physical color or shape, born purely from concentrated perception\n- Present in both access concentration and jhana—only the strength of the mind changes\n\n==In access concentration the jhanic factors are still young; in jhana they grow strong enough to sink the mind deep into the counterpart sign, like a carpenter driving a peg into wood.==\n\n### How This Works With Metta and the Breath\n\nThe very same shift happens without a visual disk. With metta, you use friendly words to wake up a warm physical feeling, then drop the words and rest in that pure, wordless flavor of friendliness. With the breath, you guide attention to the nostril touch-point, drop thoughts, rest on the raw physical feeling (your learning sign), and watch for a subtle after-image or tiny spark of light (your counterpart sign) that carries you right into jhana.",
+  "keyTerms": [
+    {
+      "term": "Kasina",
+      "meaning": "A simple physical object, such as a colored disk, used to train visual concentration."
+    },
+    {
+      "term": "Learning Sign",
+      "meaning": "The first clear mental image or raw sensation of your meditation object, still showing ordinary flaws."
+    },
+    {
+      "term": "Counterpart Sign",
+      "meaning": "The purified, glowing after-image born of deep concentration that becomes the true anchor for jhana."
+    }
+  ],
+  "crossStreamParallels": "Like shifting from reading sheet music note by note to feeling the melody flow effortlessly through your hands, meditation moves from words to pure experience.",
+  "keyTakeaway": "Jhanic 'thought' is not chatty planning—it is the subtle, wordless focus that deepens a raw sensation into a purified counterpart sign.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Physical Object to Jhanic Absorption",
+    "nodes": [
+      {
+        "label": "Ordinary Object",
+        "description": "Physical disk, metta phrase, or breath sensation at the nostrils.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Learning Sign",
+        "description": "Clear mental image or raw feeling, flaws and details still present.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Counterpart Sign",
+        "description": "Spotless, purified after-image appearing in access concentration.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "First Jhana",
+        "description": "Strong vitakka sinks the mind firmly into the sign like a peg in wood.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Comparing the Two Signs",
+      "headers": ["Feature", "Learning Sign", "Counterpart Sign"],
+      "rows": [
+        ["Appearance", "Clear copy with ordinary flaws visible", "Purified, glowing, no physical shape or color"],
+        ["Stage", "Early concentration before access", "Access concentration and jhana"],
+        ["Breath version", "Raw physical touch feeling at nostrils", "Subtle after-image or spark of light"]
+      ]
+    }
+  ],
+  "exercises": []
+}

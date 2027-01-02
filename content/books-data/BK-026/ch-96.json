@@ -1,0 +1,47 @@
+{
+  "id": "BK-026-ch-96",
+  "order": 96,
+  "headline": "Being in Jhana: The Art of Juggling Five Balls",
+  "sectionScope": "The Second and Third Jhanas — Staying Balanced",
+  "content": "### When One Ball Drops, They All Drop\n\nWhy go through all five mastery steps after attaining jhana? Because ==being in jhana is like juggling five balls at once==—the five jhanic factors. As long as you keep them balanced in the air, the state holds. If fatigue, loud noises, body pain, hunger, or even excitement over joy distracts you and one ball drops, they all come tumbling down.\n\n### Learning Like a Seal With a Ball\n\nLuckily, you do not start from scratch. You already know how to restrain the hindrances, so you simply pick the factors back up using the five steps of mastery.\n\nPicture a seal balancing a big ball on its nose. It holds steady for a bit, drops it, and calmly tries again when the trainer hands it back. Or picture a balloon floating for days on a steady stream of air. ==Don't fret when concentration slips—you are simply learning the balancing act.==",
+  "keyTerms": [
+    {
+      "term": "Five jhanic factors",
+      "meaning": "The balanced mental qualities held together during jhana, compared to five balls kept smoothly in the air."
+    }
+  ],
+  "crossStreamParallels": [
+    "Every balance skill—riding a bike, juggling, flying—improves through calm recovery after a wobble, not through getting angry at gravity."
+  ],
+  "keyTakeaway": "Don't be discouraged when jhana slips; like juggling balls or balancing on a seal's nose, you just spot the distraction and calmly pick it back up.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Juggling Act of Jhana",
+    "caption": "Balance, slip, learn, and restart calmly.",
+    "nodes": [
+      {
+        "label": "Five Factors Up",
+        "description": "Balanced factors hold concentration steady.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Distraction Hits",
+        "description": "Pain, noise, fatigue, or even joy tips the balance.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Spot the Cause",
+        "description": "Use mastery steps without frustration.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Pick Up Again",
+        "description": "Re-enter more smoothly with practice.",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

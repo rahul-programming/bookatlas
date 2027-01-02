@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-132",
+  "order": 132,
+  "headline": "Glossary P: Pain, Perception, and Piti",
+  "sectionScope": "Index — P",
+  "content": "### Learning How the Mind Shapes Experience\n\nThe P entries look closely at how feeling and perception work in everyday life and deep calm. ==Even physical pain softens when you meet it with steady awareness instead of fear.==\n\n- Pain: met with metta or gentle investigation rather than resistance.\n- Perception: seen as shifting and selfless across the jhanas.\n- Piti (joy): the bright, uplifting energy of early concentration.\n- Three poisons: greed, hatred, and delusion—the roots of unease.\n\n### Grounded in Classic Sources\n\nBhante G. also points to the Path of Purification (Visuddhimagga), the puddles metaphor, and real-world teaching with prison inmates. ==Preconceptual awareness lets you touch life directly before old labels take over.==",
+  "keyTerms": [
+    {
+      "term": "Piti",
+      "meaning": "A bright, refreshing joy or zest that arises naturally as concentration deepens."
+    },
+    {
+      "term": "Three poisons",
+      "meaning": "Greed, hatred, and delusion—the three mental roots that keep suffering going."
+    }
+  ],
+  "crossStreamParallels": "Watching perception change is like realizing a puddle only reflects the sky for a moment—it never owns the clouds passing across it.",
+  "keyTakeaway": "Direct awareness helps you see how perception colors pain, making room for piti and freedom from the three poisons.",
+  "diagram": {
+    "type": "flow",
+    "title": "Seeing Through Perception",
+    "nodes": [
+      {
+        "label": "Notice Sensation",
+        "description": "Feel pain or pleasure directly before labeling it.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "See Perception Shift",
+        "description": "Watch how the mind adds stories, likes, and dislikes.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Release the Poisons",
+        "description": "Let greed, hatred, and delusion loosen their grip.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

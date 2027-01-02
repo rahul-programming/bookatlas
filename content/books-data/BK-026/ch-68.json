@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-68",
+  "order": 68,
+  "headline": "A Baby's First Steady Steps Toward Stillness",
+  "sectionScope": "Chapter 9 — Access Concentration (Overview)",
+  "content": "### Standing Up Before You Walk\n\nRight before full jhana sits a doorway called access concentration. You will not find that exact phrase in the early Pali texts, yet it usefully names the quiet threshold just prior to absorption. ==Bhante G. compares it to a baby's soft, shaky legs learning to stand—strong enough to lift up briefly, though he still tumbles back down.==\n\n### Putting the Hindrances to Sleep\n\nYou spend real time training right here, using mindfulness to gently step aside from each hindrance and place it on hold. Repeat that patiently and the hindrances eventually \"go to sleep.\" Because they are simply old habits, replacing them with mindfulness weakens them naturally.\n\nIn access concentration, healthy qualities begin blooming in their place:\n\n- Generosity and loving-friendliness\n- Compassion and joy\n- ==Steady happiness and growing concentration that prepare the mind for jhana.==",
+  "keyTerms": [
+    {
+      "term": "Access concentration",
+      "meaning": "The threshold state just before full jhana, where hindrances are held at bay while mindfulness builds strength."
+    }
+  ],
+  "crossStreamParallels": "Like a runner warming up and finding an easy stride before a sprint, access concentration builds stability before deep absorption.",
+  "keyTakeaway": "Access concentration is the shaky-yet-promising doorway before jhana where mindfulness repeatedly puts the hindrances on hold until positive qualities flourish.",
+  "diagram": {
+    "type": "flow",
+    "title": "Training in Access Concentration",
+    "nodes": [
+      {
+        "label": "Apply Mindfulness",
+        "description": "Step aside from each hindrance and place it on hold.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Hindrances Sleep",
+        "description": "Old reactive habits weaken through patient repetition.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Positive Qualities Rise",
+        "description": "Kindness, joy, happiness, and steady focus take root.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

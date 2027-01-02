@@ -1,0 +1,51 @@
+{
+  "id": "BK-026-ch-47",
+  "order": 47,
+  "headline": "Why Concentration and Wisdom Work as a Team",
+  "sectionScope": "Concentration & Insight — Uprooting Ignorance",
+  "content": "### Starving Ignorance at the Source\n\nAll ten fetters boil down to three deep roots: greed, hatred, and delusion. Of the three, delusion—or ignorance—is the deepest. The good news is that ignorance cannot survive on its own. It needs steady food, and its main food is the five hindrances.\n\n### The Step-by-Step Team Effort\n\nBhante G. lays out the clear teamwork between jhana and wisdom:\n\n- Temporarily restrain the hindrances so the mind can enter jhana.\n- Notice how calm concentration weakens greed, the main cause of suffering.\n- Direct that steady jhanic mind toward wisdom—seeing reality deeply.\n- Let concentration and wisdom join forces to uproot both the hindrances and the fetters.\n\n==Once the hindrances and fetters are cleared away, pulling ignorance out by the roots becomes straightforward.== This is why the Buddha said, ==\"Concentrated mind sees things as they really are.\"== In that state, peace, happiness, and mental health work at their very best.",
+  "keyTerms": [
+    {
+      "term": "Three underlying tendencies",
+      "meaning": "Greed, hatred, and delusion—the core roots behind all ten fetters."
+    },
+    {
+      "term": "Delusion (ignorance)",
+      "meaning": "The deepest tendency of not seeing reality clearly, kept alive by the nourishment of the hindrances."
+    }
+  ],
+  "crossStreamParallels": [
+    "In attention science, a calm, uncluttered mind processes information with far less bias and emotional distortion than a stressed, scattered one."
+  ],
+  "keyTakeaway": "Concentration weakens greed and steadies the mind; paired with wisdom, it starves and uproots ignorance completely.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Jhana Destroys Ignorance",
+    "caption": "The partnership between steady concentration and clear wisdom.",
+    "nodes": [
+      {
+        "label": "Restrain Hindrances",
+        "description": "Cut off the food that keeps ignorance alive.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Enter Jhana",
+        "description": "Build calm concentration that weakens greed and lifts mental health.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Gain Wisdom",
+        "description": "Use steady focus to see reality at its deepest level.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Uproot Ignorance",
+        "description": "Wisdom and concentration together clear hindrances and fetters.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

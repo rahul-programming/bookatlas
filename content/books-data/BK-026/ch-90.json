@@ -1,0 +1,42 @@
+{
+  "id": "BK-026-ch-90",
+  "order": 90,
+  "headline": "The Seventh Factor: Steady Balance in Every Weather",
+  "sectionScope": "The Seven Factors of Awakening — Equanimity",
+  "content": "### Seeing Things Simply as They Are\n\nOut of concentration arises equanimity. When you directly see that body and mind—past, present, and future—are changing, unsatisfactory, and selfless, the mind stops leaning toward one state and pushing away another. ==Good, bad, or neutral, everything appears simply as shifting reality.==\n\n### Balance That Sharpens Urgency\n\nEquanimity does not make you sleepy or indifferent. ==It sparks a quiet spiritual urgency to look even closer at how both wonderful and terrible thoughts keep changing.==",
+  "keyTerms": [
+    {
+      "term": "Equanimity (upekkha)",
+      "meaning": "The seventh factor of awakening: an unshakeable, balanced viewpoint that meets pleasant, unpleasant, and neutral states equally."
+    }
+  ],
+  "crossStreamParallels": [
+    "Emotional balance works like a ship's keel—it keeps you steady in calm and rough water alike without numbing your awareness."
+  ],
+  "keyTakeaway": "Equanimity isn't cold detachment; it is an imperturbable balance that lets you see both highs and lows as passing change.",
+  "diagram": {
+    "type": "flow",
+    "title": "Balanced Vision",
+    "caption": "From steady concentration to unshakeable equanimity.",
+    "nodes": [
+      {
+        "label": "See All Three Marks",
+        "description": "Recognize change, tension, and no-self across time.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Drop Leaning",
+        "description": "Meet good, bad, and neutral thoughts alike.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Sharper Practice",
+        "description": "Channel calm balance into deeper mindfulness.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

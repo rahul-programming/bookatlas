@@ -1,0 +1,52 @@
+{
+  "id": "BK-026-ch-99",
+  "order": 99,
+  "headline": "You Do Not Need to Leave Jhana to See Clearly",
+  "sectionScope": "Chapter 12 — Coming Out of Jhana to Practice Vipassana",
+  "content": "### The Real Question About Concentration\n\nMany teachers say you must step out of jhana before you can practice vipassana. Bhante G. asks a simpler, more direct question: can your concentration see things as they really are right now? If the answer is no, then you are only in absorption without mindfulness—wrong jhana—and stepping out makes sense. ==If your mind can see things as they truly are inside jhana, there is no reason to leave it.==\n\n### Staying With the Clear Lens\n\nIn right jhana, mindfulness stays bright and alert. You can see the three marks directly in your experience:\n\n- Impermanence (anicca): everything shifts and fades.\n- Suffering (dukkha): clinging to change brings unease.\n- Selflessness (anatta): nothing carries a fixed owner.\n\nThe suttas show the Buddha using fourth jhana itself—not stepping outside it—to gain deep insight and destroy his defilements. If you can already glimpse truth in access concentration, right jhana makes that view even steadier and sharper. ==Stepping out of jhana only weakens your calm and invites the hindrances back in.== So stay inside right jhana and let that bright, quiet mind do the seeing.",
+  "keyTerms": [
+    {
+      "term": "Right jhana",
+      "meaning": "Deep concentration paired with active mindfulness that can see reality clearly while inside the state."
+    },
+    {
+      "term": "Access concentration",
+      "meaning": "Steady, quiet focus just before full jhana where insight is already possible, though less powerful than in full jhana."
+    }
+  ],
+  "crossStreamParallels": "Stepping out of right jhana to look for truth is like putting down a sharp pair of reading glasses because you think you can read fine print better without them.",
+  "keyTakeaway": "If mindfulness is alive inside jhana, you can see impermanence, suffering, and selflessness directly there—leaving jhana only lets the hindrances creep back.",
+  "diagram": {
+    "type": "flow",
+    "title": "Checking Whether to Stay in Jhana",
+    "nodes": [
+      {
+        "label": "Ask One Question",
+        "description": "Can this concentrated mind see things as they really are?",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "No: Wrong Jhana",
+        "description": "Mindfulness is missing, so step out and re-establish awareness.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Yes: Right Jhana",
+        "description": "Stay inside and watch the three marks with full clarity.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Test Your Focus Gently",
+      "steps": [
+        "When your mind grows very calm and steady, stay right where you are.",
+        "Notice softly whether your breath or feeling is changing moment by moment.",
+        "If clarity is alive, let insight happen inside the calm rather than forcing yourself out."
+      ]
+    }
+  ]
+}

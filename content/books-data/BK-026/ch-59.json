@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-59",
+  "order": 59,
+  "headline": "Rapture, Shade, and Dropping Normal Thought",
+  "sectionScope": "Chapter 8 — The First Jhana",
+  "content": "### When the Mind Sinks Into the Breath\n\nStepping into the first jhana brings a sharp break from everyday thinking. Your mind drops straight into the breath and rests there. The breath is still present, only now it feels like a faint after-image rather than a physical thing. ==The outside world and bodily pain fade into the background, while wandering thoughts stop and only gentle goodwill remains.==\n\n### Rapture vs. Happiness\n\nIn this first state, rapture (joy), bliss (happiness), and one-pointedness fill the mind:\n\n- Rapture (joy): A leaping, sparkling energy—sometimes flashes, showers, or goosebumps across the skin.\n- Bliss (happiness): A steadier, gentler warmth and lasting satisfaction that settles in right alongside joy.\n- The Buddha's desert simile: A parched traveler soaking in cool water feels rapture; relaxing in the shade afterward feels happiness.\n\n==At first this state arrives as a brief flash, then gradually lengthens until you can enter it at will.== Here, joy leads the way, and soon you are ready to let even more go.",
+  "keyTerms": [
+    {
+      "term": "Rapture (joy)",
+      "meaning": "The lively, elated energy of the first jhana—like drinking and bathing in cool water after crossing a desert."
+    },
+    {
+      "term": "Bliss (happiness)",
+      "meaning": "The calmer, sustained satisfaction that follows rapture—like resting in cool tree shade."
+    }
+  ],
+  "crossStreamParallels": "Psychologists distinguish high-energy excitement from calm contentment; Bhante G. shows the exact same pairing inside deep meditative absorption.",
+  "keyTakeaway": "In the first jhana, wandering thoughts and pain recede while lively rapture and steady happiness fill the mind, ready to be sustained over time.",
+  "diagram": {
+    "type": "flow",
+    "title": "Inside the First Jhana",
+    "nodes": [
+      {
+        "label": "Break With Thought",
+        "description": "World and pain recede; mind sinks gently into the breath.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Rapture (Joy)",
+        "description": "Sparkling waves of elation, like cool water in a desert.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Bliss (Happiness)",
+        "description": "Warm, lasting ease, like resting in the shade.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

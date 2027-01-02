@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-124",
+  "order": 124,
+  "headline": "Index Guide: Letter D",
+  "sectionScope": "Index — Topics Starting with D",
+  "content": "### Facing Difficulty and Finding the Dhamma\n\nThe D section points to the shadows we work through and the teaching that lights the way out. ==Looking squarely at doubt, desire, and delusion takes away their hidden power.==\n\n- Obstacles and habits: defilements and \"burning them up,\" delusion, desire, craving, distractions, doubt, death, and dukkha (suffering).\n- Core teachings and figures: the Dhamma, Dhammapada, dependent origination, noble disciples, the Dhamma-follower (wisdom-follower), and cautionary stories like Devadatta.\n- Useful metaphors and reminders: the dirty rag simile, suspending disbelief, and setting clear intentions before sitting.\n\n==Every difficult entry under D has a clear, practical answer inside the Dhamma.==",
+  "keyTerms": [
+    {
+      "term": "Dependent origination",
+      "meaning": "The teaching explaining how suffering arises through linked causes and conditions—and ends when those conditions stop."
+    }
+  ],
+  "crossStreamParallels": "Naming a hindrance like doubt or desire is like turning on the porch light when you hear a noise—half the fear disappears right away.",
+  "keyTakeaway": "The D entries map both the core difficulties (defilements, doubt, desire, dukkha) and the steady Dhamma tools that dissolve them.",
+  "diagram": {
+    "type": "flow",
+    "title": "Themes Across Letter D",
+    "nodes": [
+      {
+        "label": "Difficulties",
+        "description": "Doubt, desire, delusion, and dukkha.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Dhamma Lens",
+        "description": "Dependent origination and honest reflection.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Burning Up Habits",
+        "description": "Noble disciples clear defilements directly.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

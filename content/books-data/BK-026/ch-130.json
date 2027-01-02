@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-130",
+  "order": 130,
+  "headline": "Glossary L: Liberation, Light, and Loving-Friendliness",
+  "sectionScope": "Index — L",
+  "content": "### Brightening the Heart and Mind\n\nThe L entries connect everyday kindness with the deepest calm in Buddhism. ==Luminosity is already the natural brightness of a quiet, uncluttered mind.==\n\n- Labeling and learning signs: simple tools that help focus settle.\n- Light and sparks of brightness: calm inner signs that appear as the mind quiets.\n- Right livelihood: earning a living without causing harm.\n- Loving-friendliness (metta): warmth carried into thought, speech, and action.\n\n### Where Kindness Leads\n\n==Liberation grows quietly when steady concentration and loving-friendliness work side by side.==",
+  "keyTerms": [
+    {
+      "term": "Luminosity",
+      "meaning": "The clear, bright quality of mind revealed when greed, anger, and confusion settle down."
+    },
+    {
+      "term": "Loving-friendliness (metta)",
+      "meaning": "A warm, steady wish for yourself and all beings to be safe, peaceful, and happy."
+    }
+  ],
+  "crossStreamParallels": "Inner luminosity is like sunlight behind thin clouds: you do not have to manufacture the sun—only let the clouds drift apart.",
+  "keyTakeaway": "Honest living, simple labeling, and warm metta clear the mind so its natural brightness and freedom can shine through.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Daily Kindness to Liberation",
+    "nodes": [
+      {
+        "label": "Right Livelihood",
+        "description": "Live and work gently without adding harm.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Loving-Friendliness",
+        "description": "Warm the heart in thought, word, and daily action.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Luminosity & Freedom",
+        "description": "Rest in a clear, quiet mind ready for liberation.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "BK-026-ch-02",
+  "order": 2,
+  "headline": "Why Mindfulness and Concentration Are One Team",
+  "sectionScope": "Preface",
+  "content": "### Writing for Ordinary People\n\nWhen insight meditation (vipassana) and mindfulness reached the West in the 1970s, they took off quickly. By the 1980s, students wanted a clear guide, not dense academic prose. That is why Bhante Gunaratana wrote Mindfulness in Plain English—a practical how-to book for everyday people.\n\nDeep concentration meditation (shamatha), however, got left behind. Many folks treated it like a kind of meditators' Olympics, something meant only for monks in quiet caves. ==Bhante G. pushes back warmly against that myth: deep concentration is meant for ordinary people living busy lives.==\n\n### Two Halves of One Path\n\nToday, interest in concentration is growing again, and that matters because shamatha and vipassana were never rivals. Over two thousand years, teachers described them as parallel paths because both work—and they work best side by side. In truth, the Buddha taught just one meditation path with one set of tools for ending suffering.\n\n### How to Use This Handbook\n\nThis book assumes you have read Mindfulness in Plain English or something like it and already have a gentle mindfulness habit. ==Now it walks you step by step into the next stage—beyond mindfulness.== Along the way, keep a few simple guides in mind:\n\n- Treat the book as a practical handbook, not a textbook to memorize\n- Expect plain-English quotes from the Pali suttas without heavy academic endnotes\n- Use the glossary at the back as a built-in review of every core term\n\nBhante G. closes with heartfelt thanks to John Peddicord, Josh Bartok, and the many friends and monastics who helped shape this clear, welcoming guide.",
+  "keyTerms": [
+    {
+      "term": "Vipassana",
+      "meaning": "Insight meditation that helps you see life clearly as it actually unfolds."
+    },
+    {
+      "term": "Shamatha",
+      "meaning": "Calm, deep concentration meditation that steadies and quiets the mind."
+    },
+    {
+      "term": "Pali suttas",
+      "meaning": "The oldest recorded discourses of the Buddha, quoted in plain English throughout the book."
+    }
+  ],
+  "crossStreamParallels": "Modern attention training makes the same distinction between open awareness and focused concentration, finding that both skills reinforce each other.",
+  "keyTakeaway": "Concentration and mindfulness are not separate tracks for experts and beginners; they are one unified path meant for everyday people.",
+  "diagram": {
+    "type": "cycle",
+    "title": "One Unified Meditation Path",
+    "nodes": [
+      {
+        "label": "Mindfulness (Vipassana)",
+        "description": "Bare, honest awareness of what is happening right now.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Concentration (Shamatha)",
+        "description": "Steady, quiet focus that gathers and calms the mind.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Freedom from Suffering",
+        "description": "Clear seeing and deep peace working together as one tool.",
+        "color": "#D99B52"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

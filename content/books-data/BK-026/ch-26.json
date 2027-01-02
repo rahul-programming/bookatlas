@@ -1,0 +1,105 @@
+{
+  "id": "BK-026-ch-26",
+  "order": 26,
+  "headline": "Cultivating Friendliness Toward Different Types of People",
+  "sectionScope": "Chapter 4 — Cultivating Friendliness Toward Different Types of People",
+  "content": "### Five Traditional Analogies for Hard People\n\nIt is easy to feel warm toward people who treat us nicely. The real training starts when someone tests our patience. To help us find honest reasons to care, the Buddha's disciple Venerable Sariputta offered vivid images for five kinds of people:\n\n- Rough deeds, bad manners (the dirty rag): Picture a monk finding a filthy rag on the road. Instead of throwing it away in disgust, he dusts it off, washes it clean, and turns it into a patch or doormat. Layers of dirt are like harsh childhoods, mistreatment, or painful conditioning. Forgive what you cannot see, offer compassion for their suffering, and if nothing changes, stay balanced with equanimity.\n- Foul words, good deeds (the algae-covered pond): Someone may curse at you while stepping in to save you from a mistake. Like clearing floating moss away to reach cool, clean water underneath, look past the rough words and appreciate the generous heart doing real good.\n- Bad words and bad deeds, with a spark of kindness (the puddle in a cow's footprint): A parched traveler kneels carefully to sip a tiny bit of water without stirring up the mud. Even a deeply troubled person shows occasional moments of kindness—focus gently on that small spark and leave the mud alone.\n- Bad words, bad deeds, and no visible goodness (the sick traveler on a lonely road): Imagine a dying person in the blazing sun with no water, shelter, or doctor nearby. Your heart melts with pity even without expecting thanks. Recognize that harmful behavior hurts that person most of all, now and later, and wish for their suffering to ease.\n- Sweet thoughts, kind words, and pure deeds: This fifth person is naturally easy to love. Still, offering metta mindfully keeps gratitude awake and steady.\n\n### Making Peace Across Every Boundary\n\n==Practicing equal loving-friendliness toward all five types asks real sacrifice—letting go of pride, comfort, and old grudges.== Yet the purpose is very practical: calm your own mind and body, heal your surroundings, and help others feel safe around you.\n\nBhante G. shares a moving letter from a prison inmate who watched others jeer whenever a guard walked by. The inmate reminded them that the guard was a human being too, not just a uniform. ==Hate hides the person inside the uniform, while metta lets us see one another clearly again.==\n\n### Universal Goodwill Without Borders\n\nMetta is never just something you think on a cushion. Let it shine through how you listen, help others, and celebrate their success. When anger and jealousy fade, security and joy quietly grow in their place. Like the sun, loving-friendliness shines past every border:\n\n- Past religion, culture, and language\n- Past geography and nationality\n- Past personal likes, dislikes, and old wounds\n\nMy enemy's pain is my pain; if he is peaceful, I am peaceful. None of us can stand completely alone, and because we are all different, loving-friendliness is the common thread that holds us together. Cultivating it unconditionally makes our own hearts lighter and gives everyone around us room to breathe.\n\n### Putting the Analogies to Work\n\nWhen you remember someone difficult today, pause and quietly match the situation to one of the images above. Do not force fake warmth or excuse harmful actions. Simply look for the hidden dirt of conditioning, the clear water beneath harsh words, the tiny spark of decency, or the illness of deep suffering. That honest shift of view softens resentment immediately, protecting your own peace of mind while opening practical ways to act with steadiness, patience, and genuine care in every relationship you meet.",
+  "keyTerms": [
+    {
+      "term": "Dirty rag analogy",
+      "meaning": "Seeing rough, harmful behavior as layers of painful conditioning that can be looked past with compassion and forgiveness."
+    },
+    {
+      "term": "Algae-covered pond",
+      "meaning": "Looking past someone's foul or harsh speech to appreciate the clean, helpful actions underneath."
+    },
+    {
+      "term": "Cow's footprint puddle",
+      "meaning": "Gently noticing the rare flicker of goodness in a troubled person without stirring up their negative habits."
+    },
+    {
+      "term": "Sick traveler analogy",
+      "meaning": "Meeting someone with no obvious goodness with compassion for the deep suffering they create for themselves."
+    }
+  ],
+  "crossStreamParallels": [
+    "Conflict resolution shows that perspective-taking—separating a person's humanity from their behavior—reduces escalation without excusing harm."
+  ],
+  "keyTakeaway": "Every difficult person carries hidden conditioning, rough edges, or deep pain; seeing them with honest analogies turns resentment into calm compassion.",
+  "diagram": {
+    "type": "flow",
+    "title": "Finding a Reason for Metta",
+    "caption": "Practical lenses for softening resentment toward difficult people.",
+    "nodes": [
+      {
+        "label": "Dirty Rag",
+        "description": "See bad deeds as layers of painful past conditioning.",
+        "color": "#64748b"
+      },
+      {
+        "label": "Algae Pond",
+        "description": "Brush aside harsh words to honor helpful actions.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Tiny Puddle",
+        "description": "Sip the small flicker of kindness; leave the mud alone.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Sick Traveler",
+        "description": "Feel compassion for suffering without needing gratitude.",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Sariputta's Five Types of People",
+      "caption": "Traditional images that help grow loving-friendliness toward everyone.",
+      "headers": [
+        "Type of Person",
+        "Analogy",
+        "Helpful Way to Look"
+      ],
+      "rows": [
+        [
+          "Bad deeds, rough manners",
+          "Dirty rag on the road",
+          "Consider hidden conditioning; offer forgiveness and balance"
+        ],
+        [
+          "Foul words, good deeds",
+          "Pond covered with algae",
+          "Brush past rough words to appreciate the kindness underneath"
+        ],
+        [
+          "Bad words & deeds, rare kindness",
+          "Water in a cow's footprint",
+          "Focus gently on the spark of good; leave the mud undisturbed"
+        ],
+        [
+          "Bad words & deeds, no visible good",
+          "Sick traveler with no help",
+          "See how deeply their own hatred hurts them; wish them relief"
+        ],
+        [
+          "Sweet thoughts, words, and deeds",
+          "Easy, ideal friend",
+          "Offer warm goodwill mindfully and steadily"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Look Inside the Uniform",
+      "steps": [
+        "Think of one mildly frustrating person you see regularly—maybe a coworker, driver, or clerk.",
+        "Pick the analogy that fits best: conditioning (dirty rag), rough words over good intent (algae pond), a small spark of decency (footprint puddle), or inner suffering (sick traveler).",
+        "Silently wish them peace and relief from stress, noticing how your own shoulders soften when you see the human behind the behavior."
+      ]
+    }
+  ]
+}

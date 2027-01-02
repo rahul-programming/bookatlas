@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-08",
+  "order": 8,
+  "headline": "Putting Old Mental Habits to Sleep",
+  "sectionScope": "Chapter 2: How Do We Get There?",
+  "content": "### Habits, Not Who You Are\n\nWe do not leap into deep concentration overnight; we walk there gently by loosening bothersome habits until they drift off to sleep. Those habits look familiar:\n\n- Fear and everyday anxiety\n- Sudden rage or irritation\n- Greed and quiet shame\n\nThey feel so natural that we assume they belong to us—or even that we need them to survive. ==We worry that without constant anxious thinking we would be foolish, or without strong emotion we would turn into robots.==\n\n### An Upward Spiral\n\nIn reality, those states are only stubborn habits. With simple skills, you can put them on pause for a while. While they nap, you taste the bright, joyful calm resting underneath all that mental clutter.\n\n==Then you carry a piece of that calm back into ordinary life, which weakens the old habits even further.== Deeper peace invites deeper insight, and deeper insight softens the habits again—creating a gentle upward spiral that starts right where you sit today.",
+  "keyTerms": [
+    {
+      "term": "Suspension",
+      "meaning": "Temporarily putting heavy mental habits to sleep so you can experience the calm mind underneath."
+    },
+    {
+      "term": "Upward spiral",
+      "meaning": "The self-reinforcing loop where calm deepens insight and insight further weakens stressful habits."
+    }
+  ],
+  "crossStreamParallels": "Habit psychology shows that once you step outside an automatic reaction even briefly, you regain choice and weaken the loop over time.",
+  "keyTakeaway": "Stressful emotions are learned habits, not your true identity; pausing them lets your natural calm grow into an upward spiral.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Upward Spiral of Calm and Insight",
+    "nodes": [
+      {
+        "label": "Pause Old Habits",
+        "description": "Use simple skills to let hindrances rest.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Taste Luminous Calm",
+        "description": "Experience the bright peace underneath noise.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Carry Peace Home",
+        "description": "Bring calm to daily life and weaken habits further.",
+        "color": "#5BA88E"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

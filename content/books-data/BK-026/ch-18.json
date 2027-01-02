@@ -1,0 +1,50 @@
+{
+  "id": "BK-026-ch-18",
+  "order": 18,
+  "headline": "Restraining the Senses",
+  "sectionScope": "Chapter 3 — Restraining the Senses",
+  "content": "### Watching, Not Closing Your Eyes\n\nRestraining the senses is part of ethical living, but it does not mean walking around with shut eyes, plugged ears, or a pinched nose. Bhante G. jokes that if blocking out sights and sounds made the mind pure, blind and deaf people would automatically be enlightened! We are still human, and we still see, hear, smell, taste, and touch.\n\nReal restraint is about how you look and listen. When you meet someone, do not latch onto details of gender, looks, voice, or posture to stir up fantasy or judgment. ==Our six senses are like hungry animals always searching outside us for something to chew on.==\n\n### Starving Craving at the Root\n\nObjects in the world do not create craving all by themselves. Craving starts when we meet a sight, sound, or thought and chew on it carelessly. Instead, bring mindful attention back to your body and simply note the contact as it arises.\n\nIn the Fire Sermon, the Buddha compares our senses to a fire burning with craving. Alongside craving sits ignorance, and together they drive most of our suffering. Early in meditation, we practice noticing two everyday triggers:\n\n- Covetousness—wanting what other people have\n- Disappointment—feeling let down by what life gives us\n- The habit of gluing onto thoughts and feelings\n\n==Here the world we work with is our own inner world: we watch the mind try to cling, hold it gently in awareness, and let it fade away.==",
+  "keyTerms": [
+    {
+      "term": "Sense restraint",
+      "meaning": "Meeting sights, sounds, smells, tastes, touches, and thoughts mindfully without feeding craving or judgment."
+    },
+    {
+      "term": "Covetousness",
+      "meaning": "Envious desire—feeling that if someone else has something, you ought to have it too."
+    },
+    {
+      "term": "Fire Sermon",
+      "meaning": "A famous teaching of the Buddha comparing the craving-driven senses to being on fire."
+    }
+  ],
+  "crossStreamParallels": [
+    "In attention science, limiting impulsive stimulus-chasing protects emotional balance and strengthens voluntary focus."
+  ],
+  "keyTakeaway": "Sense restraint is not shutting down your senses; it is simply declining to feed craving when pleasant or unpleasant moments appear.",
+  "diagram": {
+    "type": "flow",
+    "title": "Two Ways to Meet Sense Contact",
+    "caption": "Mindful noting breaks the chain before craving takes fire.",
+    "nodes": [
+      {
+        "label": "Sense Contact",
+        "description": "A sight, sound, smell, taste, touch, or thought appears.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Mindful Note",
+        "description": "Return attention to the body and recognize contact plainly.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Craving Fades",
+        "description": "Without careless feeding, the urge to cling dissolves.",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

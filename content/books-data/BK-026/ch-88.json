@@ -1,0 +1,42 @@
+{
+  "id": "BK-026-ch-88",
+  "order": 88,
+  "headline": "The Fifth Factor: Cooling the Mind's Fevers",
+  "sectionScope": "The Seven Factors of Awakening — Tranquility",
+  "content": "### Safe and Settled\n\nOut of joy comes tranquility. ==That cool, refreshing joy relaxes both body and mind until you feel genuinely safe and at ease.==\n\n### Temporary Peace That Lasts\n\nAnger cools down, lust fades, and sorrow, worry, and jealousy lose their sting. ==Even before the final goal arrives, this deep stillness begins to soak into your ordinary life.==",
+  "keyTerms": [
+    {
+      "term": "Tranquility (passaddhi)",
+      "meaning": "The fifth factor of awakening: deep bodily and mental calm that cools emotional heat and eases tension."
+    }
+  ],
+  "crossStreamParallels": [
+    "Physiological relaxation acts as a buffer: when the body settles, reactive stress patterns lose their fuel."
+  ],
+  "keyTakeaway": "Tranquility grows from cool joy, quieting emotional fevers and bringing a steady sense of safety into both sitting and daily life.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Joy to Stillness",
+    "caption": "Tranquility cools the reactive mind.",
+    "nodes": [
+      {
+        "label": "Cool Joy",
+        "description": "Refreshing gladness without agitation.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Body & Mind Relax",
+        "description": "Tension, fear, and restlessness settle down.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Steady Safety",
+        "description": "Peace begins pervading daily life.",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

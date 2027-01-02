@@ -1,0 +1,57 @@
+{
+  "id": "BK-026-ch-106",
+  "order": 106,
+  "headline": "Same Two Factors, Subtler Objects",
+  "sectionScope": "Chapter 13 — The Four Aruppas",
+  "content": "### Beyond Material Form\n\nThe four immaterial jhanas are called aruppas—peaceful states that step completely past material form (rupa). Instead of numbers, they are named after what the mind rests on:\n\n- The base of boundless space.\n- The base of boundless consciousness.\n- The base of voidness (nothingness).\n- The base of neither perception nor non-perception.\n\nThey are called formless because you leave behind every trace of material perception—even the subtle mental image of your meditation object. ==They also match the quiet, immaterial planes of existence described in the teachings.==\n\n### A Different Way to Climb\n\nIn the first four jhanas, you climbed by dropping coarser mental factors one by one. In the aruppas, that formula stops changing. All four formless states keep the exact same two factors as the fourth jhana: one-pointedness and neutral feeling. ==You move higher by switching to a subtler object of focus, not by removing mental factors.==",
+  "keyTerms": [
+    {
+      "term": "Aruppas",
+      "meaning": "The four formless or immaterial jhanas that transcend all perceptions of material form."
+    },
+    {
+      "term": "Neutral feeling",
+      "meaning": "A feeling that is neither painful nor pleasant, present along with one-pointedness across the fourth jhana and all four aruppas."
+    }
+  ],
+  "crossStreamParallels": "Moving through the four aruppas is like keeping the exact same steady camera lens while aiming it at wider, quieter, and more refined horizons.",
+  "keyTakeaway": "All four immaterial jhanas share the same two factors as the fourth jhana—one-pointedness and neutral feeling—and climb higher simply by refining the object.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Four Formless Bases",
+    "nodes": [
+      {
+        "label": "Boundless Space",
+        "description": "Drop the form object; rest in limitless space.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Boundless Consciousness",
+        "description": "Focus on the awareness knowing that infinite space.",
+        "color": "#6366f1"
+      },
+      {
+        "label": "Voidness",
+        "description": "Rest gently on the absence: nothing is there.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Neither Perception",
+        "description": "Subtle stillness beyond coarse perception or none.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Material Jhanas vs. Immaterial Aruppas",
+      "headers": ["Stage", "How You Advance", "Active Factors"],
+      "rows": [
+        ["1st to 4th Jhana", "Drop coarser jhanic factors", "Progressively narrows to two factors"],
+        ["4th Jhana & 4 Aruppas", "Shift to a subtler meditation object", "Same two: one-pointedness and neutral feeling"]
+      ]
+    }
+  ],
+  "exercises": []
+}

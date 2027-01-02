@@ -1,0 +1,48 @@
+{
+  "id": "BK-026-ch-115",
+  "order": 115,
+  "headline": "Stream Entry: Crossing Beyond Doubt",
+  "sectionScope": "Chapter 14 — Stream Entry",
+  "content": "### Clearing the First Three Fetters\n\nThe first supramundane jhana breaks the first three fetters:\n\n- Belief in a permanent, separate self.\n- Skeptical doubt about the path.\n- Attachment to rites and rituals as a shortcut to freedom.\n\nIf you lead with faith, doubt goes first; if you lead with wisdom, the illusion of a fixed self goes first. Either way, all three fall away cleanly.\n\n### The Path Phase: Seeing for Yourself\n\nIn the path phase of stream entry, you do not just believe the Dhamma—you understand and fathom it firsthand. Earlier, the joy of the second jhana kept doubt quietly at bay. Now doubt disappears without a trace. You stand firmly on your own two feet in the teaching, free from confusion about the Buddha, Dhamma, Sangha, or morality. ==You also see that no outer ritual ever unlocked this clarity—only honest practice and right concentration did.==\n\n### The Fruition Phase: No Fixed Self\n\nFruition arrives when belief in a permanent self gives way. A faint habit of saying \"I\" may linger, yet you no longer take it seriously. Deep confidence blooms—confidence that freedom is real and that others have walked this road before you. You watch the five aggregates (form, feeling, perception, thoughts, and consciousness) rise and pass away with changing conditions. Seeing the endless cycle of birth and death clearly sparks a healthy urgency. ==You no longer want to drift in samsara—you want real freedom from suffering.==",
+  "keyTerms": [
+    {
+      "term": "Five aggregates",
+      "meaning": "Form, feeling, perception, thoughts, and consciousness—the shifting bundles we mistake for a fixed self."
+    },
+    {
+      "term": "Rites and rituals",
+      "meaning": "Outer ceremonies mistaken for a path to awakening without inner transformation."
+    }
+  ],
+  "crossStreamParallels": "Reaching stream entry is like stepping onto a river current headed straight for the ocean: you still have swimming to do, but you can never be swept back to the wrong bank.",
+  "keyTakeaway": "Stream entry destroys doubt, ritualism, and the myth of a fixed self, leaving unshakable confidence in the path and a clear urgency to finish it.",
+  "diagram": {
+    "type": "flow",
+    "title": "Stream Entry Unfolding",
+    "nodes": [
+      {
+        "label": "Doubt Vanishes",
+        "description": "Direct seeing replaces old confusion.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Rituals Dropped",
+        "description": "Only practice—not ceremony—frees the mind.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Self-View Breaks",
+        "description": "The five aggregates are seen as changing.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Steady Urgency",
+        "description": "Confidence sparks determination for liberation.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

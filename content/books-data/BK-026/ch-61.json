@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-61",
+  "order": 61,
+  "headline": "When Even Joy Feels Too Busy",
+  "sectionScope": "Chapter 8 — The Third Jhana",
+  "content": "### Trading Excitement for Deep Calm\n\nIt sounds surprising to get tired of joy, yet that is exactly what happens here. Compared with quiet bliss and one-pointedness, rapture starts to feel a bit too excited and coarse—still tied to the busy sensory world. ==As equanimity grows, you gently stop clinging even to peak joy, and it fades away on its own.==\n\n### Bliss Through Every Cell\n\nOnce that restless sparkle settles, refined happiness floods the entire body:\n\n- The body rests completely still while breathing turns remarkably soft.\n- Inner confidence, mindfulness, and concentration grow noticeably stronger.\n- ==The outer world may disappear, yet a warm, peaceful sense of the body stays fully alive.==",
+  "keyTerms": [
+    {
+      "term": "Equanimity",
+      "meaning": "Balanced, steady even-mindedness that lets go of even exciting joy without pushing it away."
+    },
+    {
+      "term": "Third jhana",
+      "meaning": "A deeply settled state where coarse rapture fades and refined, full-body happiness fills the still mind and body."
+    }
+  ],
+  "crossStreamParallels": "Like shifting from a lively celebration to a quiet evening by the fireplace, deeper satisfaction often arrives when excitement softens into calm.",
+  "keyTakeaway": "In the third jhana, exciting rapture gives way to equanimity and refined, full-body happiness paired with stillness and gentle breathing.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Rapture to Refined Bliss",
+    "nodes": [
+      {
+        "label": "Joy Feels Coarse",
+        "description": "Excitement is seen as subtly tied to sensory restlessness.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Equanimity Grows",
+        "description": "Balanced letting-go allows rapture to fade naturally.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Full-Body Bliss",
+        "description": "Subtle happiness fills every cell with deep stillness.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

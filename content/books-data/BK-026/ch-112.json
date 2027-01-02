@@ -1,0 +1,59 @@
+{
+  "id": "BK-026-ch-112",
+  "order": 112,
+  "headline": "Crossing Over to the Noble Path",
+  "sectionScope": "Chapter 14 — The Supramundane Noble Path",
+  "content": "### Two Levels of the Same Path\n\nYou begin practice on the mundane Noble Eightfold Path, where a little doubt still lingers in the background. When you finally see truth for yourself and doubt dissolves, you step onto the Supramundane Noble Path. ==Every step of the Eightfold Path has both a mundane side tied to merit and a noble, spotless side completely free of cankers.==\n\nEven at the mundane level, right view, right resolve, right speech, right action, right livelihood, right effort, and right mindfulness work together to support right concentration. At the supramundane level, all eight mature completely into a unified, stainless mind.\n\n### Four Phases of Progress\n\nBhante G. outlines four simple phases along this journey:\n\n- Uninstructed worldlings: blocked by hindrances and fetters, with no personal taste of jhana.\n- Instructed worldlings: walking the mundane path; if they use jhana, it holds hindrances back without removing them.\n- Noble Disciples: standing on the Supramundane Noble Path, using supramundane jhanas to uproot the fetters.\n- Arahants: finished with the work; fetters are gone, and they enter jhana simply for pleasant abiding.\n\n### Seeing With Your Own Eye\n\nEvery step of the path—mundane or supramundane—is a living mental state. ==When shallow intellectual knowledge of impermanence turns into a deep, direct seeing with your own wisdom-eye, you enter stream entry and begin dismantling the bridges between this life and the next.==",
+  "keyTerms": [
+    {
+      "term": "Supramundane Noble Path",
+      "meaning": "The Eightfold Path practiced from stream entry onward, free from cankers and fully dedicated to uprooting fetters."
+    },
+    {
+      "term": "Pleasant abiding",
+      "meaning": "The way an arahant uses jhana after awakening—not to fight defilements, simply to rest peacefully here and now."
+    }
+  ],
+  "crossStreamParallels": "Walking from the mundane to the supramundane path is like crossing a bridge from studying a map of your hometown to finally stepping onto its streets and seeing it for yourself.",
+  "keyTakeaway": "The same Eightfold Path deepens from mundane effort into the supramundane path the moment direct wisdom turns impermanence from an idea into lived reality.",
+  "diagram": {
+    "type": "flow",
+    "title": "Four Phases Along the Eightfold Path",
+    "nodes": [
+      {
+        "label": "Uninstructed Worldling",
+        "description": "Caught in hindrances and fetters without jhana.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Instructed Worldling",
+        "description": "Walks the mundane path; jhana calms hindrances.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Noble Disciple",
+        "description": "Uses supramundane jhanas to uproot fetters.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Arahant",
+        "description": "Work complete; uses jhana for pleasant abiding.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Four Phases of Practice",
+      "headers": ["Phase", "Relationship to Hindrances & Fetters", "Use of Jhana"],
+      "rows": [
+        ["Uninstructed worldling", "Blocked by both", "None"],
+        ["Instructed worldling", "Hindrances calmed temporarily", "Mundane jhanas"],
+        ["Noble Disciple", "Fetters being uprooted", "Supramundane jhanas"],
+        ["Arahant", "All fetters permanently gone", "Pleasant abiding"]
+      ]
+    }
+  ],
+  "exercises": []
+}

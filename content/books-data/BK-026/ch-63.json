@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-63",
+  "order": 63,
+  "headline": "Trading Form for Ever Finer Objects of Awareness",
+  "sectionScope": "Chapter 8 — The Immaterial Jhanas (Intro)",
+  "content": "### Moving Beyond Form\n\nThe four immaterial—or \"formless\"—jhanas have almost nothing in common with ordinary sensory life, so plain words barely touch them. While the first four jhanas grew out of material objects or feelings like loving-friendliness, ==you enter the immaterial jhanas by stepping completely past every perception of form.==\n\n### Turning Away vs. Substituting\n\nNotice a smart shift in how progress works here:\n\n- Material jhanas (1–4): You drop one coarse factor after another.\n- Immaterial jhanas (5–8): You swap one subtle object of awareness for an even finer one.\n- Shared anchor: Equanimity and one-pointedness remain in all four, only growing steadily stronger.\n\nNo one can shake you out of these states; you return only at the time you chose beforehand. ==Traditional texts give each state its own descriptive name, and Bhante G. numbers them here simply to keep the order clear.==",
+  "keyTerms": [
+    {
+      "term": "Formless (immaterial) jhanas",
+      "meaning": "Four ultra-subtle states reached by moving beyond all perception of form and shifting to finer objects of awareness."
+    }
+  ],
+  "crossStreamParallels": "Much like advancing in mathematics from physical apples to pure numbers and abstract spaces, the mind moves from sensory forms to increasingly subtle mental objects.",
+  "keyTakeaway": "Unlike the material jhanas where you shed factors, the four formless jhanas advance by substituting ever subtler objects while keeping deep equanimity.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Formless Jhanas Progress",
+    "nodes": [
+      {
+        "label": "Drop All Form",
+        "description": "Step past physical perception and sensory shapes.",
+        "color": "#64748b"
+      },
+      {
+        "label": "Swap Subtle Objects",
+        "description": "Replace each refined awareness sphere with an even finer one.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Deep Equanimity",
+        "description": "One-pointedness and stillness grow ever steadier.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

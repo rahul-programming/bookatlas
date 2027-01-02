@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-04",
+  "order": 4,
+  "headline": "Clearing the Clouds from a Bright Mind",
+  "sectionScope": "Chapter 1: Why Deep Concentration Is Important",
+  "content": "### Two Kinds of Wisdom\n\nDeep concentration and wisdom always travel together: you cannot fully have one without the other. There are two kinds of wisdom to know about:\n\n- Ordinary wisdom, which you can read about and put into words\n- Deep wisdom, which sees truth directly beyond words and concepts\n\nThis book shares the first kind so you have the map to discover the second kind for yourself.\n\n### Your Mind Is Already Bright\n\nIn a famous teaching, the Buddha tells his monks something surprisingly hopeful: ==this mind is naturally luminous, yet it gets clouded by temporary defilements.== Whether you are a brand-new sitter or a seasoned monk, you have the very same kind of mind. Underneath the noise, it is not dark, murky, or broken. It holds a quiet, open brightness and calm.\n\n### Outside Visitors, Not Who You Are\n\nSo why do most people never feel that brightness? Because of what the suttas call adventitious defilements—mental toxins added from the outside that muddy the water and bring suffering. ==The good news is that these clouds are not built into your true nature; they can be cleared away.==\n\nClearing them is what the Buddha means by mental development. Mindfulness spots the clouds, and deep concentration helps settle them so the natural shine comes through. It is genuinely wonderful work—and yes, there are tricky spots along the way, which is exactly why you have this friendly guide in your hands.",
+  "keyTerms": [
+    {
+      "term": "Luminous mind",
+      "meaning": "The mind's natural, bright, calm state underneath everyday mental clutter."
+    },
+    {
+      "term": "Adventitious defilements",
+      "meaning": "Unhelpful mental habits that visit from the outside and cloud the mind, rather than belonging to its core nature."
+    }
+  ],
+  "crossStreamParallels": "Like dirt in a glass of water, stress and reactivity are stirred-up particles—once the glass sits still, clarity returns naturally.",
+  "keyTakeaway": "Your mind is not broken or inherently dark; concentration simply clears away temporary mental clutter so its natural brightness can shine.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Clouded to Luminous",
+    "nodes": [
+      {
+        "label": "Everyday Noise",
+        "description": "Defilements cloud the mind like mud stirred in water.",
+        "color": "#8C6D62"
+      },
+      {
+        "label": "Mindfulness & Focus",
+        "description": "Steady practice spots and gently settles the clutter.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Luminous Calm",
+        "description": "The mind's natural brightness and deep wisdom emerge.",
+        "color": "#D99B52"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

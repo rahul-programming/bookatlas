@@ -1,0 +1,55 @@
+{
+  "id": "BK-026-ch-23",
+  "order": 23,
+  "headline": "The Five Spiritual Faculties",
+  "sectionScope": "Chapter 3 — The Five Spiritual Faculties",
+  "content": "### A Team That Works Together\n\nRight concentration never stands alone. It works as part of a five-member team called the five spiritual faculties:\n\n- Mindfulness: catches hindrances and guides every technique you use.\n- Energy: keeps practice awake and lively so sluggishness does not take over.\n- Faith: gives you quiet confidence to begin—trusting the Buddha showed the way, the Dhamma maps it, and the Sangha walks it with you.\n- Wisdom: asks honestly why you are practicing and checks what is really true.\n- Concentration: steadies the mind deeply once the other four are alive.\n\n==All five spiritual faculties must work together in balance for practice to move smoothly forward.==\n\n### What True Wisdom Sees\n\nPeople often ask Bhante G. what wisdom actually means. As you watch body, feelings, perceptions, mental habits, and consciousness closely, one plain truth stands out: every single experience is constantly changing.\n\nOn autopilot, the mind treats pleasant, unpleasant, and neutral experiences in three predictable ways:\n\n- Clinging tightly to what feels pleasant\n- Pushing away what feels unpleasant\n- Drifting into neutral feelings and mistaking them for a permanent \"real me\"\n\nThat third habit is sneaky, because ordinary neutral feeling seems so steady. Yet with steady meditation, even that illusion cracks. The mind tires of chasing and resisting an endless parade of change and simply lets go. ==Freeing the mind from greed, hatred, and delusion is what Buddhists call true wisdom.== Like crossing a rough ocean filled with waves, clear vision carries you safely to the other shore.",
+  "keyTerms": [
+    {
+      "term": "Five spiritual faculties",
+      "meaning": "Mindfulness, energy, faith, wisdom, and concentration—the five core strengths that support one another in meditation."
+    },
+    {
+      "term": "Neither-pleasant-nor-unpleasant",
+      "meaning": "Neutral feelings that feel so ordinary we easily mistake them for a lasting self."
+    },
+    {
+      "term": "True wisdom",
+      "meaning": "Seeing impermanence so clearly that the mind lets go of clinging, rejecting, and confusion."
+    }
+  ],
+  "crossStreamParallels": [
+    "In cognitive science, noticing emotional neutrality prevents false narratives of permanence and calms habitual approach-avoidance loops."
+  ],
+  "keyTakeaway": "Concentration thrives only alongside mindfulness, energy, faith, and wisdom—the insight that frees us from clinging to changing states.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Five Balanced Faculties",
+    "caption": "Each strength supports the others so right concentration can grow.",
+    "nodes": [
+      {
+        "label": "Faith & Energy",
+        "description": "Trust starts the journey; lively effort keeps it going.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Mindfulness",
+        "description": "Watches closely and clears hindrances as they appear.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Concentration",
+        "description": "Gathers the mind into calm, steady stillness.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Wisdom",
+        "description": "Sees constant change and lets go of greed, hate, and delusion.",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

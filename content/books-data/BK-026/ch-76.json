@@ -1,0 +1,72 @@
+{
+  "id": "BK-026-ch-76",
+  "order": 76,
+  "headline": "Meet the Five Factors Holding First Jhana Together",
+  "sectionScope": "The Five Jhanic Factors",
+  "content": "### Awake Inside Your Experience\n\nIn jhana you are not asleep or zoning out. ==You are fully awake to the five inner qualities—called jhanic factors—that hold the first jhana together.== A factor is simply a living ingredient that helps bring calm and awakening to life.\n\n### The Five Jhanic Factors\n\nHere are the five qualities you notice inside the first jhana:\n\n- Vitakka (applied thought): gently placing your attention on the meditation subject, like striking a bell\n- Vicara (sustained thought): keeping your mind resting on that subject, like the bell's ringing afterward\n- Piti (joy or rapture): bright, joyful interest that peaks in the second jhana\n- Sukha (happiness or bliss): soothing physical or mental ease that peaks in the third jhana\n- Ekagatta (one-pointedness): serene unification of mind resting steadily in one place\n\n==Together, these five factors turn quiet sitting into a clear, stable, and joyful refuge.==",
+  "keyTerms": [
+    {
+      "term": "Vitakka",
+      "meaning": "Applied thought; gently directing attention onto the meditation subject, like striking a bell."
+    },
+    {
+      "term": "Vicara",
+      "meaning": "Sustained thought; keeping attention resting smoothly on the object, like a bell's reverberation."
+    },
+    {
+      "term": "Piti",
+      "meaning": "Joyful interest or rapture that helps energize early jhanas."
+    },
+    {
+      "term": "Sukha",
+      "meaning": "Deep physical or mental happiness and ease essential for jhana."
+    },
+    {
+      "term": "Ekagatta",
+      "meaning": "One-pointedness or unification of the mind in calm focus."
+    }
+  ],
+  "crossStreamParallels": "Like ringing a brass singing bowl—one gentle tap begins the sound (vitakka) and the warm hum continues smoothly on its own (vicara).",
+  "keyTakeaway": "Five clear inner factors—applied thought, sustained thought, joy, happiness, and one-pointedness—keep the mind awake and steady inside the first jhana.",
+  "diagram": {
+    "type": "cycle",
+    "title": "Five Factors of the First Jhana",
+    "nodes": [
+      {
+        "label": "Vitakka & Vicara",
+        "description": "Strike the bell (place attention) and let it ring (stay with the object).",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Piti (Joy)",
+        "description": "Bright, joyful interest lifts the mind away from dullness.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Sukha (Happiness)",
+        "description": "Smooth physical and mental ease relaxes the whole being.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Ekagatta (Unity)",
+        "description": "One-pointed stillness gathers the mind into serene focus.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Five Jhanic Factors at a Glance",
+      "headers": ["Pali Name", "Plain Meaning", "Helpful Note"],
+      "rows": [
+        ["Vitakka", "Applied thought", "Like striking a bell"],
+        ["Vicara", "Sustained thought", "Like the bell's ringing"],
+        ["Piti", "Joy / rapture", "Strongest in second jhana"],
+        ["Sukha", "Happiness / ease", "Strongest in third jhana"],
+        ["Ekagatta", "One-pointedness", "Quiet unification of mind"]
+      ]
+    }
+  ],
+  "exercises": []
+}

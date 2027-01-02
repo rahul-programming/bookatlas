@@ -1,0 +1,42 @@
+{
+  "id": "BK-026-ch-24",
+  "order": 24,
+  "headline": "Wishing the Best for Yourself and Others",
+  "sectionScope": "Chapter 4 — Opening",
+  "content": "### What Metta Really Means\n\nIn Pali, the warm force of loving-friendliness is called metta. ==It simply means wishing the best for yourself and others.== It is also the name of the simple mental practice where we repeat kind phrases to grow that pure, gentle feeling in the heart.\n\n### A Direct Door to Jhana\n\nGenerating metta is one of the best ways to prepare for deep meditation. ==It clears away the hindrances so concentration can arise naturally and peacefully.==",
+  "keyTerms": [
+    {
+      "term": "Metta",
+      "meaning": "Loving-friendliness—sincerely wishing happiness, safety, and peace for yourself and all other beings."
+    }
+  ],
+  "crossStreamParallels": [
+    "Compassion training research finds that deliberate goodwill exercises quiet threat responses and support calm focus."
+  ],
+  "keyTakeaway": "Metta is simple, genuine goodwill toward yourself and others—and it clears the exact obstacles that block deep concentration.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Metta Opens the Door",
+    "caption": "From simple good wishes to calm meditative absorption.",
+    "nodes": [
+      {
+        "label": "Kind Phrases",
+        "description": "Repeat simple wishes for peace and happiness.",
+        "color": "#ec4899"
+      },
+      {
+        "label": "Hindrances Clear",
+        "description": "Goodwill pushes out anger, worry, and ill will.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Concentration Rises",
+        "description": "A warm, relaxed mind settles easily toward jhana.",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

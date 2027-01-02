@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-58",
+  "order": 58,
+  "headline": "Right Beyond the Everyday Senses",
+  "sectionScope": "Chapter 8 — The Material Jhanas (Intro)",
+  "content": "### A Bridge Past Ordinary Experience\n\nThe four material jhanas sit just outside our usual world of thinking and sensing, yet they still keep a light connection to it. ==You might hear descriptions of \"seeing\" inside these states, but it is a metaphor rather than ordinary eyesight.==\n\nBhante G. also adds a reassuring note: ==some people reach full liberation through insight meditation alone without entering the material jhanas.==",
+  "keyTerms": [
+    {
+      "term": "Material jhanas",
+      "meaning": "Four progressive states of deep stillness that sit just beyond everyday sensory life while keeping a light link to it."
+    }
+  ],
+  "crossStreamParallels": "Just as athletes can build endurance through different training styles, contemplative paths recognize more than one route to clarity and freedom.",
+  "keyTakeaway": "The four material jhanas sit just beyond ordinary sensing, though insight meditation alone can also carry some practitioners to liberation.",
+  "diagram": {
+    "type": "flow",
+    "title": "Two Ways Toward Liberation",
+    "nodes": [
+      {
+        "label": "Ordinary Senses",
+        "description": "Everyday thinking, seeing, and hearing.",
+        "color": "#64748b"
+      },
+      {
+        "label": "Material Jhanas",
+        "description": "Four deep states just beyond sensory habits.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Insight Alone",
+        "description": "Direct liberating path without material jhanas.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

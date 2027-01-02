@@ -1,0 +1,56 @@
+{
+  "id": "BK-026-ch-32",
+  "order": 32,
+  "headline": "Building a Daily Practice You Will Actually Keep",
+  "sectionScope": "Chapter 5 — Developing a Daily Meditation Practice",
+  "content": "### Pairing Metta with the Breath\n\nThe most effective daily routine combines loving-friendliness (metta) with breath meditation. Start with metta to soften and steady the mind. Once it feels peaceful and bright, either ride that pure feeling of goodwill or let your attention drift gently over to the breath.\n\nEach choice has a clear strength:\n\n- The breath is a familiar habit your mind already knows how to return to.\n- Metta shares the same calm, joyful emotional flavor found inside jhana.\n- Letting the switch happen naturally keeps effort relaxed.\n\n### Set Honest Intentions in Your Own Words\n\nFormal chants can help you begin, yet your own everyday inner voice often hits closer to home. Take a minute at the start to tell yourself clearly why you are sitting down:\n\n- Clear the mind of resentment, anger, craving, and agitation.\n- Keep awareness bright, friendly, and awake.\n- Understand the Dhamma honestly, with no hidden agenda.\n- Share the peace and joy you find with everyone else too.\n\n==Doing the practice for both yourself and everyone else gives your effort warmth and strength.==\n\n### Stay Patient with the Process\n\nKeep mindfulness sharp so you spot each hindrance as it appears, use the right tool to clear it, and notice when it fades. Watch for the sign of deepening stillness without grabbing for it. If frustration pops up because concentration seems slow, notice the frustration itself—that sharpens mindfulness too.\n\nJhana cannot be bullied or hurried. ==You cannot lose unless you give up.==",
+  "keyTerms": [
+    {
+      "term": "Intention setting",
+      "meaning": "Starting a meditation session by reminding yourself, in plain personal language, why you want clarity, kindness, and peace."
+    },
+    {
+      "term": "The sign",
+      "meaning": "An early marker of deepening concentration that meditators watch for gently without craving or forcing it."
+    }
+  ],
+  "crossStreamParallels": [
+    "In habit-formation psychology, pairing a warm personal intention with a familiar anchor routine makes daily consistency far more resilient than willpower alone."
+  ],
+  "keyTakeaway": "Begin each day's sit with honest goodwill, glide gently into metta or the breath, and treat every setback as fuel for stronger mindfulness.",
+  "diagram": {
+    "type": "flow",
+    "title": "A Steady Daily Meditation Routine",
+    "caption": "Combining intention, metta, and breath for sustainable concentration.",
+    "nodes": [
+      {
+        "label": "Set Intentions",
+        "description": "Speak clear, heartfelt goals in your own everyday words.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Start with Metta",
+        "description": "Soften anger and restlessness with warm, friendly feeling.",
+        "color": "#ec4899"
+      },
+      {
+        "label": "Glide to Anchor",
+        "description": "Stay with metta's joy or shift naturally to the breath.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Wait Patiently",
+        "description": "Watch hindrances fade and let concentration deepen on its own.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Three-Line Session Opening",
+      "description": "Before your next sit, write or silently say three plain sentences in your own voice about clearing anger, keeping kindness bright, and practicing for everyone's peace. Then spend five minutes in metta before gently following the breath."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "BK-026-ch-85",
+  "order": 85,
+  "headline": "The Second Factor: Looking Closely for Yourself",
+  "sectionScope": "The Seven Factors of Awakening — Investigation",
+  "content": "### Asking Without Words\n\nOut of mindfulness grows investigation. As you watch one thing change, your mind naturally drifts to something else. When that happens, ==wordlessly inspect the new object and ask, \"Is this permanent or impermanent?\"==\n\n### Check It Directly\n\nHearing that nothing lasts will not transform you. Turn the same quiet question inward—toward your body, feelings, thoughts, perceptions, and consciousness. Concentration holds the object steady, mindfulness stays close to it, and ==investigation sees firsthand that every part keeps shifting.==",
+  "keyTerms": [
+    {
+      "term": "Investigation (dhamma-vicaya)",
+      "meaning": "The second factor of awakening: gently, wordlessly inspecting passing objects to verify for yourself that they are changing, unsatisfactory, and selfless."
+    }
+  ],
+  "crossStreamParallels": [
+    "In science and practical learning, trusting someone else's conclusion never replaces running the observation yourself."
+  ],
+  "keyTakeaway": "Don't just accept that everything changes—let steady concentration and mindfulness feed quiet, firsthand investigation of your own body and mind.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Investigation Works",
+    "caption": "Three factors cooperating to uncover change.",
+    "nodes": [
+      {
+        "label": "Concentration",
+        "description": "Holds the passing object steady in view.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Mindfulness",
+        "description": "Pays close, calm attention to it.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Investigation",
+        "description": "Sees directly that it changes and has no fixed self.",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "The Wordless Check",
+      "prompt": "Next time your mind jumps to a sound or sensation during sitting, pause and silently test it: is it staying the same, or already shifting?"
+    }
+  ]
+}

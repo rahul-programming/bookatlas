@@ -1,0 +1,51 @@
+{
+  "id": "BK-026-ch-20",
+  "order": 20,
+  "headline": "Mindful Reflection: Taking Off Colored Glasses",
+  "sectionScope": "Chapter 3 — Mindful Reflection",
+  "content": "### Seeing Without Tinted Lenses\n\nBefore the mind is steady, hidden habits of greed, hatred, and delusion react to everything we meet. A sight, sound, smell, taste, touch, or memory pops up, and right away we label it pleasant, ugly, or confusing. Yet the objects themselves are neutral—our own minds add the charge.\n\nImagine wearing blue sunglasses everywhere: the whole world looks blue. Mindful reflection asks you to take off the tinted glasses. ==See what is seen simply as something seen, hear what is heard purely as something heard, and treat each thought as just a passing mental event.==\n\n### Watching the Chain Unfold\n\nWhen we look without \"I,\" \"me,\" or \"mine,\" we start to notice how experience builds itself moment by moment:\n\n- A sense organ meets an object and makes contact.\n- A split-second of bare recognition and consciousness arises.\n- Feeling, perception, deciding, and labeling quickly follow.\n- Craving and elaborate stories spin out—almost all on autopilot.\n\n### Faster Than a Blink\n\nEvery single link in that chain is impermanent, unsatisfactory, and selfless. Before you blink or finish one breath, the moment has already vanished. ==When sharp, pure concentration looks right through these layers of distortion, the mind sees things as they really are and opens to deeper truth.==",
+  "keyTerms": [
+    {
+      "term": "Mindful reflection",
+      "meaning": "Looking at sense experiences directly without greed, hatred, delusion, or stories of 'I, me, and mine.'"
+    },
+    {
+      "term": "Sense contact",
+      "meaning": "The meeting point of a sense organ, an external or mental object, and consciousness."
+    }
+  ],
+  "crossStreamParallels": [
+    "In mindfulness-based therapy, noticing raw sensations before automatic storytelling interrupts emotional reactivity."
+  ],
+  "keyTakeaway": "Objects are not inherently attractive or awful; when you drop the tinted lenses of craving and ego, you see each moment as brief, neutral, and passing.",
+  "diagram": {
+    "type": "flow",
+    "title": "How an Automatic Reaction Builds",
+    "caption": "Mindful reflection catches the chain before storytelling takes over.",
+    "nodes": [
+      {
+        "label": "Contact",
+        "description": "A sense organ meets an object alongside consciousness.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Feeling & Label",
+        "description": "Pleasant, unpleasant, or neutral tone appears with quick labels.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Storytelling",
+        "description": "Without mindfulness, craving and elaborate thoughts take over.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Clear Seeing",
+        "description": "Pure reflection sees the whole chain fade in a blink.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

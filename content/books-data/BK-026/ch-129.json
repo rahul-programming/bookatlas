@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-129",
+  "order": 129,
+  "headline": "Glossary J: Jhana, Joy, and Joining Both Paths",
+  "sectionScope": "Index — J",
+  "content": "### A Map of Deep, Friendly Focus\n\nThe J entries trace the core journey of this book: moving steadily from everyday distraction into deep, bright calm. ==Right jhana is calm focus joined with wide-awake mindfulness.==\n\n- Material jhanas: the first four stages of warm, steady absorption.\n- Immaterial jhanas: the four formless, spacious states beyond physical shape.\n- Supramundane jhanas: deep stillness tied directly to awakening.\n- Wrong jhana: heavy absorption without clear mindfulness.\n\n### Joy That Does Not Cling\n\nThis section also highlights joining both—pairing calm (samatha) with insight (vipassana)—and the juggling metaphor for balancing daily life. ==Real joy grows from virtuous conduct and letting go, not from chasing thrills.==",
+  "keyTerms": [
+    {
+      "term": "Right jhana",
+      "meaning": "Deep concentration paired with active mindfulness that can clearly see reality."
+    },
+    {
+      "term": "Joining both",
+      "meaning": "Uniting calm concentration and vipassana insight so they strengthen each other."
+    }
+  ],
+  "crossStreamParallels": "Joining calm and insight is like balancing while juggling: too stiff or too loose drops the ball, but steady ease keeps everything moving smoothly.",
+  "keyTakeaway": "The jhanas are not an escape from life—they are a progressive map of steady joy, clear awareness, and deep letting go.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Jhana Roadmap",
+    "nodes": [
+      {
+        "label": "Material Jhanas (1–4)",
+        "description": "Build joy, calm, and steady balance with the breath.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Immaterial Jhanas (5–8)",
+        "description": "Open into boundless, formless quiet beyond shape.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Joining Both",
+        "description": "Pair deep stillness with bright vipassana awareness.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

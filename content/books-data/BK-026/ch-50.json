@@ -1,0 +1,51 @@
+{
+  "id": "BK-026-ch-50",
+  "order": 50,
+  "headline": "When Everything Goes \"Poof\" in Pure Awareness",
+  "sectionScope": "The Three Marks — Impermanence (Anicca)",
+  "content": "### Beyond Knowing That the Chair Will Break\n\nSure, you already agree that everything changes. One day your chair will wear out and head to the junkyard. Bhante G. smiles and says, yes, that is true—but it is only the surface level. Thinking about impermanence in that casual way does not heal you or set you free. You need strong concentration to see change where it truly transforms the heart.\n\n### A Raging Torrent Without a Straw to Grasp\n\nIn a deeply concentrated mind, experiences arise and disappear so quickly that there is no time to glue them into solid \"things.\" The instant pure awareness touches an experience, it goes \"poof\" and leaves no residue behind. You are not talking to yourself or building theories. You are simply watching.\n\n==It feels like a rushing river with nothing to grab—yet you do not drown, because there is no solid \"me\" there to sink.==\n\n### Dropping the Mustard Seed\n\nTrying to cling to fleeting feelings in that state is like trying to balance a tiny mustard seed on the tip of a moving needle. It is exhausting and pointless. Once you see that your body, memories, wants, and even the idea of \"I\" are all moving like this, you naturally lose interest in desperate clinging.\n\n==Anicca stops being a word you agree with and becomes a calm, wordless clarity about what your life is actually made of.==",
+  "keyTerms": [
+    {
+      "term": "Anicca",
+      "meaning": "The direct, lived experience of moment-to-moment change—much deeper than an intellectual idea about aging or breaking."
+    },
+    {
+      "term": "Pure watchfulness",
+      "meaning": "Calm, unruffled awareness that notices arising and passing away without getting tangled or adding words."
+    }
+  ],
+  "crossStreamParallels": [
+    "In neuroscience, conscious experience is assembled from rapidly shifting brain waves and predictions rather than a single static snapshot."
+  ],
+  "keyTakeaway": "Deep concentration turns impermanence from an everyday truism into direct seeing, loosening the urge to cling to passing moments.",
+  "diagram": {
+    "type": "flow",
+    "title": "Two Levels of Seeing Impermanence",
+    "caption": "Why deep seeing frees the mind more than casual agreement.",
+    "nodes": [
+      {
+        "label": "Surface Idea",
+        "description": "Agreeing that chairs break and people age—true, but too shallow to free you.",
+        "color": "#94a3b8"
+      },
+      {
+        "label": "Steady Focus",
+        "description": "Strong concentration quiets mental glue so moments stop sticking together.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Direct Seeing",
+        "description": "Experiences arise and vanish like 'poof' with no trace and no words.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Letting Go",
+        "description": "Clinging feels pointless, like balancing a mustard seed on a moving needle.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

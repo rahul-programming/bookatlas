@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-138",
+  "order": 138,
+  "headline": "Companion Books for Your Ongoing Practice",
+  "sectionScope": "Further Reading by Bhante Gunaratana",
+  "content": "### Natural Next Steps on the Path\n\nIf this guide felt warm and practical, Bhante G.'s other books carry the same friendly spirit into daily life. ==Good reading supports your practice best when it turns straight back into living wisdom.==\n\n- Mindfulness in Plain English: the beloved starting guide to steady, everyday awareness.\n- Eight Mindful Steps to Happiness: a clear, gentle walk through the Noble Eightfold Path.\n- Journey to Mindfulness: Bhante G.'s own life story, told with humor and grandfatherly warmth.\n\n### Keep the Practice Simple\n\nWhether you are just beginning or deepening your jhana practice, keep returning to kindness, patience, and honest observation. ==The real book you are reading is your own mind in this present moment.==",
+  "keyTerms": [
+    {
+      "term": "Noble Eightfold Path",
+      "meaning": "The Buddha's eight-part framework covering wisdom, ethical conduct, and steady mental training."
+    },
+    {
+      "term": "Living wisdom",
+      "meaning": "Understanding that shows up naturally in your speech, patience, and daily decisions."
+    }
+  ],
+  "crossStreamParallels": "Companion books are like good trail markers: they do not walk the mountain for you, but they reassure you that the path ahead is clear and welcoming.",
+  "keyTakeaway": "Pair simple reading with steady daily sitting—Bhante G.'s companion books are friendly guides back to your own direct awareness.",
+  "diagram": {
+    "type": "flow",
+    "title": "A Friendly Reading Path",
+    "nodes": [
+      {
+        "label": "Mindfulness Basics",
+        "description": "Build steady daily awareness with Mindfulness in Plain English.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Eightfold Path",
+        "description": "Bring wisdom into daily life with Eight Mindful Steps.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Deep Calm & Story",
+        "description": "Grow in jhana practice and take heart from Bhante G.'s life.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-126",
+  "order": 126,
+  "headline": "Index Guide: Letter F",
+  "sectionScope": "Index — Topics Starting with F",
+  "content": "### Foundations, Fetters, and the Five Aggregates\n\nThe F section gathers the core lists and building blocks that structure Buddhist practice. ==Learning these simple frameworks helps you recognize what is happening inside your mind right as it happens.==\n\n- Key lists of five and four: the five aggregates (form, feeling, perception, volitional formations, consciousness), the five precepts, the four elements, the fourfold effort, the Four Noble Truths, and the Five Ascetics.\n- Factors and fetters: factors of enlightenment, \"burning up\" defilements, lower and higher fetters, and how supramundane jhana breaks them.\n- Heart, trust, and fruition: faith and the faith-follower, fear, friendship, family, and the fruition phase of the Supramundane Noble Path.\n- Practical imagery: the Fire Sermon, the three kinds of fire, and the subtle feeling tones inside every moment.\n\n==Every list under F exists only to guide you back to direct, honest awareness in daily life.==",
+  "keyTerms": [
+    {
+      "term": "Fourfold effort",
+      "meaning": "Preventing unwholesome states, letting go of arisen ones, cultivating wholesome states, and maintaining them."
+    },
+    {
+      "term": "Five precepts",
+      "meaning": "Basic moral guidelines protecting against harming, stealing, sexual misconduct, lying, and intoxicants."
+    }
+  ],
+  "crossStreamParallels": "Think of these groups—precepts, elements, aggregates, and fetters—as clear labels on a toolbox so you always grab the right tool for the moment.",
+  "keyTakeaway": "The F entries organize the path's essential frameworks—from moral precepts and fourfold effort to uprooting fetters in fruition.",
+  "diagram": {
+    "type": "flow",
+    "title": "Themes Across Letter F",
+    "nodes": [
+      {
+        "label": "Foundations",
+        "description": "Five precepts, four elements, and fourfold effort.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Feelings & Form",
+        "description": "Watching the five aggregates clearly.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Fetters & Fruition",
+        "description": "Trust and insight carry you to lasting peace.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

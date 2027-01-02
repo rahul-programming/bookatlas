@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-125",
+  "order": 125,
+  "headline": "Index Guide: Letter E",
+  "sectionScope": "Index — Topics Starting with E",
+  "content": "### Energy, Equanimity, and Awakening\n\nThe E entries trace how balanced energy carries the mind toward calm, even balance. ==Equanimity is not cold indifference—it is the steady poise that keeps you open without clinging or pushing away.==\n\n- Energy and effort: right effort, developing energy to wake up from sloth, and pairing energy with concentration.\n- Equanimity across the path: access concentration, metta, diversity versus unity, the third and fourth jhanas, immaterial jhanas, and awakening.\n- Everyday grounding and landmarks: ethics (morality), the earth element, mindful eating, ekagatta (one-pointedness), emerging cleanly from jhana, emptiness (voidness), and the warning not to get trapped in jhanic ecstasy.\n\n==Balanced energy and quiet equanimity prepare the mind for genuine enlightenment.==",
+  "keyTerms": [
+    {
+      "term": "Ekagatta",
+      "meaning": "One-pointedness—the steady unification of mind that holds attention on its chosen anchor."
+    }
+  ],
+  "crossStreamParallels": "Equanimity is like the smooth hub of a turning wheel: everything moves around it, yet the center stays calm and steady.",
+  "keyTakeaway": "The E section shows how right effort, ethics, and one-pointedness mature into the steady equanimity that supports full awakening.",
+  "diagram": {
+    "type": "flow",
+    "title": "Themes Across Letter E",
+    "nodes": [
+      {
+        "label": "Right Effort",
+        "description": "Healthy energy wakes the mind from sluggishness.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "One-Pointedness",
+        "description": "Ekagatta steadies and unifies attention.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Equanimity",
+        "description": "Steady poise opens the way to enlightenment.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

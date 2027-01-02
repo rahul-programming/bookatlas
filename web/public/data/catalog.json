@@ -1,6 +1,6 @@
 {
   "totalBooks": 51,
-  "verifiedBooks": 25,
+  "verifiedBooks": 26,
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "books": [
     {
@@ -758,7 +758,7 @@
     },
     {
       "id": "BK-026",
-      "slug": "b003x27ore-ebok",
+      "slug": "beyond-mindfulness-in-plain-english",
       "stream": "philosophy-contemplative",
       "streamName": "Philosophy & Contemplative",
       "subtheme": "Mental Cultivation & Practice",
@@ -770,21 +770,21 @@
       ],
       "tier": 1,
       "priorityRank": 26,
-      "title": "B003X27ORE EBOK",
-      "author": "Gunaratana, Bhante Henepola",
+      "title": "Beyond Mindfulness in Plain English",
+      "author": "Bhante Henepola Gunaratana",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local EPUB (139 chapters).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/Beyond Mindfulness in Plain English (Bhante Henepola Gunaratana).epub",
       "estimatedOrigChars": 372305,
       "minTargetChars": 111692,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 162705,
+      "actualChars": 305197,
+      "pctOfOriginal": 43.7,
       "targetChapters": 139,
-      "chaptersDone": 0,
-      "contentHash": ""
+      "chaptersDone": 139,
+      "contentHash": "e39e248a472839f6"
     },
     {
       "id": "BK-027",

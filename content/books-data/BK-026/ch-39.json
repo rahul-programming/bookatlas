@@ -1,0 +1,42 @@
+{
+  "id": "BK-026-ch-39",
+  "order": 39,
+  "headline": "Quieting Monkey Mind and Worry",
+  "sectionScope": "Chapter 6 — Restlessness and Worry",
+  "content": "### Monkey Mind\n\nRestlessness brings jittery tension, anxiety, and thoughts leaping without landing. ==Careless attention to worry keeps it spinning.==\n\n### Simple Remedy\n\nSkip heavy analysis. ==Use the special breath-counting method ahead to steady focus.==",
+  "keyTerms": [
+    {
+      "term": "Monkey mind",
+      "meaning": "An unsettled, jittery mental state that leaps endlessly from worry to worry without resting."
+    }
+  ],
+  "crossStreamParallels": [
+    "In anxiety management, simple structured attention tasks like paced counting interrupt runaway worry loops by giving working memory a steady anchor."
+  ],
+  "keyTakeaway": "When anxiety and restlessness scatter your focus, stop feeding the worry and steady yourself with structured breath counting.",
+  "diagram": {
+    "type": "flow",
+    "title": "Slowing Down Restless Energy",
+    "caption": "From jittery thoughts back to steady ground.",
+    "nodes": [
+      {
+        "label": "Notice Jitters",
+        "description": "Spot jumping thoughts, tension, or background worry.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Stop Feeding It",
+        "description": "Step back from careless worrying and mental rehearsing.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Count Breaths",
+        "description": "Use structured ascending and descending counting to steady focus.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

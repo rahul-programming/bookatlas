@@ -1,0 +1,52 @@
+{
+  "id": "BK-026-ch-114",
+  "order": 114,
+  "headline": "Path, Fruition, and Honest Reflection",
+  "sectionScope": "Chapter 14 — Stages of the Supramundane Noble Path",
+  "content": "### Two Phases at Every Stage\n\nEach of the four stages of the Supramundane Noble Path has two parts: a path phase and a fruition phase. A specific realization opens the path phase, and another signals your graduation into fruition. Together, these phases wipe out the fetters—though the exact order depends on your temperament. Faith-followers clear them in one sequence, and Dhamma-followers in another.\n\n### Do Path and Fruition Happen All at Once?\n\nThe Abhidhamma Pitaka—an ancient manual that maps out mind and body—sometimes sounds as if path and fruition appear almost side by side. Still, the suttas make it clear that path always comes first. ==You spend time living with the path, nurturing it, and letting it ripen before fruition arrives.== Whether a phase lasts a brief moment or an entire lifetime, the two never collapse into one instant. That also explains why the texts speak of noble disciples resting at different stages long enough to be told apart.\n\n### Becoming a Noble Disciple\n\nWhen you step onto this path at the supramundane level, you join the eight noble disciples of the Buddha—those whose fetters are fading away. ==At every phase, pausing to reflect clearly on what happened keeps your footing solid.== The ancient texts highlight four things worth looking back on:\n\n- Which defilements have already been destroyed.\n- Which defilements still remain to be handled.\n- The path that carried you to that breakthrough.\n- The fruition that followed from it.",
+  "keyTerms": [
+    {
+      "term": "Abhidhamma Pitaka",
+      "meaning": "An ancient collection of Buddhist texts offering a detailed map of mental and physical processes."
+    },
+    {
+      "term": "Path phase",
+      "meaning": "The active stage of a supramundane attainment where fetters are directly broken."
+    },
+    {
+      "term": "Fruition phase",
+      "meaning": "The peaceful graduation phase that follows the path once a realization ripens."
+    }
+  ],
+  "crossStreamParallels": "Path and fruition are like planting a seed and harvesting the crop: even when growth feels quick, the planting always comes before the harvest.",
+  "keyTakeaway": "Every stage of awakening unfolds in order—first path, then fruition—with calm, honest reflection confirming what has dropped away and what work remains.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Each Supramundane Stage Unfolds",
+    "nodes": [
+      {
+        "label": "Path Phase",
+        "description": "A direct realization begins cutting the fetters.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Cultivation",
+        "description": "You live with and deepen that new clarity.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Fruition Phase",
+        "description": "The stage ripens into steady, clear peace.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Reflection",
+        "description": "You review cleared habits and what remains.",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

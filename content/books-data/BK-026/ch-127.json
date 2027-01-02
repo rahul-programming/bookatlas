@@ -1,0 +1,52 @@
+{
+  "id": "BK-026-ch-127",
+  "order": 127,
+  "headline": "Glossary H: Hindrances, Honesty, and the Human Condition",
+  "sectionScope": "Index — H",
+  "content": "### Watching the Habits That Block Peace\n\nThis index section gathers key themes under H, from hatred and hindrances to honesty. ==Every hindrance is a habit the mind can learn to see and release.==\n\n- Hatred: softened by loving-friendliness (metta) and mindfulness.\n- Heat element: a steady body cue for insight practice.\n- Hindrances: habits weakened by breath focus, metta, and the Noble Eightfold Path.\n- Honesty: the quiet ground of clear seeing.\n\n### Meeting Our Human Condition\n\n==Seeing our human limits with honesty opens the door to gentle wisdom.==",
+  "keyTerms": [
+    {
+      "term": "Hindrances",
+      "meaning": "Mental habits like ill will or doubt that cloud calm and keep the mind from settling."
+    },
+    {
+      "term": "Heat element",
+      "meaning": "One of the four physical elements observed during vipassana to see the body clearly."
+    }
+  ],
+  "crossStreamParallels": "Hindrances are like fog on a morning window: once you notice it clearly, you stop mistaking it for the sky outside.",
+  "keyTakeaway": "Honest awareness turns hatred and hindrances from traps into passing habits you can gently let go.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Hindrance to Honesty",
+    "nodes": [
+      {
+        "label": "Notice the Habit",
+        "description": "See hatred or a hindrance plainly without blaming yourself.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Apply a Friendly Tool",
+        "description": "Meet it with breath focus, metta, or steady mindfulness.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Return to Honesty",
+        "description": "Rest in simple truth about the human condition.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Name One Habit Gently",
+      "steps": [
+        "When tension rises today, pause for one easy breath.",
+        "Name what is here in one honest word, like anger or worry.",
+        "Soften your shoulders and return to the simple feel of breathing."
+      ]
+    }
+  ]
+}

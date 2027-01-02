@@ -1,0 +1,58 @@
+{
+  "id": "BK-026-ch-78",
+  "order": 78,
+  "headline": "Swapping Craving for the Peace of Letting Go",
+  "sectionScope": "The First Vitakka: Renunciation",
+  "content": "### Three Simple Steps of Letting Go\n\nRenunciation begins with everyday generosity—learning that you are happier without clinging to wealth, status, or power. Bhante G. lays out three practical steps:\n\n- Practice giving away small material things you do not really need\n- Step back from chasing sensual indulgence in words and actions, as on retreat or each time you sit\n- Quietly refuse to chase sensual fantasies during meditation\n\n### Factorial Replacement\n\n==Trading desire for renunciation is called factorial replacement—quietly crowding out one impulse by growing its opposite.== Before his awakening, the Buddha sorted every thought into two baskets: harmful thoughts (desire, ill will, cruelty) and helpful thoughts (renunciation, friendliness, compassion).\n\nWhenever a harmful thought popped up, he simply saw that it hurt himself, hurt others, and hurt both—and the thought faded away. Whenever a helpful thought appeared, he noticed how it supported wisdom and safety. ==Practicing that same calm sorting leaves your mind relaxed, light, and unbothered by chasing worldly things.==",
+  "keyTerms": [
+    {
+      "term": "Factorial Replacement",
+      "meaning": "Weakening an unwholesome impulse by deliberately growing its healthy opposite, like replacing craving with renunciation."
+    },
+    {
+      "term": "Mindful Reflection",
+      "meaning": "Noticing a thought clearly and checking whether it harms or helps yourself and others."
+    }
+  ],
+  "crossStreamParallels": "Like planting flowers in an empty garden bed so weeds have less room to sprout, wholesome thoughts naturally crowd out harmful habits.",
+  "keyTakeaway": "By practicing small acts of generosity and swapping craving for renunciation, your mind grows calm, secure, and less tangled in desire.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Buddha's Two-Basket Thought Method",
+    "nodes": [
+      {
+        "label": "Notice the Thought",
+        "description": "Catch thoughts as they rise without getting swept away.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Sort Helpful vs. Harmful",
+        "description": "See if it breeds desire, anger, and cruelty—or peace and kindness.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Reflect on Effects",
+        "description": "Harmful thoughts fade when seen as hurtful to self and others.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Grow Calm Letting Go",
+        "description": "Wholesome thoughts build inner safety and relaxed stillness.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Two Classes of Thoughts",
+      "headers": ["Harmful Thoughts", "Helpful Opposites", "Effect on the Mind"],
+      "rows": [
+        ["Sensual desire", "Renunciation", "Creates calm freedom instead of craving"],
+        ["Ill will", "Loving-friendliness", "Brings warmth and safety instead of anger"],
+        ["Cruelty", "Compassion", "Grows gentle care instead of wish to harm"]
+      ]
+    }
+  ],
+  "exercises": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-137",
+  "order": 137,
+  "headline": "Sharing the Dharma as a Living Tradition",
+  "sectionScope": "About Wisdom Publications",
+  "content": "### Keeping Authentic Teachings Accessible\n\nWisdom Publications is a nonprofit publisher dedicated to sharing clear, authentic Buddhist works for the benefit of all. Rather than keeping teachings locked inside one era or culture, it bridges ancient wisdom and modern life. ==Good Dharma books treat Buddhism as a living philosophy to be practiced, not just studied.==\n\n- Works by ancient and modern teachers across all Buddhist traditions.\n- Original scholarship alongside warm, readable guides for everyday life.\n- East-West reflections exploring how mindfulness meets modern culture.\n\n### Sustained by Generosity\n\nBecause the mission depends on community support, the Wisdom Trust welcomes sponsors and readers who wish to keep these teachings flowing outward. ==Every book shared becomes a small act of generosity that helps others find steadier peace.==",
+  "keyTerms": [
+    {
+      "term": "Dharma",
+      "meaning": "The practical teachings of the Buddha pointing toward clarity, kindness, and freedom from suffering."
+    },
+    {
+      "term": "Living philosophy",
+      "meaning": "A tradition meant to be tested and practiced in daily choices, not merely memorized as theory."
+    }
+  ],
+  "crossStreamParallels": "Sharing clear teachings across cultures is like passing a warm lantern from hand to hand: the original flame loses nothing, yet more paths become lit.",
+  "keyTakeaway": "Authentic teachings survive and flourish when generous communities keep them clear, accessible, and alive for modern readers.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Dharma Books Reach Readers",
+    "nodes": [
+      {
+        "label": "Preserve Traditions",
+        "description": "Gather authentic teachings from ancient and modern masters.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Bridge Cultures",
+        "description": "Present timeless ideas clearly for everyday modern life.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Share Generously",
+        "description": "Pass the teachings forward through community support.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

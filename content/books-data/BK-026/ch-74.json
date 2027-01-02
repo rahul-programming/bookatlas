@@ -1,0 +1,48 @@
+{
+  "id": "BK-026-ch-74",
+  "order": 74,
+  "headline": "What Entering the First Jhana Really Feels Like",
+  "sectionScope": "Chapter 10: The First Jhana (Senses & Lingering Thoughts)",
+  "content": "### Still Awake to the Room\n\nWhen you step into the first jhana, you do not black out or vanish from the world. ==With your eyes closed, you can still hear, smell, feel, and taste—a clear sign that this is the first jhana rather than a deeper stage.==\n\n### Thoughts Come Like Old Habits\n\nBecause you have spent a whole lifetime thinking, thoughts do not switch off instantly. They pop up like nervous habits, trying to pull you back out. ==Just ignore them so you can stay comfortably in jhana as long as you wish.== Quiet and free from unwholesome states, you dwell with applied thought, sustained thought, rapture, and happiness born of seclusion.",
+  "keyTerms": [
+    {
+      "term": "First Jhana",
+      "meaning": "The initial state of true meditative absorption where rapture and happiness arise while physical senses remain gently open."
+    },
+    {
+      "term": "Seclusion",
+      "meaning": "Stepping away from sense pleasures and unwholesome states of mind so inner peace can settle."
+    }
+  ],
+  "crossStreamParallels": "Like sitting in a cozy, quiet cabin during a soft rain, you can still faintly hear the drops outside without needing to leave your warm chair.",
+  "keyTakeaway": "In the first jhana, your senses stay quietly open and stray thoughts still flicker by—simply ignore the chatter and rest in calm joy.",
+  "diagram": {
+    "type": "flow",
+    "title": "Inside the First Jhana",
+    "nodes": [
+      {
+        "label": "Quiet Seclusion",
+        "description": "Mind steps away from sense cravings and unwholesome states.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Senses Gently Open",
+        "description": "Sound, touch, smell, and taste remain faintly noticeable.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Ignore Habit Thoughts",
+        "description": "Stray thoughts flicker by like old habits and are left alone.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Rapture & Happiness",
+        "description": "Steady joy and ease hold the mind gently in place.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

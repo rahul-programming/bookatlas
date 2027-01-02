@@ -1,0 +1,46 @@
+{
+  "id": "BK-026-ch-27",
+  "order": 27,
+  "headline": "Why Metta Is Important for Jhana",
+  "sectionScope": "Chapter 4 — Why Metta Is Important for Jhana",
+  "content": "### No Room Left for Hindrances\n\nMindfulness and loving-friendliness always walk together. When you radiate sincere goodwill in every direction with your whole mind, the hindrances simply cannot stay. ==You cannot radiate goodwill and feel greedy, angry, fearful, doubtful, restless, or dull at the same time.==\n\n### Everyday Peace and Healing\n\nBhante G. points out the warm, practical gifts of regular metta practice:\n\n- You relax deeply and feel safe around others.\n- You sleep peacefully without restless nightmares and wake up fresh.\n- You speak without anger, and people naturally warm up in return.\n- Old wounds of anger begin to heal from the inside out.\n\n### Start With Yourself\n\nOne reminder matters most: ==you must send loving-friendliness to yourself first.== If you carry harshness or indifference toward yourself, your practice stalls. Rest in kindness toward your own heart, and from that calm center, goodwill flows out effortlessly to everyone else.",
+  "keyTerms": [
+    {
+      "term": "Self-directed metta",
+      "meaning": "Offering genuine kindness and peace to yourself first so goodwill toward others rests on a calm center."
+    },
+    {
+      "term": "Spiritual magnet",
+      "meaning": "Bhante G.'s phrase for how steady warmth and ease naturally draw trust and friendliness from others."
+    }
+  ],
+  "crossStreamParallels": [
+    "Self-compassion psychology shows that harsh self-criticism fuels stress, while inner warmth builds resilience and genuine empathy for others."
+  ],
+  "keyTakeaway": "Sincere metta crowds out the hindrances, heals anger, and starts at home—with warm, steady kindness toward yourself.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Self-Kindness to Jhana Readiness",
+    "caption": "How metta expands outward from a calm inner center.",
+    "nodes": [
+      {
+        "label": "Kindness to Self",
+        "description": "Soften inner harshness and rest in a peaceful center.",
+        "color": "#ec4899"
+      },
+      {
+        "label": "Radiate Outward",
+        "description": "Extend warm goodwill in every direction with full mindfulness.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Hindrances Vanish",
+        "description": "Greed, anger, worry, and doubt have no room to stay.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

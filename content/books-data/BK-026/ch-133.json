@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-133",
+  "order": 133,
+  "headline": "Glossary R: Renunciation, Reflection, and Restlessness",
+  "sectionScope": "Index — R",
+  "content": "### Letting Go Without Losing Warmth\n\nThe R entries show how steady habits shape the path toward deep calm. ==Renunciation is not giving up happiness—it is trading noisy craving for lasting joy.==\n\n- Mindful reflection: checking your actions honestly, without harshness.\n- Restlessness: a common hindrance cooled by calm breathing and patience.\n- Resolving and reviewing steps: tools that help you master each jhana.\n- Rules of conduct and rituals: helpful only when backed by real awareness.\n\n### Turning Habits Into Freedom\n\n==Right resolve steers the heart gently away from harm and toward steady peace.==",
+  "keyTerms": [
+    {
+      "term": "Renunciation",
+      "meaning": "Willingly stepping back from restless craving so deeper, calmer joy can grow."
+    },
+    {
+      "term": "Mindful reflection",
+      "meaning": "Looking honestly at thoughts and actions to learn from them instead of blaming yourself."
+    }
+  ],
+  "crossStreamParallels": "Stepping back from restlessness is like turning down a loud radio so you can finally hear someone speaking gently beside you.",
+  "keyTakeaway": "Honest reflection, right resolve, and cheerful renunciation quiet restlessness and support mastery of jhana.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Restlessness to Right Resolve",
+    "nodes": [
+      {
+        "label": "Mindful Reflection",
+        "description": "Look clearly at where craving or worry pulls you.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Right Resolve",
+        "description": "Choose kindness, calm, and simple letting go.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Steady Review",
+        "description": "Notice the quiet joy that comes from renunciation.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

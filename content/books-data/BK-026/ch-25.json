@@ -1,0 +1,51 @@
+{
+  "id": "BK-026-ch-25",
+  "order": 25,
+  "headline": "Loving-Friendliness in Thought and Action",
+  "sectionScope": "Chapter 4 — Loving-Friendliness in Thought and Action",
+  "content": "### Kindness Off the Cushion\n\nPracticing loving-friendliness changes old negative thought loops and strengthens warm, positive ones. Your mind relaxes, grows peaceful, and concentrates more easily. Still, metta cannot stay locked inside your head—you have to live it in your words and actions with other people.\n\nEvery being you meet wants the same two things you want: happiness and freedom from suffering. That goes for the checkout clerk, the driver who cuts you off, the couple crossing the street, and even the tiny insect dodging a footstep. ==Recognizing that shared wish connects us to everyone around us.==\n\n### The Neighbor Who Frowned for Years\n\nBhante G. tells a lovely story from the quiet forest road near his center in West Virginia. One neighbor frowned and looked away every time Bhante waved. Still, Bhante kept waving warmly and sending him metta, never giving up.\n\nAfter a year, the man stopped frowning. The second year, he lifted one finger off the wheel. The third year, two fingers. The fourth year, four fingers. Eventually, he leaned out the window and gave a full wave.\n\nOne day they stopped and chatted. Bhante learned a tree had crushed the man's truck in a terrible accident, breaking nearly every bone in his body. ==He had not been unfriendly at all—he simply could not move his fingers at first.== Later, when Bhante traveled away, the neighbor dropped by the center worried he hadn't seen him walking. Today, they are good friends.",
+  "keyTerms": [
+    {
+      "term": "Common ground",
+      "meaning": "The simple truth that every living being wants happiness and wants to avoid suffering."
+    },
+    {
+      "term": "Active metta",
+      "meaning": "Carrying loving-friendliness beyond sitting meditation into patient words, gestures, and everyday behavior."
+    }
+  ],
+  "crossStreamParallels": [
+    "Social psychology notes that attributing harshness to hidden circumstances rather than bad character reduces resentment and builds trust."
+  ],
+  "keyTakeaway": "Steady, patient goodwill does not wait for immediate warmth back—and it often reveals hidden suffering we never would have known about.",
+  "diagram": {
+    "type": "timeline",
+    "title": "The West Virginia Forest Road Story",
+    "caption": "How patient goodwill slowly turned a stranger into a friend.",
+    "nodes": [
+      {
+        "label": "Year 1",
+        "description": "Bhante waves warmly despite frowns; the frowning finally stops.",
+        "color": "#64748b"
+      },
+      {
+        "label": "Years 2–3",
+        "description": "The neighbor slowly lifts one finger, then two off the wheel.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Year 4+",
+        "description": "A full wave out the window leads to honest conversation.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Friendship",
+        "description": "Learning of his accident deepens warmth into real friendship.",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

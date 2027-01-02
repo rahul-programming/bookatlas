@@ -1,0 +1,52 @@
+{
+  "id": "BK-026-ch-06",
+  "order": 6,
+  "headline": "Your Map from Everyday Mind to the Jhanas",
+  "sectionScope": "Chapter 1: The Jhana Roadmap",
+  "content": "### Different Starting Spots, Same Road\n\nImagine the concentration path as a large map. We all start in the same general neighborhood—everyday life, led by our five senses and busy thinking—but each of us stands on a slightly different street corner. That is simply because we carry different mixes of mental habits. ==At first we focus on clearing what blocks us personally; then our roads merge and start looking very much alike.==\n\n### Clearing the Roadblocks\n\nEarly on, you learn to spot and quiet the hindrances—the loud, obvious troublemakers like restlessness or anger. As you move deeper into the jhanas, you begin to temporarily pause the fetters, which are the subtler roots underneath those habits. Once those blocks quiet down, concentration turns sharp and steady.\n\n### Three Landscapes Ahead\n\nProgress is rarely a stiff 1-2-3 checklist; many pieces grow together at the same time. Still, the terrain shifts across three big landscapes:\n\n- The material jhanas: four stages of deep joy, calm, and subtle ease that still sit barely on our familiar map\n- The immaterial jhanas: four vast states far beyond ordinary sense experience\n- The supramundane jhanas: states completely off the continent of our usual world\n\n==Each stage clears the view a little further so wisdom can finally see what leads to lasting freedom.==",
+  "keyTerms": [
+    {
+      "term": "Fetters",
+      "meaning": "Subtler, deeper mental knots beneath the everyday hindrances."
+    },
+    {
+      "term": "Material Jhanas",
+      "meaning": "The first four deep meditative states marked by growing joy, peace, and stillness."
+    },
+    {
+      "term": "Immaterial Jhanas",
+      "meaning": "Four even subtler states that move beyond ordinary physical and sense experience."
+    }
+  ],
+  "crossStreamParallels": "Like hiking from a busy trailhead through woods to a high mountain ridge, each climber starts at a slightly different pace but views the same wide horizon.",
+  "keyTakeaway": "The jhana roadmap moves naturally from calming noisy habits toward ever-quieter landscapes of joy, subtlety, and lasting freedom.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Landscapes Along the Concentration Road",
+    "nodes": [
+      {
+        "label": "Everyday World",
+        "description": "Spot and quiet the loud hindrances.",
+        "color": "#8C6D62"
+      },
+      {
+        "label": "Material Jhanas",
+        "description": "Four stages of deepening joy, calm, and ease.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Immaterial Jhanas",
+        "description": "Four vast states beyond ordinary senses.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Supramundane Jhanas",
+        "description": "Off the familiar map—direct liberation.",
+        "color": "#D99B52"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

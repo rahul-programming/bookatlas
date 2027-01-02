@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-122",
+  "order": 122,
+  "headline": "Index Guide: Letter B",
+  "sectionScope": "Index — Topics Starting with B",
+  "content": "### Breath, Body, and the Buddha's Example\n\nThe B section highlights the physical doorway into meditation and the historical teacher who mapped it out. ==Everything starts with something simple and close at hand: your own body and breath.==\n\n- Body and breath practice: breath counting, holding the breath, losing body sensations, the four elements, daily routine, and vipassana awareness of breathing.\n- Bliss and equanimity across access concentration and the jhana states.\n- The Buddha's life and teachings: Alarakalam, Banares, Brahmanism, the Fire Sermon, the Sword Simile, the five hindrances, the luminous mind, sense restraint, and qualities of the Buddha.\n- Classic teachers and terms: Venerable Buddhaghosa, bhikkhus, Brahma realms, bells, birth and rebirth.\n\n==Returning to the Buddha's plain instructions keeps your practice grounded in direct experience.==",
+  "keyTerms": [
+    {
+      "term": "Fire Sermon",
+      "meaning": "A famous discourse by the Buddha describing how greed, hatred, and delusion burn through the senses."
+    },
+    {
+      "term": "Luminous mind",
+      "meaning": "The naturally bright, clear basic mind revealed when hindrances settle."
+    }
+  ],
+  "crossStreamParallels": "Like a compass pointing north, the B entries keep bringing your focus back to the breath, the body, and the Buddha's simple example.",
+  "keyTakeaway": "From breath counting to the Buddha's Fire Sermon, the B entries connect ordinary bodily sensations with deep calm and clear insight.",
+  "diagram": {
+    "type": "flow",
+    "title": "Themes Across Letter B",
+    "nodes": [
+      {
+        "label": "Breath & Body",
+        "description": "Counting, four elements, and daily awareness.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Bliss & Calm",
+        "description": "Deep comfort balanced by steady equanimity.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Buddha's Teachings",
+        "description": "Practical discourses from Banares to the Fire Sermon.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

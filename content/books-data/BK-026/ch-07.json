@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-07",
+  "order": 7,
+  "headline": "Gathering the Mind into a Gentle Beam",
+  "sectionScope": "Chapter 2 Introduction: Concentration and the Jhanas",
+  "content": "### A Steady, Soft Spotlight\n\nConcentration is gathering all the healthy forces of your mind and aiming them like a clear beam of light. ==Mastering it means keeping that beam steady—strong and awake, yet gentle, without drifting off.==\n\nYou do not build concentration by straining. You build it by removing the habits that pull the beam sideways, then pointing it toward what truly helps inside the mind. Together with awareness, ==this steady light lets the mind look closely at itself and dissolve whatever blocks its natural flow.==",
+  "keyTerms": [
+    {
+      "term": "Concentration",
+      "meaning": "Gathering the positive energies of the mind into one strong, gentle, steady beam."
+    }
+  ],
+  "crossStreamParallels": "Like a flashlight beam held steady with a relaxed hand, focused attention illuminates details that scattered light completely misses.",
+  "keyTakeaway": "True concentration is not stiff willpower—it is a strong, gentle beam aimed clearly at what matters most.",
+  "diagram": {
+    "type": "flow",
+    "title": "How the Beam Works",
+    "nodes": [
+      {
+        "label": "Remove Distractions",
+        "description": "Quiet the habits that pull focus away.",
+        "color": "#8C6D62"
+      },
+      {
+        "label": "Steady the Beam",
+        "description": "Gather energy into calm, gentle focus.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "See and Free",
+        "description": "Dissolve what blocks the mind's natural flow.",
+        "color": "#5BA88E"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

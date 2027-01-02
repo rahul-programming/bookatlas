@@ -1,0 +1,46 @@
+{
+  "id": "BK-026-ch-15",
+  "order": 15,
+  "headline": "Getting Ready for Jhana Meditation",
+  "sectionScope": "Chapter 3 — Opening",
+  "content": "### Clearing the Ground First\n\nIn the Pali texts, the steps that prepare you for meditation are called preliminaries. Still, Bhante G. smiles at that word—for most of us, these basics are our full-time job for a long while.\n\nRight now our minds are packed with distractions. They show up so constantly that we assume a scattered mind is just normal human nature and nothing can be done about it. ==Yet many wise people have trained their minds out of that habit, and they left clear steps we can follow too.==\n\n### A Settled Life Supports a Quiet Mind\n\nYou cannot reach deep stillness if your daily life stays frantic. ==You need decent behavior and a calm, steady routine to make peace of mind possible.== In this chapter, we look at how to build that simple foundation.",
+  "keyTerms": [
+    {
+      "term": "Preliminaries",
+      "meaning": "The everyday ethical and lifestyle foundations that prepare the mind to settle into deep concentration."
+    },
+    {
+      "term": "Peace of mind",
+      "meaning": "The calm inner stability that grows from a settled, decent life and makes jhana possible."
+    }
+  ],
+  "crossStreamParallels": [
+    "In habit science, lowering everyday friction and noise makes deep focus far more natural than relying on willpower alone."
+  ],
+  "keyTakeaway": "Deep meditation does not float above ordinary life; a calm, decent, and less hectic daily routine is what prepares the mind for jhana.",
+  "diagram": {
+    "type": "flow",
+    "title": "Building the Foundation for Jhana",
+    "caption": "How everyday choices lead toward meditative absorption.",
+    "nodes": [
+      {
+        "label": "Settled Life",
+        "description": "Step back from frantic distractions and noisy habits.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Peace of Mind",
+        "description": "Decent living removes the guilt and tension that agitate thought.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Jhana Readiness",
+        "description": "A calm, steady mind can finally rest in deep concentration.",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

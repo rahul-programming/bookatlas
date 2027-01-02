@@ -1,0 +1,51 @@
+{
+  "id": "BK-026-ch-22",
+  "order": 22,
+  "headline": "Mindfulness: Your Safety Net in Daily Life",
+  "sectionScope": "Chapter 3 — Mindfulness",
+  "content": "### Watching Before Reacting\n\nMindfulness is your first and most important tool for building jhana. It helps you clearly tell wholesome thoughts from unwholesome ones—letting go of the harmful and encouraging the helpful, both on and off the cushion.\n\nSooner or later, someone pushes your buttons. Without mindfulness, anger or resentment fires off automatically. ==Mindfulness is like a safety net: it gives you time, time gives you choices, and wise choices lead to freedom.==\n\n### When Someone Speaks Harshly\n\nIf you meet an insult with mindfulness instead of snapping back, you can look closely at what is really going on:\n\n- Maybe the speaker was distracted and did not mean to hurt you.\n- Maybe your own mood made you sensitive in that moment.\n- Maybe you misheard the words or missed the context.\n- Maybe there is a useful truth tucked inside rough delivery.\n\nRemember Bhante G.'s sharp little line: ==anger opens your mouth and seals your ears.== When you stay calm, you can actually hear what is being said instead of reacting out of habit.\n\n### Stepping-Stone to Insight\n\nAs you watch liking and disliking rise and pass on the cushion, you learn to relax around them in daily life too. That naturally grows into kindness toward others. Ultimately, mindfulness trains the mind to see impermanence in action—so when jhana arrives, steady mindfulness is already right there inside it.",
+  "keyTerms": [
+    {
+      "term": "Mindfulness",
+      "meaning": "Clear, calm awareness that distinguishes wholesome from unwholesome states and creates space before reacting."
+    },
+    {
+      "term": "Safety net",
+      "meaning": "Bhante G.'s metaphor for mindfulness catching automatic anger before it turns into harmful speech or action."
+    }
+  ],
+  "crossStreamParallels": [
+    "Emotional intelligence highlights the pause between trigger and response as the key skill for turning reactivity into deliberate choice."
+  ],
+  "keyTakeaway": "Mindfulness gives you a quiet pause before anger takes over, turning reactive moments into chances for listening, kindness, and clear seeing.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Mindfulness Pause",
+    "caption": "How awareness turns a trigger into freedom.",
+    "nodes": [
+      {
+        "label": "Button Pushed",
+        "description": "Harsh words or frustration spark automatic liking or disliking.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Mindfulness Gives Time",
+        "description": "Awareness catches the reaction before you snap back.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Wise Choice",
+        "description": "You listen clearly and respond with patience and kindness.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Freedom",
+        "description": "Greed and anger lose their grip, opening space for jhana.",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

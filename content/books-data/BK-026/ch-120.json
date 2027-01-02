@@ -1,0 +1,44 @@
+{
+  "id": "BK-026-ch-120",
+  "order": 120,
+  "headline": "Helpful Books to Keep Walking",
+  "sectionScope": "Further and Recommended Reading",
+  "content": "### Companions for Practice and Deep Focus\n\nOnce you finish this guide, a few friendly books can keep your sitting steady. ==No single book replaces your own cushion time, yet a wise teacher on the shelf helps when questions pop up.==\n\n- Breath by Breath (Larry Rosenberg) and Insight Meditation (Joseph Goldstein) for clear insight practice.\n- Focused and Fearless (Shaila Catherine) and Mindfulness, Bliss, and Beyond (Ajahn Brahm) for jhana and deep joy.\n- Mindfulness in Plain English and Eight Mindful Steps to Happiness (Bhante Henepola Gunaratana) for grounded daily steps.\n- Food for the Heart (Ajahn Chah) and In the Buddha's Words (Bhikkhu Bodhi) for direct Dhamma roots.\n- Lovingkindness (Sharon Salzberg), Meditation for Beginners (Jack Kornfield), The Attention Revolution (B. Alan Wallace), The Beginner's Guide to Insight Meditation (Arinna Weisman & Jean Smith), and The Meditator's Atlas (Matthew Flickstein) for ==warm encouragement across every stage of practice.==",
+  "keyTerms": [
+    {
+      "term": "Pali Canon",
+      "meaning": "The earliest surviving collection of the Buddha's teachings, sampled in Bhikkhu Bodhi's anthology."
+    }
+  ],
+  "crossStreamParallels": "Reading good meditation books is like checking in with trusted trail buddies—they remind you of the landmarks, then send you back to walk the path yourself.",
+  "keyTakeaway": "Pair your daily breath practice with clear, practical guides on mindfulness, loving-friendliness, jhana, and the Buddha's original discourses.",
+  "diagram": {
+    "type": "flow",
+    "title": "Reading by Focus Area",
+    "nodes": [
+      {
+        "label": "Everyday Basics",
+        "description": "Mindfulness, breath awareness, and eight mindful steps.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Heart Qualities",
+        "description": "Warmth and loving-kindliness for daily life.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Deep Jhana",
+        "description": "Guides on calm absorption, joy, and clarity.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Original Discourses",
+        "description": "Direct readings from the Pali Canon.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

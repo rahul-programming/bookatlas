@@ -1,0 +1,67 @@
+{
+  "id": "BK-026-ch-84",
+  "order": 84,
+  "headline": "Pointing Mindfulness at the Four Right Targets",
+  "sectionScope": "The First Factor: Mindfulness (Four Foundations)",
+  "content": "### You Cannot Just Focus on Anything\n\nTo build genuine jhana and awakening, you need to aim mindfulness at subjects that calm craving and show life as it truly is: changing (anicca), unsatisfying (dukkha), and not-self (anatta). ==The Satipatthana Sutta gives four exact frames of reference—the four foundations of mindfulness—and asks you to approach them ardent, alert, and mindful, setting aside everyday greed and worry.==\n\n### The Four Foundations\n\nHere are the four places to rest clear, honest awareness:\n\n- Mindfulness of the body: noticing posture, movement, and breathing right inside the body\n- Mindfulness of feelings: watching raw physical sensations—touch, sound vibrations, or taste—shift moment to moment without adding extra stories\n- Mindfulness of consciousness: watching thoughts, inner chatter, and emotions rise and pop like harmless bubbles\n- Mindfulness of mental objects: seeing directly, in real time, that everything you experience is changing, unsatisfying, and not a solid 'me'\n\n### From Thinking to Direct Seeing\n\nReflecting on these truths in words is helpful and valid practice, as long as you remember its real job: guiding you toward wordless, direct experience. ==Seeing impermanence (anicca) in any of the four foundations opens the doorway to seeing dukkha and anatta—the insight that brings real liberation.==",
+  "keyTerms": [
+    {
+      "term": "Four Foundations of Mindfulness",
+      "meaning": "The four proper targets of meditation from the Satipatthana Sutta: body, feelings, consciousness, and mental objects."
+    },
+    {
+      "term": "Anicca",
+      "meaning": "Impermanence—the constant changing, rising, and passing away of every experience."
+    },
+    {
+      "term": "Dukkha",
+      "meaning": "Unsatisfactoriness—the truth that clinging to changing things cannot bring lasting happiness."
+    },
+    {
+      "term": "Anatta",
+      "meaning": "Selflessness—seeing that no permanent, fixed 'me' sits trapped inside shifting experiences."
+    }
+  ],
+  "crossStreamParallels": "Like checking the weather through four clear windows—wind, clouds, temperature, and light—each foundation gives you an honest look at how reality keeps moving.",
+  "keyTakeaway": "Aim ardent, alert mindfulness at the body, feelings, thoughts, and mental objects; spotting impermanence in any one of them opens the door to liberation.",
+  "diagram": {
+    "type": "flow",
+    "title": "Four Foundations Leading to Insight",
+    "nodes": [
+      {
+        "label": "Body & Feelings",
+        "description": "Notice breath, posture, and raw shifting sensations without stories.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Consciousness",
+        "description": "Watch thoughts and emotions rise and pop like passing bubbles.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Mental Objects",
+        "description": "See anicca, dukkha, and anatta directly in real time.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Liberation",
+        "description": "Wordless insight into the three marks frees the mind from clinging.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Four Foundations of Mindfulness",
+      "headers": ["Foundation", "What You Watch", "Helpful Attitude"],
+      "rows": [
+        ["Body", "Breath, posture, and movement", "Grounded inside the body"],
+        ["Feelings", "Raw touch, sound, and sense vibrations", "Drop extra mental stories"],
+        ["Consciousness", "Thoughts, inner talk, and moods", "See them pop like bubbles"],
+        ["Mental Objects", "Impermanence, suffering, not-self", "Move from words to direct seeing"]
+      ]
+    }
+  ],
+  "exercises": []
+}

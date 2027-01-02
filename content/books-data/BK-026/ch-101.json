@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-101",
+  "order": 101,
+  "headline": "Steady Balance When the World Goes Quiet",
+  "sectionScope": "Chapter 12 — Equanimity Based on Unity",
+  "content": "### Beyond the Six Senses\n\nIn the fourth jhana, a deeper kind of balance appears. Sensory impressions stop arising altogether. Your equanimity no longer has to chase sights, sounds, or tastes one by one. ==It rests purely on one-pointedness and mindfulness, making balance smooth and uninterrupted.==\n\nBecause your senses are quiet, every wholesome quality you built in daily life finally comes together here. Concentration and mindfulness become equal partners.\n\n### Seeing Change Without Distress\n\nIn ordinary life, noticing impermanence can hurt. Things you love keep slipping away, and strong feelings rise up. That reaction is completely natural. In the fourth jhana, there is no emotional storm. ==You see impermanence, suffering, and selflessness clearly and smoothly, just as they are.==",
+  "keyTerms": [
+    {
+      "term": "Equanimity based on unity",
+      "meaning": "Continuous, effortless balance in the fourth jhana, grounded in unified concentration rather than separate sense objects."
+    }
+  ],
+  "crossStreamParallels": "If everyday equanimity is stepping gently over individual waves, equanimity based on unity is floating on a completely still lake where no waves rise.",
+  "keyTakeaway": "In the fourth jhana, unified focus removes sensory pull so you can watch impermanence, suffering, and selflessness with calm, unbroken clarity.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Diversity to Unity",
+    "nodes": [
+      {
+        "label": "Daily Equanimity",
+        "description": "Pulls back swiftly from each sense impression as it rises.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Senses Settle",
+        "description": "Concentration unifies the mind in the fourth jhana.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Unified Equanimity",
+        "description": "Smooth, unbroken awareness sees truth without distress.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,48 @@
+{
+  "id": "BK-026-ch-136",
+  "order": 136,
+  "headline": "About Bhante Henepola Gunaratana",
+  "sectionScope": "About the Author",
+  "content": "### A Lifetime of Plain, Compassionate Service\n\nVenerable Henepola Gunaratana—affectionately known as Bhante G.—was ordained as a Buddhist monk at age twelve in Malandeniya, Sri Lanka, and received higher ordination in Kandy at twenty. ==From the beginning, his path blended deep study with practical service to ordinary people.==\n\n- In India, he spent five years with the Mahabodhi Society serving marginalized communities in Sanchi, Delhi, and Bombay.\n- In Malaysia, he taught for ten years, guiding schools, youth groups, and Buddhist societies in Kuala Lumpur.\n- In 1968, he came to the United States to serve the Buddhist Vihara Society in Washington, D.C., later becoming its president and chaplain at American University.\n\n### Scholar, Teacher, and Founder\n\nHe earned a Ph.D. in philosophy from American University and taught at Georgetown and the University of Maryland. His classic book Mindfulness in Plain English has reached readers worldwide in many languages. ==In 1982, he cofounded the Bhavana Society in the woods of West Virginia, where he trains monastics and welcomes everyday people on retreat.==",
+  "keyTerms": [
+    {
+      "term": "Bhavana Society",
+      "meaning": "The forest monastery and retreat center in West Virginia cofounded by Bhante G. in 1982."
+    },
+    {
+      "term": "Bhante G.",
+      "meaning": "The warm, affectionate name used by students around the world for Venerable Henepola Gunaratana."
+    }
+  ],
+  "crossStreamParallels": "Bhante G.'s teaching style is like a sturdy wooden bridge: shaped by centuries of traditional monastic training, yet simple and wide enough for any newcomer to walk across.",
+  "keyTakeaway": "Bhante G.'s gentle clarity comes from a lifetime of living, serving, studying, and teaching Buddhism in plain, everyday terms.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Bhante G.'s Journey of Service",
+    "nodes": [
+      {
+        "label": "Sri Lanka",
+        "description": "Ordained at twelve; received higher ordination in Kandy at twenty.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "India & Malaysia",
+        "description": "Served communities in India and taught for ten years in Malaysia.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Washington, D.C.",
+        "description": "Led the Buddhist Vihara Society, earned a Ph.D., and taught university courses.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Bhavana Society",
+        "description": "Cofounded a forest monastery in West Virginia welcoming monastics and laypeople.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

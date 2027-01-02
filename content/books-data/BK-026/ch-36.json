@@ -1,0 +1,42 @@
+{
+  "id": "BK-026-ch-36",
+  "order": 36,
+  "headline": "A Practical Guide to Clearing Hindrances",
+  "sectionScope": "Chapter 6 — Techniques for Overcoming Hindrances",
+  "content": "### Name It, Then Treat It\n\nWhen a hindrance distracts you, pause and name which one leads. ==Check its signs and its fuel.== Then apply a simple tool from the list ahead. ==Targeted remedies clear the mind faster.==",
+  "keyTerms": [
+    {
+      "term": "Nutriment",
+      "meaning": "The mental habit or careless attention that keeps a hindrance alive and strong."
+    }
+  ],
+  "crossStreamParallels": [
+    "In medicine and troubleshooting alike, diagnosing the exact symptom and its fuel makes choosing a remedy much simpler."
+  ],
+  "keyTakeaway": "Pause to identify which hindrance dominates, see what feeds it, and apply a targeted remedy right away.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three-Step Hindrance Check",
+    "caption": "The simple lens used for each of the five hindrances.",
+    "nodes": [
+      {
+        "label": "Symptoms",
+        "description": "Recognize what the distraction feels like in body and thought.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Nutriments",
+        "description": "Notice the habits of attention that keep feeding it.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Solutions",
+        "description": "Apply one or more wholesome tools to dissolve the block.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

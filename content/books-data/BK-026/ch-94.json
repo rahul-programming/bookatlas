@@ -1,0 +1,47 @@
+{
+  "id": "BK-026-ch-94",
+  "order": 94,
+  "headline": "Mastery of Jhana: Why You Never Rush the Lower Steps",
+  "sectionScope": "The Second and Third Jhanas — Mastery",
+  "content": "### Learning by Losing Interest\n\nNever hurry past a lower jhana to grab a higher one. First, master the one you are in completely. It works a lot like ordinary boredom: when you chase something you love and finally get it, it feels thrilling at first. Enjoy it over and over, though, and the thrill gradually wears off until it becomes just part of the background and your mind moves on.\n\n### Letting Nature Do the Lifting\n\nThe same thing happens inside the first jhana. Its subtle thoughts of letting go, friendliness, and non-cruelty feel wonderful at first. After you enter that state many times, ==interest in those thoughts slowly wears thin until the mind drops them on its own.== You do not need to count sessions or force a leap—everyone moves at their own pace, and when the groundwork is solid, the next step follows naturally. That is simply the nature of Dhamma.\n\nIn the second jhana, the pattern repeats. Joy is calmer than ordinary excitement, yet compared with subtler peace it still feels a little keyed up and leaves room for restlessness. ==Eventually joy turns stale, and the mind glides effortlessly into the cooler happiness of the third jhana.==",
+  "keyTerms": [
+    {
+      "term": "Mastery of jhana",
+      "meaning": "Entering and stabilizing a lower jhana thoroughly enough that the mind naturally sees its limits and outgrows it without forcing."
+    }
+  ],
+  "crossStreamParallels": [
+    "In music or sports, drilling fundamentals until they feel effortless is what makes the next level click without awkward strain."
+  ],
+  "keyTakeaway": "Don't rush upward—when you fully master a jhana, your mind naturally grows tired of its subtle limits and glides into the next state on its own.",
+  "diagram": {
+    "type": "flow",
+    "title": "Natural Progression Through Mastery",
+    "caption": "Repeated experience gently loosens attachment.",
+    "nodes": [
+      {
+        "label": "Initial Delight",
+        "description": "A new jhana feels fresh, wonderful, and absorbing.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Repeated Practice",
+        "description": "Entering many times builds steady mastery.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Subtle Wear-Off",
+        "description": "Shadow of thought or joy begins to feel stale.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Effortless Glide",
+        "description": "Mind drops the lower step and enters the next naturally.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

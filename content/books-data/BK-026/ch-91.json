@@ -1,0 +1,52 @@
+{
+  "id": "BK-026-ch-91",
+  "order": 91,
+  "headline": "Climbing the Ladder Without Getting Stuck",
+  "sectionScope": "The Second and Third Jhanas — Letting Go to Grow",
+  "content": "### Don't Camp on the First Rung\n\nEvery step forward in spiritual practice asks you to let go of what you just got comfortable with. It works like climbing a ladder: if you hug the first rung because it feels safe, you can never reach the next one. You have to steady your grip above and lift your foot.\n\nReaching the first jhana feels wonderful after leaving worldly noise and hindrances behind. Because that peace and joy are unlike anything ordinary life offers, it is the easiest place in the world to get stuck.\n\n### Protect It Without Clinging\n\nBhante G. quotes the Dhammapada: treat the body like a fragile clay pot and build the mind like a fortress around it. Both body and mind are delicate and fast-changing, so mindfulness is the mortar that makes the fortress strong. Once you win ground against Mara—your distracting habits—==you must guard your peace carefully without grabbing onto it.==\n\nThat sounds like a paradox, yet it is the heart of the path. Usually we only guard what we cling to. Here, mindfulness protects joy, happiness, and peace while keeping your hands open. ==Attachment is Mara's bait—the moment you swallow it, you stop climbing.==",
+  "keyTerms": [
+    {
+      "term": "Mara's bait",
+      "meaning": "Attachment to pleasant spiritual states like the first jhana, which quietly stalls progress when you cling to them."
+    }
+  ],
+  "crossStreamParallels": [
+    "In mastery of any skill, resting permanently on an early breakthrough keeps you from discovering deeper ease and range."
+  ],
+  "keyTakeaway": "Guard the peace of the first jhana with mindfulness, not greed—if you cling to the first rung, you can't climb higher.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Ladder of Letting Go",
+    "caption": "Advancing requires open hands.",
+    "nodes": [
+      {
+        "label": "First Rung",
+        "description": "Genuine joy and peace of the first jhana.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Trap of Clinging",
+        "description": "Getting cozy and swallowing Mara's bait.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Mindful Guard",
+        "description": "Protecting the ground gained without attachment.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Next Step Up",
+        "description": "Releasing the lower rung to climb freely.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Open-Hand Check",
+      "prompt": "When a quiet, pleasant moment shows up in meditation or daily life, notice the urge to hold it tight. Gently soften your grip and simply appreciate it passing through."
+    }
+  ]
+}

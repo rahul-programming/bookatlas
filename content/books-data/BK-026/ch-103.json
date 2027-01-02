@@ -1,0 +1,47 @@
+{
+  "id": "BK-026-ch-103",
+  "order": 103,
+  "headline": "When Nothing Sticks to the Mind",
+  "sectionScope": "Chapter 12 — Signlessness, Non-Stickiness, and Voidness",
+  "content": "### Watching Moments Pop and Vanish\n\nEven if you master jhana, you will still lose it—because jhana itself is impermanent. Everything fades completely and leaves no mark behind. Seeing this firsthand is called signlessness. ==Inside deep concentration, each moment breaks apart like a drop of water hitting a hot pan—sizzling away without leaving a trace.==\n\nFor the first time, you watch impermanence at three tiny stages inside every instant: rising, peaking, and passing away. This happens across your whole experience—body, feelings, perceptions, mental habits, and consciousness.\n\n### Three Useful Early Glimpses\n\nSeeing jhana slip away again and again shows you three direct lessons:\n\n- Signlessness: what ends is completely gone, with no trace left behind.\n- Non-stickiness: craving is the glue that binds thoughts to the mind, and that glue starts drying up.\n- Voidness: you look for the \"you\" who gains and loses jhana, and find only an empty space where experiences come and go.\n\n==These early glimpses are still surface-level, not yet full awakening—but they are deeply useful stepping stones.==",
+  "keyTerms": [
+    {
+      "term": "Signlessness",
+      "meaning": "Directly seeing that passing experiences vanish completely, leaving no permanent mark or sign behind."
+    },
+    {
+      "term": "Non-stickiness",
+      "meaning": "The loosening of desire's glue so thoughts, feelings, and perceptions stop sticking to the mind."
+    },
+    {
+      "term": "Voidness",
+      "meaning": "Noticing the empty space left behind where no fixed \"self\" owns the coming and going of experience."
+    }
+  ],
+  "crossStreamParallels": "Like droplets vanishing on a sizzling skillet, each mental and physical moment pops, evaporates, and leaves nothing you can grab onto.",
+  "keyTakeaway": "Because even jhana fades, watching its loss reveals signlessness, non-stickiness, and voidness—humble, practical previews of deeper liberation.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Glimpses From Losing Jhana",
+    "nodes": [
+      {
+        "label": "Signlessness",
+        "description": "Experience rises, peaks, and vanishes without a trace.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Non-Stickiness",
+        "description": "Craving dries up so thoughts stop clinging to the mind.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Voidness",
+        "description": "No fixed owner is found—just passing experience.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

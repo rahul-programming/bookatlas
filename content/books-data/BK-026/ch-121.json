@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-121",
+  "order": 121,
+  "headline": "Index Guide: Letter A",
+  "sectionScope": "Index — Topics Starting with A",
+  "content": "### Key A Topics to Revisit\n\nWhen you want to double-check a concept starting with A, this index points straight to the heart of the book. ==Notice how every entry circles back to practical experience rather than dry theory.==\n\n- Abandoning, renunciation, and letting go of attachment and clinging.\n- Abhidhamma Pitaka, arahants, the four aruppas, and boundless awareness.\n- Absorption and access concentration—including meditation subjects, counterpart signs, entry points, and strengthening calm.\n- The five aggregates (form, feeling, perception, volitional formations, and consciousness) viewed through breath, fourth jhana, impermanence, suffering, and no-self.\n- Anicca (impermanence), anatta (no-self), anatman, and the contrast with atman.\n- Working with anger, ill will, anxiety, fear, and addiction with steady attention.\n- Core steps of mastery and path work: adverting, attaining, bare attention, right action, and awakening.\n\n==Even a quick index scan shows how tightly mindfulness, jhana, and insight weave together.==",
+  "keyTerms": [
+    {
+      "term": "Access concentration",
+      "meaning": "The steady doorway where calm weakens hindrances right before jhana begins."
+    },
+    {
+      "term": "Aruppas",
+      "meaning": "The four formless or immaterial jhanas built on subtle mental concepts."
+    }
+  ],
+  "crossStreamParallels": "An index works like a kitchen pantry list: you glance once, grab the exact ingredient you need, and get back to cooking.",
+  "keyTakeaway": "The A entries anchor the whole path—moving from abandoning clinging and building access concentration to seeing the aggregates clearly.",
+  "diagram": {
+    "type": "flow",
+    "title": "Themes Across Letter A",
+    "nodes": [
+      {
+        "label": "Letting Go",
+        "description": "Abandoning, attachment, clinging, and anger.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Building Focus",
+        "description": "Access concentration, absorption, and bare attention.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Seeing Clearly",
+        "description": "Aggregates, anicca, anatta, and awakening.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

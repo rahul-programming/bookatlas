@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-118",
+  "order": 118,
+  "headline": "Arahant: The Journey Completes",
+  "sectionScope": "Chapter 14 — Arahant",
+  "content": "### The Final Five Fetters Fall\n\nThe fourth supramundane jhana breaks the last five fetters:\n\n- Desire for material existence.\n- Desire for immaterial existence.\n- Conceit.\n- Restlessness.\n- Ignorance.\n\nMoving from mundane to supramundane right concentration purifies the luminous mind permanently. In the path phase, longing for any kind of existence fades alongside conceit and restlessness.\n\n### Nothing More to Be Done\n\nIn fruition, the last whisper of the \"I-maker\" and the final shred of ignorance about the Four Noble Truths vanish. ==A quiet certainty arises: birth is exhausted, the holy life is lived, and there is nothing more left to do.== That is full awakening—the end of a long, steady climb. ==And it all started with simply watching one breath go in and out.==",
+  "keyTerms": [
+    {
+      "term": "Arahant",
+      "meaning": "A fully awakened person who has erased all ten fetters and ended the cycle of rebirth."
+    },
+    {
+      "term": "I-maker",
+      "meaning": "The deepest lingering habit of creating a sense of 'me' behind experience."
+    }
+  ],
+  "crossStreamParallels": "Reaching arahantship is like setting down a heavy pack after a thousand-mile hike—you finally breathe free with nothing left to carry.",
+  "keyTakeaway": "Full liberation removes the final five fetters—including conceit and ignorance—yet the entire journey begins with plain, humble attention to the breath.",
+  "diagram": {
+    "type": "flow",
+    "title": "From One Breath to Full Freedom",
+    "nodes": [
+      {
+        "label": "Simple Breath",
+        "description": "The whole path begins with mindful breathing.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Path Phase",
+        "description": "Desire for realms, conceit, and restlessness fade.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Fruition Phase",
+        "description": "The last ignorance and I-making vanish forever.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

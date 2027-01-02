@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-79",
+  "order": 79,
+  "headline": "When Anger Leaves, Friendliness Moves Right In",
+  "sectionScope": "The Second Vitakka: Loving-Friendliness",
+  "content": "### Letting Go of Ill Will\n\nThrough experience, you start noticing how much pain anger and resentment cause—both for you and for everyone around you. ==Hatred is usually the last hindrance to leave, and when it finally goes, loving-friendliness (metta) rises naturally to fill the space.==\n\n### Everyone Becomes a Friend\n\nYou take a deep breath of relief. ==When you stop pushing people and moments away, you naturally feel close, warm, and positive toward everybody.==",
+  "keyTerms": [
+    {
+      "term": "Metta",
+      "meaning": "Natural loving-friendliness that arises when ill will and anger drop away."
+    },
+    {
+      "term": "Ill Will",
+      "meaning": "Anger, pushing away, or harboring resentment toward yourself or others."
+    }
+  ],
+  "crossStreamParallels": "Like opening heavy blinds on a sunny morning, you do not have to manufacture daylight—simply removing what blocks it fills the room.",
+  "keyTakeaway": "Once you let go of exhausting anger and stop pushing things away, loving-friendliness flows in naturally and makes the whole world feel friendlier.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Ill Will to Metta",
+    "nodes": [
+      {
+        "label": "See the Pain",
+        "description": "Recognize how much anger hurts you and others.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Release Resentment",
+        "description": "Use steady remedies to let go of pushing away.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Metta Fills the Space",
+        "description": "Natural warmth and friendliness arise on their own.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

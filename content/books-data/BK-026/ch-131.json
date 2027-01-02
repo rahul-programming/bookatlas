@@ -1,0 +1,48 @@
+{
+  "id": "BK-026-ch-131",
+  "order": 131,
+  "headline": "Glossary M: Mindfulness, Metta, and the Monkey Mind",
+  "sectionScope": "Index — M",
+  "content": "### Everyday Tools for a Busy Mind\n\nThe M entries sit right at the center of Bhante G.'s practical style. They link gentle moral habits to the three core practices: breath meditation, metta, and vipassana. ==A monkey mind does not need scolding—it needs patient, friendly training.==\n\n- Middle Way: avoiding harsh extremes in body and mind.\n- Morality: clean conduct that gives meditation a calm floor.\n- Metta meditation: warmth offered to different people and difficult moments.\n- Mindfulness: preconceptual, bare awareness that notices before thinking.\n\n### Classic Teaching Stories\n\nThese entries also recall vivid metaphors Bhante G. loves to share:\n\n- Cup of muddy water: stillness alone lets silt sink until the water clears.\n- Mustard seeds: reminding us that loss touches every home.\n- Mahapajapati Gotami and Mara: courage and steady testing along the path.\n\n==Steady mindfulness lets the mud of distraction settle all by itself.==",
+  "keyTerms": [
+    {
+      "term": "Preconceptual awareness",
+      "meaning": "Noticing a feeling or breath directly in the moment, before the mind labels or tells stories about it."
+    },
+    {
+      "term": "Middle Way",
+      "meaning": "A balanced path of practice that avoids both harsh self-punishment and careless drifting."
+    }
+  ],
+  "crossStreamParallels": "Letting a restless mind settle is like setting down a glass of muddy water: stirring harder only keeps it cloudy, while patience makes it clear.",
+  "keyTakeaway": "Kind conduct, steady metta, and bare mindfulness calm the monkey mind far better than force or frustration.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Balanced Practice Loop",
+    "nodes": [
+      {
+        "label": "Morality",
+        "description": "Keep conduct simple and kind for an easy conscience.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Metta",
+        "description": "Soften the heart so resistance fades away.",
+        "color": "#ec4899"
+      },
+      {
+        "label": "Mindfulness",
+        "description": "Watch each moment clearly before stories begin.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Middle Way",
+        "description": "Hold effort gently, letting the muddy water clear.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

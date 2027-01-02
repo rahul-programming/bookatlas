@@ -1,0 +1,82 @@
+{
+  "id": "BK-026-ch-93",
+  "order": 93,
+  "headline": "Attaining the Third Jhana: When Joy Softens Into Quiet Bliss",
+  "sectionScope": "The Second and Third Jhanas — Third Jhana",
+  "content": "### Outgrowing Joy Naturally\n\nMoving toward the third jhana happens without forcing or wishing. Two things cause joy (piti) to fade away on its own: the mind naturally loses interest in it, and time reveals that even spiritual joy is impermanent. Mindfulness spots that shifting nature while you are in jhana, leaving it, and looking back afterward.\n\n### Concentration Without Joy\n\nEarly in practice, your mind felt like a wild animal and needed heavy effort just to keep good habits and block strong cravings. You are far past that stage now. In the first jhana, mindfulness and concentration tried to step forward together. In the second, they grew stronger. ==In the third jhana, mindfulness and concentration finally emerge clearly and join hands.==\n\nBoth the third and fourth jhanas are called \"concentration without joy.\" Next to smoother happiness (sukha), joy starts to look a bit loud and coarse—and restlessness can still sneak in while joy runs strong. Think of the difference like this:\n\n- Joy (piti) is like the thrill of getting something you wanted.\n- Happiness (sukha) is like quietly enjoying it afterward.\n- Equanimity and clear comprehension step forward to polish the whole state.\n\n==As the coarser excitement of joy drops away, smooth happiness, steady mindfulness, clear comprehension, and equanimity take center stage.==",
+  "keyTerms": [
+    {
+      "term": "Happiness (sukha)",
+      "meaning": "The smooth, quiet contentment of the third jhana—subtler and more unperturbed than the keyed-up thrill of joy (piti)."
+    },
+    {
+      "term": "Clear comprehension",
+      "meaning": "Sharp, discerning awareness that joins mindfulness and equanimity clearly in the third jhana."
+    }
+  ],
+  "crossStreamParallels": [
+    "There is a familiar shift from the rush of winning a prize to the quiet satisfaction of simply sitting with what you earned."
+  ],
+  "keyTakeaway": "In the third jhana, the mind outgrows the slight coarseness of joy and glides into smooth happiness, clear comprehension, and steady equanimity.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Joy to Quiet Bliss",
+    "caption": "How mindfulness and equanimity step forward.",
+    "nodes": [
+      {
+        "label": "Joy Feels Coarse",
+        "description": "Mind sees piti fading and notices slight restlessness.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Interest Shifts",
+        "description": "Attention moves toward smoother, calmer ease.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Mindfulness Joins",
+        "description": "Mindfulness, concentration, and clarity unite fully.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Equanimous Bliss",
+        "description": "Unperturbed happiness pervades the third jhana.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "headers": [
+        "Factor",
+        "Second Jhana (Joy)",
+        "Third Jhana (Happiness)"
+      ],
+      "rows": [
+        [
+          "Everyday feel",
+          "Like finally getting what you wanted",
+          "Like quietly enjoying it afterward"
+        ],
+        [
+          "Texture",
+          "Bright and slightly keyed up",
+          "Smooth, cool, and unperturbed"
+        ],
+        [
+          "Key risk",
+          "Restlessness can still linger",
+          "Deeply balanced by mindfulness and equanimity"
+        ]
+      ],
+      "title": "Attaining the Third Jhana: When Joy Softens Into Quiet Bliss — Quick Table"
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Compare Excitement and Ease",
+      "prompt": "Recall one recent moment of thrilled excitement and one moment of quiet, settled contentment. Notice how each felt in your chest, breathing, and shoulders."
+    }
+  ]
+}

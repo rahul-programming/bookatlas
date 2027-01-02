@@ -1,0 +1,81 @@
+{
+  "id": "BK-026-ch-33",
+  "order": 33,
+  "headline": "Why Your Mind Will Not Sit Still (The Five Hindrances)",
+  "sectionScope": "Chapter 6 — Why Can’t We Concentrate Strongly Right Now?",
+  "content": "### The Pink Dinosaur Test\n\nTry not to think of a pink dinosaur for one full minute. Think of a jet airplane instead. It is almost impossible, right? That is the pull of distraction—and a pink dinosaur does not even matter to us.\n\nReal life pulls much harder. Empty bank accounts, work stress, romance, and people who irritate us grab our focus and refuse to let go. ==We have to train concentration because these everyday mental storms hijack attention automatically.==\n\n### Meet the Five Hindrances\n\nThe Pali suttas group our strongest distractions into five hindrances. They block focus both on the cushion and off:\n\n- Sensual desire: Craving pleasant sights, food, comfort, new toys, or romance. Once the thought lands, it loops endlessly and trades lasting peace for shiny distractions.\n- Ill will (aversion): Pushing away pain, noise, bad food, or difficult people. Getting stuck in resentment boils away calm focus.\n- Restlessness and worry: Fretting about health, jobs, accidents, or schemes that have not even happened. Body jitters and racing thoughts keep us awake and scattered.\n- Sloth and torpor: Heavy fatigue and foggy dullness. Sleepiness feels sweet, yet it robs the mind of the crisp energy concentration needs.\n- Doubt: Endless wavering and second-guessing—asking whether practice works or if we are doing it right. Waiting for total certainty keeps us from ever committing.\n\n### Why Naming Them Matters\n\n==None of these five states mean you are broken; they are simply the normal weather of an untrained mind.== Once you recognize which hindrance is sitting on your lap, you can stop blaming yourself and pick the right tool to clear it.",
+  "keyTerms": [
+    {
+      "term": "Five hindrances",
+      "meaning": "The five core mental obstacles that block deep concentration: sensual desire, ill will, restlessness and worry, sloth and torpor, and doubt."
+    },
+    {
+      "term": "Sloth and torpor",
+      "meaning": "Mental and physical sluggishness, drowsiness, and fog that sap clarity and energy."
+    }
+  ],
+  "crossStreamParallels": [
+    "Cognitive science identifies intrusive rumination, avoidance, anxiety, low arousal, and uncertainty as the same core bottlenecks that disrupt sustained attention."
+  ],
+  "keyTakeaway": "Concentration stalls because five familiar mental habits—desire, ill will, restlessness, dullness, and doubt—capture attention until we learn to recognize them.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Distractions Hijack Focus",
+    "caption": "From an ordinary trigger to a blocked mind.",
+    "nodes": [
+      {
+        "label": "Daily Trigger",
+        "description": "A bill, insult, craving, fatigue, or nagging question appears.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Mind Gets Hooked",
+        "description": "Unchecked thoughts loop back again and again like the pink dinosaur.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Hindrance Builds",
+        "description": "One of the five obstacles takes over the mind's energy.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Focus Breaks",
+        "description": "Clarity fades until mindfulness names and releases the obstacle.",
+        "color": "#3b82f6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Quick Map of the Five Hindrances",
+      "headers": [
+        "Hindrance",
+        "What It Feels Like"
+      ],
+      "rows": [
+        [
+          "Sensual desire",
+          "Obsessive wanting for comfort, pleasure, or shiny rewards"
+        ],
+        [
+          "Ill will (aversion)",
+          "Irritation, anger, hatred, or pushing away unpleasant things"
+        ],
+        [
+          "Restlessness and worry",
+          "Anxiety, fretting about the future, and jittery jumping thoughts"
+        ],
+        [
+          "Sloth and torpor",
+          "Sleepiness, fog, low drive, and lack of sharp energy"
+        ],
+        [
+          "Doubt",
+          "Hesitation, indecision, and questioning if the path works"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

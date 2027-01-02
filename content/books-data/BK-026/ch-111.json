@@ -1,0 +1,58 @@
+{
+  "id": "BK-026-ch-111",
+  "order": 111,
+  "headline": "From Holding Back Suffering to Ending It",
+  "sectionScope": "Chapter 14 — The Supramundane Jhanas",
+  "content": "### Four Stages of Awakening\n\nThe supramundane jhanas begin at the moment of stream entry and unfold across four stages of awakening:\n\n- Stream-enterer.\n- Once-returner.\n- Never-returner.\n- Arahant.\n\n### Holding Back vs. Uprooting\n\nThere is a life-changing difference between mundane and supramundane jhanas. ==Mundane jhanas push hindrances aside temporarily, so you feel peaceful only while the state lasts.== You might still hope for a better rebirth or a brighter future version of yourself.\n\n==Supramundane jhanas uproot the hindrances and fetters themselves, ending all craving to be born into any form.== Even without reaching full awakening right away, a supramundane practitioner faces only a limited number of rebirths in higher realms. At full enlightenment, rebirth ends completely.",
+  "keyTerms": [
+    {
+      "term": "Supramundane jhanas",
+      "meaning": "Deep liberative concentration attained from stream entry onward that destroys hindrances and fetters rather than just calming them."
+    },
+    {
+      "term": "Four stages of awakening",
+      "meaning": "Stream-enterer, once-returner, never-returner, and arahant—each realized inside supramundane jhanic focus."
+    }
+  ],
+  "crossStreamParallels": "Mundane jhana is like mowing weeds so the lawn looks neat for a week; supramundane jhana pulls the weeds out by the roots so they never grow back.",
+  "keyTakeaway": "Every stage of awakening happens in supramundane jhana, which uproots hindrances and fetters instead of merely holding them quiet for a while.",
+  "diagram": {
+    "type": "timeline",
+    "title": "The Four Stages of Supramundane Awakening",
+    "nodes": [
+      {
+        "label": "Stream-Enterer",
+        "description": "Enters supramundane jhana; first deep break in the fetters.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Once-Returner",
+        "description": "Desire and ill will weaken sharply.",
+        "color": "#6366f1"
+      },
+      {
+        "label": "Never-Returner",
+        "description": "Craving for sensory existence is completely gone.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Arahant",
+        "description": "Full liberation—all fetters destroyed and rebirth ended.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Mundane vs. Supramundane Jhanas",
+      "headers": ["Feature", "Mundane Jhana", "Supramundane Jhana"],
+      "rows": [
+        ["Hindrances", "Held at bay temporarily", "Destroyed at the root"],
+        ["Desire for Rebirth", "May still hope for higher planes", "Craving for any form is dismantled"],
+        ["Lasting Effect", "Fades once jhana ends", "Permanently shifts the mind toward freedom"]
+      ]
+    }
+  ],
+  "exercises": []
+}

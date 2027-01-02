@@ -1,0 +1,62 @@
+{
+  "id": "BK-026-ch-75",
+  "order": 75,
+  "headline": "A Cleaner Joy Born From Letting Go",
+  "sectionScope": "A Different Kind of Joy (Non-Sensual Joy & Renunciation)",
+  "content": "### Joy From Relief\n\nWhen the five hindrances finally step aside, you feel a deep wave of relief that grows into piti—a joyful interest that rises from inside. ==Nothing outside you causes this happiness; it arrives simply because you let go of chasing worldly pleasures.== The Buddha compared abandoning the hindrances to five wonderful freedoms:\n\n- Paying off a crushing debt\n- Recovering into good health\n- Walking out of prison\n- Being freed from slavery\n- Reaching a place of safety\n\nFrom that relief comes gladness, then rapture, then bodily calm, then happiness, and finally a deeply concentrated mind. It slowly soaks through your whole body like sugar or salt dissolving in water.\n\n### Household Joy vs. Renunciation Joy\n\nEveryday 'household' joy depends on pleasant sights, sounds, tastes, smells, touches, and ideas. It always ties you tighter to the things you crave or fear losing. When you clearly see that all sense experiences change and fade away, a completely different happiness grows—joy based on renunciation.\n\nEven grief and balance shift the same way. Grieving over a lost possession pulls you deeper into worldly attachment, while grieving over how unsatisfying all clinging is points you toward freedom. ==Similarly, treating your own children equally is a lovely worldly balance, yet true jhanic equanimity stays steady and equal through every good or bad experience alike.==",
+  "keyTerms": [
+    {
+      "term": "Non-Sensual Joy (Piti)",
+      "meaning": "An inner joy born from relief and letting go of hindrances rather than getting pleasant things from outside."
+    },
+    {
+      "term": "Household Life",
+      "meaning": "Ordinary living built around chasing agreeable sights, sounds, tastes, and worldly comfort."
+    },
+    {
+      "term": "Renunciation",
+      "meaning": "Willingly stepping back from craving so a deeper, cleaner peace can take its place."
+    }
+  ],
+  "crossStreamParallels": "Like taking off a heavy backpack after a long hike, you do not need to buy a new reward to feel happy—just setting the weight down creates instant relief.",
+  "keyTakeaway": "The purest joy in meditation does not come from adding a new pleasure; it comes from the sweet relief of putting down the weight of craving.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Chain of Relief Into Concentration",
+    "nodes": [
+      {
+        "label": "Hindrances Drop",
+        "description": "Mind feels safe, healthy, and free like paying off a debt.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Gladness & Rapture",
+        "description": "Relief builds into warm, soaking joy across mind and body.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Tranquility & Happiness",
+        "description": "Body relaxes deeply and quiet happiness settles in.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Deep Concentration",
+        "description": "Happy, unburdened mind becomes steady and unified.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Household Experience vs. Renunciation Experience",
+      "headers": ["Quality", "Household Basis", "Renunciation Basis"],
+      "rows": [
+        ["Joy", "Pleasant sights, sounds, tastes, and comfort", "Relief from letting go of hindrances and craving"],
+        ["Grief", "Losing a prized possession or relationship", "Seeing the unsatisfactoriness of all clinging"],
+        ["Equanimity", "Treating loved ones or circumstances fairly", "Staying steady and equal in every experience"]
+      ]
+    }
+  ],
+  "exercises": []
+}

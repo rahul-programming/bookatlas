@@ -1,0 +1,56 @@
+{
+  "id": "BK-026-ch-89",
+  "order": 89,
+  "headline": "The Sixth Factor: Turning Scattered Drops Into a Power Plant",
+  "sectionScope": "The Seven Factors of Awakening — Concentration",
+  "content": "### Happiness Unifies the Mind\n\nOut of tranquility comes concentration. As the Buddha taught, someone who is happy—or filled with loving-friendliness—gathers concentration quickly. In the first jhana, friendliness, compassion, generosity, joy, and calm naturally hold your attention.\n\n### How Small Drops Become Electricity\n\nBhante G. uses a vivid mountain picture to explain how scattered moments become one-pointed power:\n\n- Raindrops on the peaks: every tiny flash of mindfulness or confidence is a droplet landing on the thirty-seven factors of awakening.\n- Streams to mighty rivers: those drops filter through soil, shed impurities, and merge into a huge rushing river.\n- Dam and reservoir: the river collects in a giant lake—your factors are gathering real potential, though still slightly spread out.\n- Small openings and turbines: water blasts through narrow gates, spins turbines, and lights entire cities.\n\n==Concentration collects tiny, fleeting moments of goodness and holds them together all at once.== With that focused voltage behind it, mindfulness blazes through old habits and sees the mind's bright clarity.\n\n### Going Deeper Than Surface Change\n\nBefore right concentration, spotting impermanence feels shallow. Now your awareness cuts straight through. You see not only that every experience shifts, but that clinging to passing pleasure is tiring. Even boredom with meditation becomes just another changing thing to watch.\n\nEventually the mind leaves the separate object behind and rests in its own collectedness—one-pointedness simply knowing one-pointedness. Off the cushion, this steady focus deepens everything you do. ==Seeing clearly at last, you grow tired of holding on to mental rubbish and finally let it go.==",
+  "keyTerms": [
+    {
+      "term": "Concentration (samadhi)",
+      "meaning": "The sixth factor of awakening: unifying scattered mental moments into steady, focused power that illuminates change clearly."
+    },
+    {
+      "term": "One-pointedness",
+      "meaning": "A collected state where the mind rests smoothly in its own unified steadiness rather than chasing separate objects."
+    }
+  ],
+  "crossStreamParallels": [
+    "Hydroelectric dams show the same principle as focus: scattered rain cannot run a machine, but gathered and channeled water powers a city."
+  ],
+  "keyTakeaway": "Every small moment of mindfulness matters—concentration gathers those scattered drops like a dam, turning them into steady light that sees clearly and lets go.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Hydroelectric Analogy",
+    "caption": "Gathering scattered moments into concentrated power.",
+    "nodes": [
+      {
+        "label": "Tiny Droplets",
+        "description": "Fleeting flashes of mindfulness and clarity.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Mighty River",
+        "description": "Purified moments merge and gather strength.",
+        "color": "#06b6d4"
+      },
+      {
+        "label": "Reservoir & Gates",
+        "description": "Potential power focuses into tight flow.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Bright Light",
+        "description": "Concentrated mindfulness sees clearly and frees the mind.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Respect the Small Drops",
+      "prompt": "During a busy day, count three tiny moments when you paused and noticed your breath or mood. Treat each one like a real raindrop filling your reservoir."
+    }
+  ]
+}

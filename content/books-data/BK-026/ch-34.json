@@ -1,0 +1,46 @@
+{
+  "id": "BK-026-ch-34",
+  "order": 34,
+  "headline": "What Keeps Feeding the Five Hindrances",
+  "sectionScope": "Chapter 6 — How the Hindrances Are Nourished",
+  "content": "### Three Roots\n\nHindrances grow from three kinds of unskillful conduct:\n\n- Wrong thoughts of greed, hatred, and cruelty.\n- Wrong speech: lies, malice, harsh words, and gossip.\n- Wrong deeds: killing, stealing, and sensual misconduct.\n\n### Three Feeding Habits\n\n- Unmindful reflection: whatever we dwell on leaves lasting emotional grooves.\n- Neglecting true Dhamma: ==judge teachings by the person they produce, not nice slogans.==\n- Unwholesome company: we soak up attitudes from the friends around us.\n\n==Starve the hindrances off the cushion, and they weaken when you sit.==",
+  "keyTerms": [
+    {
+      "term": "Unmindful reflection",
+      "meaning": "Replaying greedy, angry, or fearful thoughts carelessly until they harden into mental habits."
+    },
+    {
+      "term": "True Dhamma",
+      "meaning": "Teachings free of hidden agendas that genuinely produce calmer, wiser, and kinder human beings."
+    }
+  ],
+  "crossStreamParallels": [
+    "Environmental psychology emphasizes that habits are sustained by daily cues, social circles, and repeated mental rehearsal—not just by momentary willpower."
+  ],
+  "keyTakeaway": "The hindrances thrive on unskillful actions, careless dwelling, poor influences, and toxic company; changing those inputs starves distractions at the root.",
+  "diagram": {
+    "type": "flow",
+    "title": "What Feeds Mental Hindrances",
+    "caption": "Daily inputs that strengthen or starve distraction.",
+    "nodes": [
+      {
+        "label": "Unskillful Acts",
+        "description": "Greed, harsh speech, or harmful deeds agitate the mind.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Careless Dwelling",
+        "description": "Unmindful repetition turns passing moods into stubborn habits.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Social Inputs",
+        "description": "Weak teachings and unwholesome company reinforce bad patterns.",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

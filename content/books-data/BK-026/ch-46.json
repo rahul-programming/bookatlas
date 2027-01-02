@@ -1,0 +1,46 @@
+{
+  "id": "BK-026-ch-46",
+  "order": 46,
+  "headline": "Subtle Knots That Remain at Higher Levels",
+  "sectionScope": "The Ten Fetters — The Five Higher Fetters",
+  "content": "### The Quietest Chains\n\nEven after coarser habits soften, five subtler fetters still linger in the background:\n\n- Desire for fine material existence: Hoping continued life in this world will finally remove suffering.\n- Desire for immaterial existence: Hoping another state or realm will make everything okay.\n- Conceit: Pride, self-involvement, and an inflated view of your own abilities.\n- Restlessness: Always wanting the present moment to be different.\n- Ignorance: ==Being blind to impermanence, suffering, selflessness, and the Four Noble Truths.==\n\n==Even quiet restlessness and subtle pride keep us from seeing the world as it truly is.==",
+  "keyTerms": [
+    {
+      "term": "Conceit",
+      "meaning": "Subtle or obvious pride and self-involvement that exaggerate your own worth or abilities."
+    },
+    {
+      "term": "Ignorance",
+      "meaning": "Not seeing reality clearly—missing impermanence, suffering, selflessness, and the Four Noble Truths."
+    }
+  ],
+  "crossStreamParallels": [
+    "In contemplative psychology, spiritual pride and subtle restlessness are well-known traps that can show up long after beginner habits fade."
+  ],
+  "keyTakeaway": "The five higher fetters are subtler forms of craving, pride, restlessness, and blindness to how things really work.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Subtle Craving to Clear Sight",
+    "caption": "Grouping the five higher fetters.",
+    "nodes": [
+      {
+        "label": "Subtle Desire",
+        "description": "Longing for fine material or immaterial existence to fix life.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Conceit & Restlessness",
+        "description": "Quiet pride and never feeling satisfied with right now.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Ignorance",
+        "description": "The deepest knot: missing the truths of change, stress, and no-self.",
+        "color": "#ef4444"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

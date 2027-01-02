@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-116",
+  "order": 116,
+  "headline": "Once-Returner: Loosening Lust and Anger",
+  "sectionScope": "Chapter 14 — Once-Returner",
+  "content": "### Watching Change in Every Breath\n\nThe second supramundane jhana weakens your heavy pull toward sensual pleasure and hatred. Now you notice the five aggregates working inside every single breath and every intentional move. ==Nothing holds still for even a fraction of a second==—everything flows in constant flux.\n\n### Gross Parts Drop Away\n\nWhen the coarse layer of lust fades out, you enter the once-returner's path. When the coarse layer of hatred fades out, you reach fruition. If anger was your stronger habit, lust drops first; if desire was stronger, anger drops first. ==Whichever habit ran deepest is always the last to go.== Only the gross edges vanish here—the subtler traces still remain for later.",
+  "keyTerms": [
+    {
+      "term": "Once-returner",
+      "meaning": "The second stage of awakening, where the coarse layers of lust and hatred drop away."
+    },
+    {
+      "term": "Flux",
+      "meaning": "Continuous moment-to-moment change visible across all five aggregates."
+    }
+  ],
+  "crossStreamParallels": "It is like sanding rough lumber down to a smooth plank: the sharpest splinters are gone, though a fine polish is still needed.",
+  "keyTakeaway": "At the once-returner stage, constant awareness of change clears away the heaviest forms of desire and anger, leaving only subtle traces behind.",
+  "diagram": {
+    "type": "flow",
+    "title": "Once-Returner Shift",
+    "nodes": [
+      {
+        "label": "Moment-to-Moment Sight",
+        "description": "Every breath reveals constant change.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Path Phase",
+        "description": "Gross lust fades from the mind.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Fruition Phase",
+        "description": "Gross hatred drops away as well.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

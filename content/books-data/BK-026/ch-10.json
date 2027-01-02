@@ -1,0 +1,53 @@
+{
+  "id": "BK-026-ch-10",
+  "order": 10,
+  "headline": "Right Concentration vs. Wrong Concentration",
+  "sectionScope": "Chapter 2: Right Concentration and Wrong Concentration",
+  "content": "### Awake Focus vs. Falling Asleep\n\nRight concentration is always bright and aware. Its trademarks are mindfulness and clear comprehension. You might barely notice sounds outside the room, yet you clearly know what is happening inside the mind—without chattering about it in words. Mindfulness spots hindrances before jhana and carries right on watching inside jhana.\n\nWrong concentration is deep absorption without mindfulness. ==It can feel pleasant and cozy, yet it is a trap because you easily cling to it without seeing clearly.== If you notice you are slipping into wrong concentration, step out gently right away.\n\n### A Simple Warning Sign\n\nHow can you tell the difference? Watch for feeling and wakefulness:\n\n- In right jhana, subtle feeling and perception are still present\n- In wrong concentration, you feel numb, heavy, or lose all sense of breath and body\n- That cozy blackness is usually just the doorway to a nap, not deep awakening\n\nIf you feel nothing at all, you are not in right jhana—you are probably about to snore!\n\n### Learning from the Buddha's Old Teachers\n\nBefore his awakening, the Buddha studied under two brilliant masters, Alara Kalama and Uddaka Ramaputta. Both had strong faith, energy, mindfulness, concentration, and wisdom, and both reached the highest immaterial jhanas. ==Yet their focus still fed the idea of a permanent, eternal self, which kept them stuck in subtle clinging.==\n\nBecause their concentration lacked right understanding, they stopped short of full freedom. Right mindfulness shows us selflessness instead. Concentration without right mindfulness and right understanding is simply wrong concentration.",
+  "keyTerms": [
+    {
+      "term": "Right concentration",
+      "meaning": "Deep, steady absorption supported by bright mindfulness, subtle feeling, and clear understanding."
+    },
+    {
+      "term": "Wrong concentration",
+      "meaning": "Mindless or numbed absorption that drifts toward sleepiness or reinforces clinging to a fixed self."
+    }
+  ],
+  "crossStreamParallels": "Like driving with cruise control while still watching the road, true focus keeps you alert—turning off awareness turns comfort into hazard.",
+  "keyTakeaway": "Deep calm only becomes right concentration when it stays awake, aware of subtle feeling, and rooted in right understanding.",
+  "diagram": {
+    "type": "flow",
+    "title": "Quick Check: Right vs. Wrong Focus",
+    "nodes": [
+      {
+        "label": "Right Concentration",
+        "description": "Awake, bright, subtle feelings present, guided by mindfulness.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Wrong Concentration",
+        "description": "Numb, sleepy, no breath felt, or chasing a fixed self.",
+        "color": "#B85C4E"
+      },
+      {
+        "label": "The Compass",
+        "description": "Keep mindfulness and right understanding turned on.",
+        "color": "#4A90A4"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Spotting the Difference",
+      "headers": ["Quality", "Right Concentration", "Wrong Concentration"],
+      "rows": [
+        ["Mindfulness", "Present and bright", "Absent or foggy"],
+        ["Feeling", "Subtle feeling remains", "Goes numb or blank"],
+        ["Direction", "Leads to clarity and letting go", "Feeds sleepiness or clinging"]
+      ]
+    }
+  ],
+  "exercises": []
+}

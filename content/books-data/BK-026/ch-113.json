@@ -1,0 +1,58 @@
+{
+  "id": "BK-026-ch-113",
+  "order": 113,
+  "headline": "How to Destroy Doubt for Good",
+  "sectionScope": "Chapter 14 — Destroying Doubt",
+  "content": "### Weakening Doubt Before You Burn It\n\nTo reach stream entry, you have to clear out doubt—which is both a hindrance and a deep fetter. Inside the mundane jhanas, you hold doubt back so it cannot trip you up. ==When you reach stream entry, you do not just push doubt aside—you burn it away for good.== Weakening it first through jhana makes it much easier for sharp mindfulness to finish the job.\n\n### Two Rare Types—and the Rest of Us\n\nThe texts describe two rare personality types who handle doubt without needing mundane jhana first:\n\n- The faith-follower, who leans on deep trust in the Buddha, Dhamma, and Sangha to wipe out doubt directly.\n- The Dhamma-follower (or wisdom-follower), who uses sharp reason until insight breaks through to wordless truth.\n\nBe honest with yourself: do you belong to either group? If not, do not worry for a second. ==The mundane jhanas exist precisely for the rest of us==, giving us the calm strength we need to weaken doubt and step toward freedom.",
+  "keyTerms": [
+    {
+      "term": "Faith-follower",
+      "meaning": "A practitioner whose deep devotion to the Buddha, Dhamma, and Sangha lets them destroy doubt directly without mundane jhana."
+    },
+    {
+      "term": "Dhamma-follower",
+      "meaning": "A wisdom-led practitioner whose clear understanding breaks through doubt to direct, wordless insight."
+    }
+  ],
+  "crossStreamParallels": "Weakening doubt in jhana is like soaking a stubborn knot in warm water before untying it—the steady calm loosens what brute force could never break.",
+  "keyTakeaway": "Even if you are not a rare faith-follower or wisdom-follower, mundane jhana gives you a practical way to weaken doubt so mindfulness can uproot it permanently.",
+  "diagram": {
+    "type": "flow",
+    "title": "Two Ways Past Doubt",
+    "nodes": [
+      {
+        "label": "Doubt as a Fetter",
+        "description": "Blocks deep trust and steady practice.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "Mundane Jhana",
+        "description": "Most people weaken doubt through calm focus.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Mindful Scrutiny",
+        "description": "Sharp awareness inspects what has grown weak.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Doubt Destroyed",
+        "description": "Stream entry burns the fetter away forever.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Comparing Personality Types",
+      "headers": ["Type", "Main Strength", "Needs Mundane Jhana First?"],
+      "rows": [
+        ["Faith-follower", "Deep trust in the Triple Gem", "No"],
+        ["Dhamma-follower", "Sharp wisdom and insight", "No"],
+        ["Most practitioners", "Steady, balanced training", "Yes, to weaken doubt"]
+      ]
+    }
+  ],
+  "exercises": []
+}

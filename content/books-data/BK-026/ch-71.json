@@ -1,0 +1,48 @@
+{
+  "id": "BK-026-ch-71",
+  "order": 71,
+  "headline": "Standing at the Doorway of Access Concentration",
+  "sectionScope": "Concentration Strengthens (Access Concentration & Visions)",
+  "content": "### Your First Big Milestone\n\nAfter steady effort, your focus suddenly feels stronger. ==This threshold state is called access concentration because it is the doorway to genuine jhana.== Your mind still moves back and forth between calm focus and everyday chatter, and your senses remain open in the background, yet the breath is now your main anchor.\n\n### Early Signs to Notice\n\nAs focus settles, new qualities quietly appear:\n\n- Flickers of delight, happiness, and mild equanimity begin to grow\n- Your attention taps the breath, drifts, and rests on it more easily\n- Your body may feel light or floating, with gentle lights or forms in your mind's eye\n\n### Let Visions Come and Go\n\nAccess concentration is also where strange visions or inner voices can show up. ==Whether they feel wonderful, scary, or simply weird, treat them as ordinary thinking in disguise.== Let them drift past and gently return to the breath.",
+  "keyTerms": [
+    {
+      "term": "Access Concentration",
+      "meaning": "The threshold state right before true jhana where focus grows steady and the first hints of bliss arise."
+    },
+    {
+      "term": "Equanimity",
+      "meaning": "A calm, balanced state of mind that does not push away or cling to what shows up."
+    }
+  ],
+  "crossStreamParallels": "Like standing just inside the lobby of a quiet library, you can still hear faint street noise behind you while the stillness ahead begins to take hold.",
+  "keyTakeaway": "Access concentration is a welcome milestone filled with early calm and occasional mental visions—just keep returning kindly to your breath.",
+  "diagram": {
+    "type": "flow",
+    "title": "Signs of Access Concentration",
+    "nodes": [
+      {
+        "label": "Steady Effort",
+        "description": "Repeatedly returning attention to the breath builds momentum.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Early Jhanic Hints",
+        "description": "Delight, happiness, lightness, and faint equanimity begin to rise.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Passing Visions",
+        "description": "Lights or imagery appear in the mind, treated simply as thoughts.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Doorway to Jhana",
+        "description": "Letting visions go keeps the mind poised to enter genuine jhana.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "BK-026-ch-49",
+  "order": 49,
+  "headline": "The Real Purpose of Your Practice",
+  "sectionScope": "Chapter 7 Opening — The Three Marks of Existence",
+  "content": "### Why We Meditate at All\n\nDeep concentration is not a party trick or a cozy hideout from life. Bhante G. reminds us clearly that jhanas are powerful tools for insight. The real purpose of meditation is to see the three marks of all existence directly inside your own experience:\n\n- Anicca (impermanence): Every thought, breath, and pleasant moment slips away; you cannot freeze it.\n- Dukkha (suffering or unsatisfactoriness): Trying to stop change leaves you disappointed and uneasy.\n- Anatta (selflessness): There is no fixed \"me\" doing the stopping, and no solid thing out there to hold onto.\n\n### Tools for Every Ordinary Moment\n\n==Your breath, feelings, perceptions, attention, intention, and consciousness are all tools for noticing change without greed, hatred, or delusion.==\n\nAnd you never have to confine this awareness to a meditation pillow. You can watch impermanence while:\n\n- Sitting, standing, walking, talking, or lying down\n- Eating, drinking, dressing, or moving through daily chores\n- Thinking, writing, reading, or stretching\n\n==Impermanence, unsatisfactoriness, and selflessness are not just clever words—they are the living nature of every moment, seen deepest in jhana and carried right into daily life.==",
+  "keyTerms": [
+    {
+      "term": "Anicca",
+      "meaning": "Impermanence—the constant arising and passing away of every physical and mental experience."
+    },
+    {
+      "term": "Dukkha",
+      "meaning": "Unsatisfactoriness or suffering—the built-in strain of trying to hold onto things that cannot stay still."
+    },
+    {
+      "term": "Anatta",
+      "meaning": "Selflessness—the fact that things are made of shifting parts with no separate, permanent core."
+    }
+  ],
+  "crossStreamParallels": [
+    "In systems thinking, what looks like a single solid object is actually an ongoing process of changing parts and relationships."
+  ],
+  "keyTakeaway": "The goal of meditation—on and off the cushion—is to see impermanence, unsatisfactoriness, and selflessness directly, not just as ideas.",
+  "diagram": {
+    "type": "flow",
+    "title": "How One Moment Reveals the Three Marks",
+    "caption": "Seeing anicca leads naturally to seeing dukkha and anatta.",
+    "nodes": [
+      {
+        "label": "Anicca (Change)",
+        "description": "You watch a feeling or thought slip away despite wanting it to stay.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Dukkha (Strain)",
+        "description": "You feel the quiet disappointment of not being able to freeze change.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Anatta (No-Self)",
+        "description": "You see there is no solid 'me' holding on and no fixed thing to hold.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-14",
+  "order": 14,
+  "headline": "Two Clever Traps on the Jhana Road",
+  "sectionScope": "Chapter 2: The Potential Pitfalls of Jhana",
+  "content": "### Stay Alert for Ego in Disguise\n\nDeep states are wonderful, yet careless practice carries two very real hazards:\n\n- Getting trapped in meditative ecstasy and chasing it over and over\n- Building spiritual pride around how \"advanced\" you feel\n\nThe ego is remarkably clever—it can hijack even a good meditation path and quietly turn it into a trophy case.\n\n### The Cozy Dead-End\n\nWithout mindfulness, absorption can pull you off the main railroad track toward freedom and park you inside a gorgeous cul-de-sac. ==You sit there enjoying pure bliss, only to pop back out into the exact same struggles—and crave another hit of bliss.== What could be better than deep ecstasy? Lasting liberation that frees you from suffering even when the cushion is gone.\n\n### Pride and the Value of a Teacher\n\nBecause jhanas are rare, it is easy to whisper, \"Look how special I am!\" You might genuinely be growing, yet pride stalls progress and discourages everyone around you. ==Because we fool ourselves so smoothly, a trustworthy teacher who has walked the path is priceless.== Keep mindfulness awake, stay humble, and seek honest guidance as your practice deepens.",
+  "keyTerms": [
+    {
+      "term": "Spiritual pride",
+      "meaning": "The subtle ego trap of turning rare meditative calm into a badge of feeling better than others."
+    },
+    {
+      "term": "Ecstasy trap",
+      "meaning": "Mistaking pleasant, temporary bliss for lasting freedom and repeatedly chasing the high."
+    }
+  ],
+  "crossStreamParallels": "Like a skilled coach who spots blind spots you cannot see in the mirror, an experienced teacher helps keep deep practice grounded and honest.",
+  "keyTakeaway": "Watch gently for bliss-chasing and pride; humility, mindfulness, and an honest teacher keep you on the track to lasting freedom.",
+  "diagram": {
+    "type": "flow",
+    "title": "Staying on the Main Track",
+    "nodes": [
+      {
+        "label": "Trap 1: Bliss-Chasing",
+        "description": "Parking in a cozy dead-end instead of seeking freedom.",
+        "color": "#B85C4E"
+      },
+      {
+        "label": "Trap 2: Spiritual Pride",
+        "description": "Letting the ego brag about rare experiences.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "The Safeguard",
+        "description": "Mindfulness, humility, and a seasoned teacher.",
+        "color": "#5BA88E"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

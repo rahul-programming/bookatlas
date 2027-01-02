@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-66",
+  "order": 66,
+  "headline": "Too Subtle to Call Perception, Too Awake to Call Blank",
+  "sectionScope": "Chapter 8 — The Eighth Jhana: Neither Perception nor Non-perception",
+  "content": "### Even Void Is Still a Perception\n\nSurprisingly, noticing \"no-thing-ness\" still counts as a perception. Eventually the mind tires even of that and turns toward the deep peace of having no perception at all. ==Yet even the tiniest craving for that serenity—or push to escape the void—will block the doorway.==\n\nIn this eighth jhana, ordinary gross perception has stopped, ==yet a whisper-thin awareness of the state itself still lingers—neither perception nor non-perception.==",
+  "keyTerms": [
+    {
+      "term": "Neither perception nor non-perception",
+      "meaning": "The eighth and subtlest mundane jhana, where gross perception stops while an ultra-faint awareness of the state remains."
+    }
+  ],
+  "crossStreamParallels": "In everyday life, trying too hard to fall asleep keeps you awake; here too, subtle striving blocks the deepest rest.",
+  "keyTakeaway": "The eighth jhana moves past even perceiving emptiness, requiring zero craving so ultra-subtle awareness can rest at the edge of non-perception.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Edge of Perception",
+    "nodes": [
+      {
+        "label": "Notice Void Is Coarse",
+        "description": "See that perceiving nothingness is still perception.",
+        "color": "#64748b"
+      },
+      {
+        "label": "Drop Subtle Desire",
+        "description": "Let go of wanting serenity or pushing away the void.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Super-Subtle Rest",
+        "description": "Gross perception stops; whisper-thin awareness remains.",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

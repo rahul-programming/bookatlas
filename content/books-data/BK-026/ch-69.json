@@ -1,0 +1,62 @@
+{
+  "id": "BK-026-ch-69",
+  "order": 69,
+  "headline": "Dig One Deep Well—Then Let Go of the Kickboard",
+  "sectionScope": "Chapter 9 — Choosing a Meditation Subject",
+  "content": "### One Goal, Many Doorways\n\nNo single meditation object fits everyone. The Buddha offered forty traditional subjects in Pali literature—plus freedom to sit, walk, stand, or lie down as needed—because people move at different speeds. A teacher can help match a subject to your temperament, and the breath works well for both concentration and insight. No matter which door you use, the jhana qualities inside are the exact same.\n\n### Understanding Kasinas\n\nOne classic alternative to the breath is a kasina, meaning \"entirety\"—traditionally a colored clay disc about nine inches wide. Today it points to a pure concept capturing the essence of a quality across everything sharing it (such as blue representing every shade of blue). There are ten traditional kasinas covering the four elements, colors, space, and consciousness.\n\nRather than zoning out or trying to \"become one with\" the object, you expand its quality in every direction—above, below, and across—until your whole experience feels immeasurable.\n\n### Stick With One Subject\n\n==Jumping from method to method confuses the mind, like digging ten shallow ten-foot holes instead of one hundred-foot well and wondering why no water appears.== Keep these three reminders handy:\n\n- Choose one subject and stay loyal to it so focus can deepen.\n- Remember objects are only launching pads; once jhana arises, the mind stands steady on its own.\n- ==Think of a child learning to swim with a kickboard—use the subject until balance feels natural, then let it go.==",
+  "keyTerms": [
+    {
+      "term": "Kasina",
+      "meaning": "Meaning 'entirety'—a traditional meditation focus (like a color or element) representing the pure essence of one quality."
+    },
+    {
+      "term": "Kickboard simile",
+      "meaning": "Bhante G.'s picture of a meditation object: helpful support while learning balance, then gently set aside once you can float."
+    }
+  ],
+  "crossStreamParallels": "Like learning one musical instrument deeply instead of tinkering with ten for a week each, steady depth beats scattered novelty.",
+  "keyTakeaway": "Pick one meditation subject suited to you—like the breath or a kasina—dig deep with it consistently, then let it drop away once your concentration can float on its own.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Choosing an Object to Floating Free",
+    "nodes": [
+      {
+        "label": "Choose One Subject",
+        "description": "Select the breath, a kasina, or another suited object.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Dig One Deep Well",
+        "description": "Stay consistent instead of jumping between methods.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Expand Everywhere",
+        "description": "Let the quality grow undivided above, below, and across.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Drop the Kickboard",
+        "description": "Once jhana arrives, the calm mind rests on its own.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Breath vs. Kasina as a Meditation Subject",
+      "headers": ["Subject", "What It Is", "How It Works"],
+      "rows": [
+        ["The Breath", "Everyday bodily sensation", "Used easily for both concentration and insight"],
+        ["Kasina", "Pure concept of a color, element, space, or consciousness", "Expands one essence evenly in every direction"]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Commit to One Well",
+      "prompt": "Pick a single meditation anchor—such as the breath at the nostrils—and promise yourself to stay with it every sit this week without switching techniques mid-session."
+    }
+  ]
+}

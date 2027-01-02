@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-123",
+  "order": 123,
+  "headline": "Index Guide: Letter C",
+  "sectionScope": "Index — Topics Starting with C",
+  "content": "### Concentration, Consciousness, and Care\n\nThe C entries gather around the twin pillars of calm focus and warm-hearted clarity. ==Concentration is never meant to be cold or narrow—it works alongside compassion, contentment, and clear comprehension.==\n\n- Concentration (right and wrong): how it pairs with mindfulness, the Noble Eightfold Path, the five faculties, the seven factors of awakening, the fetters, hindrances, and the fourth jhana.\n- Consciousness: boundless consciousness, consciousness as an aggregate, and watching it for impermanence, suffering, and no-self.\n- Heart and conduct: compassion, contentment, letting go of clinging and craving, and spotting cruelty.\n- Practical markers: clear comprehension, counterpart signs, common ground, and perception of colors.\n\n==Pairing clear comprehension with steady concentration turns focus into real wisdom.==",
+  "keyTerms": [
+    {
+      "term": "Right concentration",
+      "meaning": "Deep unification of mind supported by mindfulness and the rest of the Eightfold Path."
+    },
+    {
+      "term": "Counterpart sign",
+      "meaning": "A clear mental image held in focus to carry the mind into jhana."
+    }
+  ],
+  "crossStreamParallels": "Good concentration is like a flashlight with a steady lens—compassion and contentment decide where you shine the beam.",
+  "keyTakeaway": "The C entries trace how right concentration grows best beside compassion, contentment, clear comprehension, and honest observation of consciousness.",
+  "diagram": {
+    "type": "flow",
+    "title": "Themes Across Letter C",
+    "nodes": [
+      {
+        "label": "Warm Ground",
+        "description": "Compassion, contentment, and non-cruelty.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Right Concentration",
+        "description": "Balanced focus guided by mindfulness.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Clear Sight",
+        "description": "Watching consciousness with clear comprehension.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-09",
+  "order": 9,
+  "headline": "What Are the Jhanas, Really?",
+  "sectionScope": "Chapter 2: What Are the Jhanas?",
+  "content": "### Beyond Ordinary Thinking\n\nThe jhanas are deep, steady states of mind beyond our usual stream of words, sense impressions, and shifting moods. Because we spend almost all day inside thinking and feeling, it is hard to picture them with ordinary words. That does not mean they are vague or spooky—it only means words were built for everyday talk.\n\n### Why \"Absorption\" Can Mislead\n\nThe word jhana comes from a root meaning to burn, quiet, or absorb. English books often translate it as absorption, yet Bhante G. warns that this word can fool us. You can get absorbed in paying taxes, reading a novel, or planning revenge—none of that is jhana. Nor is jhana tuning out like a rock or a vegetable with zero awareness.\n\n==In right jhana, you may grow quiet to the outside world, yet you remain completely awake inside.==\n\n### A Balanced Mental Team\n\nInstead of going blank, right jhana brings wholesome qualities together in calm harmony. Your mind becomes steady, relaxed, bright, soft, and balanced. ==Mindfulness, effort, concentration, and understanding work side by side as one well-tuned team.== That is why the jhanas matter so much: they give concentration and wisdom the exact partnership they need to grow.",
+  "keyTerms": [
+    {
+      "term": "Right jhana",
+      "meaning": "Deep meditative stillness that stays fully awake, balanced, and aware inside—never blank or numb."
+    },
+    {
+      "term": "Conceptual mind",
+      "meaning": "Our usual layer of thinking built from words, labels, memories, and sensory impressions."
+    }
+  ],
+  "crossStreamParallels": "Athletes and musicians describe \"flow\" as focused yet effortless; right jhana takes that harmony inward without losing wakeful awareness.",
+  "keyTakeaway": "Right jhana is not zoning out or turning numb; it is a bright, balanced teamwork of calm focus, effort, mindfulness, and understanding.",
+  "diagram": {
+    "type": "flow",
+    "title": "Right Jhana vs. Blank Absorption",
+    "nodes": [
+      {
+        "label": "Outer Noise Quiets",
+        "description": "Chatter, worry, and busy senses naturally settle.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Inner Awareness Stays",
+        "description": "You remain bright, soft, pliable, and awake.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Teamwork Grows",
+        "description": "Mindfulness, effort, focus, and wisdom align.",
+        "color": "#D99B52"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BK-026-ch-05",
+  "order": 5,
+  "headline": "The Buddha's Three-Step Plan: Theory, Practice, Realization",
+  "sectionScope": "Chapter 1: Following the Buddha's Example",
+  "content": "### Proving It Before Teaching It\n\nAfter his awakening, the Buddha walked to Benares to speak with five old friends who had spent six years practicing harsh self-denial beside him. When he told them he had awakened, they did not believe him. Why? Because they still saw him as the same friend who had just quit extreme fasting.\n\nThe Buddha stayed calm and reminded them he had never made that claim before. He only spoke up once he had fully verified the Four Noble Truths through three phases—theory, practice, and realization—making twelve aspects in all. ==He did not rush out to teach a clever idea; he waited until he had lived it completely.==\n\n### How the Three Phases Work\n\nUnderstanding the Four Noble Truths means moving from your head into your real life:\n\n- Theory: you grasp the truth clearly as an idea\n- Practice: you sit with it directly in your own mind and body\n- Realization: you make it real through direct freedom and insight\n\nFirst, the Buddha knew suffering existed in theory, experienced it deeply in practice, and finally saw how to end it. Second, he learned that suffering has a specific cause, dug down to pull that cause out by the roots, and won his freedom. Third, he trusted that suffering can cease, worked to bring that peace about, and experienced it fully. Fourth, he mapped out a clear path, walked every step himself, and proved it works.\n\n### Following the Architect's Plan\n\nThink of the Buddha's teachings (the Dhamma) as an architect's blueprint. You would not throw out half the drawings when building a house and still expect a sturdy roof. The Buddha gives us a tested, two-thousand-year-old plan for ending suffering, and Bhante G. playfully compares its bold promise to an extended warranty.\n\nOf course, just like any warranty, there are conditions you have to keep so you do not void it:\n\n- Place genuine faith in the awakened teacher and the path\n- Keep reasonable health so you can handle steady effort\n- Be completely honest and sincere about where your mind really is\n- Bring steady energy to dropping unhealthy habits and growing healthy ones\n- Persevere without quitting when sitting feels dry or hard\n- Cultivate clear wisdom that watches things rise and pass away\n\n==This book hands you the theory piece by piece; the practice and realization are lovingly placed in your own hands.== Combining concentration and mindfulness in balance, the Buddha walked all the way to freedom—and you can too.",
+  "keyTerms": [
+    {
+      "term": "Four Noble Truths",
+      "meaning": "The core teaching: suffering exists, it has a cause, it can end, and there is a practical path that ends it."
+    },
+    {
+      "term": "Three Phases (12 Aspects)",
+      "meaning": "Understanding each of the Four Noble Truths through theory, direct practice, and lived realization."
+    },
+    {
+      "term": "Dhamma",
+      "meaning": "The Buddha's practical teachings and blueprint for becoming free from suffering."
+    }
+  ],
+  "crossStreamParallels": "Like learning carpentry from a master builder, reading the blueprint gives you theory, sawing the wood is practice, and standing inside a solid house is realization.",
+  "keyTakeaway": "Ideas alone never free the mind—lasting peace comes from taking each teaching through theory, honest practice, and personal realization.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Three Phases of Verification",
+    "nodes": [
+      {
+        "label": "1. Theory",
+        "description": "Understand the blueprint clearly in plain words.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "2. Practice",
+        "description": "Test and apply every step in daily life and sitting.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "3. Realization",
+        "description": "Make the freedom real through direct experience.",
+        "color": "#D99B52"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Four Noble Truths in Action",
+      "headers": ["Truth", "Theory", "Practice", "Realization"],
+      "rows": [
+        ["1. Suffering", "Know it exists", "Inspect it directly", "Understand it fully"],
+        ["2. Cause", "See its roots", "Uproot craving", "Gain freedom"],
+        ["3. Cessation", "Trust peace is possible", "Move toward stillness", "Live the end of suffering"],
+        ["4. Path", "Study the blueprint", "Walk the steps", "Reach full clarity"]
+      ]
+    }
+  ],
+  "exercises": []
+}

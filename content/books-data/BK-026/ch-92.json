@@ -1,0 +1,82 @@
+{
+  "id": "BK-026-ch-92",
+  "order": 92,
+  "headline": "Attaining the Second Jhana: True Noble Silence",
+  "sectionScope": "The Second and Third Jhanas — Second Jhana",
+  "content": "### Gliding In Without Forcing\n\nYou do not enter the second jhana by wishing, straining, or pushing. When the mind is ready, it naturally lets go of the first jhana and glides into the second—if you let it.\n\n### Jhana Without Thought\n\nThe second jhana is called \"jhana without thought.\" Here, both applied thought (vitakka) and sustained thought (vicara)—the subtle inner habits that form words—drop away completely. On retreats we practice \"noble silence\" with our mouths, yet as long as thoughts keep chattering inside, that silence is only partial. ==In the second jhana, word-making actually stops, creating true noble silence inside.==\n\nThat makes the balance delicate. The instant you think, \"Hey, this is the second jhana,\" you have stepped right out of it! Practice staying with the quiet experience without slapping a label on it.\n\n### Deeper Confidence and Fresh Joy\n\nCompared to the first jhana, the second is far steadier and farther from the five hindrances. It brings three clear gifts:\n\n- Internal confidence: seeing your own progress removes doubt in the Buddha, Dhamma, Sangha, and ethical practice.\n- Deeper concentration: you no longer have to constantly guard the door against hindrances.\n- Self-renewing joy: ==like a lake fed by an underground spring and washed by light rain, joy and happiness keep springing up fresh.==",
+  "keyTerms": [
+    {
+      "term": "Vitakka and vicara",
+      "meaning": "Applied thought and sustained thought—the subtle directing and holding of attention that also form inner words, both quieted in the second jhana."
+    },
+    {
+      "term": "True noble silence",
+      "meaning": "Not just closing your mouth, but the inner stillness when word-making thoughts stop in the second jhana."
+    }
+  ],
+  "crossStreamParallels": [
+    "In flow states and deep craft, narrating 'I am doing great!' breaks the spell immediately—direct awareness works best without commentary."
+  ],
+  "keyTakeaway": "The second jhana arrives on its own when thinking quiets down, bringing true inner silence, deep confidence, and joy that keeps renewing itself like a spring-fed lake.",
+  "diagram": {
+    "type": "flow",
+    "title": "Entering the Second Jhana",
+    "caption": "From thinking silence to wordless stillness.",
+    "nodes": [
+      {
+        "label": "First Jhana Ready",
+        "description": "Mind settles and stops wishing to push higher.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Thoughts Drop",
+        "description": "Applied and sustained word-forming subside.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Noble Silence",
+        "description": "Quiet awareness stays without labeling the state.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Spring-Fed Joy",
+        "description": "Confidence and fresh bliss continuously renew.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "headers": [
+        "Feature",
+        "First Jhana",
+        "Second Jhana"
+      ],
+      "rows": [
+        [
+          "Thinking (vitakka/vicara)",
+          "Present in subtle, wholesome form",
+          "Quietly subsided (noble silence)"
+        ],
+        [
+          "Distance from hindrances",
+          "Close; requires constant watch",
+          "Remote and much more stable"
+        ],
+        [
+          "Internal confidence",
+          "Beginning from dropping doubt",
+          "Deep and steady from direct proof"
+        ]
+      ],
+      "title": "Attaining the Second Jhana: True Noble Silence — Quick Table"
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Catch the Label",
+      "prompt": "During a quiet sit, notice when your mind tries to name how well it is doing ('I'm calm now'). Smile lightly at the label and return to the quiet feeling itself."
+    }
+  ]
+}

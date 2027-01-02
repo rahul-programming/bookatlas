@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-65",
+  "order": 65,
+  "headline": "Focusing on Pure Absence",
+  "sectionScope": "Chapter 8 — The Seventh Jhana: Base of Nothingness",
+  "content": "### When Awareness Has No Object\n\nIn the base of nothingness, ==the boundless awareness of the previous jhana holds no object at all—it is empty, vacant, and void.==\n\nRather than searching for something to grab onto, ==you let your awareness rest softly on that very emptiness itself, dwelling in pure no-thing-ness.==",
+  "keyTerms": [
+    {
+      "term": "Base of nothingness",
+      "meaning": "A formless jhana where awareness rests solely on the absence of any object—pure no-thing-ness."
+    }
+  ],
+  "crossStreamParallels": "Just as silence lets music stand out, noticing emptiness directly shows awareness does not always need a busy object to remain clear.",
+  "keyTakeaway": "The base of nothingness rests awareness quietly on emptiness itself—the simple absence of any object.",
+  "diagram": {
+    "type": "flow",
+    "title": "Entering Nothingness",
+    "nodes": [
+      {
+        "label": "Boundless Awareness",
+        "description": "Infinite awareness from the previous state has no object.",
+        "color": "#64748b"
+      },
+      {
+        "label": "Notice the Void",
+        "description": "Recognize that space as empty and vacant.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Rest in No-Thing-Ness",
+        "description": "Pure focus dwells quietly on the absence of objects.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

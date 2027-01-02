@@ -1,0 +1,54 @@
+{
+  "id": "BK-026-ch-62",
+  "order": 62,
+  "headline": "Stillness So Deep You Pause to See Clearly",
+  "sectionScope": "Chapter 8 — The Fourth Jhana",
+  "content": "### Beyond Pleasure and Pain\n\nIn the fourth jhana, the mind moves past every state that could ripple its stillness—even happiness itself—effortlessly and on its own. Pain vanished back in the first jhana; now bodily pleasure disappears too. ==Not a single thought remains, only neutral sensation resting in pure equanimity and one-pointedness.==\n\nAs the mind grows utterly still, the body and breath follow. It can feel as though breathing has stopped entirely, no outside sound can rouse you, and you emerge only at the time you set beforehand.\n\n### The Launchpad for Insight\n\nHere mindfulness and concentration fuse into razor-sharp awareness. Rather than rushing past it, you pause right in the fourth jhana to see the three marks of existence firsthand:\n\n- Impermanence (anicca): Everything shifts moment by moment.\n- Suffering (dukkha): Clinging to change brings unease.\n- No-self (anatta): Nothing holds a fixed, permanent owner.\n\n==You pass through the first three jhanas, then pause in the fourth to look directly into the true nature of life.==",
+  "keyTerms": [
+    {
+      "term": "Fourth jhana",
+      "meaning": "Utterly still absorption beyond both pain and pleasure, marked by neutral feeling, equanimity, and one-pointedness."
+    },
+    {
+      "term": "Three primary qualities",
+      "meaning": "Impermanence (anicca), suffering (dukkha), and no-self (anatta)—seen vividly from the clarity of the fourth jhana."
+    }
+  ],
+  "crossStreamParallels": "Like clearing a telescope lens and steadying the tripod before studying distant stars, the fourth jhana stills the mind so insight becomes crystal clear.",
+  "keyTakeaway": "The fourth jhana brings total stillness beyond pleasure and pain, creating the ideal vantage point to see impermanence, suffering, and no-self directly.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Material Jhanas at a Glance",
+    "nodes": [
+      {
+        "label": "1st & 2nd Jhana",
+        "description": "Joy leads; wandering and then subtle thoughts fall away.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "3rd Jhana",
+        "description": "Rapture fades; calm full-body bliss takes center stage.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "4th Jhana",
+        "description": "Pure equanimity and one-pointedness—ideal for deep insight.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "What Changes Across the Four Material Jhanas",
+      "headers": ["Jhana", "What Drops Away", "What Predominates"],
+      "rows": [
+        ["First", "Wandering thoughts, pain", "Joy, happiness, one-pointedness"],
+        ["Second", "Subtle breath & goodwill thoughts", "Joy with silence of concepts"],
+        ["Third", "Coarse rapture / excitement", "Refined full-body bliss"],
+        ["Fourth", "Bodily pleasure", "Equanimity and one-pointedness"]
+      ]
+    }
+  ],
+  "exercises": []
+}

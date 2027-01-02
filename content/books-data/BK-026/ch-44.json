@@ -1,0 +1,51 @@
+{
+  "id": "BK-026-ch-44",
+  "order": 44,
+  "headline": "Pulling Out the Roots Beneath the Weeds",
+  "sectionScope": "The Fetters — Roots of the Hindrances",
+  "content": "### Deep Roots and Clouded Eyes\n\nIf the hindrances are the weeds you see above ground, the fetters are their massive roots underneath. Like desert plants that spread far below the sand to catch every drop of water, the fetters run much deeper than the daily habits they feed.\n\n==Jhana works like soothing eye drops that clear your vision for a while, while uprooting the fetters is like removing the cataracts for good.== When those deep roots are gone, ignorance can no longer sneak back in and cloud what you see.\n\n### Ten Fetters Ahead\n\nThere are ten fetters in total, split into two groups of five:\n\n- Five Lower Fetters\n- Five Higher Fetters\n\n==Once the mind's wisdom-eye is free of these fetters, you see impermanence directly and taste lasting freedom.==",
+  "keyTerms": [
+    {
+      "term": "Fetters",
+      "meaning": "The ten deep, underlying mental tendencies that act as the hidden roots behind the five hindrances."
+    },
+    {
+      "term": "Wisdom-eye",
+      "meaning": "The clear inner seeing that recognizes the impermanent nature of all conditioned things."
+    }
+  ],
+  "crossStreamParallels": [
+    "In medicine and psychology alike, soothing surface symptoms brings welcome relief, while addressing the underlying cause creates lasting healing."
+  ],
+  "keyTakeaway": "Concentration quiets the surface hindrances, but lasting freedom comes from uprooting the ten fetters underneath them.",
+  "diagram": {
+    "type": "flow",
+    "title": "Hindrances vs. Fetters",
+    "caption": "Why temporary calm still needs deeper root work.",
+    "nodes": [
+      {
+        "label": "The Fetters",
+        "description": "Hidden deep roots in the mind, like cataracts clouding clear sight.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "The Hindrances",
+        "description": "The visible offshoots that trouble daily life and meditation.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Jhana Relief",
+        "description": "Temporarily clears the mind, like soothing eye drops.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Root Removal",
+        "description": "Wisdom removes the fetters completely for lasting freedom.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

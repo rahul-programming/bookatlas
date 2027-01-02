@@ -1,0 +1,56 @@
+{
+  "id": "BK-026-ch-42",
+  "order": 42,
+  "headline": "Defeating Distraction with Pyramid Breath Counting",
+  "sectionScope": "Chapter 6 — Breath Counting to Block Hindrances",
+  "content": "### Outsmarting Mara\n\nMara symbolizes distractions that pull us away from calm practice. When hindrances swarm, use shrinking pyramid breath counting to hold your ground.\n\n### The Counting Pattern\n\n- Count full breaths from 1 to 10, then down to 1.\n- Count 1 to 9, then back down to 1.\n- Keep shrinking the peak to 8, 7, down to 1.\n- Rest quietly on 1 for a couple of seconds.\n\n==The shrinking pattern keeps focus engaged before thoughts wander far.==\n\n### Restarting Kindly\n\nWhen you lose your number or direction, kindly tell yourself to start over from 1. A few resets build firm determination. ==Once confidence returns, drop the counting and resume normal practice.==",
+  "keyTerms": [
+    {
+      "term": "Mara",
+      "meaning": "A traditional Buddhist symbol for distraction, temptation, and unskillful forces that pull attention away from awakening."
+    },
+    {
+      "term": "Descending breath counting",
+      "meaning": "Counting full breaths from 1 to 10 and back to 1, then 1 to 9 and back, shrinking down to 1, restarting kindly whenever distracted."
+    }
+  ],
+  "crossStreamParallels": [
+    "Attention-training exercises often use mild, structured cognitive load—like variable counting sequences—to block intrusive thoughts without harsh self-criticism."
+  ],
+  "keyTakeaway": "Counting breaths up and down in shrinking sets gives a scattered mind a firm, playful anchor until calm confidence returns.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Shrinking Breath-Count Method",
+    "caption": "How to run the pyramid count and reset kindly when distracted.",
+    "nodes": [
+      {
+        "label": "1 to 10 & Back",
+        "description": "Count each full inhale-exhale up to 10, then down to 1.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Shrink the Peak",
+        "description": "Repeat up to 9 and back, then 8, 7, all the way down to 1.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Reset Kindly",
+        "description": "If you lose your number or direction, warmly restart at 1.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Return to Flow",
+        "description": "Stop when focus feels strong and resume normal meditation.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": [
+    {
+      "title": "Mara-Defeating Breath Pyramid",
+      "description": "Next time restlessness or irritation hits, try one full pyramid from 1-10-1 down to 1-2-1, counting after each exhale. If you lose your place, smile at your wandering mind and restart cleanly at 1."
+    }
+  ]
+}

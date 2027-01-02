@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-105",
+  "order": 105,
+  "headline": "Optional Heights Along the Path",
+  "sectionScope": "Chapter 13 — The Immaterial Jhanas",
+  "content": "### Calm Without Being Required\n\n==You do not need the immaterial jhanas to reach liberation.== What truly matters is walking the Noble Eightfold Path. Still, these peaceful states deepen calm and insight, so the Buddha included them. ==Treat them as helpful options if you feel drawn to explore them.==",
+  "keyTerms": [
+    {
+      "term": "Immaterial jhanas",
+      "meaning": "Deep, formless states of concentration that are optional tools for extra calm and spiritual refinement."
+    }
+  ],
+  "crossStreamParallels": "Like scenic overlook trails off a main mountain highway, the immaterial jhanas offer breathtaking stillness even though the main road already leads home.",
+  "keyTakeaway": "The immaterial jhanas deepen calm and insight, yet they remain optional—the Noble Eightfold Path alone is essential for liberation.",
+  "diagram": {
+    "type": "flow",
+    "title": "Essential vs. Optional Practice",
+    "nodes": [
+      {
+        "label": "Eightfold Path",
+        "description": "Essential foundation that leads directly to liberation.",
+        "color": "#10b981"
+      },
+      {
+        "label": "Immaterial Jhanas",
+        "description": "Optional states that polish calm and deep stillness.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Spiritual Maturity",
+        "description": "Use them if inclined, always keeping insight central.",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

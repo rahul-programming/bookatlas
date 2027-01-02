@@ -1,0 +1,47 @@
+{
+  "id": "BK-026-ch-40",
+  "order": 40,
+  "headline": "Waking Up from Sloth and Torpor",
+  "sectionScope": "Chapter 6 — Sloth and Torpor",
+  "content": "### Sleepiness Is Not Joy\n\nSloth and torpor bring drowsiness and fog. Relaxing breathwork can make sleepiness feel sweet, yet ==dull drowsiness is not real joy.== As the Buddha taught, this path builds bright energy, not laziness.\n\n### Practical Wake-Up Tools\n\n- Mindful reflection: give yourself a quiet pep talk.\n- Open your eyes: roll them gently, then resume.\n- Bright light: picture clear light for a few seconds.\n- Breath hold: inhale deeply, hold, and exhale slowly.\n- Pinch earlobes: feel a firm pinch to wake up.\n- Standing: rise quietly and stand in awareness.\n- Walking: walk mindfully until fog clears.\n- Cold water: splash your face.\n- Short nap: rest if your body truly needs sleep.\n\n==Use gentle wake-up tools first, and take a brief nap when truly exhausted.==",
+  "keyTerms": [
+    {
+      "term": "Sloth and torpor",
+      "meaning": "Mental and physical laziness, sleepiness, heaviness, and foggy lack of focus during practice."
+    }
+  ],
+  "crossStreamParallels": [
+    "In alertness and fatigue research, brief movement, bright visual cues, cold-water stimulation, and short restorative naps reliably restore executive attention."
+  ],
+  "keyTakeaway": "Sleepiness can feel comforting, yet true concentration needs bright energy—use simple physical and mental wake-up tools, or take a short nap if you truly need sleep.",
+  "diagram": {
+    "type": "flow",
+    "title": "Clearing Drowsiness Step by Step",
+    "caption": "Escalating from gentle mental cues to physical reset.",
+    "nodes": [
+      {
+        "label": "Spot the Fog",
+        "description": "Recognize cozy sleepiness for dullness rather than real joy.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Brighten the Mind",
+        "description": "Use pep talks, open eyes, or bright-light visualization.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Wake the Body",
+        "description": "Try breath holds, earlobe pinches, standing, walking, or cold water.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Rest If Needed",
+        "description": "Take a brief nap when fatigue is genuinely physical.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

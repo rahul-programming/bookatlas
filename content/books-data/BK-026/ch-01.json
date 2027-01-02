@@ -1,0 +1,57 @@
+{
+  "id": "BK-026-ch-01",
+  "order": 1,
+  "headline": "A Friendly Roadmap Beyond Mindfulness",
+  "sectionScope": "Book Roadmap (Table of Contents Overview)",
+  "content": "### Welcome to the Road Ahead\n\nThink of this book as a friendly map for the next stretch of your meditation journey. ==Instead of dropping you into abstract theory, Bhante Gunaratana walks you step by step from everyday sitting to deep, peaceful concentration.== Every chapter tackles one plain question at a time, so you never feel lost.\n\n### Part One: Getting Your Bearings\n\nChapters 1 through 4 lay the groundwork before you chase any deep state. You explore:\n\n- How much faith you actually need and why deep concentration matters\n- What the jhanas really are, plus the difference between right and wrong concentration\n- Daily habits that prepare the mind, like morality, contentment, and guarding the senses\n- Loving-friendliness (metta), which softens the heart so stillness comes easily\n\n### Part Two: Building Steady Practice\n\nChapters 5 through 8 give you your everyday tools. You practice breath awareness and the four elements, learn why the mind fights settling down, and look closely at impermanence, suffering, and selflessness. ==That way, deep calm always serves real freedom, never just a nice feeling.==\n\n### Part Three: Entering the Jhanas\n\nChapters 9 through 14 walk you carefully through the states themselves:\n\n- Access concentration and the entry point into stillness\n- The First Jhana and its different, cleaner kind of joy\n- The Second, Third, and Fourth Jhanas, leading to deep equanimity\n- The four immaterial jhanas and the supramundane path to lasting awakening",
+  "keyTerms": [
+    {
+      "term": "Jhana",
+      "meaning": "Deep, awake meditative concentration where the mind settles calmly and clearly."
+    },
+    {
+      "term": "Metta",
+      "meaning": "Loving-friendliness toward yourself and others, used to soften the heart before deep concentration."
+    },
+    {
+      "term": "Access Concentration",
+      "meaning": "The quiet doorway stage right before the mind slips into the first jhana."
+    }
+  ],
+  "crossStreamParallels": "Like a well-built training plan in sports or music, this roadmap starts with warm-ups and foundations before asking you to perform advanced skills.",
+  "keyTakeaway": "This book is not a pile of scholarly rules; it is a warm, step-by-step map that guides you from basic mindfulness to deep stillness and lasting insight.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Three-Part Book Roadmap",
+    "nodes": [
+      {
+        "label": "Part 1: Foundations (Ch. 1-4)",
+        "description": "Build faith, ethics, right concentration, and loving-friendliness.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Part 2: Tools & Purpose (Ch. 5-8)",
+        "description": "Practice breath awareness, tame hindrances, and see reality clearly.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Part 3: The Jhanas (Ch. 9-14)",
+        "description": "Step from access concentration through the material, immaterial, and supramundane states.",
+        "color": "#D99B52"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "How the Fourteen Chapters Unfold",
+      "headers": ["Stage", "Chapters", "Main Focus"],
+      "rows": [
+        ["Getting Ready", "1–4", "Faith, jhana basics, ethics, and metta"],
+        ["Everyday Practice", "5–8", "Breath work, hindrances, and insight"],
+        ["Deep Absorption", "9–14", "Access concentration through supramundane path"]
+      ]
+    }
+  ],
+  "exercises": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "BK-026-ch-70",
+  "order": 70,
+  "headline": "Noticing How Noisy the Normal Mind Really Is",
+  "sectionScope": "Chapter 9 — The Entry Point",
+  "content": "### Starting Right Where You Are\n\nIf you have sat to meditate even once, you already know the starting line: your ordinary, busy mind. Attention jumps from the breath into daydreams, old memories, and imaginary chats with anyone who pops up. You catch it wandering, pull it gently back, and swing back and forth again.\n\n### Your First Real Milestone\n\nProgress shows up quietly:\n\n- Sounds, smells, and outside sensations drift further into the background and bother you less.\n- Thoughts grow softer and tug at you less often as calm stretches appear.\n- Your body settles into stillness, and the mind starts lingering on the breath for short spells.\n\n### Seeing Thoughts as Disturbances\n\n==This is when you discover firsthand—not as a theory—how annoying and disruptive constant thoughts really are compared with quiet focus.== Soon even pleasant thoughts feel clumsy next to peace. ==You also begin spotting the jarring hindrances clearly and learning to let them drift past without grabbing on.==",
+  "keyTerms": [
+    {
+      "term": "Entry point",
+      "meaning": "The ordinary starting stage of meditation where attention swings between the breath and distracting thoughts before gradually settling."
+    }
+  ],
+  "crossStreamParallels": "Like stepping out of a loud street into a quiet library, you only notice how noisy the background was once calm begins to appear.",
+  "keyTakeaway": "Early wandering is totally normal; the first milestone arrives when outer noise fades back, stillness tastes sweeter than chatter, and you let hindrances pass without grabbing them.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Wandering Mind to First Milestone",
+    "nodes": [
+      {
+        "label": "Busy Swinging",
+        "description": "Mind bounces between breath, daydreams, and memories.",
+        "color": "#ef4444"
+      },
+      {
+        "label": "World Steps Back",
+        "description": "Outer sounds and thoughts soften into the background.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Calm Tastes Better",
+        "description": "Even pleasant thoughts look noisy beside one-pointed peace.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Let Hindrances Pass",
+        "description": "Spot jarring habits and avoid grabbing onto them.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

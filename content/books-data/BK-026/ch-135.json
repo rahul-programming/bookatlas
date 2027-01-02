@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-135",
+  "order": 135,
+  "headline": "Glossary W: Walking, Water, Wisdom, and Worry",
+  "sectionScope": "Index — W",
+  "content": "### Carrying Practice Into Every Step\n\nThe final index entries remind us that meditation belongs in ordinary motion, not just on a cushion. ==Wisdom grows when calm awareness meets everyday worry with patience.==\n\n- Walking meditation: steady mindfulness carried through movement.\n- Water element: noticing coolness and flow inside the body.\n- Three weapons: practical inner tools against distraction.\n- Wisdom and worry: clear seeing softens anxious habits.\n\n### Moving Forward Steadily\n\n==Every mindful step trains the heart to trust direct wisdom over worry.==",
+  "keyTerms": [
+    {
+      "term": "Walking meditation",
+      "meaning": "Bringing calm, steady attention to the sensations of each step in daily movement."
+    },
+    {
+      "term": "Water element",
+      "meaning": "One of the four physical elements observed in vipassana to ground awareness in the body."
+    }
+  ],
+  "crossStreamParallels": "Walking meditation is like turning an ordinary hallway into a quiet garden path—the ground stays the same, only your attention changes.",
+  "keyTakeaway": "Wisdom does not wait for a perfect room; it grows step by step as calm awareness replaces restless worry.",
+  "diagram": {
+    "type": "flow",
+    "title": "Wisdom in Daily Motion",
+    "nodes": [
+      {
+        "label": "Notice Worry",
+        "description": "Catch anxious thoughts gently before they spiral.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Feel the Body",
+        "description": "Ground awareness in walking or the water element.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Act With Wisdom",
+        "description": "Respond to the moment with clarity and ease.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

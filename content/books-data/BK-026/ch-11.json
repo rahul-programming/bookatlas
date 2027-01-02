@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-11",
+  "order": 11,
+  "headline": "How Concentration and Mindfulness Grow Together",
+  "sectionScope": "Chapter 2: Concentration and Mindfulness",
+  "content": "### Watching the Calm Itself\n\nMindfulness is both the doorway into concentration and its faithful partner inside it. You strengthen concentration by resting in a calm, unconfused mind—and staying mindful of that very calm. ==As your jhana practice deepens, your mindfulness naturally grows sharper right alongside it.==\n\n### Opening the Door to Letting Go\n\nWhen right effort and right mindfulness team up, right concentration reaches its full strength in the four material jhanas. That clear, steady mind lets you see things as they truly are. Seeing suffering plainly wears down craving, sparks gentle dispassion, and frees the heart.\n\n### Two Ways to Start\n\nNeither tool can crack ignorance alone—both must work hand in hand. You can enter through either door:\n\n- Start with concentration, reach jhana, then use that steady calm to sharpen mindfulness\n- Start with mindfulness, then build concentration to steady and purify your seeing\n\n==Either way you begin, concentration and mindfulness always walk forward together.==",
+  "keyTerms": [
+    {
+      "term": "Right effort",
+      "meaning": "Steady, balanced care that encourages wholesome states and gently lets go of unhelpful ones."
+    },
+    {
+      "term": "Dispassion",
+      "meaning": "A calm, relieved loosening of obsessive craving after seeing clearly how suffering works."
+    }
+  ],
+  "crossStreamParallels": "Like two wings of a bird, steady focus and open awareness keep your practice flying straight; favoring only one makes you circle in place.",
+  "keyTakeaway": "Whether you start with stillness or bare awareness, concentration and mindfulness always strengthen each other on the road to clarity.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Partnership Loop",
+    "nodes": [
+      {
+        "label": "Mindfulness",
+        "description": "Keeps watch clearly before and inside stillness.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Right Concentration",
+        "description": "Steadies the mind so insight can pierce deeply.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Letting Go",
+        "description": "Sees reality plainly and loosens craving.",
+        "color": "#D99B52"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

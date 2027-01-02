@@ -1,0 +1,43 @@
+{
+  "id": "BK-026-ch-67",
+  "order": 67,
+  "headline": "Where Concentration and Insight Finally Merge",
+  "sectionScope": "Chapter 8 — The Supramundane Jhanas",
+  "content": "### The Final Doorway to Freedom\n\nThe supramundane jhanas are essential for liberation. They arrive at the end of both the insight path and the jhana path—==the exact place where both journeys finally come together.==\n\nHere the fetters—those stubborn, deep-rooted mental habits that keep us bound—are burned away without a trace, completing the escape from samsara. ==Sounds remarkable, doesn't it? Next chapter begins showing us practically how to start walking there.==",
+  "keyTerms": [
+    {
+      "term": "Supramundane jhanas",
+      "meaning": "Liberating states where insight and concentration merge to burn away the fetters without a trace."
+    },
+    {
+      "term": "Fetters",
+      "meaning": "Deep-rooted mental habits and tendencies that keep a person tied to suffering and samsara."
+    }
+  ],
+  "crossStreamParallels": "Like two rivers joining before reaching the ocean, concentration and insight unite to carry practice into lasting freedom.",
+  "keyTakeaway": "The supramundane jhanas mark where insight and deep concentration merge to burn away the fetters for good.",
+  "diagram": {
+    "type": "flow",
+    "title": "Where Two Paths Unite",
+    "nodes": [
+      {
+        "label": "Insight & Jhana Paths",
+        "description": "Both deep training paths lead toward the same peak.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Supramundane Jhanas",
+        "description": "Concentration and wisdom merge completely.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Fetters Burned Away",
+        "description": "Deep mental bindings vanish without a trace.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "BK-026-ch-110",
+  "order": 110,
+  "headline": "The Subtlest Stillness Still Needs Insight",
+  "sectionScope": "Chapter 13 — The Fourth Aruppa: The Base of Neither Perception nor Non-Perception",
+  "content": "### Moving Beyond Gross Perception\n\nIf you choose to climb to the final formless jhana, you master the base of nothingness first. Then you reflect on how even subtle perception carries a hidden tug: \"Perception is a disease, a boil, a dart. This next state is calmer and more sublime.\" That honest reflection dissolves attachment to the third aruppa.\n\nYou take the four mental aggregates of the base of nothingness—feeling, perception, mental formations, and consciousness—and hold them softly as \"peaceful, peaceful.\" Wait: how can you rise past nothingness while still looking at it? Venerable Buddhaghosa gives the picture of a king watching skilled craftspeople in the street. ==He admires their work peacefully without wishing to trade his throne to become a craftsperson himself.==\n\n### The Bowl With a Film of Oil\n\nWhy does this state carry such an unusual name? Because it sits right on the razor's edge between knowing and not knowing. Gross perception is gone, so you cannot clearly label objects. Yet a whisper of perception remains, so it is not completely absent.\n\nThe ancient teachers tell a charming story of a novice who coats a bowl with oil. When his elder asks for the bowl to serve gruel, the novice says, \"There is oil in the bowl.\" When the elder asks for the oil to fill a tube, the novice says, \"There is no oil.\" Both answers are completely true:\n\n- Not enough oil to pour into a tube (no coarse perception).\n- Still enough oil coating the bowl (subtle residual perception).\n- Feeling, consciousness, and contact remain, thinned to their finest trace.\n\n### Highest Calm, Still Mundane\n\nThis fourth aruppa marks the peak of human serenity and concentration. Yet Bhante G. ends with a gentle reminder: ==even this breathtaking stillness is still a mundane state—only insight leads to true liberation.==",
+  "keyTerms": [
+    {
+      "term": "Neither perception nor non-perception",
+      "meaning": "The fourth and subtlest immaterial jhana, where coarse labeling has stopped yet a razor-thin trace of perception remains."
+    },
+    {
+      "term": "Attainment with residual formations",
+      "meaning": "Another name for the fourth aruppa, because mental factors continue in their finest, most delicate form."
+    }
+  ],
+  "crossStreamParallels": "Like a thin shine of oil left inside a rinsed bowl—too little to pour out, yet enough to prove it is not bone dry—perception here lingers only as a whisper.",
+  "keyTakeaway": "The fourth aruppa reaches the utmost summit of serenity, where perception is almost gone yet faintly present—still mundane until paired with liberating insight.",
+  "diagram": {
+    "type": "flow",
+    "title": "Why It Is Called Neither Perception Nor Non-Perception",
+    "nodes": [
+      {
+        "label": "Release Nothingness",
+        "description": "See perception as tiring; view the next state as \"peaceful.\"",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Coarse Perception Stops",
+        "description": "No clear naming or dividing of objects remains.",
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Whisper Remains",
+        "description": "Subtle feeling, consciousness, and perception linger lightly.",
+        "color": "#8b5cf6"
+      },
+      {
+        "label": "Peak Mundane Calm",
+        "description": "Highest serenity—ready to give way to liberating insight.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "The Bowl of Oil Analogy",
+      "headers": ["Question Asked", "Novice's Answer", "What It Means in Meditation"],
+      "rows": [
+        ["Can we serve gruel?", "There is oil in the bowl", "A fine trace of perception still remains"],
+        ["Can we fill the oil tube?", "There is no oil", "No coarse perception remains to label objects"]
+      ]
+    }
+  ],
+  "exercises": []
+}

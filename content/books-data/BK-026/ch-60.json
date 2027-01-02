@@ -1,0 +1,39 @@
+{
+  "id": "BK-026-ch-60",
+  "order": 60,
+  "headline": "Totally Free of Verbal Thought",
+  "sectionScope": "Chapter 8 — The Second Jhana",
+  "content": "### Letting Even the Breath Thought Go\n\nIn the second jhana, you release even the quiet mental whisper of the breath and the subtle thoughts of goodwill. ==Your mind is now completely free of verbal or conceptual thinking.==\n\nAll that lingers is a soft after-image of sensation, ==while joy still leads alongside steady happiness, clear mindfulness, and strong concentration.==",
+  "keyTerms": [
+    {
+      "term": "Second jhana",
+      "meaning": "A deeply quiet state free of all verbal and conceptual thoughts—even subtle awareness of the breath—with joy still leading."
+    }
+  ],
+  "crossStreamParallels": "In peak flow states, athletes and musicians stop narrating their actions and simply move with quiet, absorbed focus.",
+  "keyTakeaway": "The second jhana drops every last subtle thought—even the thought of the breath—leaving pure joy, happiness, mindfulness, and concentration.",
+  "diagram": {
+    "type": "flow",
+    "title": "Stepping Into the Second Jhana",
+    "nodes": [
+      {
+        "label": "Drop Subtle Breath",
+        "description": "Even the faint mental thought of breath falls away.",
+        "color": "#64748b"
+      },
+      {
+        "label": "Silence of Concepts",
+        "description": "No verbal or conceptual thoughts remain.",
+        "color": "#3b82f6"
+      },
+      {
+        "label": "Joy & Focus",
+        "description": "Joy predominates with happiness, mindfulness, and concentration.",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

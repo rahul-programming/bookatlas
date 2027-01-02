@@ -1,0 +1,48 @@
+{
+  "id": "BK-026-ch-81",
+  "order": 81,
+  "headline": "How Daily Good Habits Grow Wordless Stillness",
+  "sectionScope": "The Importance of Vitakka and Vicara",
+  "content": "### Turning Effort Into Natural Habit\n\nIn the first jhana, vitakka turns your mind toward letting go, loving-friendliness, and compassion, while vicara keeps them gently present. We start on purpose using ordinary words and thoughts—both on the cushion and throughout daily life—to crowd out greed, hatred, and cruelty. ==When those wholesome thoughts become a steady habit, their subtle echo follows you right into jhana to keep the hindrances out.==\n\n### Cultivate, Don't Strain\n\nThis is honest work at first, yet it should never become a tense tug-of-war. Bhante G. gives a comforting reminder about how concentration actually grows:\n\n- Build a solid ethical base in everyday life\n- Gently swap unhealthy thoughts for healthy ones\n- Trust the seeds you planted to grow on their own without straining\n\n==Once those wordless habits settle in, normal talking inside the head drops away and pure jhanic peace takes over.==",
+  "keyTerms": [
+    {
+      "term": "Subtle Residue",
+      "meaning": "The quiet, wordless flavor left behind by repeated thoughts of kindness, letting go, and compassion."
+    },
+    {
+      "term": "Wholesome Habit",
+      "meaning": "A positive mental pattern practiced both during formal meditation and in everyday life until it runs naturally."
+    }
+  ],
+  "crossStreamParallels": "Like preparing good soil and watering a garden daily, you cannot yank a sprout upward to make it taller—steady care lets it bloom on its own.",
+  "keyTakeaway": "Practice wholesome thoughts gently every day until they turn into a wordless habit that quietly shields your jhana without strain.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Spoken Thoughts to Wordless Jhana",
+    "nodes": [
+      {
+        "label": "Daily Ethical Base",
+        "description": "Practice letting go, kindness, and compassion on and off the cushion.",
+        "color": "#4A90A4"
+      },
+      {
+        "label": "Replace Unhealthy Thoughts",
+        "description": "Trade greed, anger, and cruelty for wholesome opposites.",
+        "color": "#5BA88E"
+      },
+      {
+        "label": "Seeds Grow Quietly",
+        "description": "Relaxed consistency turns effort into effortless habit.",
+        "color": "#D99B52"
+      },
+      {
+        "label": "Wordless Jhanic Factor",
+        "description": "Subtle flavor of kindness protects stillness with no words needed.",
+        "color": "#7B6FA0"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}
