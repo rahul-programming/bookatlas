@@ -1,0 +1,92 @@
+{
+  "ideaCards": [
+    {
+      "id": "BK-037-ic-01",
+      "type": "mental-model",
+      "title": "The Magic Is in Beginning Again",
+      "content": "When your mind wanders during meditation, you haven't failed—you've reached the real heart of practice. Gently letting go and returning to the breath builds attention muscle every single time."
+    },
+    {
+      "id": "BK-037-ic-02",
+      "type": "concept",
+      "title": "The Four-Week Arc",
+      "content": "Salzberg organizes 28 days into four approachable themes: Week 1 builds steady concentration on the breath; Week 2 deepens mindfulness of body and feelings; Week 3 explores thoughts and emotions; Week 4 expands lovingkindness."
+    },
+    {
+      "id": "BK-037-ic-03",
+      "type": "concept",
+      "title": "Resilience Over Perfection",
+      "content": "Real happiness does not mean feeling cheerful every minute. It means developing a resilient, balanced heart that can bounce back from stress, disappointment, and distraction."
+    },
+    {
+      "id": "BK-037-ic-04",
+      "type": "mental-model",
+      "title": "Short, Daily, Realistic Sits",
+      "content": "Even ten to twenty minutes a day rewires habits more reliably than an occasional heroic marathon session. Consistency—supported by kindness—turns meditation into a natural refuge."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Training a Puppy",
+      "explanation": "When a curious puppy runs off, scolding it doesn't help—you calmly guide it back to the spot. Our wandering attention responds best to the same steady, gentle patience."
+    },
+    {
+      "title": "Building a Mental Muscle",
+      "explanation": "Every time you notice distraction and return to your anchor, it's one repetition at the attention gym. Forgetfulness isn't a mistake; returning is the rep."
+    },
+    {
+      "title": "A Quiet Anchor in Rough Weather",
+      "explanation": "Daily meditation drops an anchor beneath surface storms so busy days don't sweep us completely off course."
+    }
+  ],
+  "mindMap": {
+    "label": "Real Happiness",
+    "children": [
+      {
+        "label": "Week 1: Concentration",
+        "children": [
+          { "label": "Breath as Anchor" },
+          { "label": "Beginning Again" },
+          { "label": "Posture & Routine" }
+        ]
+      },
+      {
+        "label": "Week 2: Body & Feeling",
+        "children": [
+          { "label": "Walking Meditation" },
+          { "label": "Pleasant / Unpleasant Tones" },
+          { "label": "Mindful Listening" }
+        ]
+      },
+      {
+        "label": "Week 3: Thoughts & Emotions",
+        "children": [
+          { "label": "Thoughts as Clouds" },
+          { "label": "Befriending Fear & Anger" },
+          { "label": "Impermanence" }
+        ]
+      },
+      {
+        "label": "Week 4: Lovingkindness",
+        "children": [
+          { "label": "Metta Phrases" },
+          { "label": "Self-Compassion" },
+          { "label": "Everyday Connection" }
+        ]
+      }
+    ]
+  },
+  "bookCharts": [],
+  "bookTables": [
+    {
+      "title": "The 28-Day Real Happiness Roadmap",
+      "headers": ["Week", "Core Skill", "Primary Practice"],
+      "rows": [
+        ["Week 1", "Concentration", "Breath awareness and returning gently from distraction"],
+        ["Week 2", "Mindfulness of Body", "Body sensations, sound, walking meditation, feeling tone"],
+        ["Week 3", "Mindfulness of Mind", "Seeing thoughts and emotions as passing weather"],
+        ["Week 4", "Lovingkindness", "Extending metta to self, friends, neutral and difficult people"]
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:59:31.143702+00:00",
+  "generatedAt": "2027-01-02T09:03:10.311487+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 36,
+    "verified": 37,
     "inProgress": 0,
     "paused": 0,
-    "pending": 15,
-    "chaptersDone": 1052,
+    "pending": 14,
+    "chaptersDone": 1070,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-037",
-      "title": "the Power of Meditation A 28-Day Program (Salzberg, Sharon)",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 18,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-038",
       "title": "Discovering the mind of Dzogchen (Ngakpa Chogyam, Khandro Dechen)",

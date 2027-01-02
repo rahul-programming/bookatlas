@@ -1,0 +1,81 @@
+{
+  "id": "BK-037-ch-18",
+  "order": 18,
+  "headline": "Notes Index and the Companion Guided CD",
+  "sectionScope": "Source Notes (cont.) and Companion CD Track Guide (pp. 206–209)",
+  "content": "### Research Notes Behind the 28-Day Program\n\nThis closing section rounds out the book's reference notes, linking Sharon's warm, down-to-earth guidance to published clinical and neuroscience studies across all four weeks. Alongside the University of Wisconsin compassion work from Week Four, readers can look up research spanning:\n\n- Attention and cognitive control: studies on Zen processing, attentional subsystems, and limiting wasted mental resources.\n- Physical and mental health: work on immune function, ADHD feasibility, veterans' PTSD programs, and how meditation softens negative pain appraisal.\n- Emotional resilience: landmark trials of Mindfulness-Based Cognitive Therapy (MBCT) helping prevent relapse in recurrent depression.\n\n### Practicing with the Companion Guided CD\n\nFour core meditations from the program also appear as audio tracks so you can close your eyes and practice with Sharon's voice—almost like sitting in a one-on-one class.\n\n- Track guide for the four core sessions:\n  - Breathing Meditation: tracks 1, 2, and 3 (book p. 46).\n  - Walking Meditation: tracks 4 and 5 (book p. 86).\n  - Meditation on Emotions: tracks 6 and 7 (book p. 116).\n  - Lovingkindness Meditation: tracks 8 and 9 (book p. 153).\n\nEach session pairs an introduction track with the guided practice itself, ending softly with the ring of a gong. Sharon invites you to load them onto a portable player—especially for walking meditation—and treat them as active practice rather than passive listening.\n\n> ==These guided tracks aren't just meant for listening; they're meant to be practiced actively, again and again, during the quiet pauses.==",
+  "keyTerms": [
+    {
+      "term": "MBCT",
+      "meaning": "Mindfulness-Based Cognitive Therapy, clinically shown to help prevent relapse in people with recurrent depression."
+    },
+    {
+      "term": "Active Practice",
+      "meaning": "Following a guided meditation by doing the breathing, walking, or kindness exercises during the silences rather than passively listening."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Clinical Psychology",
+      "concept": "Evidence-Based Mindfulness",
+      "relation": "Citing MBCT, pain appraisal, and ADHD trials bridges traditional contemplative practice with measurable modern health outcomes."
+    },
+    {
+      "stream": "Adult Learning",
+      "concept": "Guided Audio Scaffolding",
+      "relation": "Pairing spoken instructions with silent pauses supports skill building, much like spaced coaching in habit and language apps."
+    }
+  ],
+  "keyTakeaway": "The book's final pages anchor its practical warmth in real scientific evidence and give you four repeatable audio anchors for ongoing solo practice.",
+  "diagram": {
+    "type": "flow",
+    "title": "Four Core Guided Audio Anchors",
+    "nodes": [
+      {
+        "label": "Breathing",
+        "description": "Tracks 1–3 (p. 46): steady concentration anchor.",
+        "color": "#b45309"
+      },
+      {
+        "label": "Walking",
+        "description": "Tracks 4–5 (p. 86): mindfulness in motion.",
+        "color": "#d97706"
+      },
+      {
+        "label": "Emotions",
+        "description": "Tracks 6–7 (p. 116): spacious feeling awareness.",
+        "color": "#0d9488"
+      },
+      {
+        "label": "Lovingkindness",
+        "description": "Tracks 8–9 (p. 153): caring connection wishes.",
+        "color": "#0369a1"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Companion CD Track Reference",
+      "headers": ["Meditation", "Tracks", "Book Page"],
+      "rows": [
+        ["Breathing Meditation", "Tracks 1, 2, and 3", "p. 46"],
+        ["Walking Meditation", "Tracks 4 and 5", "p. 86"],
+        ["Meditation on Emotions", "Tracks 6 and 7", "p. 116"],
+        ["Lovingkindness Meditation", "Tracks 8 and 9", "p. 153"]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Guided Pause Audio Session",
+      "fullText": "Choose one of the four core meditations from the companion menu—Breathing, Walking, Emotions, or Lovingkindness—and treat it as an interactive class rather than background audio. Play the introduction, settle into your posture or walking space, and actively return to the anchor during every silent gap until the gong sounds.",
+      "steps": [
+        "Pick one core meditation matching what you need today.",
+        "Listen briefly to the introduction track to set your intention.",
+        "Practice actively during the pauses instead of drifting into passive listening.",
+        "Close your session gently when the gong rings."
+      ]
+    }
+  ]
+}
