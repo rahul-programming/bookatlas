@@ -1,0 +1,50 @@
+{
+  "id": "BK-029-ch-01",
+  "order": 1,
+  "headline": "Opening the Door to the First Buddhist Women",
+  "sectionScope": "Edition Context: The Therīgāthā Revival by Susan Murcott",
+  "content": "First published in 1991 and refreshed in 2006 by Parallax Press, Susan Murcott's revised edition opens a warm doorway into the Therīgāthā—the ancient verses of the earliest Buddhist nuns in India.\n\n> ==Drawn from the Pali Tipiṭaka, these poems preserve the living voices of women who walked beside Gautama Buddha and sang of their awakening.==\n\n### Inside This Edition\n\n- Poems and stories gathered from the Khuddakanikāya\n- A map of ancient India to trace each woman's journey\n- A bibliography and index for deeper study\n\n==What began in palm-leaf archives becomes here an intimate meeting with women who lived, grieved, and woke up.==",
+  "keyTerms": [
+    {
+      "term": "Therīgāthā",
+      "meaning": "Literally 'Verses of the Elder Nuns'—the ancient anthology of first-person poems composed by early Buddhist women who attained awakening."
+    },
+    {
+      "term": "Tipiṭaka",
+      "meaning": "The 'Three Baskets' of the Pali Canon, containing the earliest surviving scriptural collections of the Buddha's teachings and monastic community."
+    },
+    {
+      "term": "Khuddakanikāya",
+      "meaning": "The 'Minor Collection' inside the Suttapiṭaka where the Therīgāthā poems have been preserved for over two thousand years."
+    }
+  ],
+  "crossStreamParallels": [
+    "Like Sappho's surviving lyric fragments from ancient Greece, the Therīgāthā rescues rare, unguarded women's voices from the distant past and lets them speak in their own words."
+  ],
+  "keyTakeaway": "This revised edition turns an ancient canonical text into a breathing, accessible portrait of the first generation of awakened Buddhist women.",
+  "diagram": {
+    "type": "flow",
+    "title": "How These Ancient Voices Reach Us",
+    "caption": "From lived awakening in ancient India to Susan Murcott's modern English edition.",
+    "nodes": [
+      {
+        "label": "Early Nuns",
+        "description": "Women disciples of the Buddha compose poems of struggle and release.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Pali Canon",
+        "description": "Verses are preserved inside the Khuddakanikāya of the Tipiṭaka.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Modern Edition",
+        "description": "Susan Murcott translates and frames them with stories, maps, and notes.",
+        "color": "#d48a4b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

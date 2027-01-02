@@ -1,0 +1,50 @@
+{
+  "id": "BK-029-ch-22",
+  "order": 22,
+  "headline": "A Living Home for Mindful Practice",
+  "sectionScope": "Publisher Note: Parallax Press and Engaged Buddhist Communities",
+  "content": "The book closes with a quiet invitation from Parallax Press, the nonprofit publisher founded to share engaged Buddhism and mindful living in the tradition of Thich Nhat Hanh.\n\n> ==Ancient poems of awakening belong not only on bookshelves, but inside living communities that practice compassion every day.==\n\n### Where This Lineage Is Practiced\n\n- Plum Village in southern France, welcoming individuals and families\n- Green Mountain Dharma Center in Vermont\n- Deer Park Monastery in Escondido, California\n\n==Closing these pages can be the beginning of stepping into a breathing sangha of your own.==",
+  "keyTerms": [
+    {
+      "term": "Engaged Buddhism",
+      "meaning": "A modern approach championed by Thich Nhat Hanh that brings mindfulness and compassion directly into everyday life, relationships, and social care."
+    },
+    {
+      "term": "Sangha",
+      "meaning": "A supportive community of practitioners walking the spiritual path together, whether monastic or lay."
+    },
+    {
+      "term": "Practice Period",
+      "meaning": "A dedicated stretch of time spent in a retreat community to deepen mindfulness, stillness, and shared living."
+    }
+  ],
+  "crossStreamParallels": [
+    "Just as the first Buddhist women gathered in shared gardens and halls to sustain one another's awakening, modern retreat centers create welcoming spaces where individuals and families practice side by side."
+  ],
+  "keyTakeaway": "Parallax Press and Thich Nhat Hanh's retreat communities remind readers that the awakened spirit of the Therigatha continues today wherever people gather to live mindfully together.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Ancient Verse to Living Community",
+    "caption": "How the book's closing note connects reading to everyday practice.",
+    "nodes": [
+      {
+        "label": "Ancient Poems",
+        "description": "The Therigatha voices preserve real stories of freedom and resilience.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Parallax Press",
+        "description": "A nonprofit publisher carrying engaged Buddhism and mindfulness to modern readers.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Practice Centers",
+        "description": "Plum Village, Green Mountain Dharma Center, and Deer Park Monastery host shared retreats.",
+        "color": "#d48a4b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

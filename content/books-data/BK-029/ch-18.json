@@ -1,0 +1,105 @@
+{
+  "id": "BK-029-ch-18",
+  "order": 18,
+  "headline": "Glossary of Terms and Places: A Traveler's Map of Early Buddhism",
+  "sectionScope": "Glossary of Terms and Places — key Pali and Sanskrit concepts, paths of awakening, and the ancient cities and groves of India",
+  "content": "### Reading the Poems Like a Local\n\nStepping into 2,500-year-old Indian poetry means meeting words that carry whole worlds inside them. Murcott's glossary acts like a warm field guide—not to turn readers into scholars, but to let the images, places, and inner breakthroughs of the nuns land clearly in everyday language. Pali is the literary language in which these early texts were first preserved orally and later written down, while Sanskrit preserves closely related sibling terms.\n\n### Core Teachings and the Heart of the Path\n\nAt the center of everything stands dharma (dhamma in Pali)—meaning the way, natural law, or liberating truth—summed up in the Four Noble Truths (ariya-sacca), taught in the Buddha's first sermon:\n\n- All existence holds dukkha—suffering, pain, or unsatisfactoriness.\n- Suffering grows from craving, illusion, and the three root poisons (mula): greed (lobha), hatred (dosa), and ignorance (moha).\n- Suffering can be brought to an end.\n- The way out is the Eightfold Way: right understanding, mindfulness, speech, action, livelihood, effort, attention, and concentration.\n\nA word unique to Buddhism is ==anatta (no-self), the quiet realization that there is no permanent, unchanging ego hiding beneath our changing body and thoughts.== What we call \"me\" is actually a flowing bundle of five aggregates (skandhas): body, feeling, perception, mental states, and consciousness. Watching them carefully through jhana (deep meditation) and insight reveals how karma (action and consequence) keeps turning samsara—the endless wheel of birth and death.\n\n### Obstacles, Powers, and Release\n\nThe nuns' poems speak plainly about what blocks freedom and what unlocks it. On the side of struggle sit:\n\n- Nivarana, the five hindrances: lust, malice, laziness, anxiety, and doubt.\n- Asavas, the mind's stubborn obsessions: sensuality, clinging to life, rigid views, and ignorance.\n- Mara, the figure of death, destruction, and worldly illusion—opposed in ancient lore by Indra, the protective storm god.\n- Maya, not grand cosmic illusion here as in later Hinduism, but a magician's clever trick.\n\nOn the side of liberation stand the seven factors of enlightenment (concentration, energy, joy, investigation, tranquility, equanimity, and mindfulness) and the four stages of the path (magga): stream-winning, once-returning, never-returning, and full arhatship. A fully awakened nun or monk—an arhat, muni (sage), or theri (wise elder woman)—reaches the three knowledges (remembering past lives, seeing the destiny of beings, and ending mental obsessions) and sometimes the six abinna, or sacred powers. Freedom itself is called nirvana (nibbana), nirodha, parinirvana, or vimokkha—==the cool extinction of craving and the end of wandering from birth to birth.==\n\n### People and Roles in Ancient Society\n\nThe glossary also sketches the human neighborhood around the sangha—the community of Buddhists and of ordained renunciants:\n\n- Bhikkhu and bhikkhuni: fully ordained almsmen and almswomen who left home to follow the Buddha.\n- Samana and samani: wandering renunciants and ascetics, distinct from brahmans of the priestly caste (and brahmavadini women who studied under Brahmanism).\n- Khattiya: the warrior and ruling caste of kings and nobles, alongside ideal rulers called cakkavatti-raja (wheel-turning kings).\n- Acariya: women teachers; pabbajita: anyone who left home for the homeless life.\n- Gatha (verse or poem), sutta (authoritative discourse), Jatakas (folk tales of the Buddha's former lives), and dhatu (the four elements: earth, water, fire, and wind).\n\n### Sacred Ground: Places Where They Walked\n\nThese women walked real roads across sixteen ancient kingdoms of northern India:\n\n- Lumbini (in present-day Nepal), where Siddhartha Gautama was born; Kapilavatthu, the Sakya capital where he grew up; Bodh Gaya, where he woke up; and the Sala Grove near Kusinara, where he died.\n- Rajagaha, booming capital of Magadha (modern Bihar), crowned by rocky Vulture Peak and home to the Bamboo Grove Monastery (Venuvana).\n- Savatthi, capital of mighty Kosala, where King Pasenadi ruled and the Buddha spent nineteen rainy seasons at Jetavana (Jeta Grove).\n- Vesali, chief city of the Vajji; Kasi (famous for Varanasi); Anga, Avanti (capital Ujjeni), Kosambi, Pataliputta (modern Patna), and Koliya next to Sakya.\n\n> ==Knowing a handful of Pali words turns ancient ink back into dust underfoot, temple bells, and a human voice speaking across centuries.==",
+  "keyTerms": [
+    {
+      "term": "Anatta",
+      "meaning": "Non-ego or no-self—the distinctly Buddhist insight that there is no permanent, unchanging self beneath changing body and mind."
+    },
+    {
+      "term": "Dukkha",
+      "meaning": "Suffering, pain, unsatisfactoriness, or ill-being; the first of the Four Noble Truths."
+    },
+    {
+      "term": "Nirvana (nibbana)",
+      "meaning": "Literally 'extinction'—the cooling and ending of craving, attachment, and future rebirth."
+    },
+    {
+      "term": "Sangha",
+      "meaning": "The community of ordained Buddhist monks and nuns, and more broadly the whole community of Buddhists."
+    },
+    {
+      "term": "Jetavana",
+      "meaning": "Jeta Grove Monastery at Savatthi, built by patrons; Gautama is said to have spent nineteen rainy seasons teaching there."
+    }
+  ],
+  "crossStreamParallels": [
+    "The five hindrances (lust, malice, laziness, anxiety, and doubt) read remarkably like a modern checklist of everyday mental friction and burnout.",
+    "Tracking real geography—Lumbini, Rajagaha, Savatthi, Vesali—grounds spiritual poetry in ordinary history, much like walking the streets behind a classic novel."
+  ],
+  "keyTakeaway": "This glossary bridges ancient language and lived human experience: its concepts map the mind's traps and freedoms, and its place names remind us the first Buddhist women walked real roads.",
+  "diagram": {
+    "type": "cycle",
+    "title": "The Inner Map of Awakening",
+    "caption": "How key Pali concepts connect from suffering to release.",
+    "nodes": [
+      {
+        "label": "Dukkha & Craving",
+        "description": "Unsatisfactoriness fueled by greed, hatred, ignorance, and mental obsessions (asavas).",
+        "color": "#c0504d"
+      },
+      {
+        "label": "Eightfold Way",
+        "description": "Steady practice in ethics, mindfulness, effort, and meditation (jhana).",
+        "color": "#4f81bd"
+      },
+      {
+        "label": "Insight & Anatta",
+        "description": "Seeing clearly that body and mind are changing flows without a fixed ego.",
+        "color": "#7f6084"
+      },
+      {
+        "label": "Nirvana (Vimokkha)",
+        "description": "Cool release from craving and the endless cycle of samsara.",
+        "color": "#70ad47"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Key Cities and Sacred Sites in the Therigatha",
+      "headers": [
+        "Place",
+        "Kingdom / Region",
+        "Why It Matters"
+      ],
+      "rows": [
+        [
+          "Lumbini & Kapilavatthu",
+          "Sakya (Nepal border)",
+          "Birthplace and childhood home of Siddhartha Gautama"
+        ],
+        [
+          "Bodh Gaya",
+          "Near modern Gaya",
+          "Place where the Buddha attained enlightenment"
+        ],
+        [
+          "Rajagaha (Vulture Peak)",
+          "Capital of Magadha (Bihar)",
+          "Booming merchant city; Bamboo Grove and rocky crag"
+        ],
+        [
+          "Savatthi (Jetavana)",
+          "Capital of Kosala",
+          "Site of Jeta Grove, where Buddha spent nineteen rains retreats"
+        ],
+        [
+          "Kusinara (Sala Grove)",
+          "Kingdom of Malla",
+          "Twin sala trees where the Buddha passed into parinirvana"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Notice One Hindrance",
+      "prompt": "For one day, gently notice which of the five hindrances—desire, irritation, sluggishness, worry, or doubt—visits your mind most often. Name it plainly without judging it, and watch what shifts."
+    }
+  ]
+}

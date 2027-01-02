@@ -1,0 +1,83 @@
+{
+  "id": "BK-029-ch-02",
+  "order": 2,
+  "headline": "A Roadmap Through Twelve Circles of Voices",
+  "sectionScope": "Book Architecture: From Pioneers and Mothers to Nature and Legacy",
+  "content": "Rather than sorting poems by dry dates, Susan Murcott arranges the book like a gathering of real human lives. After Diana Winston's Foreword and an introduction to the Therīgāthā, twelve thematic chapters trace every corner of early women's experience.\n\n> ==You meet pioneers, mothers, wives, elders, courtesans, and wanderers—each speaking from the exact ground where her life broke open.==\n\n### How the Journey Unfolds\n\n- Founding circles: Mahapajapati Gotami, Patacara, wanderers, and wise teachers\n- Everyday roles: mothers, wives, old women, courtesans, friends, and sisters\n- Widening horizons: poems of nature, spirited dialogues, and lasting legacy\n- Study companions: nuns' sangha rules, glossary, poem index, and bibliography\n\n==Every chapter invites you to sit quietly with one circle of women and hear freedom spoken in an ordinary voice.==",
+  "keyTerms": [
+    {
+      "term": "Nuns' Sangha",
+      "meaning": "The ordained community of Buddhist women (bhikkhunīs) established during the Buddha's lifetime, whose rules appear in the book's appendix."
+    },
+    {
+      "term": "Dialogue Poems",
+      "meaning": "Verses in which a nun speaks directly with a husband, tempter, rival, or family member—often turning an argument into a moment of clarity."
+    }
+  ],
+  "crossStreamParallels": [
+    "Grouping poems by lived role—mothers, elders, friends, wanderers—echoes oral storytelling traditions worldwide, where wisdom is remembered through relatable characters rather than abstract theory."
+  ],
+  "keyTakeaway": "The book moves from the first ordained pioneers through the full spectrum of women's everyday roles toward nature, dialogue, and a living spiritual legacy.",
+  "diagram": {
+    "type": "flow",
+    "title": "Four Movements of the Book",
+    "caption": "How the twelve chapters and study guides fit together as a readable whole.",
+    "nodes": [
+      {
+        "label": "Openings",
+        "description": "Foreword by Diana Winston and introduction to the Therīgāthā world.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Early Teachers",
+        "description": "Mahapajapati Gotami, Patacara, wanderers, and wise women.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Lived Roles",
+        "description": "Mothers, wives, elders, courtesans, friends, and sisters.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Horizons & Guides",
+        "description": "Nature, dialogues, legacy, monastic rules, glossary, and index.",
+        "color": "#6b5b95"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Chapter Map of First Buddhist Women",
+      "caption": "A quick guide to the book's four main groupings.",
+      "headers": [
+        "Section",
+        "Chapters Included",
+        "Theme"
+      ],
+      "rows": [
+        [
+          "Threshold",
+          "Foreword & Introduction",
+          "Why these ancient poems still matter today"
+        ],
+        [
+          "First Circles",
+          "Chapters 1–4",
+          "Founders, wanderers, wise women, and teachers"
+        ],
+        [
+          "Everyday Lives",
+          "Chapters 5–9",
+          "Mothers, wives, old women, courtesans, and friends"
+        ],
+        [
+          "Voice & Legacy",
+          "Chapters 10–12 + Appendix",
+          "Nature, dialogues, legacy, and reference guides"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

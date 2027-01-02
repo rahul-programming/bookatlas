@@ -1,0 +1,77 @@
+{
+  "id": "BK-029-ch-19",
+  "order": 19,
+  "headline": "Finding Every Voice in the Therigatha",
+  "sectionScope": "Index of Therigatha Poems: A Quick Reader's Guide",
+  "content": "This closing index gathers 57 poem entries so you can return to any nun's voice whenever you need her company.\n\n> ==Behind each name is a real woman who turned grief, doubt, or ordinary labor into a song of awakening.==\n\n### How the Index Guides You\n\n- Founding elders like Pajapati (also listed under Mahapajapati Gotami), Patacara, and Dhammadinna\n- Everyday voices, including Anonymous Wife, Sumangala's Mother, and Addhakasi\n- Collective songs such as The Harem and Thirty Nuns Under Patacara\n\n==Open to any familiar name and let a single ancient poem meet your day.==",
+  "keyTerms": [
+    {
+      "term": "Mahapajapati Gotami (Pajapati)",
+      "meaning": "The Buddha's aunt and foster mother who led the first women into ordination; cross-referenced in the index under 'Pajapati.'"
+    },
+    {
+      "term": "Patacara Pancasata",
+      "meaning": "A poem entry linked to the circle of five hundred bereaved women who found healing and clarity through Patacara's teaching."
+    },
+    {
+      "term": "Anonymous Wife",
+      "meaning": "An unnamed early Buddhist woman whose preserved verse speaks from inside everyday married life."
+    }
+  ],
+  "crossStreamParallels": [
+    "Just as a family songbook indexes beloved hymns by the singer or first line, this index invites readers to treat ancient poems as living companions you can revisit by name."
+  ],
+  "keyTakeaway": "The alphabetical poem index turns a rich anthology into an easy bedside companion, letting you return directly to any woman's voice or shared circle of nuns.",
+  "diagram": {
+    "type": "flow",
+    "title": "Using the Poem Index",
+    "caption": "Three simple ways to revisit the Therigatha after your first read.",
+    "nodes": [
+      {
+        "label": "Remember a Life",
+        "description": "Start with a woman's story that stayed with you—like Ambapali, Kisagotami, or Subha.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Locate Her Entry",
+        "description": "Check the alphabetical list, including cross-references like Mahapajapati Gotami under Pajapati.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Read Slowly",
+        "description": "Re-enter her verse as a quiet daily reflection rather than a reference task.",
+        "color": "#d48a4b"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Notable Groupings in the Index",
+      "caption": "A quick look at the variety of entries preserved in the index.",
+      "headers": [
+        "Kind of Entry",
+        "Examples",
+        "What It Offers"
+      ],
+      "rows": [
+        [
+          "Individual Elders",
+          "Pajapati, Khema, Dhammadinna, Uppalavanna",
+          "Clear teaching voices and founding stories"
+        ],
+        [
+          "Unnamed & Relational",
+          "Anonymous Wife, Sumangala's Mother",
+          "Glimpses of ordinary household life and release"
+        ],
+        [
+          "Shared Circles",
+          "The Harem, Thirty Nuns Under Patacara",
+          "Collective awakening experienced in community"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

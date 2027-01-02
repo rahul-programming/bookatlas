@@ -1,0 +1,84 @@
+{
+  "ideaCards": [
+    {
+      "title": "Ordinary Life as the Doorway",
+      "category": "Core Theme",
+      "front": "What makes the Therīgāthā poems feel so alive 2,500 years later?",
+      "back": "They use concrete everyday images—burnt rice, wrinkled skin, lost children, oil lamps, kitchen pots—to express genuine, lived awakening."
+    },
+    {
+      "title": "Freedom Is for Everyone",
+      "category": "History",
+      "front": "Who joined the first community of Buddhist nuns?",
+      "back": "Women across every social rank—queens and nobles alongside beggars, widows, courtesans, and grieving mothers—united by the same capacity for freedom."
+    },
+    {
+      "title": "Turning Grief into Clarity",
+      "category": "Transformation",
+      "front": "How did mothers like Kisagotami and Patacara find peace after unbearable loss?",
+      "back": "By discovering that grief and impermanence touch every household—opening deep compassion and releasing the crushing sense of 'only me.'"
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Mustard Seed",
+      "source": "Story of Kisagotami",
+      "summary": "Searching for a single mustard seed from a home untouched by death, a grieving mother realizes loss is universal—and finds healing in shared humanity."
+    }
+  ],
+  "mindMap": {
+    "label": "First Buddhist Women",
+    "children": [
+      {
+        "label": "Women's Lives",
+        "children": [
+          {"label": "Mothers & Wives"},
+          {"label": "Widows & Courtesans"},
+          {"label": "Friends & Teachers"}
+        ]
+      },
+      {
+        "label": "Turning Points",
+        "children": [
+          {"label": "Grief & Loss"},
+          {"label": "Aging & Beauty"},
+          {"label": "Leaving Old Roles"}
+        ]
+      },
+      {
+        "label": "Voices of Freedom",
+        "children": [
+          {"label": "Forest Solitude"},
+          {"label": "Direct Insight"},
+          {"label": "Songs of Liberation"}
+        ]
+      }
+    ]
+  },
+  "bookCharts": [
+    {
+      "type": "donut",
+      "title": "Themes Across the Early Nuns' Poems",
+      "caption": "How Susan Murcott organizes the Therīgāthā stories and verses.",
+      "data": [
+        {"label": "Liberation & Awakening", "value": 30, "color": "teal"},
+        {"label": "Family, Grief & Loss", "value": 25, "color": "amber"},
+        {"label": "Community & Teachers", "value": 25, "color": "emerald"},
+        {"label": "Aging & Solitude", "value": 20, "color": "purple"}
+      ]
+    }
+  ],
+  "bookTables": [
+    {
+      "title": "Notable Voices in the Therīgāthā",
+      "caption": "A few iconic women featured in Murcott's anthology.",
+      "headers": ["Woman", "Background", "Iconic Teaching"],
+      "rows": [
+        ["Mahāpajāpatī", "Buddha's foster mother", "Founded the first order of nuns"],
+        ["Kisagotami", "Grieving mother", "Mustard seed lesson on shared loss"],
+        ["Patacara", "Bereaved wife & mother", "Water washing away earth reveals impermanence"],
+        ["Mutta", "Exhausted homemaker", "Freed from 'crooked things': mortar, pestle, and husband"]
+      ]
+    }
+  ]
+}

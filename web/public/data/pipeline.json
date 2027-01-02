@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:51:53.163131+00:00",
+  "generatedAt": "2027-01-02T03:56:28.813275+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 28,
+    "verified": 29,
     "inProgress": 0,
     "paused": 0,
-    "pending": 23,
-    "chaptersDone": 868,
+    "pending": 22,
+    "chaptersDone": 890,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-029",
-      "title": "First Buddhist Women",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 22,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-030",
       "title": "Focused and Fearless A Meditator’s Guide to States of Deep Joy, Calm, and Clarity (Shaila Catherine)",

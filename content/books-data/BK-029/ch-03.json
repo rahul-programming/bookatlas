@@ -1,0 +1,88 @@
+{
+  "id": "BK-029-ch-03",
+  "order": 3,
+  "headline": "A Secret Retreat Book That Changed a Life",
+  "sectionScope": "Foreword by Diana Winston: Wrestling with History and Finding Companions",
+  "content": "Diana Winston opens honestly: as a Buddhist and feminist, she long struggled to match her love for the teachings with how history treated women.\n\n### The Friction She Faced\n\n- The Buddha leaving his wife and son Rahula (Pali for fetter) to awaken\n- Nearly one-third more monastic rules for nuns than for monks\n- Senior nuns bowing down to ten-year-old novice monks\n- A Thai monastery painting of a seductive woman hung with fishhooks\n\nA Goddess religion might have felt simpler, yet meditation held her heart and modern female teachers kept her steady.\n\n### Meeting the Ancient Nuns\n\nWhen someone handed her Susan Murcott's First Buddhist Women, she felt transported. Here was feminist scholarship exploring history with sharp questions and warm, down-to-earth yet mystical translations.\n\n> ==Best of all, Murcott brings the nuns vividly to life—turning sorrow, debate, and longing into luminous songs of freedom.==\n\nThree voices stayed with Winston:\n\n- Bhadda Kundalakesa: the swiftest to awaken, ordained with two rare words: 'Come, Bhadda.'\n- Kisagotami: who sought a mustard seed from a house untouched by death, finding 'what does not die.'\n- Uttama: who sang of 'what is vast and empty, the unborn,' joyful in peace.\n\n### From Page to Monastery\n\nThe dog-eared book became Winston's secret retreat companion. Reading about Khema leaving wealth behind, she pictured cutting her long red hair and ordaining.\n\nFive years later, she took robes at a Burmese monastery for intensive vipassana practice, carrying this book for sustenance. She felt an unbroken line of ancient women rooting for her. ==She did not stay a nun forever, yet that single year showed how vividly old poems can reshape a life.==",
+  "keyTerms": [
+    {
+      "term": "Rahula",
+      "meaning": "The name of the Buddha's son, derived from the Pali word for 'fetter'—one of the historical details Diana Winston wrestled with as a feminist."
+    },
+    {
+      "term": "Vipassana",
+      "meaning": "Insight meditation focused on careful, clear observation of body and mind, which Diana Winston practiced intensively during her year as a nun in Burma."
+    },
+    {
+      "term": "Come, Bhadda",
+      "meaning": "The rare, direct two-word ordination spoken by the Buddha to Bhadda Kundalakesa, signaling deep respect for her brilliance and readiness."
+    }
+  ],
+  "crossStreamParallels": [
+    "Many readers across spiritual traditions keep a single dog-eared anthology of foremothers or mystics as an invisible circle of support during solitary practice.",
+    "Diana Winston's honesty echoes modern historical scholarship in other religions: questioning patriarchal rules while still cherishing the liberating heart of a contemplative path."
+  ],
+  "keyTakeaway": "By bringing the ancient nuns vividly to life, First Buddhist Women does more than repair history—it offers real spiritual companionship that can quietly reshape a reader's own life.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Diana Winston's Journey With This Book",
+    "caption": "How a borrowed book grew from a quiet lifeline into a year in monastic robes.",
+    "nodes": [
+      {
+        "label": "Unease",
+        "description": "Loves meditation yet questions historical rules and paintings dismissing women.",
+        "color": "#a85c5c"
+      },
+      {
+        "label": "Discovery",
+        "description": "Reads Murcott's translations and meets Bhadda, Kisagotami, and Uttama.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Retreat Companion",
+        "description": "Carries the dog-eared copy into silent retreats and imagines taking robes.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Year as a Nun",
+        "description": "Ordains in Burma five years later, feeling supported by a lineage of women.",
+        "color": "#4f6d7a"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Three Nuns Highlighted in the Foreword",
+      "caption": "Early voices that first captured Diana Winston's imagination.",
+      "headers": [
+        "Nun",
+        "Memorable Detail",
+        "Heart of Her Story"
+      ],
+      "rows": [
+        [
+          "Bhadda Kundalakesa",
+          "Ordained with 'Come, Bhadda'",
+          "Brilliant debater who awakened swiftest of all"
+        ],
+        [
+          "Kisagotami",
+          "White mustard seed search",
+          "Met universal grief and found 'what does not die'"
+        ],
+        [
+          "Uttama",
+          "Song of 'the unborn'",
+          "Found vast peace as a true daughter of the Buddha"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Invite a Spiritual Ancestor",
+      "fullText": "Think of one woman from history, family, or literature whose courage still warms you when you feel stuck. Write down a single line she might say—or a quality you admire in her—and keep it near your chair or desk this week. As Diana Winston discovered, feeling rooted in a long line of fellow travelers can steady your own step."
+    }
+  ]
+}
