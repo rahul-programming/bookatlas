@@ -1,0 +1,40 @@
+{
+  "id": "BK-027-ch-21",
+  "order": 21,
+  "headline": "A Final Step: Mindfulness for the Earth",
+  "sectionScope": "Closing Production Note & Environmental Mindfulness",
+  "content": "Even the very last page of Eight Mindful Steps to Happiness carries a quiet lesson about living gently. Rather than ending on copyright boilerplate alone, the book closes with a note on environmental mindfulness—printed on 100% recycled paper to reduce harm to the natural world.\n\n### Small Choices That Add Up\n\nBy choosing recycled paper instead of new timber, printing this book spared real resources:\n\n- 70 trees left standing.\n- 49 million BTUs of energy and 25,551 gallons of water saved.\n- 6,156 pounds of greenhouse gases and 3,281 pounds of solid waste avoided.\n\n==Mindfulness does not stop at the edge of your meditation cushion; it shows up in the quiet, practical choices that protect our shared home.== ==Take that gentle care with you as you step off the last page and back into your day.==",
+  "keyTerms": [
+    {
+      "term": "Environmental Mindfulness",
+      "meaning": "Bringing the same care and non-harming into how we use paper, energy, water, and natural resources."
+    }
+  ],
+  "crossStreamParallels": "Like sustainable design and everyday conservation, caring for the earth turns inner compassion into visible, measurable kindness.",
+  "keyTakeaway": "The eight mindful steps end right where real life begins: small, caring choices that ease harm for yourself, others, and the planet.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Inner Care to Outer Impact",
+    "caption": "How one thoughtful choice ripples outward into real-world kindness.",
+    "nodes": [
+      {
+        "label": "Pause & Notice",
+        "description": "See how even small everyday materials affect the living world.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Choose Gently",
+        "description": "Opt for recycled, lasting, low-waste choices where you can.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Reduce Harm",
+        "description": "Save trees, water, and energy while lowering waste and emissions.",
+        "color": "#4f6d7a"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

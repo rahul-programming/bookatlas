@@ -275,11 +275,15 @@
       "updatedAt": "2027-01-02T03:41:32.542836+00:00"
     },
     "BK-027": {
-      "status": "pending",
-      "chapters_done": 0,
-      "content_chars": 0,
-      "actual_chars": 0,
-      "pct_of_original": 0.0
+      "status": "verified",
+      "chapters_done": 21,
+      "target_chapters": 21,
+      "content_chars": 240399,
+      "actual_chars": 298851,
+      "pct_of_original": 41.7,
+      "errors": [],
+      "warnings": [],
+      "updatedAt": "2027-01-02T03:46:00.506926+00:00"
     },
     "BK-028": {
       "status": "pending",

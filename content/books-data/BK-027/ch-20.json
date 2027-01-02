@@ -1,0 +1,45 @@
+{
+  "id": "BK-027-ch-20",
+  "order": 20,
+  "headline": "Keeping Authentic Teachings Alive Together",
+  "sectionScope": "About Wisdom Publications & The Wisdom Trust",
+  "content": "Before the book closes, a brief publisher note offers a quiet reminder of how wisdom reaches us at all. Behind every translated teaching sits a community of editors, translators, and generous supporters working together to share helpful works across traditions.\n\n### A Living Tradition Built on Generosity\n\nWisdom Publications operates as a nonprofit dedicated to making authentic Buddhist texts—translations, commentaries, and modern guides—available as a living philosophy rather than a museum piece. ==Books like this survive because ordinary people care enough to preserve them and pass them along.==\n\n==In the same spirit, when a teaching helps soften your own stress, the best thank-you is simple: practice it kindly and share what helps with someone else.==",
+  "keyTerms": [
+    {
+      "term": "Dana (Generosity)",
+      "meaning": "Open-hearted giving that sustains teachers, communities, and the sharing of helpful wisdom."
+    }
+  ],
+  "crossStreamParallels": "Like public libraries and open-access learning projects, nonprofit Dharma publishing turns private insight into a shared gift for future generations.",
+  "keyTakeaway": "Lasting wisdom stays alive through quiet generosity—preserving good teachings and passing them on with care.",
+  "diagram": {
+    "type": "cycle",
+    "title": "How Generosity Keeps Wisdom Alive",
+    "caption": "The quiet circle that brings timeless teachings to new readers.",
+    "nodes": [
+      {
+        "label": "Preserve",
+        "description": "Scholars and teachers translate and care for authentic texts.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Share",
+        "description": "Nonprofit publishers bring books into everyday hands.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Practice",
+        "description": "Readers apply the teachings in daily speech, work, and kindness.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Pass On",
+        "description": "Gratitude inspires generosity that keeps the cycle turning.",
+        "color": "#6b5b95"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

@@ -1,6 +1,6 @@
 {
   "totalBooks": 51,
-  "verifiedBooks": 26,
+  "verifiedBooks": 27,
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "books": [
     {
@@ -788,7 +788,7 @@
     },
     {
       "id": "BK-027",
-      "slug": "eight-mindful-steps-to-happiness-walking-the-buddha-s-path",
+      "slug": "eight-mindful-steps-to-happiness",
       "stream": "philosophy-contemplative",
       "streamName": "Philosophy & Contemplative",
       "subtheme": "Mental Cultivation & Practice",
@@ -804,17 +804,17 @@
       "author": "Bhante Henepola Gunaratana",
       "focus": "Chapter-by-chapter >=30% visual summary generated from local EPUB (21 chapters).",
       "bookClass": "local_book",
-      "status": "pending",
+      "status": "verified",
       "sourceMode": "local_file",
       "sourceFile": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files/Eight Mindful Steps to Happiness Walking the Path of the Buddha (Bhante Henepola Gunaratana).epub",
       "estimatedOrigChars": 576078,
       "minTargetChars": 172824,
-      "contentChars": 0,
-      "actualChars": 0,
-      "pctOfOriginal": 0.0,
+      "contentChars": 240399,
+      "actualChars": 298851,
+      "pctOfOriginal": 41.7,
       "targetChapters": 21,
-      "chaptersDone": 0,
-      "contentHash": ""
+      "chaptersDone": 21,
+      "contentHash": "2a72ebdb968af680"
     },
     {
       "id": "BK-028",

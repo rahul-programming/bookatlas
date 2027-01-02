@@ -1,0 +1,49 @@
+{
+  "id": "BK-027-ch-17",
+  "order": 17,
+  "headline": "Meet Bhante Gunaratana: A Life of Quiet Service",
+  "sectionScope": "About the Author",
+  "content": "Understanding who wrote a book often makes its wisdom feel even warmer. Venerable Henepola Gunaratana—affectionately known as Bhante G—has spent a lifetime blending ancient monastic training with plain, friendly teaching for ordinary people.\n\n### Early Years and Service Across Asia\n\nOrdained as a Buddhist monk at age twelve in Malandeniya, Sri Lanka, he received higher ordination at twenty in Kandy and studied in Sri Lanka before traveling to share the teachings:\n\n- Five years in India with the Mahabodhi Society, serving vulnerable communities in Sanchi, Delhi, and Bombay.\n- Ten years in Malaysia as a teacher, principal, and religious advisor for Buddhist schools and youth groups.\n\n### Bringing Plain-English Mindfulness to the West\n\n==What makes Bhante's voice so reassuring is that it grew out of decades of real teaching, listening, and humble service across cultures.== Invited to the United States in 1968, he served the Buddhist Vihara Society in Washington, D.C., earned a Ph.D. in philosophy, taught at American universities, and traveled the world leading retreats.\n\nIn 1982 he co-founded the Bhavana Society, a woodland monastery and retreat center in West Virginia, where he trains monks and nuns and welcomes everyday visitors. ==His classic book Mindfulness in Plain English has been translated worldwide—and even adapted for high school students across Thailand—because he makes deep wisdom feel simple and usable.== In 2000, his alma mater honored him with a lifetime achievement award.",
+  "keyTerms": [
+    {
+      "term": "Bhante",
+      "meaning": "A respectful and affectionate Pali title meaning 'venerable sir,' used warmly for Buddhist monks."
+    },
+    {
+      "term": "Bhavana Society",
+      "meaning": "The forest monastery and retreat center in West Virginia co-founded by Bhante Gunaratana in 1982."
+    }
+  ],
+  "crossStreamParallels": "Like great educators in every tradition, Bhante pairs deep scholarship with everyday simplicity—turning lifelong study into advice a teenager or busy parent can actually use.",
+  "keyTakeaway": "Bhante Gunaratana teaches from a lifetime of lived service—showing that deep Buddhist wisdom belongs in plain speech and ordinary daily life.",
+  "diagram": {
+    "type": "timeline",
+    "title": "Milestones in Bhante Gunaratana's Journey",
+    "caption": "From young monk in Sri Lanka to beloved mindfulness teacher worldwide.",
+    "nodes": [
+      {
+        "label": "Sri Lanka (Age 12–20)",
+        "description": "Ordained as a novice monk in Malandeniya and given higher ordination in Kandy.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "India & Malaysia",
+        "description": "Spent fifteen years serving communities, teaching students, and guiding youth.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Washington, D.C. (1968)",
+        "description": "Moved to the U.S., led the Buddhist Vihara Society, earned a Ph.D., and lectured globally.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Bhavana Society (1982+)",
+        "description": "Co-founded a West Virginia retreat center and wrote books read around the world.",
+        "color": "#6b5b95"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

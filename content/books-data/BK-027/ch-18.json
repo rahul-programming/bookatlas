@@ -1,0 +1,86 @@
+{
+  "id": "BK-027-ch-18",
+  "order": 18,
+  "headline": "Five Companion Books for Walking the Path",
+  "sectionScope": "Also from Wisdom Publications (Companion Titles)",
+  "content": "Beyond the main reading list, the back of the book highlights five close companion guides that pair naturally with Eight Mindful Steps to Happiness. Skipping the catalog blurbs and prices, here is what each book gently offers your ongoing practice.\n\n### Building a Steady Practice Foundation\n\n==Different seasons of life call for different kinds of guidance—sometimes a clear manual, sometimes a workbook, and sometimes a quiet story.== These companions meet you at each step:\n\n- Mindfulness in Plain English by Bhante Henepola Gunaratana: a practical, slightly humorous nuts-and-bolts guide widely loved by beginners and people practicing without a local teacher.\n- Journey to the Center by Matthew Flickstein: an interactive workbook filled with meditations and reflections that help uncover old habits and encourage joyful change.\n- Swallowing the River Ganges by Matthew Flickstein: an approachable guide to the classic Theravada manual, The Path of Purification, made clear for everyday students.\n\n### Finding Wisdom in Ordinary Life and Loss\n\nThe final two companions take meditation off the cushion and into the changing world around us:\n\n- Landscapes of Wonder by Bhikkhu Nyanasobhano: gentle essays turning ordinary moments—like a country walk or reading the news—into living reflections on impermanence.\n- Lessons from the Dying by Rodney Smith: heartfelt conversations with the terminally ill, showing how honesty about mortality teaches us to live with greater kindness and clarity.\n\n==When you treat books like walking companions rather than homework, every chapter becomes an invitation to pause, breathe, and look a little more closely at your own life.==",
+  "keyTerms": [
+    {
+      "term": "Vipassana",
+      "meaning": "Insight meditation—paying clear, steady attention to changing body, feelings, and thoughts."
+    },
+    {
+      "term": "Path of Purification",
+      "meaning": "A classic Theravada meditation manual organizing ethics, concentration, and wisdom."
+    }
+  ],
+  "crossStreamParallels": "Just as athletes keep both a basic training handbook and reflective essays nearby, meditators benefit from mixing clear how-to guides with inspiring stories of everyday awareness.",
+  "keyTakeaway": "Pair one practical meditation manual with one reflective book on daily life or mortality so your practice stays both grounded and heartfelt.",
+  "diagram": {
+    "type": "flow",
+    "title": "How the Five Companions Support Practice",
+    "caption": "From your first quiet sit to facing life's deepest transitions.",
+    "nodes": [
+      {
+        "label": "Start Sitting",
+        "description": "Mindfulness in Plain English gives clear, friendly fundamentals.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Reflect & Write",
+        "description": "Journey to the Center turns insight into hands-on workbook practice.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Deepen Study",
+        "description": "Swallowing the River Ganges opens a classic meditation roadmap.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Live Fully",
+        "description": "Landscapes of Wonder and Lessons from the Dying bring Dhamma into life and loss.",
+        "color": "#6b5b95"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Companion Guides at a Glance",
+      "caption": "Matching each companion title to its core strength.",
+      "headers": [
+        "Title",
+        "Author",
+        "Best For"
+      ],
+      "rows": [
+        [
+          "Mindfulness in Plain English",
+          "Bhante Gunaratana",
+          "Newcomers wanting clear, friendly instructions"
+        ],
+        [
+          "Journey to the Center",
+          "Matthew Flickstein",
+          "Hands-on exercises and gentle self-reflection"
+        ],
+        [
+          "Swallowing the River Ganges",
+          "Matthew Flickstein",
+          "Exploring classic Theravada insight stages"
+        ],
+        [
+          "Landscapes of Wonder",
+          "Bhikkhu Nyanasobhano",
+          "Seeing impermanence in everyday nature and life"
+        ],
+        [
+          "Lessons from the Dying",
+          "Rodney Smith",
+          "Meeting mortality with courage and tenderness"
+        ]
+      ]
+    }
+  ],
+  "exercises": []
+}

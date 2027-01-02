@@ -1,0 +1,134 @@
+{
+  "id": "BK-027-ch-04",
+  "order": 4,
+  "headline": "A Simple Guide to the Buddha's Ancient Books",
+  "sectionScope": "Guide to Pali Canon Abbreviations and Citations",
+  "content": "Throughout this book, you will occasionally spot short codes like \"D 22,\" \"M 80,\" or \"Dh 5.\" Do not let them intimidate you! They are simply friendly signposts pointing back to the earliest written collections of the Buddha's teachings, known as the Pali Canon.\n\n### Why the Book Uses Simpler Citations\n\nIn many scholarly books, references point to page numbers in an old Pali-language edition. Because that can feel clunky for everyday readers, Bhante Gunaratana uses a simpler system whenever possible—pointing straight to the discourse number, chapter, or verse number instead. ==Think of these short letters as bookmarks so you can easily look up a favorite story or teaching later.==\n\n### Meet the Main Collections\n\nThe abbreviations fall naturally into three easy-to-remember groups:\n\n- The Core Discourses (Nikāyas): A (Aṇguttara Nikāya, Gradual Sayings), D (Dīgha Nikāya, Long Discourses), M (Majjhima Nikāya, Middle Length Discourses), and S (Saṃyutta Nikāya, Connected Discourses). These hold most of the Buddha's direct conversations.\n- Poems, Sayings, and Stories: Dh (Dhammapada verses), J (Jātaka stories of past lives), Sn (Sutta Nipāta), Thag (poems of early monks), Thig (poems of early nuns), and Ud (Udāna, verses of uplift).\n- Rules, Chronicles, and Guides: V (Vinaya, monastic discipline), Miln (Questions of King Milinda), Mhvs (Great Chronicle of Ceylon), Vsm (Visuddhimagga, The Path of Purification), and classic commentaries such as DhA and MA.\n\n### Read First, Look Up Later\n\nYou never need to memorize a single code to enjoy this book or gain real peace from it. ==Simply read straight ahead for the meaning, and treat this little guide like a map key waiting patiently whenever curiosity strikes.== If a quote really touches your heart, flip back here to see which ancient treasure chest it came from.",
+  "keyTerms": [
+    {
+      "term": "Pali Canon",
+      "meaning": "The oldest complete collection of the Buddha's recorded teachings, preserved in the ancient Pali language."
+    },
+    {
+      "term": "Sutta (Discourse)",
+      "meaning": "A recorded conversation or teaching given by the Buddha or one of his close students, usually numbered for easy lookup."
+    },
+    {
+      "term": "Nikāya",
+      "meaning": "A major grouping of suttas organized by length, theme, or numerical list (such as Long, Middle, Connected, or Gradual Discourses)."
+    },
+    {
+      "term": "Dhammapada",
+      "meaning": "One of the best-loved collections of short, poetic verses summarizing the heart of Buddhist wisdom."
+    }
+  ],
+  "crossStreamParallels": "Just like chapter-and-verse references in classic literature or citation keys in science, these short sutta numbers give readers a shared address to verify quotes and explore deeper without cluttering the story.",
+  "keyTakeaway": "Those short letter codes next to quotes are just friendly bookmarks to the Buddha's oldest books—never a test to memorize, just a handy key whenever you want to read more.",
+  "diagram": {
+    "type": "flow",
+    "title": "How the Ancient Sources Are Grouped",
+    "caption": "Four simple buckets that cover every abbreviation used in Eight Mindful Steps to Happiness.",
+    "nodes": [
+      {
+        "label": "Core Discourses",
+        "description": "A, D, M, and S: the Buddha's main talks grouped by length, topic, or number.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Short Verse & Stories",
+        "description": "Dh, J, Sn, Thag, Thig, and Ud: poems, uplifting sayings, and teaching tales.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Discipline & Dialogue",
+        "description": "V (monastic rules) and Miln (lively Q&A with King Milinda).",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "Commentaries & History",
+        "description": "DhA, MA, Mhvs, and Vsm: later explanations, stories, and practice manuals.",
+        "color": "#6b5b95"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [
+    {
+      "title": "Quick Key to Source Abbreviations",
+      "caption": "The main abbreviations you may notice in citations throughout the book.",
+      "headers": [
+        "Code",
+        "Full Name",
+        "Example Format"
+      ],
+      "rows": [
+        [
+          "A",
+          "Aṇguttara Nikāya (Gradual Sayings)",
+          "A I (Threes). VII. 65"
+        ],
+        [
+          "D",
+          "Dīgha Nikāya (Long Discourses)",
+          "D 22 (Sutta 22)"
+        ],
+        [
+          "Dh / DhA",
+          "Dhammapada / Dhammapada Commentary",
+          "Dh 5 / DhA 124"
+        ],
+        [
+          "J",
+          "Jātaka (Teaching Stories)",
+          "J 26 (Story 26)"
+        ],
+        [
+          "M / MA",
+          "Majjhima Nikāya (Middle Length Discourses) / Commentary",
+          "M 80 / MA i 225"
+        ],
+        [
+          "Mhvs",
+          "Mahāvaṃsa (Great Chronicle of Ceylon)",
+          "Mhvs V (Chapter 5)"
+        ],
+        [
+          "Miln",
+          "Milindapañho (Questions of King Milinda)",
+          "Miln 335 [V]"
+        ],
+        [
+          "S",
+          "Saṃyutta Nikāya (Connected Discourses)",
+          "S I.7.1 [2]"
+        ],
+        [
+          "Sn",
+          "Sutta Nipāta (Group of Discourses II)",
+          "Sn 657 (Verse 657)"
+        ],
+        [
+          "Thag / Thig",
+          "Poems of Early Monks / Early Nuns",
+          "Thag 303 / Thig 213"
+        ],
+        [
+          "Ud",
+          "Udāna (Verses of Uplift)",
+          "Ud VI.2"
+        ],
+        [
+          "V / Vsm",
+          "Vinaya (Discipline) / Visuddhimagga (Path of Purification)",
+          "V ii 292 / Vsm I [55]"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Practice Reading One Signpost",
+      "fullText": "The next time you spot a short citation while reading—such as 'D 22' or 'Dh 5'—take two seconds to translate it warmly in your head: 'Long Discourses, talk 22' or 'Dhammapada, verse 5.' Notice how quickly the mystery disappears. You can always skip right past citations when you want flow, and use them like breadcrumbs only when a teaching sparks your curiosity."
+    }
+  ]
+}

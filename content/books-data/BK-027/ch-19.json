@@ -1,0 +1,44 @@
+{
+  "id": "BK-027-ch-19",
+  "order": 19,
+  "headline": "Stepping Into the Buddha's Original Discourses",
+  "sectionScope": "Wisdom's Teachings of the Buddha Series",
+  "content": "Whenever you want to hear the teachings closer to their original source, three foundational collections preserve the Buddha's spoken talks in clear modern English:\n\n- The Connected Discourses (Samyutta Nikaya): short, vivid talks grouped by topic—including the Four Noble Truths, dependent origination, the seven factors of enlightenment, and the Noble Eightfold Path.\n- The Middle Length Discourses (Majjhima Nikaya): a wide, readable treasury of practical teachings often praised as a benchmark translation.\n- The Long Discourses (Digha Nikaya): thirty-four classic talks showing the Buddha's gentleness, compassion, and quiet wisdom.\n\n==You do not need to read these big collections cover to cover.== ==Open one short talk with a cup of tea, read it slowly, and let a single clear sentence stay with you for the rest of the day.==",
+  "keyTerms": [
+    {
+      "term": "Nikaya",
+      "meaning": "A major collection of the Buddha's recorded discourses in the Pali Canon."
+    },
+    {
+      "term": "Sutta",
+      "meaning": "A single discourse or recorded teaching talk from the Buddha or his close disciples."
+    }
+  ],
+  "crossStreamParallels": "Like dipping into a book of timeless proverbs or letters, reading one short original discourse at a time lets ancient wisdom breathe inside a modern day.",
+  "keyTakeaway": "The Buddha's oldest recorded talks are meant to be savored slowly—one short discourse at a time.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Classic Collections of Talks",
+    "caption": "Three doors into the oldest records of the Buddha's teachings.",
+    "nodes": [
+      {
+        "label": "Connected Discourses",
+        "description": "Short topic-grouped talks on the core frameworks of the path.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Middle Length",
+        "description": "Balanced, deeply readable discourses covering daily practice.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Long Discourses",
+        "description": "Classic stories highlighting gentleness, compassion, and wisdom.",
+        "color": "#4f6d7a"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}

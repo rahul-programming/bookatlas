@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:41:33.454243+00:00",
+  "generatedAt": "2027-01-02T03:46:01.981890+00:00",
   "sourceFolder": "/storage/4AB5-F388/Android/data/com.foxdebug.acodefree/files",
   "quota": {
     "mode": "active",
@@ -24,23 +24,14 @@
   },
   "summary": {
     "totalBooks": 51,
-    "verified": 26,
+    "verified": 27,
     "inProgress": 0,
     "paused": 0,
-    "pending": 25,
-    "chaptersDone": 815,
+    "pending": 24,
+    "chaptersDone": 836,
     "chaptersTotal": 1320
   },
   "queue": [
-    {
-      "id": "BK-027",
-      "title": "Eight Mindful Steps to Happiness: Walking the Buddha's Path",
-      "status": "pending",
-      "chaptersDone": 0,
-      "targetChapters": 21,
-      "pctOfOriginal": 0.0,
-      "pausedReason": ""
-    },
     {
       "id": "BK-028",
       "title": "Emptiness: A Practical Guide for Meditators",

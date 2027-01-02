@@ -1,0 +1,53 @@
+{
+  "id": "BK-027-ch-03",
+  "order": 3,
+  "headline": "Gratitude for the Hands Behind This Book",
+  "sectionScope": "Author's Acknowledgments",
+  "content": "Before sharing a single lesson, Bhante Gunaratana pauses to say thank you. That small gesture already teaches us something about the path: ==nothing truly good grows alone.== Even a \"little book\" meant to reach thousands of people begins with spoken words, generous listeners, careful helpers, and a patient community.\n\n### The Friends Who Brought These Talks to the Page\n\nIn a few warm sentences, Bhante honors every person who helped turn his spoken talks into a book you can hold in your hands:\n\n- Douglas Durham, a friend who took the initiative to transcribe Bhante's talks and shape the very first draft.\n- Samaneri Sudhamma, a student whose name means \"good Dhamma,\" who helped revise the manuscript so that the true spirit of the teachings shone clearly.\n- Brenda Rosen and John LeRoy, the editors who guided and polished the words with care.\n- Carol Roehr, the indexer who helped make the book easy to navigate.\n- The resident students at the Bhavana Society, who waited patiently through Bhante's long absences while he finished the work.\n\n### A Blessing Shared With Everyone\n\nBhante closes his thank-you note with a traditional Buddhist wish that feels warm and universal: ==may everyone who helped—and everyone who reads—share in the goodness of this little book as it reaches people looking for happiness.== Reading this book is already part of that circle of kindness.",
+  "keyTerms": [
+    {
+      "term": "Good Dhamma",
+      "meaning": "The clear, wholesome truth of the Buddha's teachings—also the meaning of Samaneri Sudhamma's name."
+    },
+    {
+      "term": "Bhavana Society",
+      "meaning": "The meditation monastery and retreat community in West Virginia where Bhante Gunaratana taught and lived while completing this book."
+    },
+    {
+      "term": "Sharing Merit",
+      "meaning": "A warm Buddhist custom of wishing that the goodwill and benefit of a helpful deed flow out to everyone connected with it."
+    }
+  ],
+  "crossStreamParallels": "In Buddhist practice—just as in healthy families, research teams, and community projects—gratitude keeps us humble and reminds us that our best work is always built on the quiet patience of others.",
+  "keyTakeaway": "This book began as spoken talks turned into print through friendship, careful editing, and patient community support—and Bhante opens by sharing its goodness with all who seek happiness.",
+  "diagram": {
+    "type": "timeline",
+    "title": "From Spoken Talks to a Shared Book",
+    "caption": "How many hands worked together to bring Bhante G.'s teachings to readers.",
+    "nodes": [
+      {
+        "label": "Spoken Talks",
+        "description": "Bhante Gunaratana shares practical Dhamma teachings with students.",
+        "color": "#4f6d7a"
+      },
+      {
+        "label": "First Draft",
+        "description": "Douglas Durham transcribes the talks and puts together the first draft.",
+        "color": "#d48a4b"
+      },
+      {
+        "label": "Careful Revisions",
+        "description": "Samaneri Sudhamma, editors Brenda Rosen and John LeRoy, and indexer Carol Roehr refine the text.",
+        "color": "#5b8e7d"
+      },
+      {
+        "label": "Community Blessing",
+        "description": "Backed by the Bhavana Society's patience, the book goes out to readers seeking happiness.",
+        "color": "#6b5b95"
+      }
+    ]
+  },
+  "charts": [],
+  "tables": [],
+  "exercises": []
+}
