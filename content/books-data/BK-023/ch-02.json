@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Comparative Contemplative Literature: Pairing Rilke, the Tao Te Ching, and Issa with Buddhist insight echoes Thomas Merton's practice of listening for universal compassion across faiths and poets."
+    {
+      "stream": "Comparative Contemplative Literature",
+      "concept": "Comparative Link",
+      "relation": "Pairing Rilke, the Tao Te Ching, and Issa with Buddhist insight echoes Thomas Merton's practice of listening for universal compassion across faiths and poets."
+    }
   ],
   "keyTakeaway": "This collection sits inside a warm chorus of poets, mystics, and teachers who remind us that wisdom and tenderness belong to the whole human family.",
   "diagram": {

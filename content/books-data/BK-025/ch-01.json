@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In developmental psychology, peak experiences are seen as openings that still require everyday integration to become lasting maturity."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In developmental psychology, peak experiences are seen as openings that still require everyday integration to become lasting maturity."
+    }
   ],
   "keyTakeaway": "Spiritual breakthroughs are not the end of the story; the real heart of the path is learning how to live with wisdom and compassion after the glow settles.",
   "diagram": {

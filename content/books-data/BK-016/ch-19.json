@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive Reappraisal & Labeling: Dropping loaded labels like 'block' in favor of raw sensation—and naming 'complaining' specifically—mirrors affect labeling research showing precise naming lowers amygdala reactivity.",
-    "Radical Acceptance & Stoicism: Shantideva's question about whether something can be remedied closely parallels Stoic philosophy's focus on distinguishing what is within our control from what is not."
+    {
+      "stream": "Cognitive Reappraisal & Labeling",
+      "concept": "Comparative Link",
+      "relation": "Dropping loaded labels like 'block' in favor of raw sensation—and naming 'complaining' specifically—mirrors affect labeling research showing precise naming lowers amygdala reactivity."
+    },
+    {
+      "stream": "Radical Acceptance & Stoicism",
+      "concept": "Comparative Link",
+      "relation": "Shantideva's question about whether something can be remedied closely parallels Stoic philosophy's focus on distinguishing what is within our control from what is not."
+    }
   ],
   "keyTakeaway": "Aversion feels justified on the surface—its honeyed tip—yet hurts us most inside; by catching loaded labels and 'painted tigers,' checking our relationship to anger, reflecting wisely, and cultivating metta, we choose freedom over simply being right.",
   "diagram": {

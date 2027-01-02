@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In science and practical learning, trusting someone else's conclusion never replaces running the observation yourself."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In science and practical learning, trusting someone else's conclusion never replaces running the observation yourself."
+    }
   ],
   "keyTakeaway": "Don't just accept that everything changes—let steady concentration and mindfulness feed quiet, firsthand investigation of your own body and mind.",
   "diagram": {

@@ -22,7 +22,13 @@
       "meaning": "Mixed emotions—like feeling relieved when a friend cancels while still wishing you could spend time together."
     }
   ],
-  "crossStreamParallels": "In emotional acceptance research, tolerating ambivalence—holding two opposing feelings like sadness and contentment at once—is linked to greater resilience and lower emotional burnout than forcing pure positivity.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In emotional acceptance research, tolerating ambivalence—holding two opposing feelings like sadness and contentment at once—is linked to greater resilience and lower emotional burnout than forcing pure positivity."
+    }
+  ],
   "keyTakeaway": "Living honestly with chronic illness means making room for quirky comforts, human contradictions, awkward slips, and plain weariness—and remembering to ask 'How can I take care of myself today?' rather than 'How can I push my limits?'",
   "diagram": {
     "type": "cycle",

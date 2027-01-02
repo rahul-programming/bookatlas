@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Mirrors grief-research insights showing that allowing sorrow without fighting it restores meaning and tenderness.",
-    "Connects with Stoic balance—distinguishing what we can tend with care from what we cannot control."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors grief-research insights showing that allowing sorrow without fighting it restores meaning and tenderness."
+    },
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Connects with Stoic balance—distinguishing what we can tend with care from what we cannot control."
+    }
   ],
   "keyTakeaway": "Even in grief, uncertainty, and ordinary struggle, equanimity and joy remind us that the heart can stay wide and steady.",
   "diagram": {

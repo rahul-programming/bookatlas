@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Behavioral psychology shows that habit loops strengthen neural pathways through repetition—echoing the Buddha's warning that what we frequently ponder becomes the inclination of our minds.",
-    "Digital minimalism and addiction recovery mirror the 'wisdom of no' by treating restraint not as punishment, but as reclaiming attention and freedom from compulsive cues."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Behavioral psychology shows that habit loops strengthen neural pathways through repetition—echoing the Buddha's warning that what we frequently ponder becomes the inclination of our minds."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Digital minimalism and addiction recovery mirror the 'wisdom of no' by treating restraint not as punishment, but as reclaiming attention and freedom from compulsive cues."
+    }
   ],
   "keyTakeaway": "Renunciation isn't about punishing ourselves or giving up joy; it is trading the tight grip of addiction and wanting for the spacious peace of nonclinging.",
   "diagram": {

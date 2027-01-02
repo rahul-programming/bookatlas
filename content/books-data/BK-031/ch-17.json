@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes Stoic philosophy's discipline of testing impressions and cognitive therapy's technique of challenging automatic catastrophic predictions."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes Stoic philosophy's discipline of testing impressions and cognitive therapy's technique of challenging automatic catastrophic predictions."
+    }
   ],
   "keyTakeaway": "You cannot stop worried thoughts from arriving, yet asking four honest questions and creating a playful turnaround keeps stressful stories from stealing today's peace.",
   "diagram": {

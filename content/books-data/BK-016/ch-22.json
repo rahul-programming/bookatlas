@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Imposter Syndrome & Analysis Paralysis: Modern psychology's description of perfectionistic self-doubt and over-analysis mirrors hindrance doubt—reasonable-sounding inner scripts that block action and learning.",
-    "Pragmatism: Shifting from 'Which theory is metaphysically right?' to 'Does this help free the mind?' reflects philosophical pragmatism's focus on lived results."
+    {
+      "stream": "Imposter Syndrome & Analysis Paralysis",
+      "concept": "Comparative Link",
+      "relation": "Modern psychology's description of perfectionistic self-doubt and over-analysis mirrors hindrance doubt—reasonable-sounding inner scripts that block action and learning."
+    },
+    {
+      "stream": "Pragmatism",
+      "concept": "Comparative Link",
+      "relation": "Shifting from 'Which theory is metaphysically right?' to 'Does this help free the mind?' reflects philosophical pragmatism's focus on lived results."
+    }
   ],
   "keyTakeaway": "Hindrance doubt paralyzes practice by disguising itself as smart, cautious wisdom; when we unmask it as just another passing thought tape, pay closer attention to what is truly wholesome, and test the path directly, experience replaces wavering with clear confidence.",
   "diagram": {

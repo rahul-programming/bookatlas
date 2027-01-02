@@ -15,8 +15,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes positive psychology research on lovingkindness meditation showing measurable increases in positive emotion and social connection.",
-    "Resonates with the Christian concept of agape—universal, non-possessive goodwill that seeks the welfare of all."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes positive psychology research on lovingkindness meditation showing measurable increases in positive emotion and social connection."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Resonates with the Christian concept of agape—universal, non-possessive goodwill that seeks the welfare of all."
+    }
   ],
   "keyTakeaway": "Unlike romantic longing that depends on conditions, metta is an unconditional wish for well-being that we can cultivate through noticing the good, gratitude, and simple repeated phrases.",
   "diagram": {

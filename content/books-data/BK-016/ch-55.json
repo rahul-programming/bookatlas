@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In craft traditions—from music to carpentry—apprentices learn not only from blueprints, but from the living tone and presence of the master. Sounds True tries to bring that same spirit into publishing."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In craft traditions—from music to carpentry—apprentices learn not only from blueprints, but from the living tone and presence of the master. Sounds True tries to bring that same spirit into publishing."
+    }
   ],
   "keyTakeaway": "Founded in 1985, Sounds True focuses on turning contemplative teachings into accessible books, audio, and free online resources that preserve each teacher's living wisdom.",
   "diagram": {

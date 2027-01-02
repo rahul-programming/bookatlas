@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive & Emotional Regulation: Catching the feeling tone before a story or reaction erupts resembles modern psychology's pause between stimulus and response.",
-    "Stoic Philosophy: The Buddha's 'my body may be sick yet my mind will remain unafflicted' echoes Epictetus's distinction between bodily events outside our control and the steadiness of our own mind."
+    {
+      "stream": "Cognitive & Emotional Regulation",
+      "concept": "Comparative Link",
+      "relation": "Catching the feeling tone before a story or reaction erupts resembles modern psychology's pause between stimulus and response."
+    },
+    {
+      "stream": "Stoic Philosophy",
+      "concept": "Comparative Link",
+      "relation": "The Buddha's 'my body may be sick yet my mind will remain unafflicted' echoes Epictetus's distinction between bodily events outside our control and the steadiness of our own mind."
+    }
   ],
   "keyTakeaway": "Freedom hinges on catching the bare feeling tone—pleasant, unpleasant, or neutral—right when contact happens, so we drop the second dart of reactivity and watch every feeling pass like wind in the sky.",
   "diagram": {

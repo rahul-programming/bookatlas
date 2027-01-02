@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Cross-Genre Craft: Like a documentary that weaves scientific diagrams with poetry, the book uses literary excerpts to point at experiences that plain technical language sometimes struggles to hold."
+    {
+      "stream": "Cross-Genre Craft",
+      "concept": "Comparative Link",
+      "relation": "Like a documentary that weaves scientific diagrams with poetry, the book uses literary excerpts to point at experiences that plain technical language sometimes struggles to hold."
+    }
   ],
   "keyTakeaway": "Published in 2016 by Sounds True, the book pairs thoughtful editorial design with formally licensed poetry from T. S. Eliot's Four Quartets to keep deep meditation ideas vivid and human.",
   "diagram": {

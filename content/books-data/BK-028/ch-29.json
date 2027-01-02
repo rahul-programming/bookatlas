@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "The endnotes for Chapters 11–21 show Guy Armstrong placing Theravada discourses side by side with Zen, Tibetan, and Advaita teachers without forcing them into a single mold.",
-    "Pairing Pali terms like paṭicca samuppāda and nibbāna with Sanskrit ones like bodhicitta and prajñāpāramitā highlights how both early and later schools describe the same unwinding of clinging."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "The endnotes for Chapters 11–21 show Guy Armstrong placing Theravada discourses side by side with Zen, Tibetan, and Advaita teachers without forcing them into a single mold."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Pairing Pali terms like paṭicca samuppāda and nibbāna with Sanskrit ones like bodhicitta and prajñāpāramitā highlights how both early and later schools describe the same unwinding of clinging."
+    }
   ],
   "keyTakeaway": "Reference tools like source notes, pronunciation tips, and glossaries are not homework—they are friendly signposts that help ancient teachings speak in plain, everyday experience.",
   "diagram": {

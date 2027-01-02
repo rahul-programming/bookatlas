@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Comparative Mythology & Literature: Parallels Hermann Hesse's Siddhartha and Joseph Campbell's critique of climbing the wrong cultural ladder—urging us to notice inherited myths rather than obey them blindly.",
-    "Systems Thinking & Ecology: Mirrors the view that no single breath, species, or event stands alone; changing one small part ripples through the entire living web."
+    {
+      "stream": "Comparative Mythology & Literature",
+      "concept": "Comparative Link",
+      "relation": "Parallels Hermann Hesse's Siddhartha and Joseph Campbell's critique of climbing the wrong cultural ladder—urging us to notice inherited myths rather than obey them blindly."
+    },
+    {
+      "stream": "Systems Thinking & Ecology",
+      "concept": "Comparative Link",
+      "relation": "Mirrors the view that no single breath, species, or event stands alone; changing one small part ripples through the entire living web."
+    }
   ],
   "keyTakeaway": "Spiritual practice frees us from clinging to cramped personal and cultural stories so we can hear our individual life as one creative, compassionate note inside the great song of the whole.",
   "diagram": {

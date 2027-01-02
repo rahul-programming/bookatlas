@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Like moving from the bright excitement of a celebration to the warm, unhurried contentment of resting beside a quiet hearth, the third jhana trades dazzling thrills for deep, sustainable peace.",
-    "Across wisdom traditions, teachers warn against mistaking comforting spiritual feelings for the final goal—reminding seekers that even the sweetest inner states remain stepping stones toward lasting freedom."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like moving from the bright excitement of a celebration to the warm, unhurried contentment of resting beside a quiet hearth, the third jhana trades dazzling thrills for deep, sustainable peace."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Across wisdom traditions, teachers warn against mistaking comforting spiritual feelings for the final goal—reminding seekers that even the sweetest inner states remain stepping stones toward lasting freedom."
+    }
   ],
   "keyTakeaway": "When thrilling rapture softens away, the third jhana reveals the cool, lotus-like contentment of sukha and equanimity; yet recognizing that even pure pleasure is conditioned keeps the heart open to deeper release.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive Behavioral Therapy (CBT) & Self-Compassion: Separating unproductive worry from action and distinguishing constructive remorse from shaming guilt directly mirror modern clinical approaches to anxiety and self-forgiveness.",
-    "Attentional Regulation: Alternating between 'wide-angle' open monitoring and 'zoom-lens' focused attention reflects well-studied modes of mindfulness training that calm hyperactive nervous systems."
+    {
+      "stream": "Cognitive Behavioral Therapy (CBT) & Self-Compassion",
+      "concept": "Comparative Link",
+      "relation": "Separating unproductive worry from action and distinguishing constructive remorse from shaming guilt directly mirror modern clinical approaches to anxiety and self-forgiveness."
+    },
+    {
+      "stream": "Attentional Regulation",
+      "concept": "Comparative Link",
+      "relation": "Alternating between 'wide-angle' open monitoring and 'zoom-lens' focused attention reflects well-studied modes of mindfulness training that calm hyperactive nervous systems."
+    }
   ],
   "keyTakeaway": "Restlessness is excess energy outpacing concentration, and worry is suffering added on top of life; by meeting them with precise mindfulness, warm humor, honest remorse instead of guilt, and the reminder 'it's already here,' scattered energy settles into restfulness.",
   "diagram": {

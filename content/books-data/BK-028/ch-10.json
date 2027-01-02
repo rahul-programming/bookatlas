@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science, intense curiosity narrows distracted mind-wandering and engages task-focused attention naturally—much like how genuine meditative interest collects the mind without strain.",
-    "The Taoist poet Li Po's image of sitting with a mountain until only the mountain remains echoes the Buddhist insight that self-concern dissolves when awareness rests wholly in the present."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, intense curiosity narrows distracted mind-wandering and engages task-focused attention naturally—much like how genuine meditative interest collects the mind without strain."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "The Taoist poet Li Po's image of sitting with a mountain until only the mountain remains echoes the Buddhist insight that self-concern dissolves when awareness rests wholly in the present."
+    }
   ],
   "keyTakeaway": "Calm, honest investigation, and collected concentration are practical doorways to emptiness—showing that ordinary experience is light and open once we stop carrying the heavy story of \"me.\"",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In empirical science as in vipassanā, understanding begins with direct, patient observation of what is actually happening rather than guessing from theory."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In empirical science as in vipassanā, understanding begins with direct, patient observation of what is actually happening rather than guessing from theory."
+    }
   ],
   "keyTakeaway": "Insight meditation is simple in design—sit down and observe your mind—and viewing satipaṭṭhāna as ways of establishing mindfulness highlights awareness itself as the heart of the practice.",
   "diagram": {

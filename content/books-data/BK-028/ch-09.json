@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Phenomenology and contemplative science both distinguish between the narrative self (built from memory and future projection) and the minimal, present-moment experiential self of body and awareness.",
-    "Nāgārjuna's two truths resemble modern physics, where everyday objects look solid at the macro scale (useful convention) while consisting mostly of dynamic fields and interactions at the fundamental scale."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Phenomenology and contemplative science both distinguish between the narrative self (built from memory and future projection) and the minimal, present-moment experiential self of body and awareness."
+    },
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Nāgārjuna's two truths resemble modern physics, where everyday objects look solid at the macro scale (useful convention) while consisting mostly of dynamic fields and interactions at the fundamental scale."
+    }
   ],
   "keyTakeaway": "Freedom grows when we hold both truths with balance: honoring the conventional story for daily living while resting in the lighter, present-moment reality where body and consciousness exist without a permanent self.",
   "diagram": {

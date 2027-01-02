@@ -14,7 +14,13 @@
       "meaning": "A deeply settled state where coarse rapture fades and refined, full-body happiness fills the still mind and body."
     }
   ],
-  "crossStreamParallels": "Like shifting from a lively celebration to a quiet evening by the fireplace, deeper satisfaction often arrives when excitement softens into calm.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like shifting from a lively celebration to a quiet evening by the fireplace, deeper satisfaction often arrives when excitement softens into calm."
+    }
+  ],
   "keyTakeaway": "In the third jhana, exciting rapture gives way to equanimity and refined, full-body happiness paired with stillness and gentle breathing.",
   "diagram": {
     "type": "flow",

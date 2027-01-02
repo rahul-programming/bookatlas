@@ -14,7 +14,13 @@
       "meaning": "The four formless or immaterial jhanas built on subtle mental concepts."
     }
   ],
-  "crossStreamParallels": "An index works like a kitchen pantry list: you glance once, grab the exact ingredient you need, and get back to cooking.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "An index works like a kitchen pantry list: you glance once, grab the exact ingredient you need, and get back to cooking."
+    }
+  ],
   "keyTakeaway": "The A entries anchor the whole path—moving from abandoning clinging and building access concentration to seeing the aggregates clearly.",
   "diagram": {
     "type": "flow",

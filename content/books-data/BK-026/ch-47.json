@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In attention science, a calm, uncluttered mind processes information with far less bias and emotional distortion than a stressed, scattered one."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In attention science, a calm, uncluttered mind processes information with far less bias and emotional distortion than a stressed, scattered one."
+    }
   ],
   "keyTakeaway": "Concentration weakens greed and steadies the mind; paired with wisdom, it starves and uproots ignorance completely.",
   "diagram": {

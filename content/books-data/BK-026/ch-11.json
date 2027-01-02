@@ -14,7 +14,13 @@
       "meaning": "A calm, relieved loosening of obsessive craving after seeing clearly how suffering works."
     }
   ],
-  "crossStreamParallels": "Like two wings of a bird, steady focus and open awareness keep your practice flying straight; favoring only one makes you circle in place.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like two wings of a bird, steady focus and open awareness keep your practice flying straight; favoring only one makes you circle in place."
+    }
+  ],
   "keyTakeaway": "Whether you start with stillness or bare awareness, concentration and mindfulness always strengthen each other on the road to clarity.",
   "diagram": {
     "type": "cycle",

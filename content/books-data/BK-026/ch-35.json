@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive control research, noticing an error quickly (monitoring) and maintaining task focus (executive stability) work as a paired loop."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive control research, noticing an error quickly (monitoring) and maintaining task focus (executive stability) work as a paired loop."
+    }
   ],
   "keyTakeaway": "Mindfulness and concentration work as a team: mindfulness recognizes and releases the five hindrances so concentration can build relief and joy.",
   "diagram": {

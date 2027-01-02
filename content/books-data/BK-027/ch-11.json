@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Mirrors behavioral psychology's habit loop: catching unhelpful impulses early, letting them fade without feeding them, and reinforcing healthy replacements.",
-    "Echoes athletic and musical training where steady, relaxed balance outperforms grim over-effort."
+    {
+      "stream": "Mirrors behavioral psychology's habit loop",
+      "concept": "Comparative Link",
+      "relation": "catching unhelpful impulses early, letting them fade without feeding them, and reinforcing healthy replacements."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes athletic and musical training where steady, relaxed balance outperforms grim over-effort."
+    }
   ],
   "keyTakeaway": "Skillful effort is not grim willpower; it is patient, balanced care—weeding what harms us and steadily watering what brings peace.",
   "diagram": {

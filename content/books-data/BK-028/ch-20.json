@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern physics finds that what feels like solid matter is mostly empty space and moving energy, echoing the Buddha's 'lump of foam' and the Dalai Lama's teaching that conditioned moments constantly disintegrate.",
-    "The Heart Sutra's famous declaration that all five aggregates are empty directly echoes the early Pali Lump of Foam discourse's images of foam, bubble, mirage, plantain trunk, and illusion."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Modern physics finds that what feels like solid matter is mostly empty space and moving energy, echoing the Buddha's 'lump of foam' and the Dalai Lama's teaching that conditioned moments constantly disintegrate."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The Heart Sutra's famous declaration that all five aggregates are empty directly echoes the early Pali Lump of Foam discourse's images of foam, bubble, mirage, plantain trunk, and illusion."
+    }
   ],
   "keyTakeaway": "Neither our body nor our inner feelings, perceptions, and thoughts contain a solid core—and that very lightness is our greatest gift, because it makes letting go and ending suffering possible.",
   "diagram": {

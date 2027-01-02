@@ -14,7 +14,13 @@
       "meaning": "Noticing a thought clearly and checking whether it harms or helps yourself and others."
     }
   ],
-  "crossStreamParallels": "Like planting flowers in an empty garden bed so weeds have less room to sprout, wholesome thoughts naturally crowd out harmful habits.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like planting flowers in an empty garden bed so weeds have less room to sprout, wholesome thoughts naturally crowd out harmful habits."
+    }
+  ],
   "keyTakeaway": "By practicing small acts of generosity and swapping craving for renunciation, your mind grows calm, secure, and less tangled in desire.",
   "diagram": {
     "type": "flow",
@@ -46,11 +52,27 @@
   "tables": [
     {
       "title": "Two Classes of Thoughts",
-      "headers": ["Harmful Thoughts", "Helpful Opposites", "Effect on the Mind"],
+      "headers": [
+        "Harmful Thoughts",
+        "Helpful Opposites",
+        "Effect on the Mind"
+      ],
       "rows": [
-        ["Sensual desire", "Renunciation", "Creates calm freedom instead of craving"],
-        ["Ill will", "Loving-friendliness", "Brings warmth and safety instead of anger"],
-        ["Cruelty", "Compassion", "Grows gentle care instead of wish to harm"]
+        [
+          "Sensual desire",
+          "Renunciation",
+          "Creates calm freedom instead of craving"
+        ],
+        [
+          "Ill will",
+          "Loving-friendliness",
+          "Brings warmth and safety instead of anger"
+        ],
+        [
+          "Cruelty",
+          "Compassion",
+          "Grows gentle care instead of wish to harm"
+        ]
       ]
     }
   ],

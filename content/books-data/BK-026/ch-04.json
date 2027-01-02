@@ -14,7 +14,13 @@
       "meaning": "Unhelpful mental habits that visit from the outside and cloud the mind, rather than belonging to its core nature."
     }
   ],
-  "crossStreamParallels": "Like dirt in a glass of water, stress and reactivity are stirred-up particles—once the glass sits still, clarity returns naturally.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like dirt in a glass of water, stress and reactivity are stirred-up particles—once the glass sits still, clarity returns naturally."
+    }
+  ],
   "keyTakeaway": "Your mind is not broken or inherently dark; concentration simply clears away temporary mental clutter so its natural brightness can shine.",
   "diagram": {
     "type": "flow",

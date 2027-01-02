@@ -14,7 +14,13 @@
       "meaning": "Outer ceremonies mistaken for a path to awakening without inner transformation."
     }
   ],
-  "crossStreamParallels": "Reaching stream entry is like stepping onto a river current headed straight for the ocean: you still have swimming to do, but you can never be swept back to the wrong bank.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Reaching stream entry is like stepping onto a river current headed straight for the ocean: you still have swimming to do, but you can never be swept back to the wrong bank."
+    }
+  ],
   "keyTakeaway": "Stream entry destroys doubt, ritualism, and the myth of a fixed self, leaving unshakable confidence in the path and a clear urgency to finish it.",
   "diagram": {
     "type": "flow",

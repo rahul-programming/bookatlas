@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Guy Armstrong's path—from Thai forest monasticism to guiding Western lay retreats—bridges ancient contemplative depth with warm, everyday accessibility.",
-    "The four-part sequence (Self, Phenomena, Awareness, Compassion) mirrors the classic Buddhist harmony between seeing clearly (wisdom) and caring deeply (heart)."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Guy Armstrong's path—from Thai forest monasticism to guiding Western lay retreats—bridges ancient contemplative depth with warm, everyday accessibility."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The four-part sequence (Self, Phenomena, Awareness, Compassion) mirrors the classic Buddhist harmony between seeing clearly (wisdom) and caring deeply (heart)."
+    }
   ],
   "keyTakeaway": "Emptiness is never the end of the story—when you see through self and solid appearances, what remains is open awareness and natural compassion for the world.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychological research on cognitive framing and mood-congruent perception mirrors Burbea's point: our emotional state actively filters how threatening or welcoming other people and situations appear.",
-    "Care ethics and relational philosophy similarly warn against abstract theories detached from daily kindness — insisting that how we attend and act continually shapes our shared world."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Psychological research on cognitive framing and mood-congruent perception mirrors Burbea's point: our emotional state actively filters how threatening or welcoming other people and situations appear."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Care ethics and relational philosophy similarly warn against abstract theories detached from daily kindness — insisting that how we attend and act continually shapes our shared world."
+    }
   ],
   "keyTakeaway": "Heart practices reveal that our perceptions of others and the world shift constantly with the state of the mind, tying emptiness naturally to karma and everyday ethics. Directing mettā or compassion straight toward experiences softens both pushing and clinging at once — bringing healing tenderness and deep insight into dependent fading.",
   "diagram": {
@@ -59,11 +67,27 @@
     {
       "title": "Three Stages of Love from the Akṣayamati Sūtra",
       "caption": "How loving-kindness and compassion widen from personal relationships into insight into emptiness",
-      "headers": ["Stage", "Object of Love", "Primary Gift"],
+      "headers": [
+        "Stage",
+        "Object of Love",
+        "Primary Gift"
+      ],
       "rows": [
-        ["First", "Sentient beings", "Softens ill will, builds warmth, and steadies the heart"],
-        ["Second", "Dharmas (phenomena / experiences)", "Releases both grasping and aversion, revealing dependent fading"],
-        ["Third", "No object (emptiness)", "Deepest boundless tenderness untethered to fixed boundaries"]
+        [
+          "First",
+          "Sentient beings",
+          "Softens ill will, builds warmth, and steadies the heart"
+        ],
+        [
+          "Second",
+          "Dharmas (phenomena / experiences)",
+          "Releases both grasping and aversion, revealing dependent fading"
+        ],
+        [
+          "Third",
+          "No object (emptiness)",
+          "Deepest boundless tenderness untethered to fixed boundaries"
+        ]
       ]
     }
   ],

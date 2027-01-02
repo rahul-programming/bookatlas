@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In contemplative Christian mysticism (such as The Cloud of Unknowing) and apophatic traditions, practitioners similarly move beyond images, words, and fixed concepts into wordless, spacious presence.",
-    "Modern sensory-grounding practices used in trauma-informed mindfulness echo Catherine's advice to pair subtle meditative states with embodied movement like walking, yoga, and qi gong."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative Christian mysticism (such as The Cloud of Unknowing) and apophatic traditions, practitioners similarly move beyond images, words, and fixed concepts into wordless, spacious presence."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Modern sensory-grounding practices used in trauma-informed mindfulness echo Catherine's advice to pair subtle meditative states with embodied movement like walking, yoga, and qi gong."
+    }
   ],
   "keyTakeaway": "The four formless spheres progressively strip away boundaries, objects, and effort—not as trophies to chase, but to train the mind in letting go and staying humble, grounded, and free.",
   "diagram": {

@@ -35,8 +35,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Behavioral psychology and habit research echo Bhante G.'s 'before the first drink' rule: preventing a slip by reshaping your environment and catching early triggers is far easier than relying on willpower after craving spikes.",
-    "Restorative justice mirrors the monk and the jackfruit thief: responding to harm with accountability, dignity, and repair—rather than outrage or endless shame—stops cycles of retaliation and encourages real change."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Behavioral psychology and habit research echo Bhante G.'s 'before the first drink' rule: preventing a slip by reshaping your environment and catching early triggers is far easier than relying on willpower after craving spikes."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Restorative justice mirrors the monk and the jackfruit thief: responding to harm with accountability, dignity, and repair—rather than outrage or endless shame—stops cycles of retaliation and encourages real change."
+    }
   ],
   "keyTakeaway": "Skillful Action is not a rigid cage of rules—it is a warm, practical way of clearing out harm so honesty, self-respect, kindness, and a quiet, untroubled conscience can grow naturally every day.",
   "diagram": {

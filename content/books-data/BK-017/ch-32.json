@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Affect labeling research in neuroscience shows that naming a feeling accurately—moving from vague distress to a precise word—calms the brain's threat alarm."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Affect labeling research in neuroscience shows that naming a feeling accurately—moving from vague distress to a precise word—calms the brain's threat alarm."
+    }
   ],
   "keyTakeaway": "Emotional freedom grows in three movements: name the feeling accurately (including what hides underneath), test whether it leads to peace or suffering, and let it pass as a cloud rather than claiming it as 'I.'",
   "diagram": {
@@ -48,11 +52,27 @@
   "tables": [
     {
       "title": "Common Emotional Disguises to Watch For",
-      "headers": ["What It Feels Like", "What It Often Is", "True Wholesome Counterpart"],
+      "headers": [
+        "What It Feels Like",
+        "What It Often Is",
+        "True Wholesome Counterpart"
+      ],
       "rows": [
-        ["Heavy helplessness or outrage", "Sorrow, grief, or anger", "Active, open-hearted compassion"],
-        ["Detached numbness or not caring", "Indifference", "Warm, balanced equanimity"],
-        ["'I am angry / I am anxious'", "Habitual self-identification", "'This is anger / This is anxiety'"]
+        [
+          "Heavy helplessness or outrage",
+          "Sorrow, grief, or anger",
+          "Active, open-hearted compassion"
+        ],
+        [
+          "Detached numbness or not caring",
+          "Indifference",
+          "Warm, balanced equanimity"
+        ],
+        [
+          "'I am angry / I am anxious'",
+          "Habitual self-identification",
+          "'This is anger / This is anxiety'"
+        ]
       ]
     }
   ],

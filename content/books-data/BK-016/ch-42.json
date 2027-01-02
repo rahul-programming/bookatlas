@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Positive psychology research on loving-kindness meditation confirms an 'upward spiral': brief daily goodwill practices reduce reactivity, broaden awareness, and boost social connection.",
-    "Relationship science echoes the near-enemy distinction between unconditional care and anxious attachment—showing that fear, possessiveness, and control grow from craving rather than genuine love."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Positive psychology research on loving-kindness meditation confirms an 'upward spiral': brief daily goodwill practices reduce reactivity, broaden awareness, and boost social connection."
+    },
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Relationship science echoes the near-enemy distinction between unconditional care and anxious attachment—showing that fear, possessiveness, and control grow from craving rather than genuine love."
+    }
   ],
   "keyTakeaway": "Mettā isn't a dramatic movie emotion or a bargain for affection—it is the simple, everyday friendliness of wishing others well, which puts our own heart's climate back into our hands.",
   "diagram": {

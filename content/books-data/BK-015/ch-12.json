@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In mindfulness-based stress reduction (MBSR) and neuroscience, shifting from narrative processing (default mode network) to direct sensory noticing reduces emotional rumination—closely matching Burbea's contrast between papañca and staying at contact.",
-    "In somatic experiencing and focusing, attending to raw bodily sensations like pressure, heat, or tightness without immediately layering life stories over them mirrors Burbea's practice of bare attention with chest sensations."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In mindfulness-based stress reduction (MBSR) and neuroscience, shifting from narrative processing (default mode network) to direct sensory noticing reduces emotional rumination—closely matching Burbea's contrast between papañca and staying at contact."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In somatic experiencing and focusing, attending to raw bodily sensations like pressure, heat, or tightness without immediately layering life stories over them mirrors Burbea's practice of bare attention with chest sensations."
+    }
   ],
   "keyTakeaway": "Basic mindfulness eases suffering by stepping out of mental complexity. By staying at immediate sense contact and practicing bare attention beneath labels and sweeping theories, you starve the stories that inflate both self and problem—making room for clarity, ease, and brightness.",
   "diagram": {

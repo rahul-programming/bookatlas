@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Shows how Buddhist insight blends naturally with Western lyric poetry and classical East Asian mountain verse."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Shows how Buddhist insight blends naturally with Western lyric poetry and classical East Asian mountain verse."
+    }
   ],
   "keyTakeaway": "The book sits inside a long, warm human lineage where meditation, visual art, and poetry all point toward the same awake heart.",
   "diagram": {

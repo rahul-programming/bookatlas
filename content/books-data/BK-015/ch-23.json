@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Acceptance-based psychology distinguishes between raw discomfort and the secondary struggle against it, showing that welcoming the feeling softens distress without endorsing passive defeat.",
-    "Systems thinking recognizes circular causality — just like self-sense and craving, two feedback loops reinforce each other so neither can be crowned the single starting cause."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Acceptance-based psychology distinguishes between raw discomfort and the secondary struggle against it, showing that welcoming the feeling softens distress without endorsing passive defeat."
+    },
+    {
+      "stream": "Systems thinking recognizes circular causality",
+      "concept": "Comparative Link",
+      "relation": "just like self-sense and craving, two feedback loops reinforce each other so neither can be crowned the single starting cause."
+    }
   ],
   "keyTakeaway": "When you meet experience — and even resistance itself — with steady, open allowing, craving unwinds naturally. You discover firsthand that things are empty of problem, that releasing clinging is really doing less, and that craving and the sense of self lean on each other so tightly neither exists alone.",
   "diagram": {
@@ -59,14 +67,35 @@
     {
       "title": "Six Practical Ways to Relax Clinging",
       "caption": "Options from the chapter's practice menu to experiment with in meditation",
-      "headers": ["Approach", "How It Works"],
+      "headers": [
+        "Approach",
+        "How It Works"
+      ],
       "rows": [
-        ["Simple intention", "Quietly intend to let go in relation to the object"],
-        ["Relax the body", "Soften the physical contraction accompanying craving"],
-        ["Total allowing", "Welcome or open wide to the sensation — or to resistance itself"],
-        ["Rapid impermanence", "Tune into the moment-to-moment disappearance of the phenomenon"],
-        ["Unsatisfactory lens", "Lightly regard the experience as unable to give lasting fulfillment"],
-        ["Rest in stillness", "Enjoy the pleasant calm released by letting go to deepen samādhi"]
+        [
+          "Simple intention",
+          "Quietly intend to let go in relation to the object"
+        ],
+        [
+          "Relax the body",
+          "Soften the physical contraction accompanying craving"
+        ],
+        [
+          "Total allowing",
+          "Welcome or open wide to the sensation — or to resistance itself"
+        ],
+        [
+          "Rapid impermanence",
+          "Tune into the moment-to-moment disappearance of the phenomenon"
+        ],
+        [
+          "Unsatisfactory lens",
+          "Lightly regard the experience as unable to give lasting fulfillment"
+        ],
+        [
+          "Rest in stillness",
+          "Enjoy the pleasant calm released by letting go to deepen samādhi"
+        ]
       ]
     }
   ],

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Linguistic Relativity & Philosophy of Mind: Wittgenstein's observation that 'a separate self is only a shadow cast by grammar' mirrors how shifting from active ('I hear') to passive ('sound being known') dissolves cognitive illusion.",
-    "Neuroscience of Perception: Understanding conscious moments as fast, dependently constructed snapshots matches predictive processing and binding theories that see unity as constructed from fleeting processes."
+    {
+      "stream": "Linguistic Relativity & Philosophy of Mind",
+      "concept": "Comparative Link",
+      "relation": "Wittgenstein's observation that 'a separate self is only a shadow cast by grammar' mirrors how shifting from active ('I hear') to passive ('sound being known') dissolves cognitive illusion."
+    },
+    {
+      "stream": "Neuroscience of Perception",
+      "concept": "Comparative Link",
+      "relation": "Understanding conscious moments as fast, dependently constructed snapshots matches predictive processing and binding theories that see unity as constructed from fleeting processes."
+    }
   ],
   "keyTakeaway": "Thoughts, intentions, and even bare knowing arise impersonally from conditions like clouds crossing an open sky; by spotting the 'about-to' moment of volition, dropping the 'I' from our grammar, and noting even blissful awareness as simply 'knowing,' we refuse to make even consciousness our nest.",
   "diagram": {

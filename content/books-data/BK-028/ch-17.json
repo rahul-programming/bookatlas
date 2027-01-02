@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Nāgārjuna's Mahayana teaching that 'emptiness stops proliferation' aligns seamlessly with the Pali instructions on giving no attention to signs.",
-    "Zen master Suzuki Roshi's reminder that forgetting clutter brings composure echoes the Thai forest teachings of Ajahn Dun, Ajahn Mun, and Upasika Kee."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Nāgārjuna's Mahayana teaching that 'emptiness stops proliferation' aligns seamlessly with the Pali instructions on giving no attention to signs."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Zen master Suzuki Roshi's reminder that forgetting clutter brings composure echoes the Thai forest teachings of Ajahn Dun, Ajahn Mun, and Upasika Kee."
+    }
   ],
   "keyTakeaway": "Suffering starts when the mind runs outward, grabs a perception, and builds a story around it; by resting in inward, unentangled knowing, we stay clear, calm, and less tangled in daily life.",
   "diagram": {

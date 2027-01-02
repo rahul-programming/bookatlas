@@ -29,11 +29,13 @@
   "crossStreamParallels": [
     {
       "stream": "Stoic Memento Mori",
-      "parallel": "Mindfulness of death closely mirrors Marcus Aurelius and Seneca's daily practice of remembering mortality—not for gloom, but to cure procrastination, hoarding, and petty anger."
+      "concept": "Comparative Parallel",
+      "relation": "Mindfulness of death closely mirrors Marcus Aurelius and Seneca's daily practice of remembering mortality—not for gloom, but to cure procrastination, hoarding, and petty anger."
     },
     {
       "stream": "Yoga Prāṇāyāma & Christian Hesychasm",
-      "parallel": "Unlike forceful breath retention, Ānāpānasati gently observes natural breathing like hesychasm's quiet prayer of the heart, letting breath soften spontaneously into stillness."
+      "concept": "Comparative Parallel",
+      "relation": "Unlike forceful breath retention, Ānāpānasati gently observes natural breathing like hesychasm's quiet prayer of the heart, letting breath soften spontaneously into stillness."
     }
   ],
   "keyTakeaway": "Face mortality to live fully, see the body honestly to drop vanity, anchor gently at the nose tip on each natural breath for deep stillness and insight, and rest your heart on the unshakable peace of Nibbāna.",

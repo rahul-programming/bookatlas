@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Nervous System Down-Regulation: Calming the breath and relaxing the 'forward lean' of rushing parallels slowing physiological arousal so clear thinking can come back online.",
-    "Mindful Transitions: Cues like 'when walking, just walk' echo everyday grounding habits that reduce multitasking stress and restore composure."
+    {
+      "stream": "Nervous System Down-Regulation",
+      "concept": "Comparative Link",
+      "relation": "Calming the breath and relaxing the 'forward lean' of rushing parallels slowing physiological arousal so clear thinking can come back online."
+    },
+    {
+      "stream": "Mindful Transitions",
+      "concept": "Comparative Link",
+      "relation": "Cues like 'when walking, just walk' echo everyday grounding habits that reduce multitasking stress and restore composure."
+    }
   ],
   "keyTakeaway": "Calm (passaddhi) is the cool shade that settles rushing and cools desire—not by forcing concentration, but by softening body and breath so refined happiness, steady focus, and liberating insight can unfold naturally.",
   "diagram": {

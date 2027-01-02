@@ -39,8 +39,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Western Depth Psychology (Freud & Jung): Shinzen maps Freud's repressed 'dark cellar' to Buddhist samskaraskandha (blockages) and Jung's realm of archetypes to sambhogakaya (empowering visions)—showing both describe real layers of the subconscious along the path.",
-    "Christian Mysticism & Classical Shamanism: Saint John of the Cross's nada/todo ascent of Mount Carmel exemplifies the Plumb Line, while Lakota distinctions (pejuta-wichasha vs. wichasha-wakan) mirror the difference between seeking powers and transcending the ego."
+    {
+      "stream": "Western Depth Psychology (Freud & Jung)",
+      "concept": "Comparative Link",
+      "relation": "Shinzen maps Freud's repressed 'dark cellar' to Buddhist samskaraskandha (blockages) and Jung's realm of archetypes to sambhogakaya (empowering visions)—showing both describe real layers of the subconscious along the path."
+    },
+    {
+      "stream": "Christian Mysticism & Classical Shamanism",
+      "concept": "Comparative Link",
+      "relation": "Saint John of the Cross's nada/todo ascent of Mount Carmel exemplifies the Plumb Line, while Lakota distinctions (pejuta-wichasha vs. wichasha-wakan) mirror the difference between seeking powers and transcending the ego."
+    }
   ],
   "keyTakeaway": "Spiritual maturity is measured not by having dramatic visions or psychic powers, but by how you relate to the intermediate realm: greet ordinary and extraordinary experiences alike with concentration, clarity, and equanimity so everything becomes upaya—a direct plumb line to the Source.",
   "diagram": {

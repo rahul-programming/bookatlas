@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Sacred Gathering Everywhere: Buddhism's Sangha, Judaism's minyan, Hinduism's satsang, Sufi gatherings of truth, and Christian fellowship all teach that spiritual awakening needs shared hearts to take root and stay alive.",
-    "Sabbath as Universal Rest: Weekly Christian and Jewish Sabbaths, Muslim Fridays, and Buddhist moon-day vows all echo the biological wisdom of the heart pausing briefly between every beat before giving again."
+    {
+      "stream": "Sacred Gathering Everywhere",
+      "concept": "Comparative Link",
+      "relation": "Buddhism's Sangha, Judaism's minyan, Hinduism's satsang, Sufi gatherings of truth, and Christian fellowship all teach that spiritual awakening needs shared hearts to take root and stay alive."
+    },
+    {
+      "stream": "Sabbath as Universal Rest",
+      "concept": "Comparative Link",
+      "relation": "Weekly Christian and Jewish Sabbaths, Muslim Fridays, and Buddhist moon-day vows all echo the biological wisdom of the heart pausing briefly between every beat before giving again."
+    }
   ],
   "keyTakeaway": "Awakening does not end in solitary bliss—it ripens in messy, generous community where listening with the heart, checking our intentions, and serving ordinary neighbors reveal the sacred in everyone.",
   "diagram": {

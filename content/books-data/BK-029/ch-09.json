@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Kisagotami's journey from 'why me?' to 'this happens in every home' mirrors modern grief research on common humanity—the relief that comes when isolating pain widens into shared human belonging.",
-    "The mothers' stories echo Demeter's mythical sorrow and the 1980 story of Krishna Barua's Bengali student, showing how social expectations around fertility and loss create nearly identical suffering across centuries."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Kisagotami's journey from 'why me?' to 'this happens in every home' mirrors modern grief research on common humanity—the relief that comes when isolating pain widens into shared human belonging."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The mothers' stories echo Demeter's mythical sorrow and the 1980 story of Krishna Barua's Bengali student, showing how social expectations around fertility and loss create nearly identical suffering across centuries."
+    }
   ],
   "keyTakeaway": "The Buddha did not ask grieving mothers to harden their hearts or forget their children; he widened their sorrow into shared human truth until the arrow came out—leaving tenderness intact and fear completely gone.",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In habit science, lowering everyday friction and noise makes deep focus far more natural than relying on willpower alone."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In habit science, lowering everyday friction and noise makes deep focus far more natural than relying on willpower alone."
+    }
   ],
   "keyTakeaway": "Deep meditation does not float above ordinary life; a calm, decent, and less hectic daily routine is what prepares the mind for jhana.",
   "diagram": {

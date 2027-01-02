@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Zeno’s ancient paradoxes of motion probe the same puzzle of slicing space and time, though Burbea uses the insight for emotional release rather than pure philosophy.",
-    "Narrative and acceptance therapies similarly invite people to step lightly out of rigid self-stories so warmth and purposeful care can flow more freely."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Zeno’s ancient paradoxes of motion probe the same puzzle of slicing space and time, though Burbea uses the insight for emotional release rather than pure philosophy."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Narrative and acceptance therapies similarly invite people to step lightly out of rigid self-stories so warmth and purposeful care can flow more freely."
+    }
   ],
   "keyTakeaway": "Looking closely at ordinary walking dissolves the illusion of hard beginnings, endings, and solid processes — uncovering a quiet lightness that naturally feeds love, compassion, and generosity. Rather than keeping wisdom and heart apart, blending emptiness views with the brahmavihāras lets both deepen together.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "How Walking Shifts Under Close Looking",
       "caption": "Comparing our everyday assumption with what direct analysis reveals",
-      "headers": ["Everyday Assumption", "What Careful Looking Reveals"],
+      "headers": [
+        "Everyday Assumption",
+        "What Careful Looking Reveals"
+      ],
       "rows": [
-        ["Walking begins at one sharp moment", "Every proposed instant splits further; no real start is found"],
-        ["Walking sits solidly on the path", "It is neither on ground already walked nor ground ahead"],
-        ["Walking happens in the exact present", "Motion needs two moments, so it slips out of any single instant"],
-        ["Walking feels neutral and unburdened", "Loosening it reveals subtle dukkha and brings sweet relief"]
+        [
+          "Walking begins at one sharp moment",
+          "Every proposed instant splits further; no real start is found"
+        ],
+        [
+          "Walking sits solidly on the path",
+          "It is neither on ground already walked nor ground ahead"
+        ],
+        [
+          "Walking happens in the exact present",
+          "Motion needs two moments, so it slips out of any single instant"
+        ],
+        [
+          "Walking feels neutral and unburdened",
+          "Loosening it reveals subtle dukkha and brings sweet relief"
+        ]
       ]
     }
   ],

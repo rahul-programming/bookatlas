@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In contemplative traditions worldwide, advanced practitioners often distinguish ecstatic energy (comparable to piti) from quiet, grounded equanimity (third and fourth jhana), warning not to mistake intense thrills for deep peace.",
-    "In oral storytelling and ancient liturgy, speakers often give a compact 'headline summary' (like DN 2.76) right before zooming into the detailed sequence—which later commentators sometimes mistake for a separate, extra stage."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative traditions worldwide, advanced practitioners often distinguish ecstatic energy (comparable to piti) from quiet, grounded equanimity (third and fourth jhana), warning not to mistake intense thrills for deep peace."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In oral storytelling and ancient liturgy, speakers often give a compact 'headline summary' (like DN 2.76) right before zooming into the detailed sequence—which later commentators sometimes mistake for a separate, extra stage."
+    }
   ],
   "keyTakeaway": "Rather than subtracting factors until almost nothing is left, the early suttas show the first four jhanas layering richer calm: equanimous contentment in the third, luminous stillness in the fourth (breathing normally!), and a whole arc captured in the classic DN 2.76 summary.",
   "diagram": {

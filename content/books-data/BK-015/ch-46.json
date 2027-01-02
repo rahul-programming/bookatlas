@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In physics and philosophy of mind alike, treating time as a fixed backdrop gives way to seeing time as intertwined with events and observation.",
-    "Careful introspection often reveals that what language splits into neat nouns — attention, intent, perception — actually moves as one seamless habit."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In physics and philosophy of mind alike, treating time as a fixed backdrop gives way to seeing time as intertwined with events and observation."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Careful introspection often reveals that what language splits into neat nouns — attention, intent, perception — actually moves as one seamless habit."
+    }
   ],
   "keyTakeaway": "Because time is woven into perception rather than standing behind it as a real container, even mental building blocks like attention, contact, and moments of knowing have no solid edges. Viewing them as mutually dependent softens clinging and opens into a quiet, spacious freedom.",
   "diagram": {
@@ -59,11 +67,23 @@
     {
       "title": "Two Levels of Viewing Impermanence",
       "caption": "How the same teaching serves differently as practice deepens",
-      "headers": ["Conventional / Practical Level", "Ultimate / Emptiness Level"],
+      "headers": [
+        "Conventional / Practical Level",
+        "Ultimate / Emptiness Level"
+      ],
       "rows": [
-        ["Things arise, linger, and pass away", "Neither arising nor ceasing can truly be found"],
-        ["Impermanence loosens everyday clinging", "Real time itself is seen as fabricated and empty"],
-        ["Useful stepping-stone and way of looking", "A quiet peace beyond existence and non-existence"]
+        [
+          "Things arise, linger, and pass away",
+          "Neither arising nor ceasing can truly be found"
+        ],
+        [
+          "Impermanence loosens everyday clinging",
+          "Real time itself is seen as fabricated and empty"
+        ],
+        [
+          "Useful stepping-stone and way of looking",
+          "A quiet peace beyond existence and non-existence"
+        ]
       ]
     }
   ],

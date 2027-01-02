@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Behavioral Activation & Motivation Science: Modern psychology notes that action often comes before motivation—taking one small step generates the energy you were waiting to feel, echoing Goldstein's effort-creates-energy cycle.",
-    "Positive Psychology & Flow: Mihaly Csikszentmihalyi's flow state resembles balanced viriya and pīti—deep, joyful absorption where effort feels lighter and self-consciousness fades."
+    {
+      "stream": "Behavioral Activation & Motivation Science",
+      "concept": "Comparative Link",
+      "relation": "Modern psychology notes that action often comes before motivation—taking one small step generates the energy you were waiting to feel, echoing Goldstein's effort-creates-energy cycle."
+    },
+    {
+      "stream": "Positive Psychology & Flow",
+      "concept": "Comparative Link",
+      "relation": "Mihaly Csikszentmihalyi's flow state resembles balanced viriya and pīti—deep, joyful absorption where effort feels lighter and self-consciousness fades."
+    }
   ],
   "keyTakeaway": "Tune your effort like a lute—not too tight, not too loose—and welcome the bright joy of rapture as a helpful travel companion, never as the final destination.",
   "diagram": {

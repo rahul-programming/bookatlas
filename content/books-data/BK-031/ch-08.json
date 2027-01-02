@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In both Buddhist ethics and modern trauma-informed boundary work, slowing down the moment before you agree turns survival-driven people-pleasing into grounded, truthful choice."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In both Buddhist ethics and modern trauma-informed boundary work, slowing down the moment before you agree turns survival-driven people-pleasing into grounded, truthful choice."
+    }
   ],
   "keyTakeaway": "Before saying yes—even to exciting offers or rushed doctors—pause and check whether your choice is true to your values, helpful to your mind, and genuinely kind to your body.",
   "diagram": {
@@ -54,11 +58,31 @@
     {
       "title": "Real-Life Boundary Checks",
       "caption": "How the three-part test plays out across everyday decisions with chronic illness.",
-      "headers": ["Situation", "Emotional Pull (Helpful?)", "Body Cost (Kind?)", "Wise Choice"],
+      "headers": [
+        "Situation",
+        "Emotional Pull (Helpful?)",
+        "Body Cost (Kind?)",
+        "Wise Choice"
+      ],
       "rows": [
-        ["Live radio interview at 3:30 a.m. PT", "Exciting chance to share the book", "Severe loss of protective sleep", "Decline kindly"],
-        ["Second rushed cortisone shot", "Avoids disagreeing with a doctor", "Risk of worsening chronic symptoms", "Pause and ask for time—or say no"],
-        ["Late evening dinner invitation", "Eases loneliness temporarily", "Triggers a next-day bedbound flare", "Protect rest unless truly special"]
+        [
+          "Live radio interview at 3:30 a.m. PT",
+          "Exciting chance to share the book",
+          "Severe loss of protective sleep",
+          "Decline kindly"
+        ],
+        [
+          "Second rushed cortisone shot",
+          "Avoids disagreeing with a doctor",
+          "Risk of worsening chronic symptoms",
+          "Pause and ask for time—or say no"
+        ],
+        [
+          "Late evening dinner invitation",
+          "Eases loneliness temporarily",
+          "Triggers a next-day bedbound flare",
+          "Protect rest unless truly special"
+        ]
       ]
     }
   ],

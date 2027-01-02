@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Desert Christian monks spoke of the 'cell' as an inner room you carry everywhere, echoing the Buddha's teaching to Migajala that true solitude lives in releasing craving, not in fleeing people.",
-    "Rumi's poem opening this chapter reflects Sufi devotion to quiet inwardness—treating a single honest hour alone with truth as richer than fame or crowds."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Desert Christian monks spoke of the 'cell' as an inner room you carry everywhere, echoing the Buddha's teaching to Migajala that true solitude lives in releasing craving, not in fleeing people."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Rumi's poem opening this chapter reflects Sufi devotion to quiet inwardness—treating a single honest hour alone with truth as richer than fame or crowds."
+    }
   ],
   "keyTakeaway": "True seclusion is never cold loneliness; it moves from stepping away from busy noise, to clearing a quiet space in the mind, to letting go of craving altogether—discovering a joy far deeper than ordinary distractions.",
   "diagram": {

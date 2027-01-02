@@ -26,7 +26,13 @@
       "meaning": "One-pointedness or unification of the mind in calm focus."
     }
   ],
-  "crossStreamParallels": "Like ringing a brass singing bowl—one gentle tap begins the sound (vitakka) and the warm hum continues smoothly on its own (vicara).",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like ringing a brass singing bowl—one gentle tap begins the sound (vitakka) and the warm hum continues smoothly on its own (vicara)."
+    }
+  ],
   "keyTakeaway": "Five clear inner factors—applied thought, sustained thought, joy, happiness, and one-pointedness—keep the mind awake and steady inside the first jhana.",
   "diagram": {
     "type": "cycle",
@@ -58,13 +64,37 @@
   "tables": [
     {
       "title": "The Five Jhanic Factors at a Glance",
-      "headers": ["Pali Name", "Plain Meaning", "Helpful Note"],
+      "headers": [
+        "Pali Name",
+        "Plain Meaning",
+        "Helpful Note"
+      ],
       "rows": [
-        ["Vitakka", "Applied thought", "Like striking a bell"],
-        ["Vicara", "Sustained thought", "Like the bell's ringing"],
-        ["Piti", "Joy / rapture", "Strongest in second jhana"],
-        ["Sukha", "Happiness / ease", "Strongest in third jhana"],
-        ["Ekagatta", "One-pointedness", "Quiet unification of mind"]
+        [
+          "Vitakka",
+          "Applied thought",
+          "Like striking a bell"
+        ],
+        [
+          "Vicara",
+          "Sustained thought",
+          "Like the bell's ringing"
+        ],
+        [
+          "Piti",
+          "Joy / rapture",
+          "Strongest in second jhana"
+        ],
+        [
+          "Sukha",
+          "Happiness / ease",
+          "Strongest in third jhana"
+        ],
+        [
+          "Ekagatta",
+          "One-pointedness",
+          "Quiet unification of mind"
+        ]
       ]
     }
   ],

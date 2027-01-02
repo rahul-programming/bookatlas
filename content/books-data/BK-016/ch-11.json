@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In somatic psychology and embodied cognition, posture both reflects and shapes emotion—mirroring how simply noticing rushing, leaning forward, or fidgeting exposes hidden mental tension.",
-    "Exposure-based therapy recommends staying steady when fear rises rather than immediately escaping, much like the Bodhisattva remaining in the same posture until dread subsided."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In somatic psychology and embodied cognition, posture both reflects and shapes emotion—mirroring how simply noticing rushing, leaning forward, or fidgeting exposes hidden mental tension."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Exposure-based therapy recommends staying steady when fear rises rather than immediately escaping, much like the Bodhisattva remaining in the same posture until dread subsided."
+    }
   ],
   "keyTakeaway": "Wisdom does not belong only to long sitting sessions; noticing walking, standing, sitting, and lying down turns ordinary movement into a clear view of impermanence, discomfort, and selflessness.",
   "diagram": {

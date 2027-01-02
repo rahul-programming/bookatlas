@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Walter Mischel's marshmallow experiment mirrors the Buddha's third strategy for hindrances: shifting attention away from an immediate temptation strengthens self-control.",
-    "Research popularized in Malcolm Gladwell's Outliers aligns with Buddhist training: consistent, deliberate practice hours matter far more than mythologized innate genius."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Walter Mischel's marshmallow experiment mirrors the Buddha's third strategy for hindrances: shifting attention away from an immediate temptation strengthens self-control."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Research popularized in Malcolm Gladwell's Outliers aligns with Buddhist training: consistent, deliberate practice hours matter far more than mythologized innate genius."
+    }
   ],
   "keyTakeaway": "Right Effort skillfully shapes the mind's energy, Right Mindfulness wakes us up from autopilot, and Right Concentration steadies awareness so wisdom can see clearly and spiral back into deeper Right View.",
   "diagram": {

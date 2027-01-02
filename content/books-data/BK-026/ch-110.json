@@ -14,7 +14,13 @@
       "meaning": "Another name for the fourth aruppa, because mental factors continue in their finest, most delicate form."
     }
   ],
-  "crossStreamParallels": "Like a thin shine of oil left inside a rinsed bowl—too little to pour out, yet enough to prove it is not bone dry—perception here lingers only as a whisper.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a thin shine of oil left inside a rinsed bowl—too little to pour out, yet enough to prove it is not bone dry—perception here lingers only as a whisper."
+    }
+  ],
   "keyTakeaway": "The fourth aruppa reaches the utmost summit of serenity, where perception is almost gone yet faintly present—still mundane until paired with liberating insight.",
   "diagram": {
     "type": "flow",
@@ -46,10 +52,22 @@
   "tables": [
     {
       "title": "The Bowl of Oil Analogy",
-      "headers": ["Question Asked", "Novice's Answer", "What It Means in Meditation"],
+      "headers": [
+        "Question Asked",
+        "Novice's Answer",
+        "What It Means in Meditation"
+      ],
       "rows": [
-        ["Can we serve gruel?", "There is oil in the bowl", "A fine trace of perception still remains"],
-        ["Can we fill the oil tube?", "There is no oil", "No coarse perception remains to label objects"]
+        [
+          "Can we serve gruel?",
+          "There is oil in the bowl",
+          "A fine trace of perception still remains"
+        ],
+        [
+          "Can we fill the oil tube?",
+          "There is no oil",
+          "No coarse perception remains to label objects"
+        ]
       ]
     }
   ],

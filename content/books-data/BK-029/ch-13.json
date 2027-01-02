@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cala's teaching on overcoming all fixed views parallels the Zen warning 'when you meet the Buddha, kill the Buddha' and the Buddha's own parting words, 'be a lamp unto yourself'—pointing past dogma to direct clarity.",
-    "Vijaya leaving her cell four or five times before asking another nun for help echoes every creative or contemplative path where honest curiosity beats silent stubbornness."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Cala's teaching on overcoming all fixed views parallels the Zen warning 'when you meet the Buddha, kill the Buddha' and the Buddha's own parting words, 'be a lamp unto yourself'—pointing past dogma to direct clarity."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Vijaya leaving her cell four or five times before asking another nun for help echoes every creative or contemplative path where honest curiosity beats silent stubbornness."
+    }
   ],
   "keyTakeaway": "Good company is not a distraction from awakening—it is part of the path itself, giving women the trust, courage, and steady teachers needed to walk right past grief, restlessness, and fear.",
   "diagram": {

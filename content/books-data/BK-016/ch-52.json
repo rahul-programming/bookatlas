@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science and learning design, organizing a dense index into a concept map lets you see how individual skills interlock—turning isolated terms into a living toolkit.",
-    "Much like a naturalist's field guide groups birds by habitat instead of alphabet, grouping Buddhist concepts by practice stage makes them far easier to recognize in real life."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science and learning design, organizing a dense index into a concept map lets you see how individual skills interlock—turning isolated terms into a living toolkit."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Much like a naturalist's field guide groups birds by habitat instead of alphabet, grouping Buddhist concepts by practice stage makes them far easier to recognize in real life."
+    }
   ],
   "keyTakeaway": "Every Pali term, obstacle, and teacher in Goldstein's index points to one unified map: steady mindfulness sees through clinging, balances the seven awakening factors, and walks the Noble Eightfold Path toward lasting peace.",
   "diagram": {

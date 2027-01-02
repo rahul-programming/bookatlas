@@ -14,7 +14,13 @@
       "meaning": "A warm, steady wish for yourself and all beings to be safe, peaceful, and happy."
     }
   ],
-  "crossStreamParallels": "Inner luminosity is like sunlight behind thin clouds: you do not have to manufacture the sun—only let the clouds drift apart.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Inner luminosity is like sunlight behind thin clouds: you do not have to manufacture the sun—only let the clouds drift apart."
+    }
+  ],
   "keyTakeaway": "Honest living, simple labeling, and warm metta clear the mind so its natural brightness and freedom can shine through.",
   "diagram": {
     "type": "flow",

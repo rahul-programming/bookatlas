@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In modern behavioral medicine, distinguishing raw physical symptoms from our emotional reaction to them helps lower stress loops—echoing the timeless mindfulness insight that how we meet pain deeply shapes how much we suffer."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In modern behavioral medicine, distinguishing raw physical symptoms from our emotional reaction to them helps lower stress loops—echoing the timeless mindfulness insight that how we meet pain deeply shapes how much we suffer."
+    }
   ],
   "keyTakeaway": "This guide offers candid, compassionate, and practical companionship for living with chronic pain and illness—reminding readers that self-compassion and gentle awareness can bring peace even inside real physical limits.",
   "diagram": {

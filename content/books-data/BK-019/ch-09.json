@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Kornfield's bus-stop advice ('there will be another bus') mirrors the unhurried trust of Taoist wu wei—accomplishing growth through patient presence rather than frantic striving.",
-    "Using the five precepts as inner warning lights parallels classic virtue ethics, where daily moral choices both reveal our inner state and train our character."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Kornfield's bus-stop advice ('there will be another bus') mirrors the unhurried trust of Taoist wu wei—accomplishing growth through patient presence rather than frantic striving."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Using the five precepts as inner warning lights parallels classic virtue ethics, where daily moral choices both reveal our inner state and train our character."
+    }
   ],
   "keyTakeaway": "Everyday life is the real meditation hall: practice generosity, use the five precepts as gentle warning lights, lead by quiet example, and meet the whole journey with unhurried patience.",
   "diagram": {

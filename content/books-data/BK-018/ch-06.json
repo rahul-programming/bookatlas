@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Mirrors the everyday psychology of moving from high-arousal excitement to calm, intrinsic satisfaction that does not depend on external rewards.",
-    "Echoes athletic and musical skill training, where practicing smooth transitions up and down a ladder builds lasting mastery."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors the everyday psychology of moving from high-arousal excitement to calm, intrinsic satisfaction that does not depend on external rewards."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes athletic and musical skill training, where practicing smooth transitions up and down a ladder builds lasting mastery."
+    }
   ],
   "keyTakeaway": "The second jhāna settles fizzy rapture into warm, spring-fed happiness, and the third softens that joy into completely still, wishless contentment—practice stepping both forward and back to know each landmark by heart.",
   "diagram": {

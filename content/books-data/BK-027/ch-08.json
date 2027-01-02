@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Nonviolent Communication (NVC) mirrors the Buddha's distinction between reactive harshness and compassionate truth—both urge pausing to check your inner motive before opening your mouth.",
-    "Modern conflict resolution echoes Bhante G.'s temple-meeting pause: regulating your own nervous system with slow breaths keeps a tense room from spiraling into retaliation."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Nonviolent Communication (NVC) mirrors the Buddha's distinction between reactive harshness and compassionate truth—both urge pausing to check your inner motive before opening your mouth."
+    },
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Modern conflict resolution echoes Bhante G.'s temple-meeting pause: regulating your own nervous system with slow breaths keeps a tense room from spiraling into retaliation."
+    }
   ],
   "keyTakeaway": "Every word shapes the emotional climate around you; pausing to watch your mind and pass each sentence through truth, kindness, benefit, harmlessness, and timing turns daily speech into a source of peace.",
   "diagram": {

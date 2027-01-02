@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Parallels somatic psychology and grounding techniques that use bodily sensation to anchor attention during stress."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Parallels somatic psychology and grounding techniques that use bodily sensation to anchor attention during stress."
+    }
   ],
   "keyTakeaway": "The body is an always-available anchor for daily mindfulness, and intense or painful moments can become our sharpest teachers when met with calm awareness.",
   "diagram": {

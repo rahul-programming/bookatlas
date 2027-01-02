@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Stoic & Contemplative Memento Mori: Like Stoic philosophers and Christian desert fathers, Kornfield uses gentle reflection on mortality not to frighten us, but to clarify what actually matters today.",
-    "Universal Ethic of Small Acts: Echoing Mother Teresa's call to do 'small things with great love' and Jewish Hasidic tales of traveling lightly, greatness is measured in ordinary tenderness."
+    {
+      "stream": "Stoic & Contemplative Memento Mori",
+      "concept": "Comparative Link",
+      "relation": "Like Stoic philosophers and Christian desert fathers, Kornfield uses gentle reflection on mortality not to frighten us, but to clarify what actually matters today."
+    },
+    {
+      "stream": "Universal Ethic of Small Acts",
+      "concept": "Comparative Link",
+      "relation": "Echoing Mother Teresa's call to do 'small things with great love' and Jewish Hasidic tales of traveling lightly, greatness is measured in ordinary tenderness."
+    }
   ],
   "keyTakeaway": "Spiritual success is not measured by extraordinary visions or possessions; it comes down to simple, courageous questions—did I love well, live fully, and learn to let go?",
   "diagram": {

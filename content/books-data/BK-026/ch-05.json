@@ -18,7 +18,13 @@
       "meaning": "The Buddha's practical teachings and blueprint for becoming free from suffering."
     }
   ],
-  "crossStreamParallels": "Like learning carpentry from a master builder, reading the blueprint gives you theory, sawing the wood is practice, and standing inside a solid house is realization.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like learning carpentry from a master builder, reading the blueprint gives you theory, sawing the wood is practice, and standing inside a solid house is realization."
+    }
+  ],
   "keyTakeaway": "Ideas alone never free the mind—lasting peace comes from taking each teaching through theory, honest practice, and personal realization.",
   "diagram": {
     "type": "flow",
@@ -45,12 +51,37 @@
   "tables": [
     {
       "title": "The Four Noble Truths in Action",
-      "headers": ["Truth", "Theory", "Practice", "Realization"],
+      "headers": [
+        "Truth",
+        "Theory",
+        "Practice",
+        "Realization"
+      ],
       "rows": [
-        ["1. Suffering", "Know it exists", "Inspect it directly", "Understand it fully"],
-        ["2. Cause", "See its roots", "Uproot craving", "Gain freedom"],
-        ["3. Cessation", "Trust peace is possible", "Move toward stillness", "Live the end of suffering"],
-        ["4. Path", "Study the blueprint", "Walk the steps", "Reach full clarity"]
+        [
+          "1. Suffering",
+          "Know it exists",
+          "Inspect it directly",
+          "Understand it fully"
+        ],
+        [
+          "2. Cause",
+          "See its roots",
+          "Uproot craving",
+          "Gain freedom"
+        ],
+        [
+          "3. Cessation",
+          "Trust peace is possible",
+          "Move toward stillness",
+          "Live the end of suffering"
+        ],
+        [
+          "4. Path",
+          "Study the blueprint",
+          "Walk the steps",
+          "Reach full clarity"
+        ]
       ]
     }
   ],

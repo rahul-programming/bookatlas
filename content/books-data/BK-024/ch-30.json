@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Shared Vocabulary of Contemplation: Notice how words like sangha (community), nirvana (deep peace), and dharma (living truth) echo ideas found in many faiths—from fellowship and grace to natural law and wholeness."
+    {
+      "stream": "Shared Vocabulary of Contemplation",
+      "concept": "Comparative Link",
+      "relation": "Notice how words like sangha (community), nirvana (deep peace), and dharma (living truth) echo ideas found in many faiths—from fellowship and grace to natural law and wholeness."
+    }
   ],
   "keyTakeaway": "Spiritual vocabulary is a bridge, not a barrier: keep these plain-language meanings close so ancient terms stay grounded in your own direct experience.",
   "diagram": {

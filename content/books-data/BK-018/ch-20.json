@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Every wisdom tradition stresses spiritual friendship—from Buddhist sangha and noble friends to Christian fellowship and Quaker silent community—because steady practice grows best in shared warmth and honest conversation.",
-    "The pairing of ancient primary texts with later commentaries mirrors study habits across Judaism, Islam, Hinduism, and Christian contemplative traditions, where reading the earliest voice helps keep later rules in proportion."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Every wisdom tradition stresses spiritual friendship—from Buddhist sangha and noble friends to Christian fellowship and Quaker silent community—because steady practice grows best in shared warmth and honest conversation."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "The pairing of ancient primary texts with later commentaries mirrors study habits across Judaism, Islam, Hinduism, and Christian contemplative traditions, where reading the earliest voice helps keep later rules in proportion."
+    }
   ],
   "keyTakeaway": "Meditation is never a solo project: clear plain-English understanding, reliable books, and warm noble friends carry the practice far further than willpower alone.",
   "diagram": {

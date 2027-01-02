@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In mountaineering and long-term skill mastery alike, René Daumal's advice rings true: keep the summit in view while placing full attention on the very next foothold.",
-    "Modern habit change mirrors stream-entry's test: rather than chasing peak experiences, look for measurable, lasting shifts in everyday generosity, honesty, and reactivity."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In mountaineering and long-term skill mastery alike, René Daumal's advice rings true: keep the summit in view while placing full attention on the very next foothold."
+    },
+    {
+      "stream": "Modern habit change mirrors stream-entry's test",
+      "concept": "Comparative Link",
+      "relation": "rather than chasing peak experiences, look for measurable, lasting shifts in everyday generosity, honesty, and reactivity."
+    }
   ],
   "keyTakeaway": "The Noble Eightfold Path is not an abstract checklist to memorize—it is a whole-life training in wisdom, ethics, and meditation that culminates in stream-entry and beyond, one honest step at a time.",
   "diagram": {

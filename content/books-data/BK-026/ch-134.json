@@ -18,7 +18,13 @@
       "meaning": "Quiet stillness of speech and inner chatter that deepens concentration and clarity."
     }
   ],
-  "crossStreamParallels": "Guarding the five senses is like keeping a gentle screen door closed during a storm: fresh air still moves through, but the wind stops scattering papers everywhere.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Guarding the five senses is like keeping a gentle screen door closed during a storm: fresh air still moves through, but the wind stops scattering papers everywhere."
+    }
+  ],
   "keyTakeaway": "Kind speech, guarded senses, and honest seeing of suffering gradually dissolve the illusion of a fixed self.",
   "diagram": {
     "type": "flow",

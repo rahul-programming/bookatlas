@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In exposure-based approaches to anxiety, leaning toward feared sensations safely without avoidance weakens the alarm loop over time—echoing how fear fades when denial ends."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In exposure-based approaches to anxiety, leaning toward feared sensations safely without avoidance weakens the alarm loop over time—echoing how fear fades when denial ends."
+    }
   ],
   "keyTakeaway": "Stop wrestling with fear as a permanent flaw in 'you'—feel it gently, remember it is only a passing mind state, and stop pulling the carrots to rush its unfolding.",
   "diagram": {

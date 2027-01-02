@@ -18,7 +18,13 @@
       "meaning": "Impermanence (anicca), suffering (dukkha), and selflessness (anatta)—the truths concentration helps you see."
     }
   ],
-  "crossStreamParallels": "In everyday work, metacognition—\"thinking about your thinking\"—plays this exact quality-control role so effort stays aimed at what truly matters.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In everyday work, metacognition—\"thinking about your thinking\"—plays this exact quality-control role so effort stays aimed at what truly matters."
+    }
+  ],
   "keyTakeaway": "Clear comprehension turns every daily chore into quiet preparation by checking your purpose, habits, focus, and clarity.",
   "diagram": {
     "type": "flow",

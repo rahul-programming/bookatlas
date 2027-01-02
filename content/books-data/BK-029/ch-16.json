@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Murcott's warning about sustainability and living lightly on the Earth speaks directly to modern climate ethics and minimalist living movements.",
-    "Eisler's partnership model parallels contemporary calls in leadership and community design to replace rigid hierarchy with mutual respect and shared voice."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Murcott's warning about sustainability and living lightly on the Earth speaks directly to modern climate ethics and minimalist living movements."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Eisler's partnership model parallels contemporary calls in leadership and community design to replace rigid hierarchy with mutual respect and shared voice."
+    }
   ],
   "keyTakeaway": "The Therigatha's deepest legacy is not nostalgia for ancient robes, but the courage to question materialism, dismantle unequal structures, and live by our own inner light.",
   "diagram": {

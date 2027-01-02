@@ -18,7 +18,13 @@
       "meaning": "Short, practical summaries at the end of each step designed to help you remember and apply the teaching right away."
     }
   ],
-  "crossStreamParallels": "Like modern habit-building and cognitive-behavioral frameworks, this roadmap breaks a big life goal—lasting happiness—into small, repeatable habits of thinking, speaking, acting, and paying attention.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Like modern habit-building and cognitive-behavioral frameworks, this roadmap breaks a big life goal—lasting happiness—into small, repeatable habits of thinking, speaking, acting, and paying attention."
+    }
+  ],
   "keyTakeaway": "This book turns the Buddha's ancient eightfold path into a warm, practical roadmap where every step includes real-life mindfulness tips and simple key points you can practice today.",
   "diagram": {
     "type": "flow",

@@ -14,7 +14,13 @@
       "meaning": "One of seven connected mental qualities that unfold in order to lead the mind to liberation."
     }
   ],
-  "crossStreamParallels": "Like climbing a sturdy staircase, each step naturally supports your foot for the next—you cannot leap from the bottom floor straight to the roof.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like climbing a sturdy staircase, each step naturally supports your foot for the next—you cannot leap from the bottom floor straight to the roof."
+    }
+  ],
   "keyTakeaway": "From the first jhana onward, seven connected factors of awakening unfold in exact order to carry you toward stream entry.",
   "diagram": {
     "type": "flow",

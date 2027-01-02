@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Shaila's comparison to nonrepresentational modern art—seeing paint as paint and line as line—mirrors how mindfulness strips away personal narratives so a thought is seen simply as a passing thought.",
-    "Giving repetitive thought loops playful titles resembles cognitive defusion in modern therapy, where naming a thought gently breaks your automatic belief in its storyline."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Shaila's comparison to nonrepresentational modern art—seeing paint as paint and line as line—mirrors how mindfulness strips away personal narratives so a thought is seen simply as a passing thought."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Giving repetitive thought loops playful titles resembles cognitive defusion in modern therapy, where naming a thought gently breaks your automatic belief in its storyline."
+    }
   ],
   "keyTakeaway": "Calming a restless mind is not about fighting thoughts with a club—it is about seeing thoughts as passing stories, cutting craving cleanly with wisdom, holding hardship in a lake-sized awareness, and resting free without getting stuck even in calm.",
   "diagram": {

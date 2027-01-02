@@ -14,7 +14,13 @@
       "meaning": "Recognizing that chronic illness affects your feelings, relationships, and daily rhythm—not only your symptoms."
     }
   ],
-  "crossStreamParallels": "Like a favorite cookbook or pocket first-aid guide, a book on living with chronic illness becomes most useful when you open straight to the single page you need most today.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a favorite cookbook or pocket first-aid guide, a book on living with chronic illness becomes most useful when you open straight to the single page you need most today."
+    }
+  ],
   "keyTakeaway": "Return to this book gently whenever you need a calm reminder: care for your body, soften self-blame, lean on kindness, and take life one small, steady moment at a time.",
   "diagram": {
     "type": "cycle",

@@ -14,7 +14,13 @@
       "meaning": "A warm, refreshing physical-feeling joy that can spread across the body and help bridge the mind into jhana."
     }
   ],
-  "crossStreamParallels": "Like drifting from light daydreaming into a deep, quiet float in calm water, you cannot force the shift—you simply let go of bracing and let stillness hold you.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like drifting from light daydreaming into a deep, quiet float in calm water, you cannot force the shift—you simply let go of bracing and let stillness hold you."
+    }
+  ],
   "keyTakeaway": "Do not chase visions or question brief jolts; let subtle warmth, the breath's after-image, and steady patience carry you gently into the first jhana.",
   "diagram": {
     "type": "flow",
@@ -46,11 +52,27 @@
   "tables": [
     {
       "title": "Helpful Bridges vs. Unhelpful Reactions",
-      "headers": ["What Happens", "Unhelpful Reaction", "Helpful Response"],
+      "headers": [
+        "What Happens",
+        "Unhelpful Reaction",
+        "Helpful Response"
+      ],
       "rows": [
-        ["Floating or dreamlike visions", "Chasing them or feeling disappointed if absent", "Ignore them and stay with your anchor"],
-        ["Breath feels like it stopped", "Panicking or forcing a big breath", "Trust your body and rest on the subtle after-image"],
-        ["Brief jolt or 'What was that?'", "Analyzing it in words", "Drop the question and keep sitting calmly"]
+        [
+          "Floating or dreamlike visions",
+          "Chasing them or feeling disappointed if absent",
+          "Ignore them and stay with your anchor"
+        ],
+        [
+          "Breath feels like it stopped",
+          "Panicking or forcing a big breath",
+          "Trust your body and rest on the subtle after-image"
+        ],
+        [
+          "Brief jolt or 'What was that?'",
+          "Analyzing it in words",
+          "Drop the question and keep sitting calmly"
+        ]
       ]
     }
   ],

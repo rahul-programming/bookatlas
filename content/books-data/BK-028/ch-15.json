@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern habit-change science mirrors Armstrong's pause-and-redirect method: noticing a trigger, interrupting the automatic routine, and practicing a new response steadily weakens old neural pathways.",
-    "Viktor Frankl's famous insight about the space between stimulus and response echoes the meditative pause where compulsion transforms into a moment of wise choice."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Modern habit-change science mirrors Armstrong's pause-and-redirect method: noticing a trigger, interrupting the automatic routine, and practicing a new response steadily weakens old neural pathways."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Viktor Frankl's famous insight about the space between stimulus and response echoes the meditative pause where compulsion transforms into a moment of wise choice."
+    }
   ],
   "keyTakeaway": "Because no fixed self is trapped inside your habits, steady mindfulness and wholesome intention act like a rudder—gradually wearing down old loops and redirecting the whole mind stream toward freedom.",
   "diagram": {

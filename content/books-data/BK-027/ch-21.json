@@ -10,7 +10,13 @@
       "meaning": "Bringing the same care and non-harming into how we use paper, energy, water, and natural resources."
     }
   ],
-  "crossStreamParallels": "Like sustainable design and everyday conservation, caring for the earth turns inner compassion into visible, measurable kindness.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like sustainable design and everyday conservation, caring for the earth turns inner compassion into visible, measurable kindness."
+    }
+  ],
   "keyTakeaway": "The eight mindful steps end right where real life begins: small, caring choices that ease harm for yourself, others, and the planet.",
   "diagram": {
     "type": "flow",

@@ -14,7 +14,13 @@
       "meaning": "The calmer, sustained satisfaction that follows rapture—like resting in cool tree shade."
     }
   ],
-  "crossStreamParallels": "Psychologists distinguish high-energy excitement from calm contentment; Bhante G. shows the exact same pairing inside deep meditative absorption.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Psychologists distinguish high-energy excitement from calm contentment; Bhante G. shows the exact same pairing inside deep meditative absorption."
+    }
+  ],
   "keyTakeaway": "In the first jhana, wandering thoughts and pain recede while lively rapture and steady happiness fill the mind, ready to be sustained over time.",
   "diagram": {
     "type": "flow",

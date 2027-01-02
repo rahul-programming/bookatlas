@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes spiritual traditions worldwide that prize humility and a sincere heart above intellectual brilliance."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes spiritual traditions worldwide that prize humility and a sincere heart above intellectual brilliance."
+    }
   ],
   "keyTakeaway": "Progress on the path does not depend on high intelligence; devotion, sincerity, and a practice suited to your nature are enough to awaken.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Wittgenstein's famous image of a ladder — climbing up through concepts and then letting the ladder go once you see clearly — closely echoes the raft of skilful means.",
-    "Artists and scientists alike know the tension between over-explaining a mystery and giving up curiosity too soon."
+    {
+      "stream": "Wittgenstein's famous image of a ladder",
+      "concept": "Comparative Link",
+      "relation": "climbing up through concepts and then letting the ladder go once you see clearly — closely echoes the raft of skilful means."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Artists and scientists alike know the tension between over-explaining a mystery and giving up curiosity too soon."
+    }
   ],
   "keyTakeaway": "Dependent origination is not a mechanical blueprint of separate parts moving through time, because time itself is dependently arisen. Treated as a skilful raft rather than a final theory, it melts our instinct to cling to solid ground and opens the quiet door toward complete cessation.",
   "diagram": {
@@ -59,11 +67,27 @@
     {
       "title": "Navigating Between Two Common Tendencies",
       "caption": "How to stay on the practical middle way with dependent origination",
-      "headers": ["Tendency", "Hidden Habit", "Skilful Middle Way"],
+      "headers": [
+        "Tendency",
+        "Hidden Habit",
+        "Skilful Middle Way"
+      ],
       "rows": [
-        ["Seeking a final blueprint", "Wanting solid pieces in real time", "Use the links as meditative lenses, not fixed dogma"],
-        ["Retreating into unknowing", "Dropping inquiry before it deepens", "Explore mutual dependence until concepts dissolve naturally"],
-        ["Clinging to lovely states", "Stopping at refined calm alone", "Honor mettā and samādhi, yet stay open to full letting go"]
+        [
+          "Seeking a final blueprint",
+          "Wanting solid pieces in real time",
+          "Use the links as meditative lenses, not fixed dogma"
+        ],
+        [
+          "Retreating into unknowing",
+          "Dropping inquiry before it deepens",
+          "Explore mutual dependence until concepts dissolve naturally"
+        ],
+        [
+          "Clinging to lovely states",
+          "Stopping at refined calm alone",
+          "Honor mettā and samādhi, yet stay open to full letting go"
+        ]
       ]
     }
   ],

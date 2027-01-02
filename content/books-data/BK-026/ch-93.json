@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "There is a familiar shift from the rush of winning a prize to the quiet satisfaction of simply sitting with what you earned."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "There is a familiar shift from the rush of winning a prize to the quiet satisfaction of simply sitting with what you earned."
+    }
   ],
   "keyTakeaway": "In the third jhana, the mind outgrows the slight coarseness of joy and glides into smooth happiness, clear comprehension, and steady equanimity.",
   "diagram": {

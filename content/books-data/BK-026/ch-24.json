@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Compassion training research finds that deliberate goodwill exercises quiet threat responses and support calm focus."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Compassion training research finds that deliberate goodwill exercises quiet threat responses and support calm focus."
+    }
   ],
   "keyTakeaway": "Metta is simple, genuine goodwill toward yourself and others—and it clears the exact obstacles that block deep concentration.",
   "diagram": {

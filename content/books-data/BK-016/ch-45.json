@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern behavioral economics echoes Chinul's teaching on gradual cultivation: knowing something matters (like climate action or saving money) rarely changes behavior without repeated cues and steady habits.",
-    "Virtue ethics in philosophy emphasizes the same dual focus as Right Livelihood: not only choosing honest work, but shaping your character through the care and intention you bring to every task."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern behavioral economics echoes Chinul's teaching on gradual cultivation: knowing something matters (like climate action or saving money) rarely changes behavior without repeated cues and steady habits."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Virtue ethics in philosophy emphasizes the same dual focus as Right Livelihood: not only choosing honest work, but shaping your character through the care and intention you bring to every task."
+    }
   ],
   "keyTakeaway": "Right Action and Right Livelihood turn ethics from a list of rules into a living refuge—minimizing harm, practicing contentment, and bringing warm-hearted service into everyday work.",
   "diagram": {

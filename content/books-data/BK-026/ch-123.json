@@ -14,7 +14,13 @@
       "meaning": "A clear mental image held in focus to carry the mind into jhana."
     }
   ],
-  "crossStreamParallels": "Good concentration is like a flashlight with a steady lens—compassion and contentment decide where you shine the beam.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Good concentration is like a flashlight with a steady lens—compassion and contentment decide where you shine the beam."
+    }
+  ],
   "keyTakeaway": "The C entries trace how right concentration grows best beside compassion, contentment, clear comprehension, and honest observation of consciousness.",
   "diagram": {
     "type": "flow",

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Post-Traumatic Growth: Modern psychology finds that people who face severe hardship with reflection and emotional honesty often develop deeper empathy, resilience, and clearer priorities.",
-    "Stoic Reframing: Stoicism echoes Don Juan's warrior mindset by separating events outside our control from our response, treating obstacles as training for character."
+    {
+      "stream": "Post-Traumatic Growth",
+      "concept": "Comparative Link",
+      "relation": "Modern psychology finds that people who face severe hardship with reflection and emotional honesty often develop deeper empathy, resilience, and clearer priorities."
+    },
+    {
+      "stream": "Stoic Reframing",
+      "concept": "Comparative Link",
+      "relation": "Stoicism echoes Don Juan's warrior mindset by separating events outside our control from our response, treating obstacles as training for character."
+    }
   ],
   "keyTakeaway": "A genuine spiritual path does not eliminate life's difficulties; it teaches us to stop fighting reality and transform our struggles into patience, compassion, and freedom.",
   "diagram": {

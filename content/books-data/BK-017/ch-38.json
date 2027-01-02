@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern research distinguishes 'shame' ('I am bad') from 'guilt' or 'adaptive remorse' ('I did something harmful and can repair it'), showing that only the latter leads to lasting positive change."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Modern research distinguishes 'shame' ('I am bad') from 'guilt' or 'adaptive remorse' ('I did something harmful and can repair it'), showing that only the latter leads to lasting positive change."
+    }
   ],
   "keyTakeaway": "When guilt whispers 'you are bad,' wag your finger at Mara—spot the ego trick, keep the lesson through wise remorse, and move forward in forgiveness.",
   "diagram": {

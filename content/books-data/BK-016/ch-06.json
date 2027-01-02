@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In Theravāda, mindfulness is often framed as careful cultivation and protection; in Dzogchen, it points to recognizing innate mirror-like awareness. Both aim to loosen clinging and wake up from automatic moods.",
-    "Modern psychology similarly distinguishes active cognitive reappraisal (examining unhelpful thoughts) from open, nonjudgmental monitoring."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In Theravāda, mindfulness is often framed as careful cultivation and protection; in Dzogchen, it points to recognizing innate mirror-like awareness. Both aim to loosen clinging and wake up from automatic moods."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern psychology similarly distinguishes active cognitive reappraisal (examining unhelpful thoughts) from open, nonjudgmental monitoring."
+    }
   ],
   "keyTakeaway": "Mindfulness is not just watching the breath—it is a multi-skilled ally that anchors us in the present, reminds us of what is wholesome, balances our inner energies, guards our senses, and opens into effortless natural wakefulness.",
   "diagram": {

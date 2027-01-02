@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes self-compassion research (Kristin Neff) showing that soothing touch and recognizing common humanity reduce isolation during low moods."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes self-compassion research (Kristin Neff) showing that soothing touch and recognizing common humanity reduce isolation during low moods."
+    }
   ],
   "keyTakeaway": "When uninvited blues arrive, skip comparison, greet them kindly, shift your scenery slightly, reach out to someone, and trust that gray weather always changes.",
   "diagram": {

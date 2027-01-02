@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychologists distinguish high-arousal excitement from low-arousal contentment—deep calm restores the nervous system instead of draining it."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Psychologists distinguish high-arousal excitement from low-arousal contentment—deep calm restores the nervous system instead of draining it."
+    }
   ],
   "keyTakeaway": "Spiritual joy feels like finding a cool forest lake in a desert: smooth, quiet, grateful, and naturally overflowing with kindness for others.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In performance training and sports psychology, athletes practice fundamental skills in low-pressure drills before bringing them into live games—mirroring the straw-target use of post-jhana reflection.",
-    "Mindfulness-Based Stress Reduction (MBSR) similarly trains people to meet ordinary bodily sensations, sounds, and thoughts with open curiosity rather than automatic commentary."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In performance training and sports psychology, athletes practice fundamental skills in low-pressure drills before bringing them into live games—mirroring the straw-target use of post-jhana reflection."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Mindfulness-Based Stress Reduction (MBSR) similarly trains people to meet ordinary bodily sensations, sounds, and thoughts with open curiosity rather than automatic commentary."
+    }
   ],
   "keyTakeaway": "Emerging from jhana is a prime window for insight: watch the calm factors dissolve like a sand mandala, meet ordinary sounds and sensations with fresh curiosity, and notice how samadhi and vipassana work as one.",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern pain psychology distinguishes between primary physical sensation and secondary emotional resistance, showing that acceptance lowers overall suffering."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern pain psychology distinguishes between primary physical sensation and secondary emotional resistance, showing that acceptance lowers overall suffering."
+    }
   ],
   "keyTakeaway": "Plain, patient self-talk interrupts reactive thought chains so pain becomes a teacher instead of a trigger for suffering.",
   "diagram": {

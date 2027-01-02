@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Athletes and pilots use the same loop: enter cleanly, hold steady for a set window, exit on plan, and debrief right afterward."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Athletes and pilots use the same loop: enter cleanly, hold steady for a set window, exit on plan, and debrief right afterward."
+    }
   ],
   "keyTakeaway": "Mastery follows five repeatable habits—adverting, attaining, resolving, emerging, and reviewing—with mindfulness working both inside and outside the sitting.",
   "diagram": {

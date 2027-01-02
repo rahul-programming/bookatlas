@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Ajahn Chah's image of access concentration as wandering inside your own home echoes Teresa of Avila's 'quiet prayer,' where the soul feels safely gathered indoors even before deeper stillness arrives.",
-    "Athletes and musicians describe how gentle repetition—never harsh tension—builds steady flow, mirroring Catherine's reminder that focus grows by kindly beginning again."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Ajahn Chah's image of access concentration as wandering inside your own home echoes Teresa of Avila's 'quiet prayer,' where the soul feels safely gathered indoors even before deeper stillness arrives."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Athletes and musicians describe how gentle repetition—never harsh tension—builds steady flow, mirroring Catherine's reminder that focus grows by kindly beginning again."
+    }
   ],
   "keyTakeaway": "Concentration grows through kindness, not force: by learning to rest on one simple breath and gently returning whenever the mind drifts, ordinary mindfulness matures through momentary focus, access calm, and absorbed jhana.",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Behavioral economics shows that reducing hedonic chasing lowers baseline anxiety and raises steady day-to-day well-being."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Behavioral economics shows that reducing hedonic chasing lowers baseline anxiety and raises steady day-to-day well-being."
+    }
   ],
   "keyTakeaway": "Contentment is not giving up on life; it is seeing that this present moment is already enough, freeing the mind from endless chasing.",
   "diagram": {

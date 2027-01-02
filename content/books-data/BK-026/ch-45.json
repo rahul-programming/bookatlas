@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern attachment theory similarly notices how people lean on rigid roles, external validation, or defensive anger to avoid feeling vulnerable."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Modern attachment theory similarly notices how people lean on rigid roles, external validation, or defensive anger to avoid feeling vulnerable."
+    }
   ],
   "keyTakeaway": "The five lower fetters trap us by promising lasting peace through a fixed self, outer formulas, pleasure-chasing, or anger.",
   "diagram": {

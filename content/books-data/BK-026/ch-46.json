@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In contemplative psychology, spiritual pride and subtle restlessness are well-known traps that can show up long after beginner habits fade."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative psychology, spiritual pride and subtle restlessness are well-known traps that can show up long after beginner habits fade."
+    }
   ],
   "keyTakeaway": "The five higher fetters are subtler forms of craving, pride, restlessness, and blindness to how things really work.",
   "diagram": {

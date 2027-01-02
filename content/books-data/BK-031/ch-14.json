@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Parallels cognitive-behavioral therapy and mind-body medicine, which show how calming catastrophic thoughts and emotional resistance reduces physiological stress responses."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Parallels cognitive-behavioral therapy and mind-body medicine, which show how calming catastrophic thoughts and emotional resistance reduces physiological stress responses."
+    }
   ],
   "keyTakeaway": "Two-thirds of what we experience as physical discomfort comes from stressful emotions and stories—and meeting them with caring breath and acceptance eases both mind and body.",
   "diagram": {

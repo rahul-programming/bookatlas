@@ -22,7 +22,13 @@
       "meaning": "Short-term volunteer or community relief that gives a caregiver time to step away, rest, and reconnect with others."
     }
   ],
-  "crossStreamParallels": "In caregiver burnout research, emotional suppression and social isolation sharply raise depression risk—while peer support groups and planned respite breaks restore resilience for both caregiver and patient.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In caregiver burnout research, emotional suppression and social isolation sharply raise depression risk—while peer support groups and planned respite breaks restore resilience for both caregiver and patient."
+    }
+  ],
   "keyTakeaway": "Caregivers stay steadier and healthier when they drop denial, silence, guilt, and the pressure to fix everything—leaning instead on trusted friends, respite support, self-care, and calm equanimity phrases.",
   "diagram": {
     "type": "flow",

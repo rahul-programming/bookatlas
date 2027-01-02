@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science, noticing emotional neutrality prevents false narratives of permanence and calms habitual approach-avoidance loops."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, noticing emotional neutrality prevents false narratives of permanence and calms habitual approach-avoidance loops."
+    }
   ],
   "keyTakeaway": "Concentration thrives only alongside mindfulness, energy, faith, and wisdom—the insight that frees us from clinging to changing states.",
   "diagram": {

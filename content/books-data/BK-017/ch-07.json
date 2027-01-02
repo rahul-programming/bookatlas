@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Parallels modern exposure and acceptance approaches: fear fades when we inspect the actual experience rather than the mind's dramatic story."
+    {
+      "stream": "Parallels modern exposure and acceptance approaches",
+      "concept": "Comparative Link",
+      "relation": "fear fades when we inspect the actual experience rather than the mind's dramatic story."
+    }
   ],
   "keyTakeaway": "Enlightenment is not a scary disappearance; it is simply noticing we are holding a burning coal of suffering and finally letting it drop.",
   "diagram": {

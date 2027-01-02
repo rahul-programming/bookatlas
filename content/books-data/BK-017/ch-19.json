@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In Acceptance and Commitment Therapy (ACT), 'willingness' and dropping the struggle with unwanted feelings echo Goldstein's shift from forcing change to simply allowing space.",
-    "Stoic practice draws a similar line between what we can control and what we cannot, finding calm through accepting external noise we cannot silence."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In Acceptance and Commitment Therapy (ACT), 'willingness' and dropping the struggle with unwanted feelings echo Goldstein's shift from forcing change to simply allowing space."
+    },
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Stoic practice draws a similar line between what we can control and what we cannot, finding calm through accepting external noise we cannot silence."
+    }
   ],
   "keyTakeaway": "Struggle comes from resisting what is already here; softening the mind into simple acceptance lets pleasant and unpleasant experiences come and go in freedom.",
   "diagram": {

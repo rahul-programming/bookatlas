@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive Behavioral Therapy (CBT): Just as hiri, ottappa, and clear comprehension help us pause and spot unhelpful habits without cruel self-blame, CBT teaches nonjudgmental self-monitoring to choose healthier responses.",
-    "Zen Buddhism (Genjo Koan & Haiku): Goldstein explicitly links bare attention to Dogen's Genjo Koan and Basho's frog haiku—letting reality show itself directly without extra mental commentary."
+    {
+      "stream": "Cognitive Behavioral Therapy (CBT)",
+      "concept": "Comparative Link",
+      "relation": "Just as hiri, ottappa, and clear comprehension help us pause and spot unhelpful habits without cruel self-blame, CBT teaches nonjudgmental self-monitoring to choose healthier responses."
+    },
+    {
+      "stream": "Zen Buddhism (Genjo Koan & Haiku)",
+      "concept": "Comparative Link",
+      "relation": "Goldstein explicitly links bare attention to Dogen's Genjo Koan and Basho's frog haiku—letting reality show itself directly without extra mental commentary."
+    }
   ],
   "keyTakeaway": "Start by simply noticing what is here. Mindfulness anchors the mind, reminds us of what is wholesome without harsh guilt, and hands the baton directly to wise investigation.",
   "diagram": {

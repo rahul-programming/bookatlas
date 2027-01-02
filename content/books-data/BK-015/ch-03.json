@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern perception science highlights predictive processing: rather than passively photographing the world, the brain actively constructs what we perceive from moment to moment.",
-    "In contemplative ethics across traditions, genuine insight is tested by its fruits — greater humility, warmth, and active compassion rather than cold detachment."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Modern perception science highlights predictive processing: rather than passively photographing the world, the brain actively constructs what we perceive from moment to moment."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative ethics across traditions, genuine insight is tested by its fruits — greater humility, warmth, and active compassion rather than cold detachment."
+    }
   ],
   "keyTakeaway": "Emptiness is neither bleak nothingness nor detached indifference; it is the Middle Way that naturally opens compassion and wonder. Seeing that our mind helps cast the very shadows that frighten us — like hands shaping a wolf on the wall — is what makes real freedom possible.",
   "diagram": {
@@ -54,11 +62,27 @@
     {
       "title": "Holographic Tiger vs. Shadow Wolf",
       "caption": "How Chapter 2 deepens the metaphor from illusion to mind-made fabrication",
-      "headers": ["Feature", "Holographic Tiger (Ch. 1)", "Shadow Wolf (Ch. 2)"],
+      "headers": [
+        "Feature",
+        "Holographic Tiger (Ch. 1)",
+        "Shadow Wolf (Ch. 2)"
+      ],
       "rows": [
-        ["Source of the image", "An external projector and speaker", "The person's own hands in the lamplight"],
-        ["Key insight", "What frightens me is not solid", "I am quietly involved in fabricating what frightens me"],
-        ["Possibility unlocked", "Fear drops instantly", "Hands can relax, stop, or shape something gentler"]
+        [
+          "Source of the image",
+          "An external projector and speaker",
+          "The person's own hands in the lamplight"
+        ],
+        [
+          "Key insight",
+          "What frightens me is not solid",
+          "I am quietly involved in fabricating what frightens me"
+        ],
+        [
+          "Possibility unlocked",
+          "Fear drops instantly",
+          "Hands can relax, stop, or shape something gentler"
+        ]
       ]
     }
   ],

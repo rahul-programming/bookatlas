@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In contemplative learning traditions worldwide, 'slow reading' treats a wisdom text not as information to finish quickly, but as a prompt to pause, reflect, and observe life."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative learning traditions worldwide, 'slow reading' treats a wisdom text not as information to finish quickly, but as a prompt to pause, reflect, and observe life."
+    }
   ],
   "keyTakeaway": "You do not have to read Dharma books to wake up, yet reading them slowly with a quiet mind turns ancient words into arrows pointing back to your own experience.",
   "diagram": {

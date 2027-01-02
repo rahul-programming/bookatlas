@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In narrative therapy, people separate themselves from 'problem-saturated stories' and explore alternative, empowering ways of interpreting the same history—closely matching Burbea's view of malleable stories and identities.",
-    "In cognitive behavioral therapy (CBT), questioning automatic meanings and selective attention mirrors Burbea's three inquiry questions: what am I making this mean, why fixate here, and what else am I overlooking?"
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In narrative therapy, people separate themselves from 'problem-saturated stories' and explore alternative, empowering ways of interpreting the same history—closely matching Burbea's view of malleable stories and identities."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive behavioral therapy (CBT), questioning automatic meanings and selective attention mirrors Burbea's three inquiry questions: what am I making this mean, why fixate here, and what else am I overlooking?"
+    }
   ],
   "keyTakeaway": "Emptiness respects the conventional self when kindness, ethics, and connection call for it. Freedom comes from noticing how malleable our stories are, catching the leap from passing moments to 'what this says about me,' and loosening rigid personality labels disguised as objective fact.",
   "diagram": {

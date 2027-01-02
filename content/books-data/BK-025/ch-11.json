@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Wilhelm Reich's concept of 'character armor' mirrors modern somatic psychology's understanding that unresolved trauma and chronic stress stay locked in muscle tension until met with safe, embodied awareness.",
-    "Across world religions—the Sufi Nafs, Buddhist hindrances, and Christian seven deadly sins—teachers map the same core emotional contractions that must be faced honestly before deeper compassion can grow."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Wilhelm Reich's concept of 'character armor' mirrors modern somatic psychology's understanding that unresolved trauma and chronic stress stay locked in muscle tension until met with safe, embodied awareness."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Across world religions—the Sufi Nafs, Buddhist hindrances, and Christian seven deadly sins—teachers map the same core emotional contractions that must be faced honestly before deeper compassion can grow."
+    }
   ],
   "keyTakeaway": "Spiritual growth rarely skips straight to bliss; by choosing one honest practice and gently peeling away the tight layers of body, heart, and mind, we soften our armor and meet life with tender openness.",
   "diagram": {

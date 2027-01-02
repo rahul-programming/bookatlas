@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In Vedanta and Yoga traditions, listening to the subtle inner sound (nāda) and repeating a short mantra are likewise classic doorways from restless thinking into quiet, steady absorption.",
-    "Modern cognitive science mirrors the in-jhana vs. post-jhana debate: focused attention settles mental noise first, making subsequent open-monitoring reflection sharper and less reactive."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In Vedanta and Yoga traditions, listening to the subtle inner sound (nāda) and repeating a short mantra are likewise classic doorways from restless thinking into quiet, steady absorption."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern cognitive science mirrors the in-jhana vs. post-jhana debate: focused attention settles mental noise first, making subsequent open-monitoring reflection sharper and less reactive."
+    }
   ],
   "keyTakeaway": "Use whichever access method naturally steadies your mind—inner sound, short mantra, breath, or loving-kindness—and treat jhana as fuel that makes your everyday insight investigation much sharper.",
   "diagram": {

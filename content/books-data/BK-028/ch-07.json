@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive psychology mirrors the Honeyball sequence: automatic sensory appraisal quickly triggers elaborative rumination, which fuels distressing emotions about the past and future.",
-    "The electric-shock study cited by Armstrong aligns with modern behavioral findings on experiential avoidance—people often prefer physical discomfort over sitting quietly with restless thoughts."
+    {
+      "stream": "Cognitive psychology mirrors the Honeyball sequence",
+      "concept": "Comparative Link",
+      "relation": "automatic sensory appraisal quickly triggers elaborative rumination, which fuels distressing emotions about the past and future."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "The electric-shock study cited by Armstrong aligns with modern behavioral findings on experiential avoidance—people often prefer physical discomfort over sitting quietly with restless thoughts."
+    }
   ],
   "keyTakeaway": "Suffering is not forced on us by bare sense experience; it grows when automatic contact and feeling tone ignite craving and runaway storytelling around an imagined 'me.'",
   "diagram": {

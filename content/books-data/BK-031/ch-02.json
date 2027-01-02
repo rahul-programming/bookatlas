@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Peer-led health support shows that people learn and heal most readily from a fellow traveler who shares real struggles with warmth and honesty rather than distant perfection."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Peer-led health support shows that people learn and heal most readily from a fellow traveler who shares real struggles with warmth and honesty rather than distant perfection."
+    }
   ],
   "keyTakeaway": "Toni Bernhard draws directly on her own lived experience with chronic illness to offer grounded, trustworthy tools in mindfulness, equanimity, and compassion.",
   "diagram": {

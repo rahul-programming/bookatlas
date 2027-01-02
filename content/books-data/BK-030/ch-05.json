@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Stoic philosophy's practice of distinguishing what is up to us from what is not closely echoes Catherine's approach to airport delays, injuries, and unexpected changes.",
-    "Acceptance and Commitment Therapy (ACT) echoes the skill of separating raw physical sensation from added mental storytelling during chronic pain."
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Stoic philosophy's practice of distinguishing what is up to us from what is not closely echoes Catherine's approach to airport delays, injuries, and unexpected changes."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Acceptance and Commitment Therapy (ACT) echoes the skill of separating raw physical sensation from added mental storytelling during chronic pain."
+    }
   ],
   "keyTakeaway": "True equanimity is not cold indifference—it is a warm, unshakable balance that lets you meet both joy and pain, praise and blame, with steady presence and peace.",
   "diagram": {

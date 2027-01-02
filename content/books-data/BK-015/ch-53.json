@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Pragmatic philosophers like William James suggest treating everyday labels as workable shared tools rather than final snapshots of an independent world.",
-    "Modern physics repeatedly discovers that probing down to smaller and smaller pieces turns solid ‘things’ into fields of relationships and probability rather than tiny hard marbles."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Pragmatic philosophers like William James suggest treating everyday labels as workable shared tools rather than final snapshots of an independent world."
+    },
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Modern physics repeatedly discovers that probing down to smaller and smaller pieces turns solid ‘things’ into fields of relationships and probability rather than tiny hard marbles."
+    }
   ],
   "keyTakeaway": "Realizing emptiness never denies that life appears — it simply stops leaving any corner of experience cordoned off as rock-solid. Everyday labels work smoothly as shared agreements, while looking deeply reveals that every single appearance is open and empty through and through.",
   "diagram": {
@@ -59,12 +67,32 @@
     {
       "title": "Partial vs. Complete Ways of Hearing Emptiness",
       "caption": "Common shortcuts that quietly leave ordinary experience feeling solid",
-      "headers": ["Watered-Down View", "What Stays Untouched", "Fuller Insight"],
+      "headers": [
+        "Watered-Down View",
+        "What Stays Untouched",
+        "Fuller Insight"
+      ],
       "rows": [
-        ["‘Just drop language or thought’", "Unspoken perception below words", "Sees emptiness even inside quiet, bare experience"],
-        ["‘Everything is just changing flow’", "The sense of a real flowing stuff", "Questions even the solidity of the process itself"],
-        ["‘Only the Self or soul is empty’", "Ordinary objects and daily chores", "Recognizes both self and everyday world as void"],
-        ["‘Peel off inherent existence only’", "A supposedly sturdy vase underneath", "Sees appearances plainly — vivid and empty through and through"]
+        [
+          "‘Just drop language or thought’",
+          "Unspoken perception below words",
+          "Sees emptiness even inside quiet, bare experience"
+        ],
+        [
+          "‘Everything is just changing flow’",
+          "The sense of a real flowing stuff",
+          "Questions even the solidity of the process itself"
+        ],
+        [
+          "‘Only the Self or soul is empty’",
+          "Ordinary objects and daily chores",
+          "Recognizes both self and everyday world as void"
+        ],
+        [
+          "‘Peel off inherent existence only’",
+          "A supposedly sturdy vase underneath",
+          "Sees appearances plainly — vivid and empty through and through"
+        ]
       ]
     }
   ],

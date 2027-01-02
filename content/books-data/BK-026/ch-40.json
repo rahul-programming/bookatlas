@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In alertness and fatigue research, brief movement, bright visual cues, cold-water stimulation, and short restorative naps reliably restore executive attention."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In alertness and fatigue research, brief movement, bright visual cues, cold-water stimulation, and short restorative naps reliably restore executive attention."
+    }
   ],
   "keyTakeaway": "Sleepiness can feel comforting, yet true concentration needs bright energy—use simple physical and mental wake-up tools, or take a short nap if you truly need sleep.",
   "diagram": {

@@ -22,7 +22,13 @@
       "meaning": "One of the best-loved collections of short, poetic verses summarizing the heart of Buddhist wisdom."
     }
   ],
-  "crossStreamParallels": "Just like chapter-and-verse references in classic literature or citation keys in science, these short sutta numbers give readers a shared address to verify quotes and explore deeper without cluttering the story.",
+  "crossStreamParallels": [
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Just like chapter-and-verse references in classic literature or citation keys in science, these short sutta numbers give readers a shared address to verify quotes and explore deeper without cluttering the story."
+    }
+  ],
   "keyTakeaway": "Those short letter codes next to quotes are just friendly bookmarks to the Buddha's oldest books—never a test to memorize, just a handy key whenever you want to read more.",
   "diagram": {
     "type": "flow",

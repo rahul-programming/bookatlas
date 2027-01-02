@@ -22,7 +22,13 @@
       "meaning": "A serious spinal condition affecting young people—illustrated by a reader whose doctor initially dismissed her pain because of her age."
     }
   ],
-  "crossStreamParallels": "Developmental psychologists note that youth is normally dedicated to building identity, friendships, and independence; chronic illness asks young people to forge those same milestones with unusual courage, echoing E. E. Cummings's line that it takes courage to grow up and become who you really are.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Developmental psychologists note that youth is normally dedicated to building identity, friendships, and independence; chronic illness asks young people to forge those same milestones with unusual courage, echoing E. E. Cummings's line that it takes courage to grow up and become who you really are."
+    }
+  ],
   "keyTakeaway": "Young people with chronic illness face disbelief, isolation, school and money hurdles, dating strain, and fear of the future—so trusting your own reality, finding creative workarounds, and treasuring true allies matter deeply.",
   "diagram": {
     "type": "flow",

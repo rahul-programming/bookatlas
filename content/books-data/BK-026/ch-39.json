@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In anxiety management, simple structured attention tasks like paced counting interrupt runaway worry loops by giving working memory a steady anchor."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In anxiety management, simple structured attention tasks like paced counting interrupt runaway worry loops by giving working memory a steady anchor."
+    }
   ],
   "keyTakeaway": "When anxiety and restlessness scatter your focus, stop feeding the worry and steady yourself with structured breath counting.",
   "diagram": {

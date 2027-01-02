@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Social comparison theory in psychology notes that both upward envy and downward pride tether self-worth to other people rather than grounded reality."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Social comparison theory in psychology notes that both upward envy and downward pride tether self-worth to other people rather than grounded reality."
+    }
   ],
   "keyTakeaway": "Whether comparing says you are ahead, behind, or equal, it is just an old mental habit—greet it playfully, remember the notebook story, and drop back into the present moment.",
   "diagram": {

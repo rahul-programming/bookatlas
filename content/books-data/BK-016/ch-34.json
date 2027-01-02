@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Goldstein connects deep insight's disenchantment directly to St. John of the Cross's dark night of the soul, and pairs Ajahn Chaa's broken teacup with the Bhagavad Gita's teaching on non-attached action.",
-    "Stoic philosophy echoes the eight worldly winds: inner peace comes from distinguishing what depends on our intention from external outcomes we cannot control."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Goldstein connects deep insight's disenchantment directly to St. John of the Cross's dark night of the soul, and pairs Ajahn Chaa's broken teacup with the Bhagavad Gita's teaching on non-attached action."
+    },
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Stoic philosophy echoes the eight worldly winds: inner peace comes from distinguishing what depends on our intention from external outcomes we cannot control."
+    }
   ],
   "keyTakeaway": "Equanimity isn't indifference; it is the spacious, compassionate balance that lets us ride life's inevitable ups and downs without clinging or despair—and see things clearly just as they are.",
   "diagram": {

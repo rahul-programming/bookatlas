@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Contemporary neuroscience and cognitive psychology describe automatic stimulus-to-action chains closely resembling Armstrong's step-by-step breakdown of reaching for a shawl, where sensation, evaluation, memory, and impulse unfold before conscious narration claims \"I decided.\"",
-    "In restorative justice and Stoic ethics alike, distinguishing between natural consequences and vengeful punishment echoes the Buddha's compassionate treatment of Angulimāla and his view of karma as an impersonal natural law."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Contemporary neuroscience and cognitive psychology describe automatic stimulus-to-action chains closely resembling Armstrong's step-by-step breakdown of reaching for a shawl, where sensation, evaluation, memory, and impulse unfold before conscious narration claims \"I decided.\""
+    },
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "In restorative justice and Stoic ethics alike, distinguishing between natural consequences and vengeful punishment echoes the Buddha's compassionate treatment of Angulimāla and his view of karma as an impersonal natural law."
+    }
   ],
   "keyTakeaway": "Volition drives every action without needing a fixed self at the center; treating karma as a forward-looking compass rather than a tool for guilt lets us cultivate wholesome intentions and immediate peace.",
   "diagram": {

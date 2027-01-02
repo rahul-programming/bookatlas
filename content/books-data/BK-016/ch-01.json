@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern curriculum design follows a similar spiral structure: start with core habits, anchor them in concrete body-mind skills, and then scale up to bigger mental models."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Modern curriculum design follows a similar spiral structure: start with core habits, anchor them in concrete body-mind skills, and then scale up to bigger mental models."
+    }
   ],
   "keyTakeaway": "This book is a complete, step-by-step map of the Satipaṭṭhāna Sutta that you can either read sequentially or use as a practical reference whenever a specific challenge arises.",
   "diagram": {

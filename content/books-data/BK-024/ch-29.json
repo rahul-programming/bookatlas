@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Comparative Wisdom Libraries: Just as classic liberal-arts reading lists place diverse thinkers in dialogue across centuries, Kornfield's treasury pairs Buddhist insight manuals with depth psychology and mystic poetry."
+    {
+      "stream": "Comparative Wisdom Libraries",
+      "concept": "Comparative Link",
+      "relation": "Just as classic liberal-arts reading lists place diverse thinkers in dialogue across centuries, Kornfield's treasury pairs Buddhist insight manuals with depth psychology and mystic poetry."
+    }
   ],
   "keyTakeaway": "This curated reading list invites you to keep exploring at your own pace—blending meditation guides, psychology, ecology, and mystic poetry to support whatever chapter of life you are living right now.",
   "diagram": {

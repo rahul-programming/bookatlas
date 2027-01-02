@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "This three-bucket complaint sort mirrors the classic Serenity Prayer and Stoic dichotomy of control—distinguishing what we cannot change from the small slice of attitude and action truly in our care."
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "This three-bucket complaint sort mirrors the classic Serenity Prayer and Stoic dichotomy of control—distinguishing what we cannot change from the small slice of attitude and action truly in our care."
+    }
   ],
   "keyTakeaway": "Most complaining tries to force control over things we cannot command; sorting complaints honestly helps us release what we cannot fix and act skillfully on what we can.",
   "diagram": {
@@ -54,13 +58,37 @@
     {
       "title": "Sorting Real Complaints From Chapter 6",
       "caption": "How moving out of complaint mode clarifies whether to release resistance or take a gentle step.",
-      "headers": ["Complaint", "Control Level", "Mindful Shift"],
+      "headers": [
+        "Complaint",
+        "Control Level",
+        "Mindful Shift"
+      ],
       "rows": [
-        ["Being chronically ill or getting older", "No control", "Let go a little—or simply let it be with kindness"],
-        ["Long hold times or freeway traffic", "No control", "Shift attention to something pleasant while waiting"],
-        ["A partner who vents about illness", "Partial control", "Validate their feelings or explore couples support"],
-        ["Hating constant physical pain", "Partial control", "Loosen anger-tightened muscles; explore pain tools"],
-        ["Friends not calling often enough", "Partial control", "Reach out yourself when energy allows"]
+        [
+          "Being chronically ill or getting older",
+          "No control",
+          "Let go a little—or simply let it be with kindness"
+        ],
+        [
+          "Long hold times or freeway traffic",
+          "No control",
+          "Shift attention to something pleasant while waiting"
+        ],
+        [
+          "A partner who vents about illness",
+          "Partial control",
+          "Validate their feelings or explore couples support"
+        ],
+        [
+          "Hating constant physical pain",
+          "Partial control",
+          "Loosen anger-tightened muscles; explore pain tools"
+        ],
+        [
+          "Friends not calling often enough",
+          "Partial control",
+          "Reach out yourself when energy allows"
+        ]
       ]
     }
   ],

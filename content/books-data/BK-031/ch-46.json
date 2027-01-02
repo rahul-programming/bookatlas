@@ -22,7 +22,13 @@
       "meaning": "Making the best use of what is inside your power—especially kindness—and taking the rest as it happens."
     }
   ],
-  "crossStreamParallels": "In Stoic philosophy, Epictetus's distinction between what is up to us and what is not mirrors Buddhist equanimity and modern acceptance-based psychology—all showing that peace grows when we pour energy into kindness and let go of fighting unchangeable facts.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In Stoic philosophy, Epictetus's distinction between what is up to us and what is not mirrors Buddhist equanimity and modern acceptance-based psychology—all showing that peace grows when we pour energy into kindness and let go of fighting unchangeable facts."
+    }
+  ],
   "keyTakeaway": "Walk the middle path of caring for your health while making peace with today—offering yourself unconditional compassion, noticing small rays of sunshine, and using what is in your power to be kind.",
   "diagram": {
     "type": "flow",

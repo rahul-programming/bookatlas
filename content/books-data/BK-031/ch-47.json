@@ -14,7 +14,13 @@
       "meaning": "A quiet inner steadiness that can sit right beneath fear, weakness, and physical pain."
     }
   ],
-  "crossStreamParallels": "Resilience researchers observe that skills practiced during one long-term hardship often build emotional muscle that carries people more gently through future crises.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Resilience researchers observe that skills practiced during one long-term hardship often build emotional muscle that carries people more gently through future crises."
+    }
+  ],
   "keyTakeaway": "The mindfulness, self-compassion, and equanimity you practice for chronic illness are never wasted—they become steady inner medicine for any storm life brings next.",
   "diagram": {
     "type": "flow",

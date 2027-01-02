@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Aligns with Kristin Neff's research on self-compassion and empathy fatigue, showing that open care energizes rather than drains us."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Aligns with Kristin Neff's research on self-compassion and empathy fatigue, showing that open care energizes rather than drains us."
+    }
   ],
   "keyTakeaway": "Compassion arises not by shielding ourselves from pain, but by dropping resistance and separation so the heart can meet suffering with tenderness and quiet strength.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Pragmatic psychology echoes Burbea’s guiding test — judging a mental frame by whether it reduces suffering and increases flexibility rather than defending it as absolute dogma.",
-    "Apprenticeship in any creative craft blends structured basics with play, improvisation, and firsthand experimentation."
+    {
+      "stream": "Pragmatic psychology echoes Burbea’s guiding test",
+      "concept": "Comparative Link",
+      "relation": "judging a mental frame by whether it reduces suffering and increases flexibility rather than defending it as absolute dogma."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Apprenticeship in any creative craft blends structured basics with play, improvisation, and firsthand experimentation."
+    }
   ],
   "keyTakeaway": "Seeing That Frees approaches emptiness not as dry philosophy, but as a lively, experimental craft of learning new ways of looking that quietly loosen suffering. What matters most is testing each lens in your own experience and asking simply whether it frees the mind.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "Two Ways to Approach Emptiness",
       "caption": "How this manual shifts the spirit of study from theory to lived craft",
-      "headers": ["Habitual Approach", "Craft Approach in This Book"],
+      "headers": [
+        "Habitual Approach",
+        "Craft Approach in This Book"
+      ],
       "rows": [
-        ["Memorizing a fixed doctrine", "Testing flexible ways of looking"],
-        ["Chasing dramatic new states", "Learning more deeply from experiences you already have"],
-        ["Treating practice as rigid duty", "Bringing patience, play, and curious experimentation"],
-        ["Arguing over which view is absolute", "Asking: does this view help free the mind?"]
+        [
+          "Memorizing a fixed doctrine",
+          "Testing flexible ways of looking"
+        ],
+        [
+          "Chasing dramatic new states",
+          "Learning more deeply from experiences you already have"
+        ],
+        [
+          "Treating practice as rigid duty",
+          "Bringing patience, play, and curious experimentation"
+        ],
+        [
+          "Arguing over which view is absolute",
+          "Asking: does this view help free the mind?"
+        ]
       ]
     }
   ],

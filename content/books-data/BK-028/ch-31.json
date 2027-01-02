@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "From early Pali discourses on karma and rebirth to Zen and Tibetan teachings on the nature of mind, every section of the I–S index points toward nondoing and clear presence.",
-    "The pairing of 'Big Sky Mind' with traditional breath and body-scan practices shows how spacious awareness and grounded vipassanā strengthen each other."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "From early Pali discourses on karma and rebirth to Zen and Tibetan teachings on the nature of mind, every section of the I–S index points toward nondoing and clear presence."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The pairing of 'Big Sky Mind' with traditional breath and body-scan practices shows how spacious awareness and grounded vipassanā strengthen each other."
+    }
   ],
   "keyTakeaway": "Whether you are exploring impermanence, reshaping karma, or noticing selfing unwind, every thread of the book leads back to the same gentle skill: resting with reality without grasping it.",
   "diagram": {

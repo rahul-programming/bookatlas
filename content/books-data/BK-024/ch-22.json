@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Clinical Psychology (Transference & Boundaries): Mirrors psychotherapy's explicit focus on naming transference, keeping clear ethical boundaries, and maintaining peer supervision so leaders do not become isolated.",
-    "Organizational Governance: Reflects the check-and-balance principle that unchecked power without transparency, term accountability, or independent oversight invites abuse in any human institution."
+    {
+      "stream": "Clinical Psychology (Transference & Boundaries)",
+      "concept": "Comparative Link",
+      "relation": "Mirrors psychotherapy's explicit focus on naming transference, keeping clear ethical boundaries, and maintaining peer supervision so leaders do not become isolated."
+    },
+    {
+      "stream": "Organizational Governance",
+      "concept": "Comparative Link",
+      "relation": "Reflects the check-and-balance principle that unchecked power without transparency, term accountability, or independent oversight invites abuse in any human institution."
+    }
   ],
   "keyTakeaway": "Spiritual teachers remain wonderfully and painfully human; mature practice honors their wisdom without surrendering our honesty, clear ethical boundaries, discernment, or inner authority.",
   "diagram": {

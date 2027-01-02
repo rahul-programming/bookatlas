@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science, emergent properties like a song or a sense of self arise from interacting parts rather than residing inside any single piece."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, emergent properties like a song or a sense of self arise from interacting parts rather than residing inside any single piece."
+    }
   ],
   "keyTakeaway": "Seeing impermanence clearly breaks the illusion that passing things can give lasting happiness, opening the door to dispassion and freedom.",
   "diagram": {

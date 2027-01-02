@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In network science and public health, emotional states like calm, kindness, and anger measurably spread across social networks well beyond our immediate contacts."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In network science and public health, emotional states like calm, kindness, and anger measurably spread across social networks well beyond our immediate contacts."
+    }
   ],
   "keyTakeaway": "Meditation is never selfish. Seeing your own mind clearly dissolves separation and sends ripples of clarity and kindness outward across a deeply connected world.",
   "diagram": {

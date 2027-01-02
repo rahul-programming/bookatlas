@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Emotional intelligence highlights the pause between trigger and response as the key skill for turning reactivity into deliberate choice."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Emotional intelligence highlights the pause between trigger and response as the key skill for turning reactivity into deliberate choice."
+    }
   ],
   "keyTakeaway": "Mindfulness gives you a quiet pause before anger takes over, turning reactive moments into chances for listening, kindness, and clear seeing.",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Narrative Spirituality: Like parables in Christian, Sufi, and Hasidic traditions, Salzberg uses brief, memorable anecdotes to make deep inner truths feel close and livable."
+    {
+      "stream": "Narrative Spirituality",
+      "concept": "Comparative Link",
+      "relation": "Like parables in Christian, Sufi, and Hasidic traditions, Salzberg uses brief, memorable anecdotes to make deep inner truths feel close and livable."
+    }
   ],
   "keyTakeaway": "Spiritual growth does not require leaving ordinary life behind; small, honest moments—even awkward or surprising ones—are the very ground where a wider heart grows.",
   "diagram": {

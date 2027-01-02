@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Interdisciplinary Translators: Like a physicist who also plays in a symphony orchestra, Shinzen stands comfortably inside two worlds—traditional monastic training and modern scientific inquiry—so each side can sharpen the other."
+    {
+      "stream": "Interdisciplinary Translators",
+      "concept": "Comparative Link",
+      "relation": "Like a physicist who also plays in a symphony orchestra, Shinzen stands comfortably inside two worlds—traditional monastic training and modern scientific inquiry—so each side can sharpen the other."
+    }
   ],
   "keyTakeaway": "Shinzen Young's decades of training across Vajrayana, Zen, and Vipassana—paired with his work in Buddhist Studies and clinical research—position him as a rare bridge between ancient wisdom and modern science.",
   "diagram": {

@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In performance research, dedicated distraction-free blocks allow deeper recovery and cognitive renewal than fragmented multitasking."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In performance research, dedicated distraction-free blocks allow deeper recovery and cognitive renewal than fragmented multitasking."
+    }
   ],
   "keyTakeaway": "True seclusion is not escaping life forever; it is stepping aside physically and mentally long enough to recharge the mind for clear living.",
   "diagram": {

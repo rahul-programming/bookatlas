@@ -35,8 +35,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Positive Psychology & Flow Research (Csikszentmihalyi): Shinzen notes that modern science confirms high concentration is intrinsically rewarding regardless of the task—paralleling flow states, while meditation makes that clarity trainable even during boring or painful moments.",
-    "World Service Traditions (Hinduism, Buddhism, Christianity): Pairing inner cultivation with outer compassion echoes sadhana/seva, vipassana/metta, prajna/karuna, and the Dominican motto to meditate and share the fruits of meditation."
+    {
+      "stream": "Positive Psychology & Flow Research (Csikszentmihalyi)",
+      "concept": "Comparative Link",
+      "relation": "Shinzen notes that modern science confirms high concentration is intrinsically rewarding regardless of the task—paralleling flow states, while meditation makes that clarity trainable even during boring or painful moments."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "World Service Traditions (Hinduism, Buddhism, Christianity): Pairing inner cultivation with outer compassion echoes sadhana/seva, vipassana/metta, prajna/karuna, and the Dominican motto to meditate and share the fruits of meditation."
+    }
   ],
   "keyTakeaway": "Concentration is the most fundamental trainable skill in human life: strengthening it upgrades your body and daily focus, opens happiness independent of conditions, and breaks the cycle where unprocessed pain distorts our actions and fuels suffering.",
   "diagram": {

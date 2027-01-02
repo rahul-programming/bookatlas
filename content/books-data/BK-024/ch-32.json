@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Gratitude to Lineage: Across contemplative traditions, works open or close by honoring teachers, partners, and elders—reminding us that no one awakens completely alone."
+    {
+      "stream": "Gratitude to Lineage",
+      "concept": "Comparative Link",
+      "relation": "Across contemplative traditions, works open or close by honoring teachers, partners, and elders—reminding us that no one awakens completely alone."
+    }
   ],
   "keyTakeaway": "Kornfield's dedication honors his partner, a modern teacher of integration, and courageous masters from across Asia—quietly showing that awakening blooms through both intimacy and lineage.",
   "diagram": {

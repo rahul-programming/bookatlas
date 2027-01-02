@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Scientific Method & Contemplative Practice: Just as scientists combine sustained focus, high-resolution instruments (microscopes and component analysis), and neutral observation to understand the outer world, mindfulness trains concentration, sensory clarity, and equanimity to explore inner experience cleanly.",
-    "Biofeedback & Stress Adaptation: The brutal winter cold-water purification at Mount Koya functioned as an intuitive biofeedback loop—wandering attention amplified distress immediately, while steady concentration softened suffering and retrained Shinzen's nervous system."
+    {
+      "stream": "Scientific Method & Contemplative Practice",
+      "concept": "Comparative Link",
+      "relation": "Just as scientists combine sustained focus, high-resolution instruments (microscopes and component analysis), and neutral observation to understand the outer world, mindfulness trains concentration, sensory clarity, and equanimity to explore inner experience cleanly."
+    },
+    {
+      "stream": "Biofeedback & Stress Adaptation",
+      "concept": "Comparative Link",
+      "relation": "The brutal winter cold-water purification at Mount Koya functioned as an intuitive biofeedback loop—wandering attention amplified distress immediately, while steady concentration softened suffering and retrained Shinzen's nervous system."
+    }
   ],
   "keyTakeaway": "Enlightenment is neither a fantasy for saints nor a fleeting peak experience; like science, it is a learnable, repeatable skill of attention that even an impatient, 'antimeditative' person can cultivate—and bring back into everyday life with clarity, humility, and ordinary human decency.",
   "diagram": {

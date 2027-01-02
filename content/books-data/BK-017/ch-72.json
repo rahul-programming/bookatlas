@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Good reference indexes work like spaced-repetition cues: returning to a single topic right when life puts it in front of you makes insight stick far better than reading cover to cover once."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Good reference indexes work like spaced-repetition cues: returning to a single topic right when life puts it in front of you makes insight stick far better than reading cover to cover once."
+    }
   ],
   "keyTakeaway": "Think of the index not as fine print, but as a lifelong compass—search for the exact emotion, habit, or story showing up today, and jump straight back into what helps.",
   "diagram": {

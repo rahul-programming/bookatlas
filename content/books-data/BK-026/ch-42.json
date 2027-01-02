@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Attention-training exercises often use mild, structured cognitive load—like variable counting sequences—to block intrusive thoughts without harsh self-criticism."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Attention-training exercises often use mild, structured cognitive load—like variable counting sequences—to block intrusive thoughts without harsh self-criticism."
+    }
   ],
   "keyTakeaway": "Counting breaths up and down in shrinking sets gives a scattered mind a firm, playful anchor until calm confidence returns.",
   "diagram": {

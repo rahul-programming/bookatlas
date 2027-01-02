@@ -14,7 +14,13 @@
       "meaning": "Protecting a calm, healthy state gently without clinging to it out of fear or greed."
     }
   ],
-  "crossStreamParallels": "Like holding a baby bird in cupped hands—too tight and you hurt it, too loose and it slips away—gentle care protects your inner stillness.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like holding a baby bird in cupped hands—too tight and you hurt it, too loose and it slips away—gentle care protects your inner stillness."
+    }
+  ],
   "keyTakeaway": "Renunciation, loving-friendliness, and compassion gently shield the first jhana from hindrances when held with soft care rather than tight clinging.",
   "diagram": {
     "type": "flow",

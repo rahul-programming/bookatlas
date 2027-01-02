@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychological research on prosocial behavior mirrors Burbea’s observation that deliberately giving joy and gratitude away tends to expand rather than deplete personal well-being.",
-    "Systems thinking similarly notes that every helpful action enters a complex web of interactions whose final outcomes cannot be fully isolated or controlled."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Psychological research on prosocial behavior mirrors Burbea’s observation that deliberately giving joy and gratitude away tends to expand rather than deplete personal well-being."
+    },
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Systems thinking similarly notes that every helpful action enters a complex web of interactions whose final outcomes cannot be fully isolated or controlled."
+    }
   ],
   "keyTakeaway": "Infusing generosity, merit-dedication, and exchanging self and other with emptiness turns giving into a creative, joyful art rather than a heavy sacrifice. Paired with equanimity, seeing that circumstances and outcomes are not rigidly fixed lets compassion stay deep, durable, and light.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "Everyday Giving vs. Empty Imaginal Giving",
       "caption": "How adding emptiness shifts the feel and reach of generosity",
-      "headers": ["Everyday Giving", "Empty Imaginal Giving"],
+      "headers": [
+        "Everyday Giving",
+        "Empty Imaginal Giving"
+      ],
       "rows": [
-        ["Offers general goodwill or things", "Offers specific sensations, pleasures, aggregates, or causes of joy"],
-        ["Feels like parting with a limited store", "Uncovers an inexhaustible well-spring of happiness"],
-        ["Avoids or resists painful states", "Welcomes discomfort for others so aversion relaxes"],
-        ["Clings to measurable results", "Rests in equanimity, trusting a vast web of conditions"]
+        [
+          "Offers general goodwill or things",
+          "Offers specific sensations, pleasures, aggregates, or causes of joy"
+        ],
+        [
+          "Feels like parting with a limited store",
+          "Uncovers an inexhaustible well-spring of happiness"
+        ],
+        [
+          "Avoids or resists painful states",
+          "Welcomes discomfort for others so aversion relaxes"
+        ],
+        [
+          "Clings to measurable results",
+          "Rests in equanimity, trusting a vast web of conditions"
+        ]
       ]
     }
   ],

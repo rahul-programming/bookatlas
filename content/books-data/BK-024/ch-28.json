@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Professional Ethics & Fiduciary Duty: Mirrors codes of ethics in therapy, medicine, and education that guard against power imbalances—especially dual relationships—by requiring clear boundaries and cooling-off periods.",
-    "Restorative Justice: Reflects a community-centered approach focused on direct conversation, transparent accountability, and repairing trust rather than purely punitive judgment."
+    {
+      "stream": "Professional Ethics & Fiduciary Duty",
+      "concept": "Comparative Link",
+      "relation": "Mirrors codes of ethics in therapy, medicine, and education that guard against power imbalances—especially dual relationships—by requiring clear boundaries and cooling-off periods."
+    },
+    {
+      "stream": "Restorative Justice",
+      "concept": "Comparative Link",
+      "relation": "Reflects a community-centered approach focused on direct conversation, transparent accountability, and repairing trust rather than purely punitive judgment."
+    }
   ],
   "keyTakeaway": "Spiritual freedom requires grounded ethical boundaries; clear precepts, honest accountability, and shared community responsibility protect trust so genuine awakening can thrive.",
   "diagram": {

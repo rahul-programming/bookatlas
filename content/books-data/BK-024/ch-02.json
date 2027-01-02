@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Timeless Manuals of Practice: Much like earlier letters and guidebooks written to ordinary seekers rather than scholars, this 1993 classic keeps its focus on lived experience, honesty, and daily kindness."
+    {
+      "stream": "Timeless Manuals of Practice",
+      "concept": "Comparative Link",
+      "relation": "Much like earlier letters and guidebooks written to ordinary seekers rather than scholars, this 1993 classic keeps its focus on lived experience, honesty, and daily kindness."
+    }
   ],
   "keyTakeaway": "Born in 1993 as a candid guide to both the promises and perils of spiritual life, A Path with Heart endures because it speaks to real modern people with honesty, simplicity, and lasting warmth.",
   "diagram": {

@@ -35,8 +35,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In modern attention research and peak-performance psychology, calm, single-tasked immersion reduces mental fatigue and sharpens clarity—mirroring Bhante G.'s distinction between tense, craving-driven focus and relaxed wholesome concentration.",
-    "Cognitive neuroscience describes awareness as a rapid stream of discrete processing moments rather than one solid block, echoing the Buddha's spider-web analogy for rapidly arising and passing mind moments."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In modern attention research and peak-performance psychology, calm, single-tasked immersion reduces mental fatigue and sharpens clarity—mirroring Bhante G.'s distinction between tense, craving-driven focus and relaxed wholesome concentration."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Cognitive neuroscience describes awareness as a rapid stream of discrete processing moments rather than one solid block, echoing the Buddha's spider-web analogy for rapidly arising and passing mind moments."
+    }
   ],
   "keyTakeaway": "True Skillful Concentration is not blank tuning out or blissful escape—it is a warm, wholesome, razor-sharp stillness that pairs with mindfulness to uproot deep habits of suffering and bring lasting happiness.",
   "diagram": {

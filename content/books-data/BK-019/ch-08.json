@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "The Zen idea of 'beginner's mind' closely mirrors the scientific attitude of intellectual humility—suspending assumptions so we can observe what is actually in front of us.",
-    "The emphasis on regular daily rhythm, community support (sangha), and honest life review echoes monastic and Stoic routines such as Seneca's nightly self-examination."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "The Zen idea of 'beginner's mind' closely mirrors the scientific attitude of intellectual humility—suspending assumptions so we can observe what is actually in front of us."
+    },
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "The emphasis on regular daily rhythm, community support (sangha), and honest life review echoes monastic and Stoic routines such as Seneca's nightly self-examination."
+    }
   ],
   "keyTakeaway": "Lasting mindfulness rests on simple, imperfect daily consistency—sitting even when scattered, staying curious instead of clever, walking with good friends, and letting ordinary activities become the practice.",
   "diagram": {

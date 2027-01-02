@@ -10,7 +10,13 @@
       "meaning": "Open-hearted giving that sustains teachers, communities, and the sharing of helpful wisdom."
     }
   ],
-  "crossStreamParallels": "Like public libraries and open-access learning projects, nonprofit Dharma publishing turns private insight into a shared gift for future generations.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like public libraries and open-access learning projects, nonprofit Dharma publishing turns private insight into a shared gift for future generations."
+    }
+  ],
   "keyTakeaway": "Lasting wisdom stays alive through quiet generosity—preserving good teachings and passing them on with care.",
   "diagram": {
     "type": "cycle",

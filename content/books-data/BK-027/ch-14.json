@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In behavioral science and skill acquisition, lasting change works more like an iterative feedback loop than a straight line—each cycle of reflection, action, and attention strengthens the others just like Bhante G.'s spiral path.",
-    "The psychological concept of staying in a familiar 'comfort zone'—even when it causes stress—mirrors Bhante G.'s stories of the friend by the train station and the prisoner who feared parole."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In behavioral science and skill acquisition, lasting change works more like an iterative feedback loop than a straight line—each cycle of reflection, action, and attention strengthens the others just like Bhante G.'s spiral path."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "The psychological concept of staying in a familiar 'comfort zone'—even when it causes stress—mirrors Bhante G.'s stories of the friend by the train station and the prisoner who feared parole."
+    }
   ],
   "keyTakeaway": "The eight steps are a living spiral you can begin today: test every choice honestly in your own experience, let go of familiar discomfort, and look past the words of the book to discover the calm, bright peace inside your own mind.",
   "diagram": {

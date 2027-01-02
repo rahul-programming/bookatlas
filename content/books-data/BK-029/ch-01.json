@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Like Sappho's surviving lyric fragments from ancient Greece, the Therīgāthā rescues rare, unguarded women's voices from the distant past and lets them speak in their own words."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like Sappho's surviving lyric fragments from ancient Greece, the Therīgāthā rescues rare, unguarded women's voices from the distant past and lets them speak in their own words."
+    }
   ],
   "keyTakeaway": "This revised edition turns an ancient canonical text into a breathing, accessible portrait of the first generation of awakened Buddhist women.",
   "diagram": {

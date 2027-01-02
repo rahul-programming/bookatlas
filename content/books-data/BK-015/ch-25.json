@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Trauma-informed psychology mirrors Burbea’s guidance on fear: titrating exposure (dipping in and out gently) while anchoring in felt safety helps the nervous system trust unfamiliar calm.",
-    "Modern neuroscience recognizes expectation effects — believing a difficult state is inevitable or necessary can prime attention and amplify that very emotion."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Trauma-informed psychology mirrors Burbea’s guidance on fear: titrating exposure (dipping in and out gently) while anchoring in felt safety helps the nervous system trust unfamiliar calm."
+    },
+    {
+      "stream": "Modern neuroscience recognizes expectation effects",
+      "concept": "Comparative Link",
+      "relation": "believing a difficult state is inevitable or necessary can prime attention and amplify that very emotion."
+    }
   ],
   "keyTakeaway": "Anattā is not about aggressively erasing a self, but gently learning to see experiences as 'not me, not mine' and enjoying the relief that follows. Whether leaning into calm, looking right at well-being, or meeting fear with warmth and pacing, trust and flexibility guide the whole journey.",
   "diagram": {

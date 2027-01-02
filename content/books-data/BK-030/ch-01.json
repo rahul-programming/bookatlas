@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Like the Christian contemplative practice of resting in quiet prayer of the heart, jhana steps away from busy mental chatter so the whole mind can grow still, healed, and receptive to deeper truth.",
-    "Modern flow psychology recognizes how absorbing into a single task naturally sparks joy and ease; jhana refines that same human capacity to its calmest, most liberating edge."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Like the Christian contemplative practice of resting in quiet prayer of the heart, jhana steps away from busy mental chatter so the whole mind can grow still, healed, and receptive to deeper truth."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern flow psychology recognizes how absorbing into a single task naturally sparks joy and ease; jhana refines that same human capacity to its calmest, most liberating edge."
+    }
   ],
   "keyTakeaway": "By recalling a natural moment of childhood stillness, the Buddha discovered that a happy, deeply focused mind—paired with the wisdom of non-clinging—is far stronger for awakening than harsh self-denial.",
   "diagram": {

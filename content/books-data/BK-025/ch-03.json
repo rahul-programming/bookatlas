@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In narrative therapy and reflective practice, sharing humor and ordinary stories lowers shame and helps people see setbacks as workable stages of growth."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In narrative therapy and reflective practice, sharing humor and ordinary stories lowers shame and helps people see setbacks as workable stages of growth."
+    }
   ],
   "keyTakeaway": "Fellow teachers across Tibetan, Western, and psychological lineages prize Kornfield for combining rigor with humor, ordinary stories, and a warm refusal to separate spiritual insight from human feelings.",
   "diagram": {

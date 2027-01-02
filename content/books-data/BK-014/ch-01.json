@@ -45,11 +45,13 @@
   "crossStreamParallels": [
     {
       "stream": "Patañjali's Yoga Sūtras",
-      "parallel": "Like the Visuddhimagga opening with sīla before samādhi and paññā, Patañjali grounds meditation in yama and niyama (non-harm, truthfulness, non-stealing, restraint, contentment)."
+      "concept": "Comparative Parallel",
+      "relation": "Like the Visuddhimagga opening with sīla before samādhi and paññā, Patañjali grounds meditation in yama and niyama (non-harm, truthfulness, non-stealing, restraint, contentment)."
     },
     {
       "stream": "Stoic Ethics",
-      "parallel": "Virtue as 'composing' and freedom from remorse parallels the Stoic view that honest character is the unshakable foundation for inner tranquility (ataraxia)."
+      "concept": "Comparative Parallel",
+      "relation": "Virtue as 'composing' and freedom from remorse parallels the Stoic view that honest character is the unshakable foundation for inner tranquility (ataraxia)."
     }
   ],
   "keyTakeaway": "Virtue is not a gloomy rulebook—it is the cool, solid ground of honesty, restraint, and clean living. By freeing the mind from remorse and craving's games, it lets calm and wisdom grow naturally to untangle life's knot.",

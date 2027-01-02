@@ -14,7 +14,13 @@
       "meaning": "Bhante G.'s picture of a meditation object: helpful support while learning balance, then gently set aside once you can float."
     }
   ],
-  "crossStreamParallels": "Like learning one musical instrument deeply instead of tinkering with ten for a week each, steady depth beats scattered novelty.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like learning one musical instrument deeply instead of tinkering with ten for a week each, steady depth beats scattered novelty."
+    }
+  ],
   "keyTakeaway": "Pick one meditation subject suited to you—like the breath or a kasina—dig deep with it consistently, then let it drop away once your concentration can float on its own.",
   "diagram": {
     "type": "flow",

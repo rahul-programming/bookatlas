@@ -14,7 +14,13 @@
       "meaning": "A single discourse or recorded teaching talk from the Buddha or his close disciples."
     }
   ],
-  "crossStreamParallels": "Like dipping into a book of timeless proverbs or letters, reading one short original discourse at a time lets ancient wisdom breathe inside a modern day.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like dipping into a book of timeless proverbs or letters, reading one short original discourse at a time lets ancient wisdom breathe inside a modern day."
+    }
+  ],
   "keyTakeaway": "The Buddha's oldest recorded talks are meant to be savored slowly—one short discourse at a time.",
   "diagram": {
     "type": "flow",

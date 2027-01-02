@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In Stoic philosophy, Epictetus draws the exact same boundary: true peace begins by separating what lies inside our own mind from what belongs to other people."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In Stoic philosophy, Epictetus draws the exact same boundary: true peace begins by separating what lies inside our own mind from what belongs to other people."
+    }
   ],
   "keyTakeaway": "Kindness is not weakness; sometimes the most compassionate choice—both in the world and in your own mind—is to say a firm, loving 'Enough' and let the unskillful pattern drop.",
   "diagram": {

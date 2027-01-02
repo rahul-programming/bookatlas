@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Classic craft and scientific models both act like ladders: once a helpful concept carries you to deeper understanding, you outgrow taking the model itself as literal reality.",
-    "Poetry and contemplative wonder traditions echo the move from suspicion to reverence — noticing that fragility and groundlessness deepen beauty rather than ruining it."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Classic craft and scientific models both act like ladders: once a helpful concept carries you to deeper understanding, you outgrow taking the model itself as literal reality."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Poetry and contemplative wonder traditions echo the move from suspicion to reverence — noticing that fragility and groundlessness deepen beauty rather than ruining it."
+    }
   ],
   "keyTakeaway": "When ignorance, fabrication, and even the Unfabricated are seen as empty, the wall between saṃsāra and nirvāṇa dissolves. Far from turning life dull, this deep emptiness re-enchants ordinary appearances as sacred, groundless, and open to compassion.",
   "diagram": {

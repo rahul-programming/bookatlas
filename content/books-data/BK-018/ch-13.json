@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In modern cognitive science and philosophy of mind, Brasington's reading of the Buddha aligns with phenomenology and embodied cognition: mind and body are deeply intertwined, and intense internal experiences shouldn't automatically be mistaken for external metaphysical objects.",
-    "Across religious traditions, mystics often warn against confusing altered states of consciousness with final spiritual liberation—a practical check similar to the Buddha's refusal to treat the immaterial states as the ultimate goal."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In modern cognitive science and philosophy of mind, Brasington's reading of the Buddha aligns with phenomenology and embodied cognition: mind and body are deeply intertwined, and intense internal experiences shouldn't automatically be mistaken for external metaphysical objects."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Across religious traditions, mystics often warn against confusing altered states of consciousness with final spiritual liberation—a practical check similar to the Buddha's refusal to treat the immaterial states as the ultimate goal."
+    }
   ],
   "keyTakeaway": "The jhanas are not the destination—they steady the mind so you can clearly see body and mind as impermanent and interdependent, while avoiding getting sidetracked by metaphysical interpretations of the immaterial states or the rare state of cessation.",
   "diagram": {

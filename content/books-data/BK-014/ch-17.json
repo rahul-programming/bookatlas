@@ -29,11 +29,13 @@
   "crossStreamParallels": [
     {
       "stream": "Systems Thinking & Ecology",
-      "parallel": "Like an ecosystem where no species exists alone, the 24 conditions show that every event emerges from a web of mutual, reciprocal support rather than a single isolated cause."
+      "concept": "Comparative Parallel",
+      "relation": "Like an ecosystem where no species exists alone, the 24 conditions show that every event emerges from a web of mutual, reciprocal support rather than a single isolated cause."
     },
     {
       "stream": "Quantum / Process Philosophy",
-      "parallel": "Echoes Whitehead's process philosophy: reality is not permanent nouns colliding, but dynamic events handing patterns cleanly forward from moment to moment."
+      "concept": "Comparative Parallel",
+      "relation": "Echoes Whitehead's process philosophy: reality is not permanent nouns colliding, but dynamic events handing patterns cleanly forward from moment to moment."
     }
   ],
   "keyTakeaway": "Nothing exists alone or permanently: suffering spins through twelve mutually supporting links (3 rounds, 20 spokes), and stepping into the golden gap between feeling and craving lets the entire Wheel quiet down right here and now.",

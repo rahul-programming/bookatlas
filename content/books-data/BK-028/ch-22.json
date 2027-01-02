@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In everyday science, maps and models accurately predict how objects behave without claiming to be the whole moving mystery of reality itself—just like conventional truth.",
-    "Both Early Buddhism's raft simile and Mahayana's Heart Sutra agree that teachings are practical tools for freedom, never dogmas to cling to or fight over."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In everyday science, maps and models accurately predict how objects behave without claiming to be the whole moving mystery of reality itself—just like conventional truth."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Both Early Buddhism's raft simile and Mahayana's Heart Sutra agree that teachings are practical tools for freedom, never dogmas to cling to or fight over."
+    }
   ],
   "keyTakeaway": "Paradox in Buddhist texts is not meant to confuse us; it gently loosens our grip on fixed labels so we can use teachings as helpful tools while touching the fleeting, empty reality directly.",
   "diagram": {

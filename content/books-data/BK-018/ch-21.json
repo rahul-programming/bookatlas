@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Brasington's engineer-turned-retreatant path mirrors the spirit of empirical inquiry: observe carefully, check your results against reliable records, drop what adds unnecessary friction, and keep what genuinely works.",
-    "Across contemplative traditions worldwide, the goal of deep quiet is rarely escape from ordinary life—it is returning to daily relationships and responsibilities with steadier warmth and clearer eyes."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Brasington's engineer-turned-retreatant path mirrors the spirit of empirical inquiry: observe carefully, check your results against reliable records, drop what adds unnecessary friction, and keep what genuinely works."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Across contemplative traditions worldwide, the goal of deep quiet is rarely escape from ordinary life—it is returning to daily relationships and responsibilities with steadier warmth and clearer eyes."
+    }
   ],
   "keyTakeaway": "Deep meditation is neither mysterious nor reserved for superhumans: bring an honest, curious, relaxed mind, compare your own experience directly with the teachings, and let calm concentration serve everyday freedom.",
   "diagram": {

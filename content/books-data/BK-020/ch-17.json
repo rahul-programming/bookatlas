@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Music Theory & Instruments: Just as learning scales and rhythm lets a musician appreciate jazz, classical, and folk music alike, learning core mindfulness dimensions unlocks traditions from every culture."
+    {
+      "stream": "Music Theory & Instruments",
+      "concept": "Comparative Link",
+      "relation": "Just as learning scales and rhythm lets a musician appreciate jazz, classical, and folk music alike, learning core mindfulness dimensions unlocks traditions from every culture."
+    }
   ],
   "keyTakeaway": "Unified Mindfulness breaks meditation down into its basic building blocks—and uses accessible phone-based mini-retreats—so busy people can build deep, cross-tradition practice without leaving home.",
   "diagram": {

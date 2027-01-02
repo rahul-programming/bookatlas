@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Interfaith & Poetic Dialogue: Much like great anthologies of world wisdom, quoting novelists, nature poets, and mystics side by side softens rigid boundaries and honors truth wherever it speaks clearly."
+    {
+      "stream": "Interfaith & Poetic Dialogue",
+      "concept": "Comparative Link",
+      "relation": "Much like great anthologies of world wisdom, quoting novelists, nature poets, and mystics side by side softens rigid boundaries and honors truth wherever it speaks clearly."
+    }
   ],
   "keyTakeaway": "The voices credited here show that a path with heart draws strength from poets, storytellers, psychologists, and sages alike—inviting you to explore their original books whenever a single quoted line wakes something up in you.",
   "diagram": {

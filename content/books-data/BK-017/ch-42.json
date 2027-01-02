@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In Viktor Frankl's famous insight, between stimulus and response lies a small space—and in that space rests our power to choose our response and grow."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In Viktor Frankl's famous insight, between stimulus and response lies a small space—and in that space rests our power to choose our response and grow."
+    }
   ],
   "keyTakeaway": "Meditation will not erase your personality quirks, yet it gives you a spacious heart and the power to choose wisely instead of obeying old conditioning.",
   "diagram": {

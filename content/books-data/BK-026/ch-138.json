@@ -14,7 +14,13 @@
       "meaning": "Understanding that shows up naturally in your speech, patience, and daily decisions."
     }
   ],
-  "crossStreamParallels": "Companion books are like good trail markers: they do not walk the mountain for you, but they reassure you that the path ahead is clear and welcoming.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Companion books are like good trail markers: they do not walk the mountain for you, but they reassure you that the path ahead is clear and welcoming."
+    }
+  ],
   "keyTakeaway": "Pair simple reading with steady daily sitting—Bhante G.'s companion books are friendly guides back to your own direct awareness.",
   "diagram": {
     "type": "flow",

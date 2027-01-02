@@ -10,7 +10,13 @@
       "meaning": "The teaching explaining how suffering arises through linked causes and conditions—and ends when those conditions stop."
     }
   ],
-  "crossStreamParallels": "Naming a hindrance like doubt or desire is like turning on the porch light when you hear a noise—half the fear disappears right away.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Naming a hindrance like doubt or desire is like turning on the porch light when you hear a noise—half the fear disappears right away."
+    }
+  ],
   "keyTakeaway": "The D entries map both the core difficulties (defilements, doubt, desire, dukkha) and the steady Dhamma tools that dissolve them.",
   "diagram": {
     "type": "flow",

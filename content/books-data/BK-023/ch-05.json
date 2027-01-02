@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychology of Belonging: Modern research on social connection mirrors Salzberg's observation that feeling sharply cut off ('us vs. them') increases anxiety and suffering, while expanding empathy lowers fear and restores resilience."
+    {
+      "stream": "Psychology of Belonging",
+      "concept": "Comparative Link",
+      "relation": "Modern research on social connection mirrors Salzberg's observation that feeling sharply cut off ('us vs. them') increases anxiety and suffering, while expanding empathy lowers fear and restores resilience."
+    }
   ],
   "keyTakeaway": "Freedom begins the moment we stop living behind walls of 'us and them' and give ourselves—one small step at a time—to widening circles of mindfulness, wisdom, and lovingkindness.",
   "diagram": {

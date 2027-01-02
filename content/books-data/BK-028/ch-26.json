@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Ajahn Jumnien's Thai Forest instruction to rest in 'pure knowing' echoes Dzogchen's 'short moments, many times'—both emphasize stillness, non-striving, and direct contact with open awareness.",
-    "Douglas Harding's 'On Having No Head' and Ramana Maharshi's 'Who am I?' use non-Buddhist language to trigger the exact same insight as Buddhist not-self inquiry: looking for the seer reveals spacious emptiness."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Ajahn Jumnien's Thai Forest instruction to rest in 'pure knowing' echoes Dzogchen's 'short moments, many times'—both emphasize stillness, non-striving, and direct contact with open awareness."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Douglas Harding's 'On Having No Head' and Ramana Maharshi's 'Who am I?' use non-Buddhist language to trigger the exact same insight as Buddhist not-self inquiry: looking for the seer reveals spacious emptiness."
+    }
   ],
   "keyTakeaway": "Meditation on awareness needs no special setting—look softly toward knowing, notice its empty spaciousness in one glance, and rest there for short moments, many times, without forcing anything.",
   "diagram": {

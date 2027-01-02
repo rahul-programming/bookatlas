@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Self-Compassion & Moral Psychology: Discerning skillful vs. unskillful motivations without labeling oneself a 'bad person' mirrors modern psychology's focus on separating behavior/states from global self-worth.",
-    "Metacognition: Asking 'What is the attitude in the mind right now?' and noticing background moods parallels metacognitive awareness—stepping back to observe the lens through which we view reality."
+    {
+      "stream": "Self-Compassion & Moral Psychology",
+      "concept": "Comparative Link",
+      "relation": "Discerning skillful vs. unskillful motivations without labeling oneself a 'bad person' mirrors modern psychology's focus on separating behavior/states from global self-worth."
+    },
+    {
+      "stream": "Metacognition",
+      "concept": "Comparative Link",
+      "relation": "Asking 'What is the attitude in the mind right now?' and noticing background moods parallels metacognitive awareness—stepping back to observe the lens through which we view reality."
+    }
   ],
   "keyTakeaway": "Defilements and moods are passing visitors, not who you are; by kindly checking the mind's weather—noticing both when unwholesome states arise and when they are absent—you care for the garden of awareness without self-judgment.",
   "diagram": {

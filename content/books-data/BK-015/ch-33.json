@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Predictive-processing models in neuroscience echo the surprising discovery that perception is not a passive camera snapshot — our mind's expectations and investments actively shape what shows up.",
-    "Like discovering gravity beneath a falling apple, noticing consistent conditions underneath disappearing experiences turns a vague observation into a reliable practical law."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Predictive-processing models in neuroscience echo the surprising discovery that perception is not a passive camera snapshot — our mind's expectations and investments actively shape what shows up."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like discovering gravity beneath a falling apple, noticing consistent conditions underneath disappearing experiences turns a vague observation into a reliable practical law."
+    }
   ],
   "keyTakeaway": "Objects do not merely fade in meditation because everything changes; they fade because the very perception of solid 'things' depends on clinging and avijjā. Once you see that law firsthand, you can look directly at experience as empty and watch even stubborn pain soften into space.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "What Makes Perception Fade?",
       "caption": "Comparing surface explanations with the deeper insight of dependent arising",
-      "headers": ["Casual Assumption", "Closer Investigation"],
+      "headers": [
+        "Casual Assumption",
+        "Closer Investigation"
+      ],
       "rows": [
-        ["'Things fade because of impermanence'", "They fade specifically as clinging and avijjā drop"],
-        ["'Attention must have wandered away'", "With narrow focus, the object fades while you look right at it"],
-        ["'Equanimity reveals bare, solid reality'", "Without clinging, separate objects do not appear at all"],
-        ["'Cessation is the ultimate solid truth'", "Its real gift is understanding nothing exists independently"]
+        [
+          "'Things fade because of impermanence'",
+          "They fade specifically as clinging and avijjā drop"
+        ],
+        [
+          "'Attention must have wandered away'",
+          "With narrow focus, the object fades while you look right at it"
+        ],
+        [
+          "'Equanimity reveals bare, solid reality'",
+          "Without clinging, separate objects do not appear at all"
+        ],
+        [
+          "'Cessation is the ultimate solid truth'",
+          "Its real gift is understanding nothing exists independently"
+        ]
       ]
     }
   ],

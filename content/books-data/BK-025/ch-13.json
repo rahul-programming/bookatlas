@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Universal Mirror of Wisdom: Just as Dogen points to absolute freedom in the Zen cushion and the Upanishads tell of Nachiketa finding truth in a mirror, traditions everywhere agree the sacred is hidden right inside our own present awareness."
+    {
+      "stream": "Universal Mirror of Wisdom",
+      "concept": "Comparative Link",
+      "relation": "Just as Dogen points to absolute freedom in the Zen cushion and the Upanishads tell of Nachiketa finding truth in a mirror, traditions everywhere agree the sacred is hidden right inside our own present awareness."
+    }
   ],
   "keyTakeaway": "Awakening is not a rare privilege reserved for distant saints—even if the unknown feels startling at first, the One Who Knows already lives inside us, waiting behind the natural doorways of our own lives.",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Across world wisdom traditions, excessive self-centeredness is widely recognized as a root of conflict, while humility opens natural care for others."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Across world wisdom traditions, excessive self-centeredness is widely recognized as a root of conflict, while humility opens natural care for others."
+    }
   ],
   "keyTakeaway": "Selflessness does not erase your humanity; it loosens the habit of 'I, me, mine' so you meet life with ease and natural kindness.",
   "diagram": {

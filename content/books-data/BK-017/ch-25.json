@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In nervous-system regulation, moving from high-arousal excitement down to quiet, settled calm mirrors the shift from strong pleasant thrills to peaceful neutral feeling."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In nervous-system regulation, moving from high-arousal excitement down to quiet, settled calm mirrors the shift from strong pleasant thrills to peaceful neutral feeling."
+    }
   ],
   "keyTakeaway": "As concentration refines, the solid body reveals itself as shifting energy, and quiet neutral feelings turn out to be deeper and more satisfying than intense thrills.",
   "diagram": {

@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In modern resilience research, gentle humor helps regulate stress by stepping outside rigid catastrophe stories and reminding the mind that difficulty is not the whole picture."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In modern resilience research, gentle humor helps regulate stress by stepping outside rigid catastrophe stories and reminding the mind that difficulty is not the whole picture."
+    }
   ],
   "keyTakeaway": "Spiritual practice does not have to be solemn or heavy. A warm sense of humor opens breathing room around suffering and loosens the grip of self-importance.",
   "diagram": {

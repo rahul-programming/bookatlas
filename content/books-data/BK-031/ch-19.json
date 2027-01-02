@@ -22,7 +22,13 @@
       "meaning": "The truth that moods arise from changing causes and conditions, so they always fade on their own when you stop fighting them."
     }
   ],
-  "crossStreamParallels": "In cognitive behavioral therapy, checking the thoughts beneath sudden irritability—much like Bernhard's reflective investigation and grievance turnaround—helps separate raw emotion from hidden grief or unrealistic beliefs, easing the mood without self-blame.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive behavioral therapy, checking the thoughts beneath sudden irritability—much like Bernhard's reflective investigation and grievance turnaround—helps separate raw emotion from hidden grief or unrealistic beliefs, easing the mood without self-blame."
+    }
+  ],
   "keyTakeaway": "When a bad mood arrives, soften it by sparing others, dropping self-judgment, gently checking what lies underneath, and treating yourself kindly until the temporary visitor leaves.",
   "diagram": {
     "type": "flow",

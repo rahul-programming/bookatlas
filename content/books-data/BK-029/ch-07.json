@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Bhadda Kundalakesa and Nanduttara planting a rose-apple branch to invite public debate resembles medieval European scholars nailing theses to cathedral doors or traveling Socrates-style philosophers testing truth in open squares.",
-    "Siha's sudden breakthrough at the edge of despair echoes modern near-death research by Dr. Elisabeth Kübler-Ross, where total surrender at a life-or-death threshold unexpectedly opens profound peace and clarity."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Bhadda Kundalakesa and Nanduttara planting a rose-apple branch to invite public debate resembles medieval European scholars nailing theses to cathedral doors or traveling Socrates-style philosophers testing truth in open squares."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Siha's sudden breakthrough at the edge of despair echoes modern near-death research by Dr. Elisabeth Kübler-Ross, where total surrender at a life-or-death threshold unexpectedly opens profound peace and clarity."
+    }
   ],
   "keyTakeaway": "Freedom did not belong only to famous preachers or forest hermits—debaters, widows, ritualists, and restless beginners alike awakened the moment they looked plainly at change, stopped chasing approval, and let their hearts untie.",
   "diagram": {

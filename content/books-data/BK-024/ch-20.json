@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Apprenticeship and Mentorship: Echoes traditional craft guilds and clinical supervision, where tacit wisdom and blind spots are passed through close living relationship rather than books alone.",
-    "Attachment Theory (Psychology): Mirrors the 'secure base' concept—a reliable, non-judgmental teacher creates the safety needed to explore fear, release old defenses, and grow independent."
+    {
+      "stream": "Apprenticeship and Mentorship",
+      "concept": "Comparative Link",
+      "relation": "Echoes traditional craft guilds and clinical supervision, where tacit wisdom and blind spots are passed through close living relationship rather than books alone."
+    },
+    {
+      "stream": "Attachment Theory (Psychology)",
+      "concept": "Comparative Link",
+      "relation": "Mirrors the 'secure base' concept—a reliable, non-judgmental teacher creates the safety needed to explore fear, release old defenses, and grow independent."
+    }
   ],
   "keyTakeaway": "Spiritual growth unfolds through relationship, not rugged isolation: a wise teacher and lineage act as a compassionate mirror and steady balance, always pointing back toward your own freedom and joy.",
   "diagram": {

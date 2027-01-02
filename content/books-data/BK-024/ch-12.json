@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Somatic Psychology and Trauma Release: Expanding attention from repeating thoughts into physical tightness and buried emotion mirrors body-centered therapies that release stored tension and unprocessed grief.",
-    "Exposure and Imagery Rescripting: Acting in Imagination reflects modern clinical methods where safely visualizing a fear or intense feeling to completion reduces its grip and opens new perspectives."
+    {
+      "stream": "Somatic Psychology and Trauma Release",
+      "concept": "Comparative Link",
+      "relation": "Expanding attention from repeating thoughts into physical tightness and buried emotion mirrors body-centered therapies that release stored tension and unprocessed grief."
+    },
+    {
+      "stream": "Exposure and Imagery Rescripting",
+      "concept": "Comparative Link",
+      "relation": "Acting in Imagination reflects modern clinical methods where safely visualizing a fear or intense feeling to completion reduces its grip and opens new perspectives."
+    }
   ],
   "keyTakeaway": "When a painful thought, feeling, or sensation keeps returning, it is not a sign of failure—it is an insistent visitor asking for wider attention, honest feeling, warm acceptance, and patient investigation until it opens into our true nature.",
   "diagram": {

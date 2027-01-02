@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "The Buddha's simile of unestablished sunlight and Saint John of the Cross's invisible ray of pure contemplation describe the same quiet paradox: pure knowing lights everything up without needing to be seen as a separate object.",
-    "Orthodox Theravada's emphasis on impermanent consciousness and the Thai Forest / Mahayana view of luminous knowing converge when awareness is seen as a bridge made of the same light as the unconditioned."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "The Buddha's simile of unestablished sunlight and Saint John of the Cross's invisible ray of pure contemplation describe the same quiet paradox: pure knowing lights everything up without needing to be seen as a separate object."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Orthodox Theravada's emphasis on impermanent consciousness and the Thai Forest / Mahayana view of luminous knowing converge when awareness is seen as a bridge made of the same light as the unconditioned."
+    }
   ],
   "keyTakeaway": "Think of the knowing nature of mind like invisible sunlight filling deep space, and each thought or sensation like a brief meteor flash catching that light—both are made of the same clarity, making everyday life a doorway to peace.",
   "diagram": {

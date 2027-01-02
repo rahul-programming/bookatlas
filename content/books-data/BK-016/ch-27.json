@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Habit Loops & Urge Surfing: Watching tanha arise and pass without gratifying it mirrors modern addiction science's 'urge surfing'—proving cravings peak and fade on their own.",
-    "Perspective-Taking & Conflict Resolution: Asking 'How are they perceiving this?' and Bankei's 'Don't side with yourself' parallel cognitive reappraisal and empathy-based mediation."
+    {
+      "stream": "Habit Loops & Urge Surfing",
+      "concept": "Comparative Link",
+      "relation": "Watching tanha arise and pass without gratifying it mirrors modern addiction science's 'urge surfing'—proving cravings peak and fade on their own."
+    },
+    {
+      "stream": "Perspective-Taking & Conflict Resolution",
+      "concept": "Comparative Link",
+      "relation": "Asking 'How are they perceiving this?' and Bankei's 'Don't side with yourself' parallel cognitive reappraisal and empathy-based mediation."
+    }
   ],
   "keyTakeaway": "The wheel of suffering keeps spinning through conditioned reactions and distorted perceptions, yet mindfulness breaks the loop at contact, feeling, desire, or clinging—giving us the noble power to train how we see.",
   "diagram": {

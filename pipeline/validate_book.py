@@ -218,6 +218,14 @@ def validate_one(book_meta: dict, existing_state: dict) -> tuple[bool, list[str]
         for i, ex in enumerate(ch.get("exercises", []), start=1):
             if not isinstance(ex, dict) or not isinstance(ex.get("fullText"), str) or not ex.get("fullText", "").strip():
                 errors.append(f"{label}/exercise-{i}: missing non-empty string 'fullText'")
+        cp = ch.get("crossStreamParallels")
+        if cp is not None:
+            if not isinstance(cp, list):
+                errors.append(f"{label}/crossStreamParallels: must be a list of {{stream, concept, relation}} objects, got {type(cp).__name__}")
+            else:
+                for i, pr in enumerate(cp, start=1):
+                    if not isinstance(pr, dict) or not all(isinstance(pr.get(k), str) and pr.get(k, "").strip() for k in ("stream", "concept", "relation")):
+                        errors.append(f"{label}/crossStreamParallels[{i}]: must be an object with non-empty 'stream', 'concept', and 'relation'")
         style_errs, style_warns = validate_style(ch, label)
         errors.extend(style_errs)
         warnings.extend(style_warns)

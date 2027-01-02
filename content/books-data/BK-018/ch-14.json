@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In dream research and Tibetan dream yoga, practitioners use wake-induced lucid dreaming (WILD) to recognize how the mind constructs vivid realities—echoing Brasington's reading of the mind-made body.",
-    "Modern recovery and psychology metaphors mirror Eric Kolvig's 'sobering up' image: craving behaves like an intoxication that narrows perception, while clear mindfulness restores honest perspective."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In dream research and Tibetan dream yoga, practitioners use wake-induced lucid dreaming (WILD) to recognize how the mind constructs vivid realities—echoing Brasington's reading of the mind-made body."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern recovery and psychology metaphors mirror Eric Kolvig's 'sobering up' image: craving behaves like an intoxication that narrows perception, while clear mindfulness restores honest perspective."
+    }
   ],
   "keyTakeaway": "Rather than treating psychic powers as parlor tricks or literal superpowers, read them for their hints about perception and interconnectedness—and stay focused on the real goal: sobering up from the intoxicants of craving, becoming, and ignorance.",
   "diagram": {

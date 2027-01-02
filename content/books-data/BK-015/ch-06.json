@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes the pairing of reason and contemplation across traditions—from Madhyamaka debate to Christian contemplative prayer—where clear thinking clears the brush for direct knowing.",
-    "Parallels attachment theory's 'secure base': just as inner safety lets a child explore the world freely, the well-being of samadhi gives the heart confidence to let go of old clinging."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes the pairing of reason and contemplation across traditions—from Madhyamaka debate to Christian contemplative prayer—where clear thinking clears the brush for direct knowing."
+    },
+    {
+      "stream": "Parallels attachment theory's 'secure base'",
+      "concept": "Comparative Link",
+      "relation": "just as inner safety lets a child explore the world freely, the well-being of samadhi gives the heart confidence to let go of old clinging."
+    }
   ],
   "keyTakeaway": "Emptiness opens through three mutually supportive streams—inquiring into fabrication, clear analysis, and trusted intuition—while samadhi nourishes the whole journey by unifying body and mind in a warmth of well-being that makes letting go feel safe.",
   "diagram": {

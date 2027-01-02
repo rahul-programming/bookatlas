@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Clear Seeing Across Traditions: The Buddha's Kalama Sutra urging independent testing echoes Alcoholics Anonymous's 'fearless moral inventory' and the Grail legend's demand to keep asking whom spiritual power truly serves.",
-    "One Human Heart of Sinner and Sage: Zen master Hui Neng teaching that a single thought separates a sage from an ordinary person parallels Dogen's 'one continuous mistake' and Lou Andreas-Salome's view that greatness grows through human frailty."
+    {
+      "stream": "Clear Seeing Across Traditions",
+      "concept": "Comparative Link",
+      "relation": "The Buddha's Kalama Sutra urging independent testing echoes Alcoholics Anonymous's 'fearless moral inventory' and the Grail legend's demand to keep asking whom spiritual power truly serves."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "One Human Heart of Sinner and Sage: Zen master Hui Neng teaching that a single thought separates a sage from an ordinary person parallels Dogen's 'one continuous mistake' and Lou Andreas-Salome's view that greatness grows through human frailty."
+    }
   ],
   "keyTakeaway": "Spiritual communities stay healthy not by pretending teachers are flawless, but by anchoring freedom in clear ethics, honest feedback, and discriminating wisdom that honors both our light and our human clay.",
   "diagram": {

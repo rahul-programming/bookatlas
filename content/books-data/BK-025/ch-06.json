@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In qualitative research, confidentiality lets participants drop polished facades and share authentic lived experience."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In qualitative research, confidentiality lets participants drop polished facades and share authentic lived experience."
+    }
   ],
   "keyTakeaway": "Nearly one hundred anonymous teachers, an eighty-year-old transcriber, gifted editors, a council of peers, and a loving family quietly built this book together.",
   "diagram": {

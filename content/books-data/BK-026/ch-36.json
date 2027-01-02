@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In medicine and troubleshooting alike, diagnosing the exact symptom and its fuel makes choosing a remedy much simpler."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In medicine and troubleshooting alike, diagnosing the exact symptom and its fuel makes choosing a remedy much simpler."
+    }
   ],
   "keyTakeaway": "Pause to identify which hindrance dominates, see what feeds it, and apply a targeted remedy right away.",
   "diagram": {

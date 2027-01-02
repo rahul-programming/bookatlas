@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Stimulation Withdrawal & Attention Restoration: Feeling exhausted at the start of a silent retreat mirrors the fatigue people experience when unplugging from constant digital stimulation before steadier natural energy returns.",
-    "Mindful Struggle & Growth Mindset: Viewing sleepiness and resistance as training grounds—like the butterfly strengthening its wings inside the cocoon—parallels modern resilience psychology."
+    {
+      "stream": "Stimulation Withdrawal & Attention Restoration",
+      "concept": "Comparative Link",
+      "relation": "Feeling exhausted at the start of a silent retreat mirrors the fatigue people experience when unplugging from constant digital stimulation before steadier natural energy returns."
+    },
+    {
+      "stream": "Mindful Struggle & Growth Mindset",
+      "concept": "Comparative Link",
+      "relation": "Viewing sleepiness and resistance as training grounds—like the butterfly strengthening its wings inside the cocoon—parallels modern resilience psychology."
+    }
   ],
   "keyTakeaway": "Sloth and torpor are not fixed traits or cozy excuses, just changing energy patterns and habits of pulling back; greet them calmly without fighting, brighten attention with clarity and movement, and prevent their return through arousal, endeavor, and exertion.",
   "diagram": {

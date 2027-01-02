@@ -14,7 +14,13 @@
       "meaning": "Looking honestly at thoughts and actions to learn from them instead of blaming yourself."
     }
   ],
-  "crossStreamParallels": "Stepping back from restlessness is like turning down a loud radio so you can finally hear someone speaking gently beside you.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Stepping back from restlessness is like turning down a loud radio so you can finally hear someone speaking gently beside you."
+    }
+  ],
   "keyTakeaway": "Honest reflection, right resolve, and cheerful renunciation quiet restlessness and support mastery of jhana.",
   "diagram": {
     "type": "flow",

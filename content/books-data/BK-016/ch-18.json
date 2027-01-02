@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Hedonic Adaptation: Vronsky's realization that getting what he wanted felt like a single grain of sand mirrors modern psychology's hedonic treadmill—desire promises lasting fulfillment that temporary pleasures cannot deliver.",
-    "Cue-Routine-Reward Loops: Understanding what triggers desire, how repeated thoughts deepen grooves, and how to prevent future arisings closely parallels behavioral habit-change frameworks."
+    {
+      "stream": "Hedonic Adaptation",
+      "concept": "Comparative Link",
+      "relation": "Vronsky's realization that getting what he wanted felt like a single grain of sand mirrors modern psychology's hedonic treadmill—desire promises lasting fulfillment that temporary pleasures cannot deliver."
+    },
+    {
+      "stream": "Cue-Routine-Reward Loops",
+      "concept": "Comparative Link",
+      "relation": "Understanding what triggers desire, how repeated thoughts deepen grooves, and how to prevent future arisings closely parallels behavioral habit-change frameworks."
+    }
   ],
   "keyTakeaway": "The fourth foundation turns Buddhist teachings from philosophy into direct seeing; by applying five clear steps to desire—recognizing its presence, savoring its absence, understanding its triggers, removing it with 'Mara, I see you,' and practicing prevention—you move from craving to freedom.",
   "diagram": {

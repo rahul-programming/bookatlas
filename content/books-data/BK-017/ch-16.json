@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Habit science describes a similar loop: first notice the cue and emotional state without judgment, then weaken unhelpful routines while reinforcing supportive ones."
+    {
+      "stream": "Habit science describes a similar loop",
+      "concept": "Comparative Link",
+      "relation": "first notice the cue and emotional state without judgment, then weaken unhelpful routines while reinforcing supportive ones."
+    }
   ],
   "keyTakeaway": "Training the heart begins with clear seeing—spotting which mental states bring suffering and which bring peace—and then applying the four great efforts with steady care.",
   "diagram": {

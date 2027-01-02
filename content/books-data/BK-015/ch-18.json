@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In contemplative neuroscience, researchers note that even when narrative 'me-thoughts' go quiet, a minimal bodily and perspective-based 'observer self' remains—matching Burbea's description of the subtle self-sense as awareness knowing phenomena.",
-    "In relational philosophy and physics, questioning whether time and isolated entities are independent containers mirrors Burbea's warning not to cling too tightly to a clockwork view of 'the self is a process.'"
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative neuroscience, researchers note that even when narrative 'me-thoughts' go quiet, a minimal bodily and perspective-based 'observer self' remains—matching Burbea's description of the subtle self-sense as awareness knowing phenomena."
+    },
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In relational philosophy and physics, questioning whether time and isolated entities are independent containers mirrors Burbea's warning not to cling too tightly to a clockwork view of 'the self is a process.'"
+    }
   ],
   "keyTakeaway": "Self and world inflate each other together, so softening how we see a situation eases self-building too. To unlock deeper freedom, we eventually look past tidy process-models—and start sensing the subtle, felt spectrum of self-sense that moves from heavy contraction all the way to the faintest observer.",
   "diagram": {

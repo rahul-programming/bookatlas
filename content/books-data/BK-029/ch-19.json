@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Just as a family songbook indexes beloved hymns by the singer or first line, this index invites readers to treat ancient poems as living companions you can revisit by name."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Just as a family songbook indexes beloved hymns by the singer or first line, this index invites readers to treat ancient poems as living companions you can revisit by name."
+    }
   ],
   "keyTakeaway": "The alphabetical poem index turns a rich anthology into an easy bedside companion, letting you return directly to any woman's voice or shared circle of nuns.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive & Habit Psychology: Parallels how automatic mental loops (cue, routine, mindset) drive daily reactions until mindful pausing creates room for conscious choice.",
-    "Nonviolent Ethics (Gandhi's Soul Force): Reflects Gandhi's conviction that steady inner integrity and refusal to dehumanize opponents carry transformative force far beyond external conflict."
+    {
+      "stream": "Cognitive & Habit Psychology",
+      "concept": "Comparative Link",
+      "relation": "Parallels how automatic mental loops (cue, routine, mindset) drive daily reactions until mindful pausing creates room for conscious choice."
+    },
+    {
+      "stream": "Nonviolent Ethics (Gandhi's Soul Force)",
+      "concept": "Comparative Link",
+      "relation": "Reflects Gandhi's conviction that steady inner integrity and refusal to dehumanize opponents carry transformative force far beyond external conflict."
+    }
   ],
   "keyTakeaway": "We cannot always change outer events or yesterday's harvest, but waking up to our intentions right now lets us plant seeds of clarity, forgiveness, and compassion that reshape our own hearts and ripple into the world.",
   "diagram": {

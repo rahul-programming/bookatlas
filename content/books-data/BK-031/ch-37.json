@@ -14,7 +14,13 @@
       "meaning": "Noticing uncomfortable sensations—like a pounding heart—with tenderness and gratitude for the body's ongoing effort."
     }
   ],
-  "crossStreamParallels": "Body-based gratitude practices counterbalance the 'body as adversary' mindset common in chronic pain, helping shift nervous-system tone from threat monitoring toward gentle curiosity and respect.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Body-based gratitude practices counterbalance the 'body as adversary' mindset common in chronic pain, helping shift nervous-system tone from threat monitoring toward gentle curiosity and respect."
+    }
+  ],
   "keyTakeaway": "Even when your body aches or falters, pausing to picture the vast, tireless work of your heart, lungs, blood vessels, and organs restores awe and softens frustration into care.",
   "diagram": {
     "type": "flow",

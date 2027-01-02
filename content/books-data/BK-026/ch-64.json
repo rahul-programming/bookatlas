@@ -14,7 +14,13 @@
       "meaning": "Comparing mental content to a broadcast signal and the open mind to the channel carrying it."
     }
   ],
-  "crossStreamParallels": "Like stepping back from individual paintings to admire the open gallery room holding them, attention widens from content to context.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like stepping back from individual paintings to admire the open gallery room holding them, attention widens from content to context."
+    }
+  ],
   "keyTakeaway": "In the base of infinite space, you shift attention from the mental signal to the open carrier wave—ignoring any faint tug of physical senses.",
   "diagram": {
     "type": "flow",

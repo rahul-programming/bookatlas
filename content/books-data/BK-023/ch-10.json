@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Practical Virtue Traditions: Emphasizing work, family, and service alongside inner joy echoes grounded philosophies everywhere that measure wisdom by how kindly we live."
+    {
+      "stream": "Practical Virtue Traditions",
+      "concept": "Comparative Link",
+      "relation": "Emphasizing work, family, and service alongside inner joy echoes grounded philosophies everywhere that measure wisdom by how kindly we live."
+    }
   ],
   "keyTakeaway": "Whether through stories, focused lovingkindness practice, or an anthology of teachers, Salzberg's books all invite us to bring a joyful, steady heart into work, family, and service.",
   "diagram": {

@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In contemplative ethics across traditions, examining intention before acting—rather than judging actions only after the fact—is the heart of practical wisdom."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative ethics across traditions, examining intention before acting—rather than judging actions only after the fact—is the heart of practical wisdom."
+    }
   ],
   "keyTakeaway": "Clear comprehension transforms mindfulness from passive presence into wise action by illuminating our motivations and turning calm inner awareness into a gift for the world.",
   "diagram": {

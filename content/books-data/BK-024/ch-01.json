@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Whole-Person Traditions: Just as modern depth psychology and contemplative traditions across the world aim to heal the split between mind, body, and spirit, Kornfield unites Buddhist mindfulness with compassionate Western psychology."
+    {
+      "stream": "Whole-Person Traditions",
+      "concept": "Comparative Link",
+      "relation": "Just as modern depth psychology and contemplative traditions across the world aim to heal the split between mind, body, and spirit, Kornfield unites Buddhist mindfulness with compassionate Western psychology."
+    }
   ],
   "keyTakeaway": "A Path with Heart welcomes us with warmth, humor, and rare honesty—reminding us that meditation and psychology belong together, and that spiritual life is meant to be lived inside our real, imperfect human story.",
   "diagram": {

@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychiatrist Mark Epstein famously echoed this bridge in Thoughts Without a Thinker, explaining that secure emotional development gives us the resilience required to explore emptiness safely."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Psychiatrist Mark Epstein famously echoed this bridge in Thoughts Without a Thinker, explaining that secure emotional development gives us the resilience required to explore emptiness safely."
+    }
   ],
   "keyTakeaway": "Western psychology's healthy ego and Buddhism's no-self are partners: accept all parts of yourself to grow steady, then watch them pass without claiming them as 'I.'",
   "diagram": {

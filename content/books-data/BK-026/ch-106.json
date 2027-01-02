@@ -14,7 +14,13 @@
       "meaning": "A feeling that is neither painful nor pleasant, present along with one-pointedness across the fourth jhana and all four aruppas."
     }
   ],
-  "crossStreamParallels": "Moving through the four aruppas is like keeping the exact same steady camera lens while aiming it at wider, quieter, and more refined horizons.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Moving through the four aruppas is like keeping the exact same steady camera lens while aiming it at wider, quieter, and more refined horizons."
+    }
+  ],
   "keyTakeaway": "All four immaterial jhanas share the same two factors as the fourth jhana—one-pointedness and neutral feeling—and climb higher simply by refining the object.",
   "diagram": {
     "type": "flow",
@@ -46,10 +52,22 @@
   "tables": [
     {
       "title": "Material Jhanas vs. Immaterial Aruppas",
-      "headers": ["Stage", "How You Advance", "Active Factors"],
+      "headers": [
+        "Stage",
+        "How You Advance",
+        "Active Factors"
+      ],
       "rows": [
-        ["1st to 4th Jhana", "Drop coarser jhanic factors", "Progressively narrows to two factors"],
-        ["4th Jhana & 4 Aruppas", "Shift to a subtler meditation object", "Same two: one-pointedness and neutral feeling"]
+        [
+          "1st to 4th Jhana",
+          "Drop coarser jhanic factors",
+          "Progressively narrows to two factors"
+        ],
+        [
+          "4th Jhana & 4 Aruppas",
+          "Shift to a subtler meditation object",
+          "Same two: one-pointedness and neutral feeling"
+        ]
       ]
     }
   ],

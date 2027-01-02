@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive psychology and flow-state research (such as Mihaly Csikszentmihalyi's work), deep focus requires balancing challenge with interest so boredom and anxiety both fade—closely echoing how vitakka, vicara, piti, and sukha work together to crowd out dullness and restlessness.",
-    "Naming inner resistance as 'Mara' mirrors modern mindfulness and Acceptance and Commitment Therapy (ACT) techniques of cognitive defusion, where labeling a thought as 'the inner judge' or 'just worry' creates breathing room instead of shame."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive psychology and flow-state research (such as Mihaly Csikszentmihalyi's work), deep focus requires balancing challenge with interest so boredom and anxiety both fade—closely echoing how vitakka, vicara, piti, and sukha work together to crowd out dullness and restlessness."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Naming inner resistance as 'Mara' mirrors modern mindfulness and Acceptance and Commitment Therapy (ACT) techniques of cognitive defusion, where labeling a thought as 'the inner judge' or 'just worry' creates breathing room instead of shame."
+    }
   ],
   "keyTakeaway": "Rather than fighting distractions through sheer willpower, you prepare for deep absorption by spotting Mara's disguises with mindfulness and patiently growing the five jhanic factors—aiming, sustaining, delight, contentment, and one-pointedness—until each hindrance naturally loses its grip.",
   "diagram": {

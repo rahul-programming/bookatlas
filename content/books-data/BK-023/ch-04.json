@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Ubuntu Philosophy: Just as Salzberg traces every page to a web of teachers and friends, the African idea of Ubuntu teaches that we become who we are through our relationships with others."
+    {
+      "stream": "Ubuntu Philosophy",
+      "concept": "Comparative Link",
+      "relation": "Just as Salzberg traces every page to a web of teachers and friends, the African idea of Ubuntu teaches that we become who we are through our relationships with others."
+    }
   ],
   "keyTakeaway": "Gratitude pulls us out of the myth that we do everything alone; every insight we treasure grew inside a web of teachers, friends, and shared service.",
   "diagram": {

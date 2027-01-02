@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "The Dhammapada tree-spirit lowering her raised hands and bringing her anger to the Buddha mirrors modern conflict resolution: pausing at the peak of justified fury to protect both yourself and the wider community.",
-    "Buddhism's selective use of tree and moon myths resembles how traditions everywhere borrow older folk symbols—keeping the beauty of the full moon and the blooming tree while redirecting their meaning toward inner clarity."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The Dhammapada tree-spirit lowering her raised hands and bringing her anger to the Buddha mirrors modern conflict resolution: pausing at the peak of justified fury to protect both yourself and the wider community."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Buddhism's selective use of tree and moon myths resembles how traditions everywhere borrow older folk symbols—keeping the beauty of the full moon and the blooming tree while redirecting their meaning toward inner clarity."
+    }
   ],
   "keyTakeaway": "Early Buddhist nuns borrowed India's oldest fertility trees and moon myths—not to celebrate the cycles of nature, but to picture a clear, genderless mind blazing like gold light and sailing free of eclipse.",
   "diagram": {

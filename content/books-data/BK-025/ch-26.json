@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Wilderness as Teacher: Just as the Buddha taught in the Deer Park, Moses wandered the desert, and Jesus returned to olive groves and seasides, every tradition draws clarity from the living natural world.",
-    "Long-View Stewardship: Native American planning 'unto the seventh generation' mirrors Oxford's 350-year oak grove planted by medieval builders for future repairs—wisdom thinking far beyond one lifetime."
+    {
+      "stream": "Wilderness as Teacher",
+      "concept": "Comparative Link",
+      "relation": "Just as the Buddha taught in the Deer Park, Moses wandered the desert, and Jesus returned to olive groves and seasides, every tradition draws clarity from the living natural world."
+    },
+    {
+      "stream": "Long-View Stewardship",
+      "concept": "Comparative Link",
+      "relation": "Native American planning 'unto the seventh generation' mirrors Oxford's 350-year oak grove planted by medieval builders for future repairs—wisdom thinking far beyond one lifetime."
+    }
   ],
   "keyTakeaway": "Awakening does not stop at our skin—it widens into joyful citizenship on earth, balancing stillness with steady small acts that honor every creature, river, and neighbor.",
   "diagram": {

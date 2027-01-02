@@ -10,7 +10,13 @@
       "meaning": "The earliest surviving collection of the Buddha's teachings, sampled in Bhikkhu Bodhi's anthology."
     }
   ],
-  "crossStreamParallels": "Reading good meditation books is like checking in with trusted trail buddies—they remind you of the landmarks, then send you back to walk the path yourself.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Reading good meditation books is like checking in with trusted trail buddies—they remind you of the landmarks, then send you back to walk the path yourself."
+    }
+  ],
   "keyTakeaway": "Pair your daily breath practice with clear, practical guides on mindfulness, loving-friendliness, jhana, and the Buddha's original discourses.",
   "diagram": {
     "type": "flow",

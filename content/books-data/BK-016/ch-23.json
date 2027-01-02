@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive Framing & Reappraisal: The blue heron vs. smoke detector story is a textbook illustration of how cognitive labels instantaneously flip emotional valence without any sensory change.",
-    "Physics & Systems Thinking: Just as a hillside dissolves into trees, cells, and molecules—and a storm has no entity apart from wind and rain—emergence explains how 'self' appears from dynamic parts."
+    {
+      "stream": "Cognitive Framing & Reappraisal",
+      "concept": "Comparative Link",
+      "relation": "The blue heron vs. smoke detector story is a textbook illustration of how cognitive labels instantaneously flip emotional valence without any sensory change."
+    },
+    {
+      "stream": "Physics & Systems Thinking",
+      "concept": "Comparative Link",
+      "relation": "Just as a hillside dissolves into trees, cells, and molecules—and a storm has no entity apart from wind and rain—emergence explains how 'self' appears from dynamic parts."
+    }
   ],
   "keyTakeaway": "By examining our experience as raw sensations, feeling tones, and labeling perceptions, we see through the illusion of solidity and static roles—discovering that 'self' is less like a fixed owner and more like a storm made of changing wind, rain, and light.",
   "diagram": {

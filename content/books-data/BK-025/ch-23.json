@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Grief as Sacred Opening: From Japanese Jizo rituals for 'water babies' to the black wall of the Vietnam Veterans Memorial and the San Quentin meeting between Tibetan monks and gospel singers, shared sorrow softens barriers and opens the heart across cultures.",
-    "Beyond Praise and Blame: Taoist nonjudgment, Zen teacher Ruth Denison naming her own exhaustion on stage, and Dr. V. S. Krishna proudly posting 'Failed, Calcutta Medical College' all show the same relief of stepping off the pedestal of perfection."
+    {
+      "stream": "Grief as Sacred Opening",
+      "concept": "Comparative Link",
+      "relation": "From Japanese Jizo rituals for 'water babies' to the black wall of the Vietnam Veterans Memorial and the San Quentin meeting between Tibetan monks and gospel singers, shared sorrow softens barriers and opens the heart across cultures."
+    },
+    {
+      "stream": "Beyond Praise and Blame",
+      "concept": "Comparative Link",
+      "relation": "Taoist nonjudgment, Zen teacher Ruth Denison naming her own exhaustion on stage, and Dr. V. S. Krishna proudly posting 'Failed, Calcutta Medical College' all show the same relief of stepping off the pedestal of perfection."
+    }
   ],
   "keyTakeaway": "Emotional awakening does not make us numb, flawless, or robotic; it gives us a heart wide enough to feel everything—tears, anger, quirks, and joy—while resting peacefully in ordinary perfection.",
   "diagram": {

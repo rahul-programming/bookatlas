@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "The five hindrances (lust, malice, laziness, anxiety, and doubt) read remarkably like a modern checklist of everyday mental friction and burnout.",
-    "Tracking real geography—Lumbini, Rajagaha, Savatthi, Vesali—grounds spiritual poetry in ordinary history, much like walking the streets behind a classic novel."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The five hindrances (lust, malice, laziness, anxiety, and doubt) read remarkably like a modern checklist of everyday mental friction and burnout."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Tracking real geography—Lumbini, Rajagaha, Savatthi, Vesali—grounds spiritual poetry in ordinary history, much like walking the streets behind a classic novel."
+    }
   ],
   "keyTakeaway": "This glossary bridges ancient language and lived human experience: its concepts map the mind's traps and freedoms, and its place names remind us the first Buddhist women walked real roads.",
   "diagram": {

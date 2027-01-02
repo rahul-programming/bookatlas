@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Just like returning to a favorite album reveals fresh melodies each year, revisiting a trusted teacher across both print and audio deepens what first landed on the page."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Just like returning to a favorite album reveals fresh melodies each year, revisiting a trusted teacher across both print and audio deepens what first landed on the page."
+    }
   ],
   "keyTakeaway": "Goldstein's wider library gives you both readable classics and step-by-step audio courses that reinforce the exact mindfulness framework taught in this book.",
   "diagram": {

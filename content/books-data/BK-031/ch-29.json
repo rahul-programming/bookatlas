@@ -22,7 +22,13 @@
       "meaning": "Concrete offers—such as running one errand or watching children for two hours—that caregivers are far more likely to accept than vague 'let me know' offers."
     }
   ],
-  "crossStreamParallels": "In family systems psychology, sustainable caregiving depends on shared role clarity, respite breaks, and outside social networks—preventing one partner's identity from shrinking entirely into the role of helper.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In family systems psychology, sustainable caregiving depends on shared role clarity, respite breaks, and outside social networks—preventing one partner's identity from shrinking entirely into the role of helper."
+    }
+  ],
   "keyTakeaway": "Protect caregivers from burnout by dividing tasks honestly, keeping old joys alive in adapted ways, encouraging solo fun, expressing specific gratitude, watching their health, and inviting friends to offer concrete help.",
   "diagram": {
     "type": "flow",

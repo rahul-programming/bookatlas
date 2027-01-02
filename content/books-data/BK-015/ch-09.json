@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science and philosophy of mind, the progression toward 'less fabrication' resembles dialing down predictive models and mental construction—letting raw experience feel lighter and less rigidly framed.",
-    "Spiritual traditions across East and West warn about mistaking peak states for final truth, echoing Burbea's warning that attachment to profound views is far subtler than attachment to pleasure."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science and philosophy of mind, the progression toward 'less fabrication' resembles dialing down predictive models and mental construction—letting raw experience feel lighter and less rigidly framed."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Spiritual traditions across East and West warn about mistaking peak states for final truth, echoing Burbea's warning that attachment to profound views is far subtler than attachment to pleasure."
+    }
   ],
   "keyTakeaway": "Samādhi and insight form a two-way street of letting go: insight unties knots to open calm, calm cushions and refines insight, and remembering that every peak state is still fabricated protects us from clinging to even the loftiest view.",
   "diagram": {

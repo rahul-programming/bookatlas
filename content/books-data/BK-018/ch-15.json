@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In positive psychology and neuroscience (Richard Davidson, Daniel Goleman), repeatedly cultivating wholesome states shifts baseline brain activity—paralleling the ancient Pali teaching that what you frequently dwell on shapes the mind.",
-    "In modern sports and skill coaching, 'learning by doing' with honest feedback and low expectations outperforms rigid perfectionism—just like Brasington's retreat advice on discovering jhanas."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In positive psychology and neuroscience (Richard Davidson, Daniel Goleman), repeatedly cultivating wholesome states shifts baseline brain activity—paralleling the ancient Pali teaching that what you frequently dwell on shapes the mind."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In modern sports and skill coaching, 'learning by doing' with honest feedback and low expectations outperforms rigid perfectionism—just like Brasington's retreat advice on discovering jhanas."
+    }
   ],
   "keyTakeaway": "Even apart from awakening, jhana practice builds a calmer, less reactive, more positive brain while giving you wholesome pleasure that undercuts craving—and it remains a realistic, learnable skill for ordinary practitioners who approach it without expectations.",
   "diagram": {

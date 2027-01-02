@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Craftsmanship & Mastery: Like Pablo Casals still refining his cello tone at ninety-three, mental clarity grows through steady, humble daily repetition rather than sudden perfection.",
-    "Stoic Philosophy: The Buddha's eight worldly winds mirror Epictetus's reminder to distinguish what is up to us (our attitude and ethics) from shifting external outcomes like praise or fortune."
+    {
+      "stream": "Craftsmanship & Mastery",
+      "concept": "Comparative Link",
+      "relation": "Like Pablo Casals still refining his cello tone at ninety-three, mental clarity grows through steady, humble daily repetition rather than sudden perfection."
+    },
+    {
+      "stream": "Stoic Philosophy",
+      "concept": "Comparative Link",
+      "relation": "The Buddha's eight worldly winds mirror Epictetus's reminder to distinguish what is up to us (our attitude and ethics) from shifting external outcomes like praise or fortune."
+    }
   ],
   "keyTakeaway": "Concentration grows gradually from ethical living, friendly awareness of thoughts, and trusting the ordinary knowing mind—ripening into equanimity that stays steady amid gain, loss, praise, and blame.",
   "diagram": {

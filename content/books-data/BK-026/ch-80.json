@@ -14,7 +14,13 @@
       "meaning": "Feeling the struggles of others in your heart and wanting kindly to ease their suffering."
     }
   ],
-  "crossStreamParallels": "Like turning down harsh static on a radio, dropping the urge to judge or punish leaves clear room for warm empathy to come through.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like turning down harsh static on a radio, dropping the urge to judge or punish leaves clear room for warm empathy to come through."
+    }
+  ],
   "keyTakeaway": "Letting go of cruelty frees you from fear and opens your heart naturally to compassion for every suffering being.",
   "diagram": {
     "type": "flow",

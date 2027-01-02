@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In habit science and sports psychology alike, sustainable progress depends less on bursts of willpower than on steady, warm-hearted consistency—the long-enduring mind.",
-    "Stoic meditations on impermanence echo Shabkar's meadow flower: remembering that life is brief sharpens appreciation and weakens petty clinging."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In habit science and sports psychology alike, sustainable progress depends less on bursts of willpower than on steady, warm-hearted consistency—the long-enduring mind."
+    },
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Stoic meditations on impermanence echo Shabkar's meadow flower: remembering that life is brief sharpens appreciation and weakens petty clinging."
+    }
   ],
   "keyTakeaway": "Ardency is not tense striving; it is warm, courageous persistence nourished by remembering how rare this practice is, how quickly everything changes, and how deeply our intentions matter.",
   "diagram": {

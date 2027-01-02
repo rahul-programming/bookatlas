@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Environmental psychology emphasizes that habits are sustained by daily cues, social circles, and repeated mental rehearsal—not just by momentary willpower."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Environmental psychology emphasizes that habits are sustained by daily cues, social circles, and repeated mental rehearsal—not just by momentary willpower."
+    }
   ],
   "keyTakeaway": "The hindrances thrive on unskillful actions, careless dwelling, poor influences, and toxic company; changing those inputs starves distractions at the root.",
   "diagram": {

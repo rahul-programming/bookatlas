@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In neuroscience, conscious experience is assembled from rapidly shifting brain waves and predictions rather than a single static snapshot."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "In neuroscience, conscious experience is assembled from rapidly shifting brain waves and predictions rather than a single static snapshot."
+    }
   ],
   "keyTakeaway": "Deep concentration turns impermanence from an everyday truism into direct seeing, loosening the urge to cling to passing moments.",
   "diagram": {

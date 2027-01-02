@@ -29,11 +29,13 @@
   "crossStreamParallels": [
     {
       "stream": "Advaita / Self-Inquiry",
-      "parallel": "Just as Chapter XX advises turning insight back onto the observing mind so 'only formations see formations,' self-inquiry strips away pride over spiritual experiences by questioning who claims them."
+      "concept": "Comparative Parallel",
+      "relation": "Just as Chapter XX advises turning insight back onto the observing mind so 'only formations see formations,' self-inquiry strips away pride over spiritual experiences by questioning who claims them."
     },
     {
       "stream": "Christian Contemplative Tradition",
-      "parallel": "Echoes John of the Cross's warning against clinging to 'spiritual consolations' (sweet feelings, lights, and raptures), reminding seekers that felt delight is not yet union or final maturity."
+      "concept": "Comparative Parallel",
+      "relation": "Echoes John of the Cross's warning against clinging to 'spiritual consolations' (sweet feelings, lights, and raptures), reminding seekers that felt delight is not yet union or final maturity."
     }
   ],
   "keyTakeaway": "Wonderful meditation experiences—light, joy, sharp clarity, deep calm—are normal milestones of ripening insight, not the finish line. The true path is the steady, humble seeing that notes even those peaks as impermanent, conditioned, and not-self, and keeps moving.",

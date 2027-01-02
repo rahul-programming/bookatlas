@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Relational psychology notes that holding loved ones with less possessiveness paradoxically deepens warmth, trust, and genuine freedom together.",
-    "Modern ecology echoes the reflection on the material body: every atom in our skin, breath, and bones circulates continuously between us and the wider earth."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Relational psychology notes that holding loved ones with less possessiveness paradoxically deepens warmth, trust, and genuine freedom together."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Modern ecology echoes the reflection on the material body: every atom in our skin, breath, and bones circulates continuously between us and the wider earth."
+    }
   ],
   "keyTakeaway": "Practicing anattā means gently learning to perceive experiences — from possessions and body sensations all the way to awareness and intention — as just happening rather than belonging to 'me.' When identification slides around like a kink in a carpet, there is no need to panic or chase it endlessly; noticing the relief of unhooking guides the way.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "From Clunky Belief to Agile Perception",
       "caption": "Replacing heavy self-talk with light meditative labels that keep up with experience",
-      "headers": ["Everyday Habit", "Agile Anattā Way of Looking"],
+      "headers": [
+        "Everyday Habit",
+        "Agile Anattā Way of Looking"
+      ],
       "rows": [
-        ["'My knee hurts'", "'Not me, not mine' / 'There is sensation'"],
-        ["'I am anxious right now'", "Hold the feeling lightly inside spacious awareness as 'not-self'"],
-        ["'I am the one watching'", "'There is knowing' — awareness just happening"],
-        ["'I shouldn't be clinging'", "View the clinging itself as 'not me, not mine'"]
+        [
+          "'My knee hurts'",
+          "'Not me, not mine' / 'There is sensation'"
+        ],
+        [
+          "'I am anxious right now'",
+          "Hold the feeling lightly inside spacious awareness as 'not-self'"
+        ],
+        [
+          "'I am the one watching'",
+          "'There is knowing' — awareness just happening"
+        ],
+        [
+          "'I shouldn't be clinging'",
+          "View the clinging itself as 'not me, not mine'"
+        ]
       ]
     }
   ],

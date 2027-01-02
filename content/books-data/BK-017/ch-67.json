@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Stoic thinkers practiced memento mori (remembering mortality) for the same reason: to shed petty distractions and act with clarity, presence, and courage right now."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Stoic thinkers practiced memento mori (remembering mortality) for the same reason: to shed petty distractions and act with clarity, presence, and courage right now."
+    }
   ],
   "keyTakeaway": "You do not have to wait for the end of life to prepare for it. Every painful knee, stressful moment, and difficult emotion is gentle training for meeting death with peace.",
   "diagram": {

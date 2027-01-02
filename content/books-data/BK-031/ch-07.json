@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In interdependence teachings across contemplative traditions and mutual-aid communities alike, giving and receiving form a single circle—allowing someone to help you honors our shared human need to care and be cared for."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In interdependence teachings across contemplative traditions and mutual-aid communities alike, giving and receiving form a single circle—allowing someone to help you honors our shared human need to care and be cared for."
+    }
   ],
   "keyTakeaway": "Asking for specific, manageable help is not an imposition; it is a kindness to yourself and a meaningful gift that lets loved ones turn their concern into action.",
   "diagram": {
@@ -54,10 +58,19 @@
     {
       "title": "Turning Hints Into Helpful Requests",
       "caption": "Clear wording makes it much easier for loved ones to say yes and follow through.",
-      "headers": ["Indirect or Vague", "Clear and Specific"],
+      "headers": [
+        "Indirect or Vague",
+        "Clear and Specific"
+      ],
       "rows": [
-        ["If only I knew someone to get my medicine.", "Can you pick up my prescription today? I am not well enough to go out."],
-        ["Could you help with laundry once in a while?", "Could you help me with my laundry every other week?"]
+        [
+          "If only I knew someone to get my medicine.",
+          "Can you pick up my prescription today? I am not well enough to go out."
+        ],
+        [
+          "Could you help with laundry once in a while?",
+          "Could you help me with my laundry every other week?"
+        ]
       ]
     }
   ],

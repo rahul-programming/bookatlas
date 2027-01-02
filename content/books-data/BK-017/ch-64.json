@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In workplace psychology, people who view their daily job as a calling—a way of contributing to others' well-being—report deeper meaning and resilience than those who see work only as a paycheck."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In workplace psychology, people who view their daily job as a calling—a way of contributing to others' well-being—report deeper meaning and resilience than those who see work only as a paycheck."
+    }
   ],
   "keyTakeaway": "Beyond avoiding harm, right livelihood is about how you show up: bring quiet goodwill and a spirit of service, and ordinary work becomes spiritual practice.",
   "diagram": {

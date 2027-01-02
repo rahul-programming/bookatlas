@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Wittgenstein's observation that the self is a 'shadow cast by grammar' mirrors how modern cognitive science sees the sense of 'I' as a useful narrative shortcut rather than a central brain boss.",
-    "The ultrasound story echoes modern physiology: vital organs run seamlessly on their own rhythms without needing a conscious manager."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Wittgenstein's observation that the self is a 'shadow cast by grammar' mirrors how modern cognitive science sees the sense of 'I' as a useful narrative shortcut rather than a central brain boss."
+    },
+    {
+      "stream": "The ultrasound story echoes modern physiology",
+      "concept": "Comparative Link",
+      "relation": "vital organs run seamlessly on their own rhythms without needing a conscious manager."
+    }
   ],
   "keyTakeaway": "When we test everyday ideas of 'I' against continuity, independence, control, and singleness, the solid self dissolves into changing body sensations, moods, and habits of language—making room for real curiosity.",
   "diagram": {

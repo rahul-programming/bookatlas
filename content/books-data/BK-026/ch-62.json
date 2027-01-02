@@ -14,7 +14,13 @@
       "meaning": "Impermanence (anicca), suffering (dukkha), and no-self (anatta)—seen vividly from the clarity of the fourth jhana."
     }
   ],
-  "crossStreamParallels": "Like clearing a telescope lens and steadying the tripod before studying distant stars, the fourth jhana stills the mind so insight becomes crystal clear.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like clearing a telescope lens and steadying the tripod before studying distant stars, the fourth jhana stills the mind so insight becomes crystal clear."
+    }
+  ],
   "keyTakeaway": "The fourth jhana brings total stillness beyond pleasure and pain, creating the ideal vantage point to see impermanence, suffering, and no-self directly.",
   "diagram": {
     "type": "flow",
@@ -41,12 +47,32 @@
   "tables": [
     {
       "title": "What Changes Across the Four Material Jhanas",
-      "headers": ["Jhana", "What Drops Away", "What Predominates"],
+      "headers": [
+        "Jhana",
+        "What Drops Away",
+        "What Predominates"
+      ],
       "rows": [
-        ["First", "Wandering thoughts, pain", "Joy, happiness, one-pointedness"],
-        ["Second", "Subtle breath & goodwill thoughts", "Joy with silence of concepts"],
-        ["Third", "Coarse rapture / excitement", "Refined full-body bliss"],
-        ["Fourth", "Bodily pleasure", "Equanimity and one-pointedness"]
+        [
+          "First",
+          "Wandering thoughts, pain",
+          "Joy, happiness, one-pointedness"
+        ],
+        [
+          "Second",
+          "Subtle breath & goodwill thoughts",
+          "Joy with silence of concepts"
+        ],
+        [
+          "Third",
+          "Coarse rapture / excitement",
+          "Refined full-body bliss"
+        ],
+        [
+          "Fourth",
+          "Bodily pleasure",
+          "Equanimity and one-pointedness"
+        ]
       ]
     }
   ],

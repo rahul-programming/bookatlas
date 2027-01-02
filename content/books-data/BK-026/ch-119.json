@@ -22,7 +22,13 @@
       "meaning": "Five practical skills: adverting, attaining, emerging, resolving, and reviewing."
     }
   ],
-  "crossStreamParallels": "A good glossary works like a trail map tucked in your pocket: you do not read it while climbing a cliff, but it keeps you oriented whenever a signpost looks unfamiliar.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "A good glossary works like a trail map tucked in your pocket: you do not read it while climbing a cliff, but it keeps you oriented whenever a signpost looks unfamiliar."
+    }
+  ],
   "keyTakeaway": "Every technical Pali word in meditation points back to something direct and ordinary—calm attention, honest noticing, and letting go of habits that cause pain.",
   "diagram": {
     "type": "flow",
@@ -54,11 +60,27 @@
   "tables": [
     {
       "title": "The Three Families of Jhana",
-      "headers": ["Category", "Focus", "Main Role"],
+      "headers": [
+        "Category",
+        "Focus",
+        "Main Role"
+      ],
       "rows": [
-        ["Fine-Material (1st–4th)", "Breath, metta, or kasina", "Calm mind and purify mindfulness"],
-        ["Immaterial (5th–8th)", "Pure concepts (space to subtle perception)", "Deepen stillness and peace"],
-        ["Supramundane", "Nibbana and the three marks", "Destroy the ten fetters permanently"]
+        [
+          "Fine-Material (1st–4th)",
+          "Breath, metta, or kasina",
+          "Calm mind and purify mindfulness"
+        ],
+        [
+          "Immaterial (5th–8th)",
+          "Pure concepts (space to subtle perception)",
+          "Deepen stillness and peace"
+        ],
+        [
+          "Supramundane",
+          "Nibbana and the three marks",
+          "Destroy the ten fetters permanently"
+        ]
       ]
     }
   ],

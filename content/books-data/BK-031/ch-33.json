@@ -18,7 +18,13 @@
       "meaning": "The natural, passing grief over real losses that softens with self-kindness, unlike the heavier misery created by fantasy."
     }
   ],
-  "crossStreamParallels": "Memory researchers call this the 'rosy retrospection' bias: the brain routinely fades mundane frustrations and magnifies pleasant highlights when recalling earlier years, tricking us into comparing a real today against an edited highlight reel.",
+  "crossStreamParallels": [
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Memory researchers call this the 'rosy retrospection' bias: the brain routinely fades mundane frustrations and magnifies pleasant highlights when recalling earlier years, tricking us into comparing a real today against an edited highlight reel."
+    }
+  ],
   "keyTakeaway": "Watch out for 'Good Old Days Syndrome'—no past era, friendship, or pre-illness life was ever purely perfect, and seeing memories clearly releases you from unnecessary misery in the present.",
   "diagram": {
     "type": "cycle",

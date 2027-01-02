@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Yale neuroscientist Judson Brewer's research on the default-mode network offers a biological echo of the Buddhist teaching that mental proliferation builds our sense of a separate ego.",
-    "The Tibetan image of a snake in a bamboo tube mirrors the psychology of growth transitions: once an old identity no longer fits, moving honestly through discomfort is the only path forward."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Yale neuroscientist Judson Brewer's research on the default-mode network offers a biological echo of the Buddhist teaching that mental proliferation builds our sense of a separate ego."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "The Tibetan image of a snake in a bamboo tube mirrors the psychology of growth transitions: once an old identity no longer fits, moving honestly through discomfort is the only path forward."
+    }
   ],
   "keyTakeaway": "Loving-kindness and vast awareness gently dissolve the walls around \"me,\" and when groundlessness stirs fear, staying mindful carries you through rather than back into old illusions.",
   "diagram": {

@@ -35,8 +35,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Classic Theravada Vipassana (Visuddhimagga): The progression from noticing arising, to riding arising-and-passing, to fascination with continuous passing echoes the classic stages of insight described in Southeast Asian meditation manuals.",
-    "Christian & Tibetan Mysticism: The discovery that emptiness births compassion—\"the touch of the void is Love Itself\"—parallels both Tibetan teachings uniting emptiness with bodhicitta and Western accounts of the dark night leading to divine union."
+    {
+      "stream": "Classic Theravada Vipassana (Visuddhimagga)",
+      "concept": "Comparative Link",
+      "relation": "The progression from noticing arising, to riding arising-and-passing, to fascination with continuous passing echoes the classic stages of insight described in Southeast Asian meditation manuals."
+    },
+    {
+      "stream": "Christian & Tibetan Mysticism",
+      "concept": "Comparative Link",
+      "relation": "The discovery that emptiness births compassion—\"the touch of the void is Love Itself\"—parallels both Tibetan teachings uniting emptiness with bodhicitta and Western accounts of the dark night leading to divine union."
+    }
   ],
   "keyTakeaway": "Training attention to catch ordinary endings (\"Gone\") balances our bias toward new beginnings, quietly points consciousness back to its formless Source, and turns vanishing into a surprising wellspring of relief, fulfillment, love, and deep emotional healing.",
   "diagram": {

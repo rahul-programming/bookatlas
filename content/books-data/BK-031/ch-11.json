@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Decision-fatigue research shows that constant high-stakes trade-offs drain the same mental battery as physical labor—confirming that honoring your limits is essential maintenance, not laziness."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Decision-fatigue research shows that constant high-stakes trade-offs drain the same mental battery as physical labor—confirming that honoring your limits is essential maintenance, not laziness."
+    }
   ],
   "keyTakeaway": "Chronic illness forces dozens of imperfect, tiring trade-offs every week; naming that invisible workload and pausing with mindfulness lets you choose with self-compassion rather than guilt.",
   "diagram": {
@@ -54,12 +58,32 @@
     {
       "title": "Common Tough Choices in Chronic Illness",
       "caption": "A glimpse at why managing ongoing health feels like an invisible full-time job.",
-      "headers": ["Area", "Option A", "Option B"],
+      "headers": [
+        "Area",
+        "Option A",
+        "Option B"
+      ],
       "rows": [
-        ["Privacy", "Share openly and risk awkwardness or lectures", "Stay private and risk isolation or misunderstanding"],
-        ["Energy Use", "Spend rare energy on chores that pile up", "Spend it on rest or something nourishing"],
-        ["Appearance", "Use makeup to lift spirits and hide exhaustion", "Let others see how worn down you really feel"],
-        ["Limits", "Play it safe to protect recovery", "Push knowingly for a rare, meaningful occasion"]
+        [
+          "Privacy",
+          "Share openly and risk awkwardness or lectures",
+          "Stay private and risk isolation or misunderstanding"
+        ],
+        [
+          "Energy Use",
+          "Spend rare energy on chores that pile up",
+          "Spend it on rest or something nourishing"
+        ],
+        [
+          "Appearance",
+          "Use makeup to lift spirits and hide exhaustion",
+          "Let others see how worn down you really feel"
+        ],
+        [
+          "Limits",
+          "Play it safe to protect recovery",
+          "Push knowingly for a rare, meaningful occasion"
+        ]
       ]
     }
   ],

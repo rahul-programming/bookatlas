@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In psychology, resilience research shows that years of small prosocial habits—honesty, kindness, patience—create an inner reserve that steadies us during extreme hardship."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In psychology, resilience research shows that years of small prosocial habits—honesty, kindness, patience—create an inner reserve that steadies us during extreme hardship."
+    }
   ],
   "keyTakeaway": "Spiritual grace is not reserved for the lucky or bestowed only from outside; it is the cumulative power of your own kindness, honesty, and steady practice carrying you forward.",
   "diagram": {

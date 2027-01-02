@@ -22,7 +22,13 @@
       "meaning": "Viewing something familiar—like a common backyard scrub jay—as if seeing it for the very first time so wonder returns."
     }
   ],
-  "crossStreamParallels": "Grief researchers describe 'dual process coping'—making space to mourn what was lost while also turning attention toward small, workable sources of meaning in present life.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Grief researchers describe 'dual process coping'—making space to mourn what was lost while also turning attention toward small, workable sources of meaning in present life."
+    }
+  ],
   "keyTakeaway": "When you catch yourself aching for your pre-illness life, shine kind awareness on the feeling, let it pass without judgment, and look for small, gentle substitutes within reach today.",
   "diagram": {
     "type": "cycle",

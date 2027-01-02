@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In acceptance and commitment therapy (ACT), welcoming difficult emotions rather than wrestling with them reduces suffering and opens room for meaningful action."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In acceptance and commitment therapy (ACT), welcoming difficult emotions rather than wrestling with them reduces suffering and opens room for meaningful action."
+    }
   ],
   "keyTakeaway": "The true spiritual path begins right where we stand: learning to bow respectfully to ordinary people, hard truths, and every passing guest of the heart until we discover that all life is workable.",
   "diagram": {

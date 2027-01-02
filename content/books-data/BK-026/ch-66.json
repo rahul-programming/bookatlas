@@ -10,7 +10,13 @@
       "meaning": "The eighth and subtlest mundane jhana, where gross perception stops while an ultra-faint awareness of the state remains."
     }
   ],
-  "crossStreamParallels": "In everyday life, trying too hard to fall asleep keeps you awake; here too, subtle striving blocks the deepest rest.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In everyday life, trying too hard to fall asleep keeps you awake; here too, subtle striving blocks the deepest rest."
+    }
+  ],
   "keyTakeaway": "The eighth jhana moves past even perceiving emptiness, requiring zero craving so ultra-subtle awareness can rest at the edge of non-perception.",
   "diagram": {
     "type": "flow",

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Taoist wisdom: Chuang Tzu's saying on anxiety and panic, and the Taoist phrase \"the ten thousand joys and the ten thousand sorrows,\" reinforce opening to the full spectrum of life.",
-    "Depth psychology: Acknowledging the hidden \"shadow side\" behind a polished self-image aligns Buddhist mindfulness with Jungian integration of disowned emotions."
+    {
+      "stream": "Taoist wisdom",
+      "concept": "Comparative Link",
+      "relation": "Chuang Tzu's saying on anxiety and panic, and the Taoist phrase \"the ten thousand joys and the ten thousand sorrows,\" reinforce opening to the full spectrum of life."
+    },
+    {
+      "stream": "Depth psychology",
+      "concept": "Comparative Link",
+      "relation": "Acknowledging the hidden \"shadow side\" behind a polished self-image aligns Buddhist mindfulness with Jungian integration of disowned emotions."
+    }
   ],
   "keyTakeaway": "Compassion is not something we force ourselves to manufacture; when we stop closing off from pain, vulnerability, and change, the heart's natural compassion flows into skillful action.",
   "diagram": {

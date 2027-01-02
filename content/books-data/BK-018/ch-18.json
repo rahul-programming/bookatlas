@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Brasington's potter-and-flywheel image captures how minimal cueing sustains flow in any skilled craft: you only nudge the system when momentum dips.",
-    "Seeing the whole clipboard instead of straining at its parts echoes the psychology of perceptual chunking, where relaxed mastery replaces effortful checking."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Brasington's potter-and-flywheel image captures how minimal cueing sustains flow in any skilled craft: you only nudge the system when momentum dips."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Seeing the whole clipboard instead of straining at its parts echoes the psychology of perceptual chunking, where relaxed mastery replaces effortful checking."
+    }
   ],
   "keyTakeaway": "Whether you build access concentration through the breath, wholehearted mettā, a slow body scan, or the inner nada sound, the secret is consistency without forcing—drop the scaffolding once the mind settles, then rest steadily on what is pleasant.",
   "diagram": {

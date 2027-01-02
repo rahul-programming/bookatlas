@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive psychology, 'cognitive defusion' mirrors seeing the rope instead of the snake: recognizing a frightening thought as a mental interpretation rather than an objective threat.",
-    "Marcus Aurelius and the Stoics regularly reflected on impermanence and the limits of external possessions, echoing the insight that clinging to changeable things creates unnecessary distress."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive psychology, 'cognitive defusion' mirrors seeing the rope instead of the snake: recognizing a frightening thought as a mental interpretation rather than an objective threat."
+    },
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Marcus Aurelius and the Stoics regularly reflected on impermanence and the limits of external possessions, echoing the insight that clinging to changeable things creates unnecessary distress."
+    }
   ],
   "keyTakeaway": "Concentration sharpens the mind like a pencil, but the real work is clear seeing—recognizing impermanence, unsatisfactoriness, and not-self until the heart naturally lets go of clinging, even to spiritual states.",
   "diagram": {

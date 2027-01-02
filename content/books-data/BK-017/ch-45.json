@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Quantum physics and process philosophy similarly describe the world less as a warehouse of solid nouns and more as an ongoing web of events and relationships."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Quantum physics and process philosophy similarly describe the world less as a warehouse of solid nouns and more as an ongoing web of events and relationships."
+    }
   ],
   "keyTakeaway": "Your 'self' is like the Big Dipper—a handy name for a shifting constellation of processes; use the label lightly without losing touch with the whole, living sky.",
   "diagram": {

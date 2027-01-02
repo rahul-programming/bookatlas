@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science, predictive processing similarly questions the passive 'mirror mind,' showing that perception is actively constructed rather than simply received.",
-    "In relational philosophy, subject and object are treated as co-arising aspects of one event instead of two isolated things bumping into each other."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, predictive processing similarly questions the passive 'mirror mind,' showing that perception is actively constructed rather than simply received."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In relational philosophy, subject and object are treated as co-arising aspects of one event instead of two isolated things bumping into each other."
+    }
   ],
   "keyTakeaway": "Views of mind as a clean mirror or a vast background source can calm the heart as stepping-stones, yet even awareness is empty because 'knowing' only ever arises together with a fabricated, empty 'known.'",
   "diagram": {
@@ -59,12 +67,32 @@
     {
       "title": "Common Views of Awareness",
       "caption": "What each perspective offers and where it remains incomplete",
-      "headers": ["View of Awareness", "What Helps", "Quiet Assumption Left Behind"],
+      "headers": [
+        "View of Awareness",
+        "What Helps",
+        "Quiet Assumption Left Behind"
+      ],
       "rows": [
-        ["Mind as a mirror", "Supports calm and non-reactivity toward passing experience", "Assumes an objective world and a purely passive mind"],
-        ["Vast awareness as source", "Opens spaciousness, ease, and equanimity", "Turns vastness into a solid background entity"],
-        ["Unfindable physical thing", "Breaks the habit of picturing mind inside the head", "Still allows belief in an invisible entity that knows"],
-        ["Knowing empty with the known", "Releases dualistic clinging to both subject and object", "Leaves no fixed ground to cling to"]
+        [
+          "Mind as a mirror",
+          "Supports calm and non-reactivity toward passing experience",
+          "Assumes an objective world and a purely passive mind"
+        ],
+        [
+          "Vast awareness as source",
+          "Opens spaciousness, ease, and equanimity",
+          "Turns vastness into a solid background entity"
+        ],
+        [
+          "Unfindable physical thing",
+          "Breaks the habit of picturing mind inside the head",
+          "Still allows belief in an invisible entity that knows"
+        ],
+        [
+          "Knowing empty with the known",
+          "Releases dualistic clinging to both subject and object",
+          "Leaves no fixed ground to cling to"
+        ]
       ]
     }
   ],

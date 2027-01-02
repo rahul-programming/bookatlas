@@ -22,7 +22,13 @@
       "meaning": "Keeping your mind open and curious rather than jumping to painful assumptions about other people's motives."
     }
   ],
-  "crossStreamParallels": "In mindfulness-based stress reduction (MBSR) and Acceptance and Commitment Therapy (ACT), cognitive defusion—labeling thoughts as passing events rather than defining the self—reliably reduces anxiety and emotional exhaustion.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In mindfulness-based stress reduction (MBSR) and Acceptance and Commitment Therapy (ACT), cognitive defusion—labeling thoughts as passing events rather than defining the self—reliably reduces anxiety and emotional exhaustion."
+    }
+  ],
   "keyTakeaway": "Whether healthy or ill, we suffer less when we release rigid job identities, return to the present with 'drop it,' depersonalize anxious feelings, live simply, stay open-minded, listen to our bodies, and treat ourselves with steady compassion.",
   "diagram": {
     "type": "cycle",

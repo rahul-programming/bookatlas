@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Taoist contemplative wisdom: The Tao Te Ching's line \"The secret waits for eyes unclouded by longing\" mirrors the Buddhist view that grasping distorts clear perception.",
-    "Modern habit psychology: Seeing how desire narrows attention and reinforces itself through craving parallels research on attentional bias and reward-loop conditioning."
+    {
+      "stream": "Taoist contemplative wisdom",
+      "concept": "Comparative Link",
+      "relation": "The Tao Te Ching's line \"The secret waits for eyes unclouded by longing\" mirrors the Buddhist view that grasping distorts clear perception."
+    },
+    {
+      "stream": "Modern habit psychology",
+      "concept": "Comparative Link",
+      "relation": "Seeing how desire narrows attention and reinforces itself through craving parallels research on attentional bias and reward-loop conditioning."
+    }
   ],
   "keyTakeaway": "The hindrances are not enemies to suppress or impulses to obey; they are fleeting patterns of energy that become our clearest teachers when we meet them with soft, curious mindfulness.",
   "diagram": {

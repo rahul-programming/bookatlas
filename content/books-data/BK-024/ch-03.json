@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Classic Stages of the Path: Like traditional pilgrimage guides and the hero's journey, this four-part roadmap moves from preparation and early trials toward community integration and mature wisdom.",
-    "Practice Paired with Reflection: Almost every chapter closes with a guided meditation, echoing contemplative traditions where teaching is always meant to be tested directly in quiet experience."
+    {
+      "stream": "Classic Stages of the Path",
+      "concept": "Comparative Link",
+      "relation": "Like traditional pilgrimage guides and the hero's journey, this four-part roadmap moves from preparation and early trials toward community integration and mature wisdom."
+    },
+    {
+      "stream": "Practice Paired with Reflection",
+      "concept": "Comparative Link",
+      "relation": "Almost every chapter closes with a guided meditation, echoing contemplative traditions where teaching is always meant to be tested directly in quiet experience."
+    }
   ],
   "keyTakeaway": "The four parts of A Path with Heart—Fundamentals, Promises and Perils, Widening Our Circle, and Spiritual Maturity—offer a complete, compassionate map that honors both quiet meditation and messy everyday life.",
   "diagram": {

@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Scientific Textbooks & Lab Manuals: Like a well-ordered science course, the book introduces shared vocabulary and basic measurement skills before tackling advanced phenomena."
+    {
+      "stream": "Scientific Textbooks & Lab Manuals",
+      "concept": "Comparative Link",
+      "relation": "Like a well-ordered science course, the book introduces shared vocabulary and basic measurement skills before tackling advanced phenomena."
+    }
   ],
   "keyTakeaway": "The book moves intentionally from Shinzen's story and basic attention skills into cross-cultural mysticism, deep purification, impermanence, no self, and the joy of returning to the Source.",
   "diagram": {

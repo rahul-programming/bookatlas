@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "No-Self Across East and West: Whether Buddhist texts compare experiences to bubbles on the Ganges, Jewish mystics urge us to become as nothing, or Christian mystic Bernadette Roberts feels her 'mine' give way to Christ, every tradition honors the freedom of stepping out of our own way.",
-    "Solitude as Shared Teacher: From Jesus praying in the desert to Huichol shaman Don Jose Rios returning to the mountains, silence in solitude is a universal training ground for listening beyond the mind."
+    {
+      "stream": "No-Self Across East and West",
+      "concept": "Comparative Link",
+      "relation": "Whether Buddhist texts compare experiences to bubbles on the Ganges, Jewish mystics urge us to become as nothing, or Christian mystic Bernadette Roberts feels her 'mine' give way to Christ, every tradition honors the freedom of stepping out of our own way."
+    },
+    {
+      "stream": "Solitude as Shared Teacher",
+      "concept": "Comparative Link",
+      "relation": "From Jesus praying in the desert to Huichol shaman Don Jose Rios returning to the mountains, silence in solitude is a universal training ground for listening beyond the mind."
+    }
   ],
   "keyTakeaway": "When we stop clinging to the idea of a solid, separate 'me,' life does not become cold or bleak—it opens into spaciousness, humor, and joyful freedom where the vast unknown feels like home.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Taoist philosophy echoes Goldstein's view of balanced openness through the phrase 'the ten thousand joys and the ten thousand sorrows,' encouraging us to welcome all of life without clinging.",
-    "Modern psychology's research on habit loops aligns with Goldstein's point that whatever state we rehearse—anger or kindness—grows stronger through repetition."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Taoist philosophy echoes Goldstein's view of balanced openness through the phrase 'the ten thousand joys and the ten thousand sorrows,' encouraging us to welcome all of life without clinging."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern psychology's research on habit loops aligns with Goldstein's point that whatever state we rehearse—anger or kindness—grows stronger through repetition."
+    }
   ],
   "keyTakeaway": "Lasting peace grows from honest vulnerability, quiet compassion, and everyday non-harming—starting with noticing our motives, caring for small creatures, and choosing gentler speech.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In social psychology, the 'fundamental attribution error' describes our bias toward blaming fixed personal traits while overlooking situational factors—directly paralleling Burbea's critique of blame as a shrunken view.",
-    "In systems thinking and relational therapy, conflict is examined as a feedback loop of mutual influences rather than one person's fault, echoing Burbea's picture of two people investigating the dynamics together."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In social psychology, the 'fundamental attribution error' describes our bias toward blaming fixed personal traits while overlooking situational factors—directly paralleling Burbea's critique of blame as a shrunken view."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In systems thinking and relational therapy, conflict is examined as a feedback loop of mutual influences rather than one person's fault, echoing Burbea's picture of two people investigating the dynamics together."
+    }
   ],
   "keyTakeaway": "Blame feels sharp because it isolates a solitary self and hides the wider web of causes. Widening your view to inner, outer, past, and present conditions dissolves rigid guilt into compassionate remorse, clarifies real responsibility, and lets you recognize your own way of looking as a powerful condition you can soften.",
   "diagram": {

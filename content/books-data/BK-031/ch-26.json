@@ -18,7 +18,13 @@
       "meaning": "Resting completely still for an hour or two during the day when symptoms prevent actual sleep, giving the body a much-needed pause."
     }
   ],
-  "crossStreamParallels": "In nervous system research, quiet stillness with closed eyes—often called non-sleep deep rest—lowers heart rate and eases fatigue even when the brain does not enter formal sleep cycles.",
+  "crossStreamParallels": [
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "In nervous system research, quiet stillness with closed eyes—often called non-sleep deep rest—lowers heart rate and eases fatigue even when the brain does not enter formal sleep cycles."
+    }
+  ],
   "keyTakeaway": "Release the guilt of breaking textbook sleep rules that were not written for your body; daytime naps, dimmed screens, and calm fake sleeping can all protect tomorrow's energy.",
   "diagram": {
     "type": "flow",

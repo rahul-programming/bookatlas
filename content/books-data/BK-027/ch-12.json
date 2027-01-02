@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern neuroscience and mindfulness-based stress reduction (MBSR) emphasize observing raw physical sensations and passing emotions without narrative commentary—echoing Bhante G.'s advice to freeze the mental projector frame before automatic reactions take over.",
-    "Stoic psychology teaches separating external events from our internal attitudes toward them, closely matching the Buddha's insight that painful or pleasant emotional feelings arise from our own mind state rather than from objects outside us."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern neuroscience and mindfulness-based stress reduction (MBSR) emphasize observing raw physical sensations and passing emotions without narrative commentary—echoing Bhante G.'s advice to freeze the mental projector frame before automatic reactions take over."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Stoic psychology teaches separating external events from our internal attitudes toward them, closely matching the Buddha's insight that painful or pleasant emotional feelings arise from our own mind state rather than from objects outside us."
+    }
   ],
   "keyTakeaway": "Happiness is hidden right inside your own mind: by keeping clear, moment-to-moment mindfulness across the body, feelings, mind, and thoughts, you see impermanence, let go of clinging, and ripen the quiet freedom of equanimity.",
   "diagram": {

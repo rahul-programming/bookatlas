@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Depth Psychology (Shadow Work): Directly parallels Carl Jung's insight that whatever we repress and refuse to acknowledge grows stronger in the unconscious shadow until integrated.",
-    "Systems Ecology: Just as pollution in one river or forest affects the whole biosphere, isolating personal pain or community conflict from spiritual awareness affects our entire inner ecosystem."
+    {
+      "stream": "Depth Psychology (Shadow Work)",
+      "concept": "Comparative Link",
+      "relation": "Directly parallels Carl Jung's insight that whatever we repress and refuse to acknowledge grows stronger in the unconscious shadow until integrated."
+    },
+    {
+      "stream": "Systems Ecology",
+      "concept": "Comparative Link",
+      "relation": "Just as pollution in one river or forest affects the whole biosphere, isolating personal pain or community conflict from spiritual awareness affects our entire inner ecosystem."
+    }
   ],
   "keyTakeaway": "True spirituality does not build cleaner walls to escape messy life; it gently dissolves the borders between sacred and ordinary until every feeling, relationship, wound, and daily chore is held with compassion.",
   "diagram": {

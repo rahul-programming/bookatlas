@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Self-Respect & Moral Agency: Reframing hiri and ottappa away from toxic guilt toward self-respect and wise concern for consequences aligns with healthy remorse in modern psychology.",
-    "Mindful Attention vs. Inquiry: Pairing bare attention with clear comprehension mirrors reflective practice—moving from simply noticing data to asking what it means."
+    {
+      "stream": "Self-Respect & Moral Agency",
+      "concept": "Comparative Link",
+      "relation": "Reframing hiri and ottappa away from toxic guilt toward self-respect and wise concern for consequences aligns with healthy remorse in modern psychology."
+    },
+    {
+      "stream": "Mindful Attention vs. Inquiry",
+      "concept": "Comparative Link",
+      "relation": "Pairing bare attention with clear comprehension mirrors reflective practice—moving from simply noticing data to asking what it means."
+    }
   ],
   "keyTakeaway": "Mindfulness starts the cascade of all seven awakening factors; by combining steady, non-judging presence with wise moral remembering and clear comprehension, it turns ordinary moments into a springboard for insight.",
   "diagram": {

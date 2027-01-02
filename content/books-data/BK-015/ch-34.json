@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Astrophysics resonates with the afterglow insight of infinite space: the carbon, iron, and oxygen in human bodies, trees, and stars all share a single origin in ancient supernovas and the early universe.",
-    "Modern perception science similarly notes that everyday 'solid reality' is actively constructed by the brain rather than passively photographed."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Astrophysics resonates with the afterglow insight of infinite space: the carbon, iron, and oxygen in human bodies, trees, and stars all share a single origin in ancient supernovas and the early universe."
+    },
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Modern perception science similarly notes that everyday 'solid reality' is actively constructed by the brain rather than passively photographed."
+    }
   ],
   "keyTakeaway": "The eight jhānas trace a path of progressively less fabrication, not more. Emerging from formless states and watching perceptions fade reveals that ordinary solidity is constructed — opening the Middle Way between rigid existence and nihilism, where curiosity and warm balance matter more than chasing away discomfort.",
   "diagram": {
@@ -64,12 +72,32 @@
     {
       "title": "After-Effect Insights of the Formless Jhānas",
       "caption": "How emerging from a formless state reveals the fabricated nature of ordinary seeing",
-      "headers": ["Formless Jhāna", "What Stops Being Fabricated", "Typical Insight on Emerging"],
+      "headers": [
+        "Formless Jhāna",
+        "What Stops Being Fabricated",
+        "Typical Insight on Emerging"
+      ],
       "rows": [
-        ["Infinite Space (5th)", "Solidity and obstruction", "Things feel like space and solid at once; deep sense of material oneness"],
-        ["Infinite Consciousness (6th)", "Material separation", "Everything appears to share the nature of awareness"],
-        ["Nothingness (7th)", "Space and 'thing-ness'", "Things clearly appear yet lack the fixed reality usually ascribed to them"],
-        ["Neither Perception nor Non-Perception (8th)", "Conclusive object-perception", "Ordinary reality looks like just one fabricated realm of perception"]
+        [
+          "Infinite Space (5th)",
+          "Solidity and obstruction",
+          "Things feel like space and solid at once; deep sense of material oneness"
+        ],
+        [
+          "Infinite Consciousness (6th)",
+          "Material separation",
+          "Everything appears to share the nature of awareness"
+        ],
+        [
+          "Nothingness (7th)",
+          "Space and 'thing-ness'",
+          "Things clearly appear yet lack the fixed reality usually ascribed to them"
+        ],
+        [
+          "Neither Perception nor Non-Perception (8th)",
+          "Conclusive object-perception",
+          "Ordinary reality looks like just one fabricated realm of perception"
+        ]
       ]
     }
   ],

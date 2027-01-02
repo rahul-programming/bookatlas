@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Trauma-Informed Care: Mirrors modern neuroscience's recognition that unresolved trauma lives in the body and nervous system and heals best inside a safe, attuned human relationship.",
-    "Spiritual Bypassing: Directly echoes John Welwood's warning against using meditation ideals to sidestep grief, anger, addiction, or unfinished family business."
+    {
+      "stream": "Trauma-Informed Care",
+      "concept": "Comparative Link",
+      "relation": "Mirrors modern neuroscience's recognition that unresolved trauma lives in the body and nervous system and heals best inside a safe, attuned human relationship."
+    },
+    {
+      "stream": "Spiritual Bypassing",
+      "concept": "Comparative Link",
+      "relation": "Directly echoes John Welwood's warning against using meditation ideals to sidestep grief, anger, addiction, or unfinished family business."
+    }
   ],
   "keyTakeaway": "Meditation and psychotherapy are not rivals on higher and lower ladders; together they form complementary tools of awareness that heal old stories, free our capacity to love, and ground awakening in everyday life.",
   "diagram": {

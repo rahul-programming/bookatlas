@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes the principle of deliberate preparation before inquiry found in scientific and reflective traditions: steady the instrument before taking fine measurements.",
-    "Parallels William James's and modern psychology's view of flow and absorbed attention as trainable states that deepen clarity rather than mere escapes from reality."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes the principle of deliberate preparation before inquiry found in scientific and reflective traditions: steady the instrument before taking fine measurements."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Parallels William James's and modern psychology's view of flow and absorbed attention as trainable states that deepen clarity rather than mere escapes from reality."
+    }
   ],
   "keyTakeaway": "The jhānas are not mystical end-goals or monastic secrets; they are a practical staircase of calm, indistractable attention designed to prepare the mind for life-changing insight into dukkha.",
   "diagram": {

@@ -29,11 +29,13 @@
   "crossStreamParallels": [
     {
       "stream": "Bhakti / Devotional Yoga",
-      "parallel": "Just as Budddhānussati settles the mind through wholehearted remembrance of the Awakened One's qualities, smaraṇa and bhakti calm restlessness through loving recollection of the ideal."
+      "concept": "Comparative Parallel",
+      "relation": "Just as Budddhānussati settles the mind through wholehearted remembrance of the Awakened One's qualities, smaraṇa and bhakti calm restlessness through loving recollection of the ideal."
     },
     {
       "stream": "Christian Ignatian Examen",
-      "parallel": "Recollection of virtue and generosity mirrors the evening examen's gentle review of honest choices and acts of gratitude, building quiet humility rather than vanity."
+      "concept": "Comparative Parallel",
+      "relation": "Recollection of virtue and generosity mirrors the evening examen's gentle review of honest choices and acts of gratitude, building quiet humility rather than vanity."
     }
   ],
   "keyTakeaway": "Recollecting goodness—in the Buddha, the Dhamma, the Saṅgha, and in your own ethics, generosity, and noble qualities—clears greed, anger, and fear instantly, steadying the mind in warm, radiant access concentration.",

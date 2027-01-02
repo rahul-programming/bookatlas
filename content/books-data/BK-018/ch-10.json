@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive psychology and foraging ecology, Tinbergen's search image works like a perceptual heuristic: holding a flexible prototype helps you recognize subtle patterns efficiently without wasting mental bandwidth on perfectionism.",
-    "In biblical and classical scholarship, synonymous parallelism (repeating an idea with paired terms for emphasis) often tricks later readers into inventing artificial technical distinctions that the original speakers never intended."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive psychology and foraging ecology, Tinbergen's search image works like a perceptual heuristic: holding a flexible prototype helps you recognize subtle patterns efficiently without wasting mental bandwidth on perfectionism."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In biblical and classical scholarship, synonymous parallelism (repeating an idea with paired terms for emphasis) often tricks later readers into inventing artificial technical distinctions that the original speakers never intended."
+    }
   ],
   "keyTakeaway": "Hold the jhanas lightly as a practical search image, deepen them through longer access concentration rather than ego, and read vitakka and vicara in the early suttas for what they plainly meant: thinking is still present in the first jhana.",
   "diagram": {

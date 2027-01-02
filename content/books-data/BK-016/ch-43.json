@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Neuroscience distinguishes empathy fatigue (overwhelm from mirroring pain alone) from compassion (warm care paired with stability)—echoing the two wings of openness and equanimity.",
-    "Modern trauma-informed care mirrors the oxygen-mask rule: steady self-regulation lets helpers stay genuinely useful instead of getting pulled into the quicksand."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Neuroscience distinguishes empathy fatigue (overwhelm from mirroring pain alone) from compassion (warm care paired with stability)—echoing the two wings of openness and equanimity."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Modern trauma-informed care mirrors the oxygen-mask rule: steady self-regulation lets helpers stay genuinely useful instead of getting pulled into the quicksand."
+    }
   ],
   "keyTakeaway": "Compassion isn't distant pity or heroic perfection; it is the grounded courage to stay open to pain—ours and others'—and respond with wise, caring action.",
   "diagram": {

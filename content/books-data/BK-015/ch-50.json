@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Pragmatic psychology recognizes that even healthy beliefs and coping tools can become rigid if we start worshiping the tool instead of noticing how it serves wellbeing.",
-    "Non-dual traditions caution against demonizing everyday experience as 'fallen' or 'bad' while idealizing a pure beyond."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Pragmatic psychology recognizes that even healthy beliefs and coping tools can become rigid if we start worshiping the tool instead of noticing how it serves wellbeing."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Non-dual traditions caution against demonizing everyday experience as 'fallen' or 'bad' while idealizing a pure beyond."
+    }
   ],
   "keyTakeaway": "Cessation deepens freedom most when understood through dependent arising and fabrication — not chased as a trophy. By seeing that 'This,' 'That,' insight, and even ignorance itself are empty, we stop treating ordinary appearances as a mistake to erase.",
   "diagram": {

@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Dynamical Systems & Chaos Theory: Viewing jhanas as 'attractors' explains why people with completely different backgrounds—even curious children—settle into nearly identical states once concentration and mood align.",
-    "Clinical Psychology & Fear of the Unknown: Accidental 'void' experiences terrify retreatants mostly because they lack a map; naming and contextualizing the seventh jhana dissolves the panic completely."
+    {
+      "stream": "Dynamical Systems & Chaos Theory",
+      "concept": "Comparative Link",
+      "relation": "Viewing jhanas as 'attractors' explains why people with completely different backgrounds—even curious children—settle into nearly identical states once concentration and mood align."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Clinical Psychology & Fear of the Unknown: Accidental 'void' experiences terrify retreatants mostly because they lack a map; naming and contextualizing the seventh jhana dissolves the panic completely."
+    }
   ],
   "keyTakeaway": "The final immaterial jhanas strip away objects and labels altogether until you rest on the faintest edge of perception—yet even these lofty states are natural, learnable attractors of a concentrated human mind rather than distant miracles.",
   "diagram": {

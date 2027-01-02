@@ -14,7 +14,13 @@
       "meaning": "Stream-enterer, once-returner, never-returner, and arahant—each realized inside supramundane jhanic focus."
     }
   ],
-  "crossStreamParallels": "Mundane jhana is like mowing weeds so the lawn looks neat for a week; supramundane jhana pulls the weeds out by the roots so they never grow back.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Mundane jhana is like mowing weeds so the lawn looks neat for a week; supramundane jhana pulls the weeds out by the roots so they never grow back."
+    }
+  ],
   "keyTakeaway": "Every stage of awakening happens in supramundane jhana, which uproots hindrances and fetters instead of merely holding them quiet for a while.",
   "diagram": {
     "type": "timeline",
@@ -46,11 +52,27 @@
   "tables": [
     {
       "title": "Mundane vs. Supramundane Jhanas",
-      "headers": ["Feature", "Mundane Jhana", "Supramundane Jhana"],
+      "headers": [
+        "Feature",
+        "Mundane Jhana",
+        "Supramundane Jhana"
+      ],
       "rows": [
-        ["Hindrances", "Held at bay temporarily", "Destroyed at the root"],
-        ["Desire for Rebirth", "May still hope for higher planes", "Craving for any form is dismantled"],
-        ["Lasting Effect", "Fades once jhana ends", "Permanently shifts the mind toward freedom"]
+        [
+          "Hindrances",
+          "Held at bay temporarily",
+          "Destroyed at the root"
+        ],
+        [
+          "Desire for Rebirth",
+          "May still hope for higher planes",
+          "Craving for any form is dismantled"
+        ],
+        [
+          "Lasting Effect",
+          "Fades once jhana ends",
+          "Permanently shifts the mind toward freedom"
+        ]
       ]
     }
   ],

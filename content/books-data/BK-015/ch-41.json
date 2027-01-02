@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Restorative psychology and conflict resolution echo the shift from blaming a fixed ‘bad person’ to recognizing shared human needs and conditions.",
-    "Contemplative traditions across cultures describe a gradual widening from personal affection to objectless, universal love."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Restorative psychology and conflict resolution echo the shift from blaming a fixed ‘bad person’ to recognizing shared human needs and conditions."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Contemplative traditions across cultures describe a gradual widening from personal affection to objectless, universal love."
+    }
   ],
   "keyTakeaway": "Turning emptiness views gently toward both ourselves and others dissolves the solid targets that keep anger and separation alive. As perceptions lighten — from shared aggregates to Chandrakīrti’s three levels of compassion — love widens across a full, living spectrum without ever becoming cold or distant.",
   "diagram": {
@@ -59,11 +67,27 @@
     {
       "title": "Chandrakīrti’s Three Levels of Compassion",
       "caption": "How deepening views of emptiness reshape the object of compassion",
-      "headers": ["Level", "How the Other Is Seen", "Classic Image"],
+      "headers": [
+        "Level",
+        "How the Other Is Seen",
+        "Classic Image"
+      ],
       "rows": [
-        ["First Level", "Ordinary beings suffering through clinging and change", "Buckets turning on a waterwheel"],
-        ["Second Level", "Beings as fleeting, moment-to-moment processes", "A moon reflected in rippling water"],
-        ["Third Level", "Beings empty of separate, inherent existence", "Unfindable, infinite, full of the universe"]
+        [
+          "First Level",
+          "Ordinary beings suffering through clinging and change",
+          "Buckets turning on a waterwheel"
+        ],
+        [
+          "Second Level",
+          "Beings as fleeting, moment-to-moment processes",
+          "A moon reflected in rippling water"
+        ],
+        [
+          "Third Level",
+          "Beings empty of separate, inherent existence",
+          "Unfindable, infinite, full of the universe"
+        ]
       ]
     }
   ],

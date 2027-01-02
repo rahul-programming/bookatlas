@@ -905,14 +905,24 @@ export function BookReader({
               {activeChapter.crossStreamParallels && activeChapter.crossStreamParallels.length > 0 && (
                 <div style={{ marginTop: 22 }}>
                   <h3 style={{ fontSize: "1rem", marginBottom: 8 }}>Cross-Stream Parallels &amp; Contrasts</h3>
-                  {activeChapter.crossStreamParallels.map((pr, idx) => (
-                    <div key={idx} className="card-alt" style={{ marginBottom: 8 }}>
-                      <strong>
-                        {pr.stream} · {pr.concept}:
-                      </strong>{" "}
-                      <span style={{ fontSize: "0.88rem" }}>{pr.relation}</span>
-                    </div>
-                  ))}
+                  {(Array.isArray(activeChapter.crossStreamParallels)
+                    ? activeChapter.crossStreamParallels
+                    : [activeChapter.crossStreamParallels]
+                  ).map((pr: any, idx: number) =>
+                    typeof pr === "string" ? (
+                      <div key={idx} className="card-alt" style={{ marginBottom: 8 }}>
+                        <span style={{ fontSize: "0.88rem" }}>{pr}</span>
+                      </div>
+                    ) : (
+                      <div key={idx} className="card-alt" style={{ marginBottom: 8 }}>
+                        <strong>
+                          {pr.stream || "Cross-Stream"}
+                          {pr.concept ? ` · ${pr.concept}` : ""}:
+                        </strong>{" "}
+                        <span style={{ fontSize: "0.88rem" }}>{pr.relation || pr.parallel || ""}</span>
+                      </div>
+                    )
+                  )}
                 </div>
               )}
 

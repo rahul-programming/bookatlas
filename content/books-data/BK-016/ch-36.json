@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Behavioral economics and addiction research mirror the want–need–must-have ladder and salt-water metaphor: dopamine spikes anticipate reward, keeping us chasing hits that fade almost as soon as they arrive.",
-    "Wei Wu Wei's humorous goose metaphor aligns with contemporary psychology's insight that fighting an imagined fixed self often strengthens self-preoccupation rather than easing it."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Behavioral economics and addiction research mirror the want–need–must-have ladder and salt-water metaphor: dopamine spikes anticipate reward, keeping us chasing hits that fade almost as soon as they arrive."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Wei Wu Wei's humorous goose metaphor aligns with contemporary psychology's insight that fighting an imagined fixed self often strengthens self-preoccupation rather than easing it."
+    }
   ],
   "keyTakeaway": "Craving isn't a moral flaw to shame; it is a restless thirst wearing three faces—pleasure, becoming, and escape—that loosens its grip the moment we notice both its brief thrill and its lasting downside.",
   "diagram": {

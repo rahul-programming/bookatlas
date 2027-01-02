@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Self-compassion psychology shows that harsh self-criticism fuels stress, while inner warmth builds resilience and genuine empathy for others."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Self-compassion psychology shows that harsh self-criticism fuels stress, while inner warmth builds resilience and genuine empathy for others."
+    }
   ],
   "keyTakeaway": "Sincere metta crowds out the hindrances, heals anger, and starts at home—with warm, steady kindness toward yourself.",
   "diagram": {

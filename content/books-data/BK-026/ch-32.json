@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In habit-formation psychology, pairing a warm personal intention with a familiar anchor routine makes daily consistency far more resilient than willpower alone."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In habit-formation psychology, pairing a warm personal intention with a familiar anchor routine makes daily consistency far more resilient than willpower alone."
+    }
   ],
   "keyTakeaway": "Begin each day's sit with honest goodwill, glide gently into metta or the breath, and treat every setback as fuel for stronger mindfulness.",
   "diagram": {

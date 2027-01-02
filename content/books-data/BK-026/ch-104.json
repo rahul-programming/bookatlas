@@ -18,7 +18,13 @@
       "meaning": "The first stage of awakening, where doubt vanishes and the mind sees the truth of the Dhamma directly."
     }
   ],
-  "crossStreamParallels": "Trying to uproot deep habits outside jhana is like trying to weed a garden in the dark by debating about weeds; inside jhana, you see the sprout clearly and pull it right as it appears.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Trying to uproot deep habits outside jhana is like trying to weed a garden in the dark by debating about weeds; inside jhana, you see the sprout clearly and pull it right as it appears."
+    }
+  ],
   "keyTakeaway": "The fourth jhana is not a resting place to cling to—it is the bright, quiet workshop where you watch change live and burn away subtle defilements as they arise.",
   "diagram": {
     "type": "flow",
@@ -50,10 +56,22 @@
   "tables": [
     {
       "title": "Thinking After Jhana vs. Seeing Inside Jhana",
-      "headers": ["Approach", "When It Happens", "Result"],
+      "headers": [
+        "Approach",
+        "When It Happens",
+        "Result"
+      ],
       "rows": [
-        ["Reviewing Afterward", "Once jhana has already ended", "Helpful logic, but memory only"],
-        ["Seeing Live in Jhana", "Right while factors are active", "Direct uprooting of subtle defilements"]
+        [
+          "Reviewing Afterward",
+          "Once jhana has already ended",
+          "Helpful logic, but memory only"
+        ],
+        [
+          "Seeing Live in Jhana",
+          "Right while factors are active",
+          "Direct uprooting of subtle defilements"
+        ]
       ]
     }
   ],

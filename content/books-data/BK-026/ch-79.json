@@ -14,7 +14,13 @@
       "meaning": "Anger, pushing away, or harboring resentment toward yourself or others."
     }
   ],
-  "crossStreamParallels": "Like opening heavy blinds on a sunny morning, you do not have to manufacture daylight—simply removing what blocks it fills the room.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like opening heavy blinds on a sunny morning, you do not have to manufacture daylight—simply removing what blocks it fills the room."
+    }
+  ],
   "keyTakeaway": "Once you let go of exhausting anger and stop pushing things away, loving-friendliness flows in naturally and makes the whole world feel friendlier.",
   "diagram": {
     "type": "flow",

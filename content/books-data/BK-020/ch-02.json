@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Software & Product Craft: Just as living software goes through relentless iteration before shipping, contemplative frameworks evolve as teachers discover clearer metaphors and sharper explanations.",
-    "Oral Tradition to Written Text: Converting spontaneous retreat talks into structured chapters mirrors how ancient spiritual dialogues were carefully gathered, vetted, and ordered for future readers."
+    {
+      "stream": "Software & Product Craft",
+      "concept": "Comparative Link",
+      "relation": "Just as living software goes through relentless iteration before shipping, contemplative frameworks evolve as teachers discover clearer metaphors and sharper explanations."
+    },
+    {
+      "stream": "Oral Tradition to Written Text",
+      "concept": "Comparative Link",
+      "relation": "Converting spontaneous retreat talks into structured chapters mirrors how ancient spiritual dialogues were carefully gathered, vetted, and ordered for future readers."
+    }
   ],
   "keyTakeaway": "This book is the distilled result of nearly fifty hours of original talks, a yard-tall stack of transcripts, and a decade of refinement—built for curious practitioners ready to explore the deeper mechanics of meditation.",
   "diagram": {

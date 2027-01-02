@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science, 'affective valence' describes the same instant pleasant/unpleasant/neutral tag that Buddhist psychology calls feeling-tone and places right before craving or aversion.",
-    "Mindfulness-based stress reduction (MBSR) uses the exact same shift from 'pain stories' to raw sensory tone to reduce emotional reactivity to discomfort and noise."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, 'affective valence' describes the same instant pleasant/unpleasant/neutral tag that Buddhist psychology calls feeling-tone and places right before craving or aversion."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Mindfulness-based stress reduction (MBSR) uses the exact same shift from 'pain stories' to raw sensory tone to reduce emotional reactivity to discomfort and noise."
+    }
   ],
   "keyTakeaway": "Freedom comes not from pushing away difficult things or chasing pleasant ones, but from noticing feeling-tone clearly and releasing the habit of clinging right where it starts.",
   "diagram": {

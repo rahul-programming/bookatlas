@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Physiological relaxation acts as a buffer: when the body settles, reactive stress patterns lose their fuel."
+    {
+      "stream": "Physiological relaxation acts as a buffer",
+      "concept": "Comparative Link",
+      "relation": "when the body settles, reactive stress patterns lose their fuel."
+    }
   ],
   "keyTakeaway": "Tranquility grows from cool joy, quieting emotional fevers and bringing a steady sense of safety into both sitting and daily life.",
   "diagram": {

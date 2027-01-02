@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes the familiar adage attributed to St. Francis of Assisi: share your values by how you live first, and use words only when needed."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes the familiar adage attributed to St. Francis of Assisi: share your values by how you live first, and use words only when needed."
+    }
   ],
   "keyTakeaway": "The most persuasive way to share the Dharma is not through speeches or labels, but by embodying calm, loving presence and meeting people right where they are.",
   "diagram": {

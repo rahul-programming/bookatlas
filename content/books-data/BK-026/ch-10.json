@@ -14,7 +14,13 @@
       "meaning": "Mindless or numbed absorption that drifts toward sleepiness or reinforces clinging to a fixed self."
     }
   ],
-  "crossStreamParallels": "Like driving with cruise control while still watching the road, true focus keeps you alert—turning off awareness turns comfort into hazard.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like driving with cruise control while still watching the road, true focus keeps you alert—turning off awareness turns comfort into hazard."
+    }
+  ],
   "keyTakeaway": "Deep calm only becomes right concentration when it stays awake, aware of subtle feeling, and rooted in right understanding.",
   "diagram": {
     "type": "flow",
@@ -41,11 +47,27 @@
   "tables": [
     {
       "title": "Spotting the Difference",
-      "headers": ["Quality", "Right Concentration", "Wrong Concentration"],
+      "headers": [
+        "Quality",
+        "Right Concentration",
+        "Wrong Concentration"
+      ],
       "rows": [
-        ["Mindfulness", "Present and bright", "Absent or foggy"],
-        ["Feeling", "Subtle feeling remains", "Goes numb or blank"],
-        ["Direction", "Leads to clarity and letting go", "Feeds sleepiness or clinging"]
+        [
+          "Mindfulness",
+          "Present and bright",
+          "Absent or foggy"
+        ],
+        [
+          "Feeling",
+          "Subtle feeling remains",
+          "Goes numb or blank"
+        ],
+        [
+          "Direction",
+          "Leads to clarity and letting go",
+          "Feeds sleepiness or clinging"
+        ]
       ]
     }
   ],

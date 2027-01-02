@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Pajapati's 150-mile barefoot march echoes the long history of civil-rights and women's movements worldwide, where ordinary people change unjust doors simply by refusing to leave the threshold.",
-    "Vaddhesi's twenty-five years of dry struggle before her breakthrough mirrors contemplative accounts across Christian, Jewish, and Sufi traditions—reminding seekers that honest persistence outlasts slow seasons."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Pajapati's 150-mile barefoot march echoes the long history of civil-rights and women's movements worldwide, where ordinary people change unjust doors simply by refusing to leave the threshold."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Vaddhesi's twenty-five years of dry struggle before her breakthrough mirrors contemplative accounts across Christian, Jewish, and Sufi traditions—reminding seekers that honest persistence outlasts slow seasons."
+    }
   ],
   "keyTakeaway": "Mahapajapati Gotami turned personal grief and stubborn love into a sanctuary for hundreds of women—proving that the door to awakening stays open only when courageous hearts refuse to take no for an answer.",
   "diagram": {

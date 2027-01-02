@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Similar to athletic warm-up and cool-down routines, opening and closing meditation rituals reduce mental friction and help consolidate gains between sessions.",
-    "Brasington's pragmatic take on 'Jhāna Lite' parallels 'good enough' engineering: a reliable tool you actually use outperforms a theoretical ideal sitting on a shelf."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Similar to athletic warm-up and cool-down routines, opening and closing meditation rituals reduce mental friction and help consolidate gains between sessions."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Brasington's pragmatic take on 'Jhāna Lite' parallels 'good enough' engineering: a reliable tool you actually use outperforms a theoretical ideal sitting on a shelf."
+    }
   ],
   "keyTakeaway": "Rather than chasing an unreachable extreme of concentration, build the steady calm your life allows, frame every sit with a warm opening and reflective close, and anchor your breath attention gently at the nostrils.",
   "diagram": {

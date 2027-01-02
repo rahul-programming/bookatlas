@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Grouping poems by lived role—mothers, elders, friends, wanderers—echoes oral storytelling traditions worldwide, where wisdom is remembered through relatable characters rather than abstract theory."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Grouping poems by lived role—mothers, elders, friends, wanderers—echoes oral storytelling traditions worldwide, where wisdom is remembered through relatable characters rather than abstract theory."
+    }
   ],
   "keyTakeaway": "The book moves from the first ordained pioneers through the full spectrum of women's everyday roles toward nature, dialogue, and a living spiritual legacy.",
   "diagram": {

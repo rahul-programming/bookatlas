@@ -39,8 +39,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Shinzen compares Einstein's expansion of Newtonian physics to a future science-based Maitreya paradigm: startlingly new on the surface, yet harmonizing deeply with Gautama's classic discoveries upon closer dialogue.",
-    "He also links the Buddhist concept of trishna (grasping) and Zen kotei (fixation/coagulation) with physical concepts like viscosity, electrical resistance, entropy, and measurable neuroscientific 'stickiness' tied to the attentional blink."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Shinzen compares Einstein's expansion of Newtonian physics to a future science-based Maitreya paradigm: startlingly new on the surface, yet harmonizing deeply with Gautama's classic discoveries upon closer dialogue."
+    },
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "He also links the Buddhist concept of trishna (grasping) and Zen kotei (fixation/coagulation) with physical concepts like viscosity, electrical resistance, entropy, and measurable neuroscientific 'stickiness' tied to the attentional blink."
+    }
   ],
   "keyTakeaway": "Rather than treating enlightenment as frozen in the ancient past, Shinzen proposes that pairing contemplative mastery with future neuroscience could uncover how fixation works in the brain and safely clear what blocks our natural clarity—turning rare awakening into a widely accessible human capacity.",
   "diagram": {

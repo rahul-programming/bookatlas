@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In linguistics and cognitive science, relational framing shows that words and perceptions gain sharpness through contrast — a concept cannot stand in isolation without its paired boundary.",
-    "In mindfulness-based approaches to pain, separating raw sensation from the mental story of 'pain versus no-pain' loosens the cycle of tension and distress."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In linguistics and cognitive science, relational framing shows that words and perceptions gain sharpness through contrast — a concept cannot stand in isolation without its paired boundary."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In mindfulness-based approaches to pain, separating raw sensation from the mental story of 'pain versus no-pain' loosens the cycle of tension and distress."
+    }
   ],
   "keyTakeaway": "Dualities do not sit out there as hard, separate facts: clinging stretches smooth continua into stark opposites, and each pole only makes sense in mutual dependence on the other. Viewing them as empty loosens both suffering and rigid perception.",
   "diagram": {
@@ -59,10 +67,22 @@
     {
       "title": "Two Complementary Ways to See Dualities as Empty",
       "caption": "Moving from noticing exaggeration to seeing mutual dependence",
-      "headers": ["Lens", "Core Realization", "Helpful Tacit Subscript"],
+      "headers": [
+        "Lens",
+        "Core Realization",
+        "Helpful Tacit Subscript"
+      ],
       "rows": [
-        ["Fabricated Continuum", "Clinging stretches smooth degrees into stark, solid poles", "'Empty because exaggerated and artificially divided'"],
-        ["Mutual Dependence", "Opposites like long/short cannot even mean anything alone", "'Empty because arising in mutual dependence'"]
+        [
+          "Fabricated Continuum",
+          "Clinging stretches smooth degrees into stark, solid poles",
+          "'Empty because exaggerated and artificially divided'"
+        ],
+        [
+          "Mutual Dependence",
+          "Opposites like long/short cannot even mean anything alone",
+          "'Empty because arising in mutual dependence'"
+        ]
       ]
     }
   ],

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Ordinary Wisdom Across Traditions: From Tibetan yogis tossing dirt on a polished altar to Father Bede Griffiths urging a nun to simply be her unique self, spiritual maturity always circles back from grand ideals to humble authenticity.",
-    "Modern Psychology and Self-Acceptance: Dropping constant self-judgment mirrors therapeutic acceptance—the moment we stop trying to become an idealized stranger, genuine peace and kindness have room to grow."
+    {
+      "stream": "Ordinary Wisdom Across Traditions",
+      "concept": "Comparative Link",
+      "relation": "From Tibetan yogis tossing dirt on a polished altar to Father Bede Griffiths urging a nun to simply be her unique self, spiritual maturity always circles back from grand ideals to humble authenticity."
+    },
+    {
+      "stream": "Modern Psychology and Self-Acceptance",
+      "concept": "Comparative Link",
+      "relation": "Dropping constant self-judgment mirrors therapeutic acceptance—the moment we stop trying to become an idealized stranger, genuine peace and kindness have room to grow."
+    }
   ],
   "keyTakeaway": "Spiritual awakening does not require dramatic visions or distant pilgrimages; the gateless gate opens the moment we stop striving to be someone special and offer warm, curious love to this ordinary life right in front of us.",
   "diagram": {

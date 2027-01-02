@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Social psychology notes that attributing harshness to hidden circumstances rather than bad character reduces resentment and builds trust."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Social psychology notes that attributing harshness to hidden circumstances rather than bad character reduces resentment and builds trust."
+    }
   ],
   "keyTakeaway": "Steady, patient goodwill does not wait for immediate warmth back—and it often reveals hidden suffering we never would have known about.",
   "diagram": {

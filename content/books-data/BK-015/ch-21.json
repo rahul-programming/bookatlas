@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In film, twenty-four still frames per second blur into seamless motion — just as the mind 'joins the dots' between fleeting moments to feel a continuous self.",
-    "Astronomers and geologists who dwell in deep time often report the same gentle unburdening: everyday worries shrink in proportion without losing their tenderness."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In film, twenty-four still frames per second blur into seamless motion — just as the mind 'joins the dots' between fleeting moments to feel a continuous self."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Astronomers and geologists who dwell in deep time often report the same gentle unburdening: everyday worries shrink in proportion without losing their tenderness."
+    }
   ],
   "keyTakeaway": "Watching the impermanence of knowing itself reveals how much the solid self depends on 'joining the dots' across moments. Honoring the heart's tender feelings about loss and framing our brief life inside vast time both help unmoor experience into release, ease, and freedom.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "Common Myths vs. Real Purpose of Anicca Practice",
       "caption": "Keeping impermanence practice aimed at freedom rather than a new fixed belief",
-      "headers": ["Unhelpful Trap", "Liberating Purpose"],
+      "headers": [
+        "Unhelpful Trap",
+        "Liberating Purpose"
+      ],
       "rows": [
-        ["Hunting for indivisible atoms of sensation", "Letting go and tasting freedom right now"],
-        ["Proving 'pure flow' is ultimate reality", "Seeing how the mind fabricates continuity"],
-        ["Forcing perceptions to flicker faster", "Meeting change at whatever pace appears"],
-        ["Getting stuck in gloom or forced calm", "Noticing release, ease, and joyful unburdening"]
+        [
+          "Hunting for indivisible atoms of sensation",
+          "Letting go and tasting freedom right now"
+        ],
+        [
+          "Proving 'pure flow' is ultimate reality",
+          "Seeing how the mind fabricates continuity"
+        ],
+        [
+          "Forcing perceptions to flicker faster",
+          "Meeting change at whatever pace appears"
+        ],
+        [
+          "Getting stuck in gloom or forced calm",
+          "Noticing release, ease, and joyful unburdening"
+        ]
       ]
     }
   ],

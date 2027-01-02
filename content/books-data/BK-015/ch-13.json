@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In ACT (Acceptance and Commitment Therapy) and emotion-focused therapy, naming and separating blended emotions into manageable strands reduces emotional overwhelm in much the same way Burbea describes differentiating emotions.",
-    "In visual perception and cognitive science, the brain continuously interpolates between discrete snapshots to construct smooth continuity—mirroring Burbea's everyday 'dot-to-dot' metaphor for how solidity is fabricated."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In ACT (Acceptance and Commitment Therapy) and emotion-focused therapy, naming and separating blended emotions into manageable strands reduces emotional overwhelm in much the same way Burbea describes differentiating emotions."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In visual perception and cognitive science, the brain continuously interpolates between discrete snapshots to construct smooth continuity—mirroring Burbea's everyday 'dot-to-dot' metaphor for how solidity is fabricated."
+    }
   ],
   "keyTakeaway": "Basic mindfulness frees us not by achieving some exotic state, but by simplifying attention—feeling emotions and their simple vedanā in the body, and noticing the gaps between discrete moments—so that the mind fabricates a little less solidity and suffering.",
   "diagram": {

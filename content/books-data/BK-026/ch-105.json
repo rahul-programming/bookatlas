@@ -10,7 +10,13 @@
       "meaning": "Deep, formless states of concentration that are optional tools for extra calm and spiritual refinement."
     }
   ],
-  "crossStreamParallels": "Like scenic overlook trails off a main mountain highway, the immaterial jhanas offer breathtaking stillness even though the main road already leads home.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like scenic overlook trails off a main mountain highway, the immaterial jhanas offer breathtaking stillness even though the main road already leads home."
+    }
+  ],
   "keyTakeaway": "The immaterial jhanas deepen calm and insight, yet they remain optional—the Noble Eightfold Path alone is essential for liberation.",
   "diagram": {
     "type": "flow",

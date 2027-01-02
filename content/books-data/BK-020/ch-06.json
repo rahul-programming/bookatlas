@@ -39,8 +39,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Taoist neidan (distilled sensory essence transforming into qi vibrations and yin/yang pulsing space) mirrors the Buddhist experience of impermanence (anicca), showing how two very different cultural metaphors describe the same sensory unfolding.",
-    "Patanjali's unitive samadhi, Sufi fana', Kabbalistic bittul ha-yesh, and athletic 'the zone' (or Noh theater's 'Flower') all point to the same attentional shift: when awareness pours completely into experience without looping back into self-commentary, the separate observer vanishes."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Taoist neidan (distilled sensory essence transforming into qi vibrations and yin/yang pulsing space) mirrors the Buddhist experience of impermanence (anicca), showing how two very different cultural metaphors describe the same sensory unfolding."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Patanjali's unitive samadhi, Sufi fana', Kabbalistic bittul ha-yesh, and athletic 'the zone' (or Noh theater's 'Flower') all point to the same attentional shift: when awareness pours completely into experience without looping back into self-commentary, the separate observer vanishes."
+    }
   ],
   "keyTakeaway": "Enlightenment does not belong to any single religion or era; whether reached through monastic prayer, Sufi dancing, Taoist alchemy, yogic focus, shamanic ceremony, sports, or art, deep concentration and equanimity unlock a universal human capacity.",
   "diagram": {

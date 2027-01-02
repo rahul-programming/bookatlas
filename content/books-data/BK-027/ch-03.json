@@ -18,7 +18,13 @@
       "meaning": "A warm Buddhist custom of wishing that the goodwill and benefit of a helpful deed flow out to everyone connected with it."
     }
   ],
-  "crossStreamParallels": "In Buddhist practice—just as in healthy families, research teams, and community projects—gratitude keeps us humble and reminds us that our best work is always built on the quiet patience of others.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In Buddhist practice—just as in healthy families, research teams, and community projects—gratitude keeps us humble and reminds us that our best work is always built on the quiet patience of others."
+    }
+  ],
   "keyTakeaway": "This book began as spoken talks turned into print through friendship, careful editing, and patient community support—and Bhante opens by sharing its goodness with all who seek happiness.",
   "diagram": {
     "type": "timeline",

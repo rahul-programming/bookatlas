@@ -14,7 +14,13 @@
       "meaning": "Continuous moment-to-moment change visible across all five aggregates."
     }
   ],
-  "crossStreamParallels": "It is like sanding rough lumber down to a smooth plank: the sharpest splinters are gone, though a fine polish is still needed.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "It is like sanding rough lumber down to a smooth plank: the sharpest splinters are gone, though a fine polish is still needed."
+    }
+  ],
   "keyTakeaway": "At the once-returner stage, constant awareness of change clears away the heaviest forms of desire and anger, leaving only subtle traces behind.",
   "diagram": {
     "type": "flow",

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Just as a quiet room allows a musician to tune an instrument by hearing faint vibrations, the seclusion of the first jhana lets the mind notice subtle mental movements drowned out by daily noise.",
-    "In contemplative Christian prayer traditions, stepping away from outer distraction into an interior sanctuary of calm resembles the Buddha's description of the first jhana as a safe, fearless abiding."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Just as a quiet room allows a musician to tune an instrument by hearing faint vibrations, the seclusion of the first jhana lets the mind notice subtle mental movements drowned out by daily noise."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative Christian prayer traditions, stepping away from outer distraction into an interior sanctuary of calm resembles the Buddha's description of the first jhana as a safe, fearless abiding."
+    }
   ],
   "keyTakeaway": "The first jhana is a safe, restorative state of joy and steady focus born of seclusion from the hindrances; entered gently through balanced resolve, it serves as both a healing rest and a powerful foundation for liberating insight.",
   "diagram": {

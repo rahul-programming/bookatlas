@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Positive psychology's distinction between hedonic pleasure (short-lived sensory highs) and eudaimonic well-being (lasting fulfillment from inner growth) mirrors the Buddha's hierarchy from carnal to spiritual happiness.",
-    "Hedonic adaptation explains why both sensual thrills and early meditative rapture eventually lose their sparkle, nudging the mind toward steadier contentment and equanimity."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Positive psychology's distinction between hedonic pleasure (short-lived sensory highs) and eudaimonic well-being (lasting fulfillment from inner growth) mirrors the Buddha's hierarchy from carnal to spiritual happiness."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Hedonic adaptation explains why both sensual thrills and early meditative rapture eventually lose their sparkle, nudging the mind toward steadier contentment and equanimity."
+    }
   ],
   "keyTakeaway": "Spiritual life does not ask you to give up happiness; it invites you to trade fragile sensory thrills for steadily deeper, calmer, and freer kinds of joy—ending in the unshakable peace of letting go.",
   "diagram": {

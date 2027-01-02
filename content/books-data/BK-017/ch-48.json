@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In physics and systems thinking, a rainbow isn't an isolated object stored in the sky—it is a relationship of light, water droplets, and viewer, much like the Buddhist view of emptiness."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In physics and systems thinking, a rainbow isn't an isolated object stored in the sky—it is a relationship of light, water droplets, and viewer, much like the Buddhist view of emptiness."
+    }
   ],
   "keyTakeaway": "Drop the extra 'I' added to seeing, hearing, and thinking. Coming to zero does not erase your life—it removes separation and opens genuine connection with everything.",
   "diagram": {

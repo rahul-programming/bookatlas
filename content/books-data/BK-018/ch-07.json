@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychology & Emotional Regulation: The fourth jhana's shift from chasing pleasure to resting in quiet, neutral equanimity echoes modern therapeutic ideas of affective balance and non-reactive awareness.",
-    "Cognitive Science of Predictive Processing: Quieting the ego's habitual 'want vs. avoid' filter right after deep concentration parallels reducing self-referential bias so perception reflects actual sensory data more faithfully."
+    {
+      "stream": "Psychology & Emotional Regulation",
+      "concept": "Comparative Link",
+      "relation": "The fourth jhana's shift from chasing pleasure to resting in quiet, neutral equanimity echoes modern therapeutic ideas of affective balance and non-reactive awareness."
+    },
+    {
+      "stream": "Cognitive Science of Predictive Processing",
+      "concept": "Comparative Link",
+      "relation": "Quieting the ego's habitual 'want vs. avoid' filter right after deep concentration parallels reducing self-referential bias so perception reflects actual sensory data more faithfully."
+    }
   ],
   "keyTakeaway": "The fourth jhana teaches you to let go even of subtle pleasure and rest in awake, neutral quiet stillness—forging a steady, bright, and less self-centered mind that is finally ready to investigate reality clearly.",
   "diagram": {

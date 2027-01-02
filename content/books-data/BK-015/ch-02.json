@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive psychology distinguishes raw sensory input from the brain’s pattern-making and labels, echoing how the three beams only become a 'Z' in the perceiving mind.",
-    "Exposure and reframing work powerfully when a perceived threat turns out to be a false alarm rather than a real danger, much like discovering the tiger is a hologram."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Cognitive psychology distinguishes raw sensory input from the brain’s pattern-making and labels, echoing how the three beams only become a 'Z' in the perceiving mind."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Exposure and reframing work powerfully when a perceived threat turns out to be a false alarm rather than a real danger, much like discovering the tiger is a hologram."
+    }
   ],
   "keyTakeaway": "Suffering is powered by an automatic habit of taking ourselves and the world to be far more solid and independent than they really are. Just as recognizing a holographic tiger instantly dissolves panic, seeing the emptiness of what grips us loosens clinging right at its root.",
   "diagram": {
@@ -59,11 +67,27 @@
     {
       "title": "What Each Illustration Reveals — And Leaves Unexamined",
       "caption": "Three opening metaphors that gradually widen the lens of emptiness",
-      "headers": ["Illustration", "What It Clarifies", "What Remains Unexamined"],
+      "headers": [
+        "Illustration",
+        "What It Clarifies",
+        "What Remains Unexamined"
+      ],
       "rows": [
-        ["Burning wooden chair", "Labels like 'chair' depend on the mind's judgment", "The wood, fire, and ash still feel solidly real"],
-        ["Three beams forming a 'Z'", "Patterns and groupings exist only in perception", "The individual beams still seem independent"],
-        ["Holographic tiger", "Seeing an illusion collapses fear and clinging immediately", "Does not yet show how our own mind fabricates it"]
+        [
+          "Burning wooden chair",
+          "Labels like 'chair' depend on the mind's judgment",
+          "The wood, fire, and ash still feel solidly real"
+        ],
+        [
+          "Three beams forming a 'Z'",
+          "Patterns and groupings exist only in perception",
+          "The individual beams still seem independent"
+        ],
+        [
+          "Holographic tiger",
+          "Seeing an illusion collapses fear and clinging immediately",
+          "Does not yet show how our own mind fabricates it"
+        ]
       ]
     }
   ],

@@ -10,7 +10,13 @@
       "meaning": "Continuous, effortless balance in the fourth jhana, grounded in unified concentration rather than separate sense objects."
     }
   ],
-  "crossStreamParallels": "If everyday equanimity is stepping gently over individual waves, equanimity based on unity is floating on a completely still lake where no waves rise.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "If everyday equanimity is stepping gently over individual waves, equanimity based on unity is floating on a completely still lake where no waves rise."
+    }
+  ],
   "keyTakeaway": "In the fourth jhana, unified focus removes sensory pull so you can watch impermanence, suffering, and selflessness with calm, unbroken clarity.",
   "diagram": {
     "type": "flow",

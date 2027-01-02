@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Like a well-organized field guide for travelers, modular self-care lets you turn directly to the exact tool needed for today's weather instead of demanding linear perfection."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Like a well-organized field guide for travelers, modular self-care lets you turn directly to the exact tool needed for today's weather instead of demanding linear perfection."
+    }
   ],
   "keyTakeaway": "The book's eight parts cover daily skills, mindfulness, hard emotions, real-world challenges, loneliness, joy, and caregiver guidance in short, approachable chapters.",
   "diagram": {

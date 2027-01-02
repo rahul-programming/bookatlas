@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive behavioral therapy, catching 'mind reading' and catastrophizing early stops small misinterpretations from spiraling into distressing anxiety or conflict."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive behavioral therapy, catching 'mind reading' and catastrophizing early stops small misinterpretations from spiraling into distressing anxiety or conflict."
+    }
   ],
   "keyTakeaway": "Whenever a small thought feels urgent, obsessive, and totally consuming, label it 'yogi mind' and step back—perspective returns the moment identification loosens.",
   "diagram": {

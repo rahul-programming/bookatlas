@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Dilgo Khyentse Rinpoche's opening line—that clarity arises by itself when we leave things in simple ease—echoes the Daoist idea of wu wei, or effective action free from strain.",
-    "Modern athletic and musical coaching relies on the exact same principle as the lute simile: peak clarity comes from relaxed precision rather than clenched muscle force."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Dilgo Khyentse Rinpoche's opening line—that clarity arises by itself when we leave things in simple ease—echoes the Daoist idea of wu wei, or effective action free from strain."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern athletic and musical coaching relies on the exact same principle as the lute simile: peak clarity comes from relaxed precision rather than clenched muscle force."
+    }
   ],
   "keyTakeaway": "Concentration does not grow by forcing yourself harder or by giving up discipline—it blooms when you tune your effort like a lute, keep your intentions clean, and patiently warm the nest until stillness ripens on its own.",
   "diagram": {

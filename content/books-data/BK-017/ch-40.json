@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Behavioral addiction programs use 'urge surfing'—riding out cravings with calm observation until they peak and fade—mirroring Goldstein's advice to watch desire dissolve on its own."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Behavioral addiction programs use 'urge surfing'—riding out cravings with calm observation until they peak and fade—mirroring Goldstein's advice to watch desire dissolve on its own."
+    }
   ],
   "keyTakeaway": "You do not have to fulfill a craving to be free of it—watch desire steadily and feel the cool relief when it passes away by itself.",
   "diagram": {

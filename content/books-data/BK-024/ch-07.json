@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Christian Desert Fathers: The old abbot who lets a tired monk rest on his lap echoes Buddhist gentleness—showing that rest and compassion nourish discipline far better than harshness.",
-    "Nonviolent Social Action: Martin Luther King, Jr.'s 'Soul Force' mirrors taking the one seat in public life, standing firmly in dignity and love even in the face of severe suffering."
+    {
+      "stream": "Christian Desert Fathers",
+      "concept": "Comparative Link",
+      "relation": "The old abbot who lets a tired monk rest on his lap echoes Buddhist gentleness—showing that rest and compassion nourish discipline far better than harshness."
+    },
+    {
+      "stream": "Nonviolent Social Action",
+      "concept": "Comparative Link",
+      "relation": "Martin Luther King, Jr.'s 'Soul Force' mirrors taking the one seat in public life, standing firmly in dignity and love even in the face of severe suffering."
+    }
   ],
   "keyTakeaway": "Freedom grows through steady commitment: pick one honest practice that speaks to your heart, stay with it when discomfort visits, and trust that your own openness can hold the whole range of human life.",
   "diagram": {

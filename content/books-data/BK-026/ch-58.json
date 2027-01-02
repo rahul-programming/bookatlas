@@ -10,7 +10,13 @@
       "meaning": "Four progressive states of deep stillness that sit just beyond everyday sensory life while keeping a light link to it."
     }
   ],
-  "crossStreamParallels": "Just as athletes can build endurance through different training styles, contemplative paths recognize more than one route to clarity and freedom.",
+  "crossStreamParallels": [
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Just as athletes can build endurance through different training styles, contemplative paths recognize more than one route to clarity and freedom."
+    }
+  ],
   "keyTakeaway": "The four material jhanas sit just beyond ordinary sensing, though insight meditation alone can also carry some practitioners to liberation.",
   "diagram": {
     "type": "flow",

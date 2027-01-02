@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive-behavioral therapy, steady, non-reactive observation helps dissolve habitual mental loops by removing the fuel of automatic reaction."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive-behavioral therapy, steady, non-reactive observation helps dissolve habitual mental loops by removing the fuel of automatic reaction."
+    }
   ],
   "keyTakeaway": "Hindrances rarely vanish in a dramatic flash; they weaken gradually through ethical restraint, jhana, and steady, wordless awareness.",
   "diagram": {

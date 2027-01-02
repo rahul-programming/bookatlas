@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Like a scholar's open reading notebook, this bibliography weaves classical philology alongside feminist theology, archaeology, and living meditation teachers—showing how old texts come alive when many fields listen together."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a scholar's open reading notebook, this bibliography weaves classical philology alongside feminist theology, archaeology, and living meditation teachers—showing how old texts come alive when many fields listen together."
+    }
   ],
   "keyTakeaway": "This wide-ranging bibliography connects original Pali scriptures, landmark English translations, women's history, and modern practice books into a practical guide for lifelong exploration.",
   "diagram": {

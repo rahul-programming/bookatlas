@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Long-distance hikers learn to read trail markers without mistaking a scenic lookout for the summit—just as meditators notice bright or difficult stages without stopping there."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Long-distance hikers learn to read trail markers without mistaking a scenic lookout for the summit—just as meditators notice bright or difficult stages without stopping there."
+    }
   ],
   "keyTakeaway": "Meditation practice does not build freedom from scratch; it steadies the mind through joy, suffering, and deep balance until awareness opens to what has always been free.",
   "diagram": {

@@ -14,7 +14,13 @@
       "meaning": "Subtle meditative states whose starting focus is a pure concept rather than a physical sense object."
     }
   ],
-  "crossStreamParallels": "Like trying to describe the color blue or the taste of mango to someone who has never encountered it, mystical and contemplative traditions everywhere agree that language is a signpost, not the destination.",
+  "crossStreamParallels": [
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Like trying to describe the color blue or the taste of mango to someone who has never encountered it, mystical and contemplative traditions everywhere agree that language is a signpost, not the destination."
+    }
+  ],
   "keyTakeaway": "Words about deep jhana are only helpful metaphors; the states move progressively past ordinary sight, sound, and concepts into direct experience.",
   "diagram": {
     "type": "flow",

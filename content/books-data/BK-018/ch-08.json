@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Metacognition & Philosophy of Mind: The shift from the fifth to the sixth jhana mirrors metacognitive awareness—stepping back from the content of perception to observe the act of knowing itself.",
-    "Applied Performance Psychology: Deciding your insight practice before entering jhana matches 'implementation intentions' (pre-committing to a next action so you do not lose momentum during a crucial transition)."
+    {
+      "stream": "Metacognition & Philosophy of Mind",
+      "concept": "Comparative Link",
+      "relation": "The shift from the fifth to the sixth jhana mirrors metacognitive awareness—stepping back from the content of perception to observe the act of knowing itself."
+    },
+    {
+      "stream": "Applied Performance Psychology",
+      "concept": "Comparative Link",
+      "relation": "Deciding your insight practice before entering jhana matches 'implementation intentions' (pre-committing to a next action so you do not lose momentum during a crucial transition)."
+    }
   ],
   "keyTakeaway": "Deep concentration is a whetstone, not the destination: use the highest jhana you know to launch directly into planned insight practice, and when exploring the immaterial realms, let outward expansion reveal boundless space before turning awareness gently back upon itself.",
   "diagram": {

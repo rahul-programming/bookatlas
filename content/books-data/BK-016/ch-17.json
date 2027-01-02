@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychological Projection & Shadow Work: Recognizing that the traits we react to most strongly in others are often the ones we resist in ourselves mirrors Jungian shadow awareness and modern relational psychology.",
-    "Mindful Empathy & Compassion: Inferring others' inner states without catching their distress—and responding with mudita or compassion—aligns with contemporary research distinguishing empathic distress from grounded compassion."
+    {
+      "stream": "Psychological Projection & Shadow Work",
+      "concept": "Comparative Link",
+      "relation": "Recognizing that the traits we react to most strongly in others are often the ones we resist in ourselves mirrors Jungian shadow awareness and modern relational psychology."
+    },
+    {
+      "stream": "Mindful Empathy & Compassion",
+      "concept": "Comparative Link",
+      "relation": "Inferring others' inner states without catching their distress—and responding with mudita or compassion—aligns with contemporary research distinguishing empathic distress from grounded compassion."
+    }
   ],
   "keyTakeaway": "By observing feelings and mind states in both yourself and others, watching them arise and pass away, and resting in effortless bare knowing, you gradually abide independent—no longer clinging to anything in the world.",
   "diagram": {

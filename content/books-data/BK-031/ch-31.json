@@ -22,7 +22,13 @@
       "meaning": "A simple physical kindness—such as gently stroking one arm with the other hand—paired with comforting words during lonely moments."
     }
   ],
-  "crossStreamParallels": "Contemplative neuroscience shows that compassion practices like tonglen activate caregiving brain circuits associated with warmth and connection, easing the threat response linked to social isolation.",
+  "crossStreamParallels": [
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Contemplative neuroscience shows that compassion practices like tonglen activate caregiving brain circuits associated with warmth and connection, easing the threat response linked to social isolation."
+    }
+  ],
   "keyTakeaway": "When you investigate loneliness without self-blame, hold it with gentle self-compassion, and open to small wonders, creativity, and tonglen, being alone can gradually soften into peaceful, connected solitude.",
   "diagram": {
     "type": "cycle",

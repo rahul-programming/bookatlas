@@ -10,7 +10,13 @@
       "meaning": "The threshold state just before full jhana, where hindrances are held at bay while mindfulness builds strength."
     }
   ],
-  "crossStreamParallels": "Like a runner warming up and finding an easy stride before a sprint, access concentration builds stability before deep absorption.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a runner warming up and finding an easy stride before a sprint, access concentration builds stability before deep absorption."
+    }
+  ],
   "keyTakeaway": "Access concentration is the shaky-yet-promising doorway before jhana where mindfulness repeatedly puts the hindrances on hold until positive qualities flourish.",
   "diagram": {
     "type": "flow",

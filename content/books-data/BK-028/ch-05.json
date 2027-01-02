@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Like systems theory and ecology, the chariot analogy shows that what we call a separate 'thing' is actually a temporary arrangement of interdependent parts functioning together.",
-    "Modern mindfulness-based therapies (such as ACT and MBCT) mirror Armstrong's 'weather' metaphor by teaching people to relate to difficult thoughts and moods as passing mental events rather than fixed personal traits."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Like systems theory and ecology, the chariot analogy shows that what we call a separate 'thing' is actually a temporary arrangement of interdependent parts functioning together."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern mindfulness-based therapies (such as ACT and MBCT) mirror Armstrong's 'weather' metaphor by teaching people to relate to difficult thoughts and moods as passing mental events rather than fixed personal traits."
+    }
   ],
   "keyTakeaway": "Every piece of our experience—body, moods, and even bare knowing—follows natural laws outside our personal control; seeing them as changing parts of nature rather than 'me' brings deep relief and opens the door to peace.",
   "diagram": {

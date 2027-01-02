@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Many readers across spiritual traditions keep a single dog-eared anthology of foremothers or mystics as an invisible circle of support during solitary practice.",
-    "Diana Winston's honesty echoes modern historical scholarship in other religions: questioning patriarchal rules while still cherishing the liberating heart of a contemplative path."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Many readers across spiritual traditions keep a single dog-eared anthology of foremothers or mystics as an invisible circle of support during solitary practice."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Diana Winston's honesty echoes modern historical scholarship in other religions: questioning patriarchal rules while still cherishing the liberating heart of a contemplative path."
+    }
   ],
   "keyTakeaway": "By bringing the ancient nuns vividly to life, First Buddhist Women does more than repair history—it offers real spiritual companionship that can quietly reshape a reader's own life.",
   "diagram": {

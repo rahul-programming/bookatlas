@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Classic Threefold Path: This structure mirrors the traditional Buddhist training of steadiness (samadhi), transformative insight (panna), and compassionate living (sila), translated into warm everyday stories."
+    {
+      "stream": "Classic Threefold Path",
+      "concept": "Comparative Link",
+      "relation": "This structure mirrors the traditional Buddhist training of steadiness (samadhi), transformative insight (panna), and compassionate living (sila), translated into warm everyday stories."
+    }
   ],
   "keyTakeaway": "The book moves gently from building a friendly foundation in meditation, to transforming pain through openness and empathy, to living with patience, truth, and joyful compassion in the world.",
   "diagram": {

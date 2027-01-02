@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In Theravada (Mahasi Sayadaw), Thai Forest (Ajahn Maha Boowa), Tibetan Dzogchen (Mingyur Rinpoche), and Japanese Zen (Dōgen), awakening points beyond the six ordinary senses—even when teachers describe the presence or absence of subtle awareness differently.",
-    "Korean Zen master Chinul's 'sudden awakening, gradual cultivation' echoes early Buddhism's story of Kondañña, who saw the truth clearly at once yet kept practicing toward full liberation."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In Theravada (Mahasi Sayadaw), Thai Forest (Ajahn Maha Boowa), Tibetan Dzogchen (Mingyur Rinpoche), and Japanese Zen (Dōgen), awakening points beyond the six ordinary senses—even when teachers describe the presence or absence of subtle awareness differently."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Korean Zen master Chinul's 'sudden awakening, gradual cultivation' echoes early Buddhism's story of Kondañña, who saw the truth clearly at once yet kept practicing toward full liberation."
+    }
   ],
   "keyTakeaway": "Awakening arrives when right effort matures into effortless letting go; once the door opens, looking closely at everyday sounds, smells, and tastes shows us that the world we try to grip is already shifting and ungraspable.",
   "diagram": {

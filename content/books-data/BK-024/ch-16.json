@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Developmental Psychology: Echoes Erik Erikson's view that human maturity unfolds through distinct life stages, each carrying its own essential emotional and ethical task.",
-    "Natural Ecology and Systems Thinking: Reflects seasonal rhythms and equilibrium—periods of growth, rest, shedding, and renewal are all necessary parts of one living cycle."
+    {
+      "stream": "Developmental Psychology",
+      "concept": "Comparative Link",
+      "relation": "Echoes Erik Erikson's view that human maturity unfolds through distinct life stages, each carrying its own essential emotional and ethical task."
+    },
+    {
+      "stream": "Natural Ecology and Systems Thinking",
+      "concept": "Comparative Link",
+      "relation": "Reflects seasonal rhythms and equilibrium—periods of growth, rest, shedding, and renewal are all necessary parts of one living cycle."
+    }
   ],
   "keyTakeaway": "Spiritual growth is not a straight climb to permanent bliss, but a widening spiral that honors every season—joy and grief, solitude and service, beginnings and endings—as equal teachers on the path.",
   "diagram": {

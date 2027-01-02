@@ -14,7 +14,13 @@
       "meaning": "Friendly curiosity about what is happening right now, free from judgment."
     }
   ],
-  "crossStreamParallels": "Watching impermanence is like sitting by a river: you stop trying to freeze the water and learn to enjoy the flow.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Watching impermanence is like sitting by a river: you stop trying to freeze the water and learn to enjoy the flow."
+    }
+  ],
   "keyTakeaway": "Clear intentions, steady investigation, and direct seeing of impermanence gradually melt away ignorance and ill will.",
   "diagram": {
     "type": "flow",

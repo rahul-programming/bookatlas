@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In contemplative neuroscience, gradually expanding loving-kindness exercises show measurable shifts toward calm, openhearted attention."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative neuroscience, gradually expanding loving-kindness exercises show measurable shifts toward calm, openhearted attention."
+    }
   ],
   "keyTakeaway": "Move patiently from words to real people, to body warmth, and finally to pure wordless goodwill—let one chosen metta script soak deeply into the heart.",
   "diagram": {

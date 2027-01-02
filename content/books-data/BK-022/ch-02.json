@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Nonviolent Social Movements: Goldstein explicitly links mindful compassion without self-righteousness to Martin Luther King, Jr., Mahatma Gandhi, and Aung San Suu Kyi, showing how firm action for justice can stay free of personal hatred.",
-    "Radical Acceptance (ACT / DBT): Goldstein's turning point with fear—'If this fear is here for the rest of my life, it's okay'—mirrors modern therapy approaches that reduce suffering by dropping the fight against unwanted emotions."
+    {
+      "stream": "Nonviolent Social Movements",
+      "concept": "Comparative Link",
+      "relation": "Goldstein explicitly links mindful compassion without self-righteousness to Martin Luther King, Jr., Mahatma Gandhi, and Aung San Suu Kyi, showing how firm action for justice can stay free of personal hatred."
+    },
+    {
+      "stream": "Radical Acceptance (ACT / DBT)",
+      "concept": "Comparative Link",
+      "relation": "Goldstein's turning point with fear—'If this fear is here for the rest of my life, it's okay'—mirrors modern therapy approaches that reduce suffering by dropping the fight against unwanted emotions."
+    }
   ],
   "keyTakeaway": "Real peace does not wait for quiet surroundings or easy feelings; it grows when we plant the wish to help others, accept our own pain without bargaining, and meet conflict without slipping into self-righteous hatred.",
   "diagram": {

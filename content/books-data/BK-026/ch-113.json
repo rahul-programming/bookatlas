@@ -14,7 +14,13 @@
       "meaning": "A wisdom-led practitioner whose clear understanding breaks through doubt to direct, wordless insight."
     }
   ],
-  "crossStreamParallels": "Weakening doubt in jhana is like soaking a stubborn knot in warm water before untying it—the steady calm loosens what brute force could never break.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Weakening doubt in jhana is like soaking a stubborn knot in warm water before untying it—the steady calm loosens what brute force could never break."
+    }
+  ],
   "keyTakeaway": "Even if you are not a rare faith-follower or wisdom-follower, mundane jhana gives you a practical way to weaken doubt so mindfulness can uproot it permanently.",
   "diagram": {
     "type": "flow",
@@ -46,11 +52,27 @@
   "tables": [
     {
       "title": "Comparing Personality Types",
-      "headers": ["Type", "Main Strength", "Needs Mundane Jhana First?"],
+      "headers": [
+        "Type",
+        "Main Strength",
+        "Needs Mundane Jhana First?"
+      ],
       "rows": [
-        ["Faith-follower", "Deep trust in the Triple Gem", "No"],
-        ["Dhamma-follower", "Sharp wisdom and insight", "No"],
-        ["Most practitioners", "Steady, balanced training", "Yes, to weaken doubt"]
+        [
+          "Faith-follower",
+          "Deep trust in the Triple Gem",
+          "No"
+        ],
+        [
+          "Dhamma-follower",
+          "Sharp wisdom and insight",
+          "No"
+        ],
+        [
+          "Most practitioners",
+          "Steady, balanced training",
+          "Yes, to weaken doubt"
+        ]
       ]
     }
   ],

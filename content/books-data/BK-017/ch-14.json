@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Strengths-based coaching teaches the same practical wisdom: lasting excellence grows fastest when people lean into their core natural drive—vision, grit, devotion, or curiosity."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Strengths-based coaching teaches the same practical wisdom: lasting excellence grows fastest when people lean into their core natural drive—vision, grit, devotion, or curiosity."
+    }
   ],
   "keyTakeaway": "Spiritual practice runs on passion, not passivity; find which of the four strengths—zeal, energy, love of truth, or inquiry—already burns in you and practice from there.",
   "diagram": {

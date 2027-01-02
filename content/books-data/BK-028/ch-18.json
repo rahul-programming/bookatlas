@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Just as the Tao Te Ching warns that the Tao that can be spoken is not the eternal Tao, Buddhist teachers remind us that nibbāna transcends everyday words and dualities.",
-    "The sequence from concentration to disenchantment and freedom echoes contemplative traditions worldwide that discover deeper peace by releasing outward craving."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Just as the Tao Te Ching warns that the Tao that can be spoken is not the eternal Tao, Buddhist teachers remind us that nibbāna transcends everyday words and dualities."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "The sequence from concentration to disenchantment and freedom echoes contemplative traditions worldwide that discover deeper peace by releasing outward craving."
+    }
   ],
   "keyTakeaway": "True freedom unfolds gently—seeing clearly breaks the spell of chasing fleeting pleasure, craving fades into warm equanimity, and the stilling of appetite opens the door to cessation and the deathless.",
   "diagram": {

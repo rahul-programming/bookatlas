@@ -18,7 +18,13 @@
       "meaning": "Noticing the empty space left behind where no fixed \"self\" owns the coming and going of experience."
     }
   ],
-  "crossStreamParallels": "Like droplets vanishing on a sizzling skillet, each mental and physical moment pops, evaporates, and leaves nothing you can grab onto.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like droplets vanishing on a sizzling skillet, each mental and physical moment pops, evaporates, and leaves nothing you can grab onto."
+    }
+  ],
   "keyTakeaway": "Because even jhana fades, watching its loss reveals signlessness, non-stickiness, and voidness—humble, practical previews of deeper liberation.",
   "diagram": {
     "type": "flow",

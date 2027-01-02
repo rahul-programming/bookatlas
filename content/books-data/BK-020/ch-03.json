@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychology of Sub-Personalities: Viewing the self as a colony of active \"doings\" rather than one fixed noun echoes modern parts-based psychology and cognitive science.",
-    "Phenomenology: Separating direct sensory experience of space from physics and abstract math keeps spiritual inquiry grounded in what can actually be observed first-hand."
+    {
+      "stream": "Psychology of Sub-Personalities",
+      "concept": "Comparative Link",
+      "relation": "Viewing the self as a colony of active \"doings\" rather than one fixed noun echoes modern parts-based psychology and cognitive science."
+    },
+    {
+      "stream": "Phenomenology",
+      "concept": "Comparative Link",
+      "relation": "Separating direct sensory experience of space from physics and abstract math keeps spiritual inquiry grounded in what can actually be observed first-hand."
+    }
   ],
   "keyTakeaway": "By honoring both scientific precision and poetic dharma language—and giving clear definitions to everyday sensory words like See, Hear, Feel, Flow, Gone, and space—we can explore enlightenment with clarity and warmth.",
   "diagram": {

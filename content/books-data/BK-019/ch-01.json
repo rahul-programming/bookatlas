@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Virtue Ethics (Aristotle & Stoicism): Aligning daily conduct with kindness, honesty, and nonharming before expecting inner peace closely mirrors classical ethics, which holds that character and habit form the soil for a steady, flourishing mind.",
-    "Behavioral Psychology & Habit Loops: Viewing karma as everyday cause and effect parallels modern behavioral science, showing that repeated thoughts and actions reinforce emotional climates and future responses."
+    {
+      "stream": "Virtue Ethics (Aristotle & Stoicism)",
+      "concept": "Comparative Link",
+      "relation": "Aligning daily conduct with kindness, honesty, and nonharming before expecting inner peace closely mirrors classical ethics, which holds that character and habit form the soil for a steady, flourishing mind."
+    },
+    {
+      "stream": "Behavioral Psychology & Habit Loops",
+      "concept": "Comparative Link",
+      "relation": "Viewing karma as everyday cause and effect parallels modern behavioral science, showing that repeated thoughts and actions reinforce emotional climates and future responses."
+    }
   ],
   "keyTakeaway": "Awakening does not begin with exotic states or blind belief; it begins by asking what truly matters, owning how our actions shape our lives, and grounding meditation in simple kindness and nonharming.",
   "diagram": {

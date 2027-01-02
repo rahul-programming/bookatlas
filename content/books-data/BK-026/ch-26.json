@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Conflict resolution shows that perspective-taking—separating a person's humanity from their behavior—reduces escalation without excusing harm."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Conflict resolution shows that perspective-taking—separating a person's humanity from their behavior—reduces escalation without excusing harm."
+    }
   ],
   "keyTakeaway": "Every difficult person carries hidden conditioning, rough edges, or deep pain; seeing them with honest analogies turns resentment into calm compassion.",
   "diagram": {

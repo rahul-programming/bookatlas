@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Just as the first Buddhist women gathered in shared gardens and halls to sustain one another's awakening, modern retreat centers create welcoming spaces where individuals and families practice side by side."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Just as the first Buddhist women gathered in shared gardens and halls to sustain one another's awakening, modern retreat centers create welcoming spaces where individuals and families practice side by side."
+    }
   ],
   "keyTakeaway": "Parallax Press and Thich Nhat Hanh's retreat communities remind readers that the awakened spirit of the Therigatha continues today wherever people gather to live mindfully together.",
   "diagram": {

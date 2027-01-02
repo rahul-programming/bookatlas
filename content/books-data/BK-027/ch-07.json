@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive behavioral psychology teaches catching runaway thought loops, naming individual emotions, and testing distorted stories—mirroring Bhante G.'s advice to sort fear into separate feelings and examine persistent thoughts honestly.",
-    "Modern research on self-compassion echoes the firefighter analogy and the Buddha's insight: caring for your own well-being wisely is not selfishness, it is the steady base that makes lasting care for others possible."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Cognitive behavioral psychology teaches catching runaway thought loops, naming individual emotions, and testing distorted stories—mirroring Bhante G.'s advice to sort fear into separate feelings and examine persistent thoughts honestly."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Modern research on self-compassion echoes the firefighter analogy and the Buddha's insight: caring for your own well-being wisely is not selfishness, it is the steady base that makes lasting care for others possible."
+    }
   ],
   "keyTakeaway": "Your thoughts carve the grooves of your happiness—practicing letting go, loving-friendliness, and compassion turns daily fear, anger, and clinging into quiet, reliable freedom both on the cushion and in the middle of real life.",
   "diagram": {

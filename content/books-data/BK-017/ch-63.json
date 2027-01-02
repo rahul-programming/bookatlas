@@ -15,8 +15,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes family systems therapy, which teaches that changing our own reactivity shifts longstanding family dynamics without forcing others to change.",
-    "Validates trauma-informed psychology's insistence on safety, boundaries, and grieving before attempting forgiveness."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes family systems therapy, which teaches that changing our own reactivity shifts longstanding family dynamics without forcing others to change."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Validates trauma-informed psychology's insistence on safety, boundaries, and grieving before attempting forgiveness."
+    }
   ],
   "keyTakeaway": "Honoring parents begins with acceptance, looking for the good, and responding with quiet generosity—while honoring our own healing and boundaries when real abuse has occurred.",
   "diagram": {

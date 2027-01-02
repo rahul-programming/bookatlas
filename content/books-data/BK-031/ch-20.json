@@ -18,7 +18,13 @@
       "meaning": "A peaceful sense of ease and comfort with yourself just as you are, which stands directly opposite to embarrassment."
     }
   ],
-  "crossStreamParallels": "Sociologist Erving Goffman observed that social embarrassment comes from a perceived crack in how we present ourselves in public; pairing that insight with self-compassion lets us drop the exhausting mask and treat human limits as ordinary rather than shameful.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Sociologist Erving Goffman observed that social embarrassment comes from a perceived crack in how we present ourselves in public; pairing that insight with self-compassion lets us drop the exhausting mask and treat human limits as ordinary rather than shameful."
+    }
+  ],
   "keyTakeaway": "You can shed embarrassment by releasing impossible \"shoulds,\" questioning your guesses about what others think, and giving yourself permission to care for your body even if it looks unconventional.",
   "diagram": {
     "type": "cycle",

@@ -10,7 +10,13 @@
       "meaning": "The second immaterial jhana, where attention rests on the limitless awareness that knows boundless space."
     }
   ],
-  "crossStreamParallels": "If the first aruppa is stepping out into an endless night sky, the second aruppa is noticing the quiet, limitless awareness that is taking in the whole sky.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "If the first aruppa is stepping out into an endless night sky, the second aruppa is noticing the quiet, limitless awareness that is taking in the whole sky."
+    }
+  ],
   "keyTakeaway": "After mastering boundless space, you step higher by shifting focus from the open space itself to the boundless awareness that perceives it.",
   "diagram": {
     "type": "flow",

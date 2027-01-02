@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes systems theory and audio engineering: positive feedback loops amplify tiny baseline signals exponentially when no damping interference interrupts the circuit.",
-    "Parallels sports and performance psychology, where over-monitoring or cheering mid-play ('Don't blow it!') immediately disrupts a self-sustaining flow state."
+    {
+      "stream": "Echoes systems theory and audio engineering",
+      "concept": "Comparative Link",
+      "relation": "positive feedback loops amplify tiny baseline signals exponentially when no damping interference interrupts the circuit."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Parallels sports and performance psychology, where over-monitoring or cheering mid-play ('Don't blow it!') immediately disrupts a self-sustaining flow state."
+    }
   ],
   "keyTakeaway": "Use the breath as a key to unlock access concentration, then set it down, rest purely in the pleasantness of a physical sensation, and do nothing else so the positive feedback loop can carry you into the first jhāna.",
   "diagram": {

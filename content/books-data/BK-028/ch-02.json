@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Combining hearing, reflection, and meditative insight mirrors modern experiential learning: reading a concept, testing it personally, and noticing what shifts in real life.",
-    "Distinguishing everyday conventions like 'I' and 'mine' from ultimate reality parallels how scientists use useful shorthand (like 'sunrise') while knowing the Earth actually turns."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Combining hearing, reflection, and meditative insight mirrors modern experiential learning: reading a concept, testing it personally, and noticing what shifts in real life."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Distinguishing everyday conventions like 'I' and 'mine' from ultimate reality parallels how scientists use useful shorthand (like 'sunrise') while knowing the Earth actually turns."
+    }
   ],
   "keyTakeaway": "Study, reflection, and calm meditation work together to reveal that 'I' and 'mine' are useful social labels rather than proof of a solid self—opening a lighter, less self-centered way to live.",
   "diagram": {

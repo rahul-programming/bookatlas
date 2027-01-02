@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In sports psychology and behavioral activation, action often precedes motivation—echoing Goldstein's insight that wise, steady effort generates energy instead of waiting around to feel energetic first.",
-    "Ajahn Chaa's 'staying on the road' advice parallels adaptive coaching in any skill: correcting over-effort with softness and sluggishness with crisp focus."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In sports psychology and behavioral activation, action often precedes motivation—echoing Goldstein's insight that wise, steady effort generates energy instead of waiting around to feel energetic first."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Ajahn Chaa's 'staying on the road' advice parallels adaptive coaching in any skill: correcting over-effort with softness and sluggishness with crisp focus."
+    }
   ],
   "keyTakeaway": "Treat the natural breath as your simplest, steadiest friend—set up a workable posture, stop trying to control the breath, and adjust your effort gently so you stay on the road instead of falling into either ditch.",
   "diagram": {

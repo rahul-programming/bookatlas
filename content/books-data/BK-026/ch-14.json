@@ -14,7 +14,13 @@
       "meaning": "Mistaking pleasant, temporary bliss for lasting freedom and repeatedly chasing the high."
     }
   ],
-  "crossStreamParallels": "Like a skilled coach who spots blind spots you cannot see in the mirror, an experienced teacher helps keep deep practice grounded and honest.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a skilled coach who spots blind spots you cannot see in the mirror, an experienced teacher helps keep deep practice grounded and honest."
+    }
+  ],
   "keyTakeaway": "Watch gently for bliss-chasing and pride; humility, mindfulness, and an honest teacher keep you on the track to lasting freedom.",
   "diagram": {
     "type": "flow",

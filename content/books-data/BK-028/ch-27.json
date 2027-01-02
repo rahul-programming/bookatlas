@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Shantideva's Mahayana vow to stay until suffering ends and the Buddha's Pali instruction to practice for 'one's own benefit, others' benefit, and both' share the exact same generous heart.",
-    "Angelus Silesius's Christian poem about stopping our straining and Zen Master Patrul Rinpoche's advice not to alter innate wakefulness both show that effortlessness invites deeper contact with truth."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Shantideva's Mahayana vow to stay until suffering ends and the Buddha's Pali instruction to practice for 'one's own benefit, others' benefit, and both' share the exact same generous heart."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Angelus Silesius's Christian poem about stopping our straining and Zen Master Patrul Rinpoche's advice not to alter innate wakefulness both show that effortlessness invites deeper contact with truth."
+    }
   ],
   "keyTakeaway": "True insight into emptiness never makes us cold; as self-clinging loosens, the heart naturally softens into loving-kindness, compassion, and the wish to free ourselves and others together.",
   "diagram": {

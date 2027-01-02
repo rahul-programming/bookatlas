@@ -14,7 +14,13 @@
       "meaning": "Carrying gentle awareness, kindness, and restraint from the meditation cushion into ordinary life."
     }
   ],
-  "crossStreamParallels": "Caring for the earth is like caring for your own meditation room: when you keep it clean and respectful, everyone who rests there breathes easier.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Caring for the earth is like caring for your own meditation room: when you keep it clean and respectful, everyone who rests there breathes easier."
+    }
+  ],
   "keyTakeaway": "True mindfulness touches everything—your breath, your speech, your quiet moments, and the shared world around you.",
   "diagram": {
     "type": "cycle",

@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In mastery of any skill, resting permanently on an early breakthrough keeps you from discovering deeper ease and range."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In mastery of any skill, resting permanently on an early breakthrough keeps you from discovering deeper ease and range."
+    }
   ],
   "keyTakeaway": "Guard the peace of the first jhana with mindfulness, not greed—if you cling to the first rung, you can't climb higher.",
   "diagram": {

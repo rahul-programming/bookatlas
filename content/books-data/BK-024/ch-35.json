@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Translator Between Worlds: Like other influential modern teachers who trained in traditional lineages before earning Western degrees, Kornfield bridges ancient contemplation and modern psychology."
+    {
+      "stream": "Translator Between Worlds",
+      "concept": "Comparative Link",
+      "relation": "Like other influential modern teachers who trained in traditional lineages before earning Western degrees, Kornfield bridges ancient contemplation and modern psychology."
+    }
   ],
   "keyTakeaway": "Trained as a monk in Asia and as a clinical psychologist in the West, Jack Kornfield has spent decades making deep meditation practice warm, honest, and accessible for everyday life.",
   "diagram": {

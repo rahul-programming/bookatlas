@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Restorative justice echoes this balance: holding people firmly accountable for harm while addressing the blindness and pain that drove the behavior rather than feeding a cycle of revenge."
+    {
+      "stream": "Restorative justice echoes this balance",
+      "concept": "Comparative Link",
+      "relation": "holding people firmly accountable for harm while addressing the blindness and pain that drove the behavior rather than feeding a cycle of revenge."
+    }
   ],
   "keyTakeaway": "Harm grows from ignorance, not monsters. You can stop harmful behavior firmly without letting hatred or vengeance injure your own heart.",
   "diagram": {

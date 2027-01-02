@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In Theravada's Patthāna and Mahayana's Nāgārjuna alike, seeing how everything depends on conditions points straight to the emptiness of separate, fixed things.",
-    "Chan master Bodhidharma's 'Bring me your mind' and Tibetan yogi Lama Shabkar's search for a speck of mind both lead to the same joyful discovery: mind is unfindable yet clearly functioning."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In Theravada's Patthāna and Mahayana's Nāgārjuna alike, seeing how everything depends on conditions points straight to the emptiness of separate, fixed things."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Chan master Bodhidharma's 'Bring me your mind' and Tibetan yogi Lama Shabkar's search for a speck of mind both lead to the same joyful discovery: mind is unfindable yet clearly functioning."
+    }
   ],
   "keyTakeaway": "Awareness is not a hidden object sitting inside our head; it is the wide, unfindable activity of knowing that holds every passing moment like a vast open sky.",
   "diagram": {

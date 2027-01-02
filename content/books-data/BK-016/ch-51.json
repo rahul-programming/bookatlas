@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Good scholarship behaves like good friendship: it tells you exactly where an idea came from so you can walk straight to the original voice and test it for yourself."
+    {
+      "stream": "Good scholarship behaves like good friendship",
+      "concept": "Comparative Link",
+      "relation": "it tells you exactly where an idea came from so you can walk straight to the original voice and test it for yourself."
+    }
   ],
   "keyTakeaway": "The endnotes are a curated multi-tradition reading list linking Goldstein's chapters back to foundational Pali suttas, Tibetan and Zen classics, poets, and modern psychology.",
   "diagram": {

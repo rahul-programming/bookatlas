@@ -39,8 +39,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Taoism, Mathematics & Physics: Shinzen links Zen's expansion-contraction dance to Taoist yang/yin (taiji and wuji), India's gift of the number zero (shunya/shunyata), complex numbers' binary contrasts, and John Wheeler's 'It from bit'—framing spiritual cancellation in crisp, modern terms.",
-    "Christian Mysticism & Poetry: T. S. Eliot's Four Quartets ('still point of the turning world,' 'midwinter spring,' and God's hospital where 'the flame is roses, and the smoke is briars') mirrors Buddhist dissolution (bhanga) and medieval notions of nihil per excellentiam ('nothing par excellence')."
+    {
+      "stream": "Taoism, Mathematics & Physics",
+      "concept": "Comparative Link",
+      "relation": "Shinzen links Zen's expansion-contraction dance to Taoist yang/yin (taiji and wuji), India's gift of the number zero (shunya/shunyata), complex numbers' binary contrasts, and John Wheeler's 'It from bit'—framing spiritual cancellation in crisp, modern terms."
+    },
+    {
+      "stream": "Christian Mysticism & Poetry",
+      "concept": "Comparative Link",
+      "relation": "T. S. Eliot's Four Quartets ('still point of the turning world,' 'midwinter spring,' and God's hospital where 'the flame is roses, and the smoke is briars') mirrors Buddhist dissolution (bhanga) and medieval notions of nihil per excellentiam ('nothing par excellence')."
+    }
   ],
   "keyTakeaway": "Joshu's famous 'Noooo' (mu) and an uninhibited 'Woof!' are two sides of one awakening: experience is continuously sculpted by simultaneous expansion and contraction and continually returns to a rich Zero whose afterglow dissolves the separate self and turns every being into a sibling worthy of spontaneous service.",
   "diagram": {

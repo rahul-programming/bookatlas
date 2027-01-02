@@ -18,7 +18,13 @@
       "meaning": "Inspired by Ann Packer, greeting loneliness gently like a familiar visitor instead of fighting it, allowing it to pass in its own time."
     }
   ],
-  "crossStreamParallels": "Psychological studies of 'positive solitude' confirm Paul Tillich's insight: time alone feels draining when forced and resented, yet restorative when met with gentle choice and curiosity.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Psychological studies of 'positive solitude' confirm Paul Tillich's insight: time alone feels draining when forced and resented, yet restorative when met with gentle choice and curiosity."
+    }
+  ],
   "keyTakeaway": "Being alone is neutral; kindness, comforting refuges, and greeting loneliness like a passing guest can gently turn painful isolation into quiet, renewing solitude.",
   "diagram": {
     "type": "flow",

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In modern physics, what looks like a solid table turns out to be mostly empty space and moving energy—echoing the meditative insight that things lack rigid solidity.",
-    "Like the scientific method, contemplative inquiry relies on careful observation, clear questions, and honest reflection rather than blind belief."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In modern physics, what looks like a solid table turns out to be mostly empty space and moving energy—echoing the meditative insight that things lack rigid solidity."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Like the scientific method, contemplative inquiry relies on careful observation, clear questions, and honest reflection rather than blind belief."
+    }
   ],
   "keyTakeaway": "Emptiness is not cold nothingness; it is the gentle, freeing quality of life itself—open, changing, and ungraspable—that lets the heart stop clutching and rest more peacefully in the present.",
   "diagram": {

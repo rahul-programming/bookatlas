@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive behavioral therapy (CBT), 'cognitive distancing' and retrospective review after an emotional spike mirror Burbea's 'What was that all about?!' insight: recognizing that a stressed mood temporarily inflated a belief rather than revealing objective truth.",
-    "In attentional neuroscience and trauma-informed grounding, widening sensory awareness—like soft peripheral vision and ambient sound—down-regulates threat-driven tunnel vision, matching Burbea's practice of noticing physical space."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive behavioral therapy (CBT), 'cognitive distancing' and retrospective review after an emotional spike mirror Burbea's 'What was that all about?!' insight: recognizing that a stressed mood temporarily inflated a belief rather than revealing objective truth."
+    },
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "In attentional neuroscience and trauma-informed grounding, widening sensory awareness—like soft peripheral vision and ambient sound—down-regulates threat-driven tunnel vision, matching Burbea's practice of noticing physical space."
+    }
   ],
   "keyTakeaway": "Emptiness is never a dogma or a way to numb out life; it is a flexible tool for easing suffering. By testing what opens the heart, noticing how reactivity inflates stories in hindsight and in real time, and deliberately widening awareness into physical space, you loosen the tight knots that keep problems feeling huge and solid.",
   "diagram": {

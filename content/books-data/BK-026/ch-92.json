@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In flow states and deep craft, narrating 'I am doing great!' breaks the spell immediately—direct awareness works best without commentary."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In flow states and deep craft, narrating 'I am doing great!' breaks the spell immediately—direct awareness works best without commentary."
+    }
   ],
   "keyTakeaway": "The second jhana arrives on its own when thinking quiets down, bringing true inner silence, deep confidence, and joy that keeps renewing itself like a spring-fed lake.",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In medicine and psychology alike, soothing surface symptoms brings welcome relief, while addressing the underlying cause creates lasting healing."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In medicine and psychology alike, soothing surface symptoms brings welcome relief, while addressing the underlying cause creates lasting healing."
+    }
   ],
   "keyTakeaway": "Concentration quiets the surface hindrances, but lasting freedom comes from uprooting the ten fetters underneath them.",
   "diagram": {

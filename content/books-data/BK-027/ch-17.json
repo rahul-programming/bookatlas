@@ -14,7 +14,13 @@
       "meaning": "The forest monastery and retreat center in West Virginia co-founded by Bhante Gunaratana in 1982."
     }
   ],
-  "crossStreamParallels": "Like great educators in every tradition, Bhante pairs deep scholarship with everyday simplicity—turning lifelong study into advice a teenager or busy parent can actually use.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like great educators in every tradition, Bhante pairs deep scholarship with everyday simplicity—turning lifelong study into advice a teenager or busy parent can actually use."
+    }
+  ],
   "keyTakeaway": "Bhante Gunaratana teaches from a lifetime of lived service—showing that deep Buddhist wisdom belongs in plain speech and ordinary daily life.",
   "diagram": {
     "type": "timeline",

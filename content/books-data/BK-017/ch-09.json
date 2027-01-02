@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Mirrors the universal rhythm of contemplation and action—retreat sharpens sight, and daily life tests and deepens the heart."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors the universal rhythm of contemplation and action—retreat sharpens sight, and daily life tests and deepens the heart."
+    }
   ],
   "keyTakeaway": "All authentic methods share one taste—freedom from suffering—and mature through a natural cycle of quiet practice and active life.",
   "diagram": {

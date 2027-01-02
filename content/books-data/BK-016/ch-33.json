@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science, focused attention and open monitoring mirror fixed-object absorption and momentary concentration—two distinct yet complementary ways to steady a distracted mind.",
-    "Deliberate practice research echoes Pablo Casals and the Buddha's sloping ocean floor: mastery grows through steady, non-judgmental repetition rather than sudden bursts."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, focused attention and open monitoring mirror fixed-object absorption and momentary concentration—two distinct yet complementary ways to steady a distracted mind."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Deliberate practice research echoes Pablo Casals and the Buddha's sloping ocean floor: mastery grows through steady, non-judgmental repetition rather than sudden bursts."
+    }
   ],
   "keyTakeaway": "Concentration isn't grimly forcing the mind blank—it is the trainable, peace-bringing steadiness that keeps us from getting lost in thoughts, resting on ethical conduct and blossoming into liberating wisdom.",
   "diagram": {

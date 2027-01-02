@@ -22,7 +22,13 @@
       "meaning": "Ongoing sorrow over lost health, career, or independence that can return unexpectedly even years after getting sick."
     }
   ],
-  "crossStreamParallels": "In attachment and relationship psychology, emotional attunement—showing a partner or friend that you still see their ongoing pain rather than assuming they have moved past it—is one of the strongest predictors of lasting trust and closeness.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In attachment and relationship psychology, emotional attunement—showing a partner or friend that you still see their ongoing pain rather than assuming they have moved past it—is one of the strongest predictors of lasting trust and closeness."
+    }
+  ],
   "keyTakeaway": "People living with chronic illness often carry hidden guilt, privacy discomfort, and recurring grief—what they hope for most is patient understanding, occasional reassurance that their suffering still matters, and the dignity of being met as equals.",
   "diagram": {
     "type": "flow",

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Books, Audio, and Gathering: Most living spiritual paths rest on three supports—wise reading, spoken guidance from teachers, and shared practice in a supportive community."
+    {
+      "stream": "Books, Audio, and Gathering",
+      "concept": "Comparative Link",
+      "relation": "Most living spiritual paths rest on three supports—wise reading, spoken guidance from teachers, and shared practice in a supportive community."
+    }
   ],
   "keyTakeaway": "Pair Jack Kornfield's companion books with recorded dharma talks and welcoming meditation centers to carry these teachings off the page and into daily life.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Emphasizing relaxation, brightness, and spaciousness over white-knuckled effort mirrors athletic and musical 'quiet eye' training, where relaxed readiness consistently outperforms tense over-control.",
-    "The link between ethical non-remorse and calm concentration echoes ancient Stoic and Aristotelian ideals, where a clear conscience is treated as the essential soil for lasting inner peace."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Emphasizing relaxation, brightness, and spaciousness over white-knuckled effort mirrors athletic and musical 'quiet eye' training, where relaxed readiness consistently outperforms tense over-control."
+    },
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "The link between ethical non-remorse and calm concentration echoes ancient Stoic and Aristotelian ideals, where a clear conscience is treated as the essential soil for lasting inner peace."
+    }
   ],
   "keyTakeaway": "Access to absorption opens not through tense straining, but through relaxed brightness, honest non-remorse, and the gentle joy of repeatedly letting go—until physical breath softens into a steady mental nimitta and hindrances step aside in quiet relief.",
   "diagram": {

@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science, perception is predictive and active rather than a passive camera feed — mirroring Burbea's point that even quiet awareness shapes what it sees.",
-    "Systems thinking notices that feedback loops blur neat lines between 'cause' and 'effect,' echoing mutual dependence where neither side stands first."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, perception is predictive and active rather than a passive camera feed — mirroring Burbea's point that even quiet awareness shapes what it sees."
+    },
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Systems thinking notices that feedback loops blur neat lines between 'cause' and 'effect,' echoing mutual dependence where neither side stands first."
+    }
   ],
   "keyTakeaway": "Not only are the things we perceive empty — the clinging and mind states that fabricate them are empty too, because they depend on empty objects. Seeing this mutual dependence pulls the floor out from under rigid beliefs about being, mind states, the five aggregates, and even cause and effect, opening a lighter sense of groundlessness.",
   "diagram": {
@@ -63,13 +71,37 @@
     {
       "title": "The Buddha's Five Similes for the Aggregates",
       "caption": "Vivid everyday images pointing to the emptiness of each aspect of experience",
-      "headers": ["Aggregate", "Simile", "What It Suggests"],
+      "headers": [
+        "Aggregate",
+        "Simile",
+        "What It Suggests"
+      ],
       "rows": [
-        ["Form (body and matter)", "Glob of foam", "Looks distinct from afar, yet hollow up close"],
-        ["Vedanā (feeling tone)", "Bubble", "Fragile, fleeting, with no solid core"],
-        ["Perception", "Mirage", "Appears vivid, yet shaped by conditions and view"],
-        ["Saṅkhārā (mental formations)", "Plantain trunk", "Peel back layers and no inner heartwood remains"],
-        ["Consciousness", "Magic trick", "Compelling show with no fixed entity behind it"]
+        [
+          "Form (body and matter)",
+          "Glob of foam",
+          "Looks distinct from afar, yet hollow up close"
+        ],
+        [
+          "Vedanā (feeling tone)",
+          "Bubble",
+          "Fragile, fleeting, with no solid core"
+        ],
+        [
+          "Perception",
+          "Mirage",
+          "Appears vivid, yet shaped by conditions and view"
+        ],
+        [
+          "Saṅkhārā (mental formations)",
+          "Plantain trunk",
+          "Peel back layers and no inner heartwood remains"
+        ],
+        [
+          "Consciousness",
+          "Magic trick",
+          "Compelling show with no fixed entity behind it"
+        ]
       ]
     }
   ],

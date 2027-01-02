@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Lifelong Learning Communities: Just as book clubs, choirs, and study circles keep a skill alive over years, retreat centers and recorded talks help mindfulness become a steady, supported habit."
+    {
+      "stream": "Lifelong Learning Communities",
+      "concept": "Comparative Link",
+      "relation": "Just as book clubs, choirs, and study circles keep a skill alive over years, retreat centers and recorded talks help mindfulness become a steady, supported habit."
+    }
   ],
   "keyTakeaway": "When a book ends, practice does not have to stop—retreats, teachers, and recorded talks offer warm companionship for keeping your heart open over time.",
   "diagram": {

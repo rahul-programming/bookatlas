@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Connects with Viktor Frankl's teaching on the space between stimulus and response where human freedom lives."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Connects with Viktor Frankl's teaching on the space between stimulus and response where human freedom lives."
+    }
   ],
   "keyTakeaway": "All conscious beings create karma, but mindfulness gives humans the precious ability to pause, break automatic habits, and choose freedom.",
   "diagram": {

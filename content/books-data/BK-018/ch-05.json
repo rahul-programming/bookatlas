@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Connects directly with somatic energy traditions like kundalini yoga and Tibetan tummo, which appear to describe the same upward bodily charge used in different ways."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Connects directly with somatic energy traditions like kundalini yoga and Tibetan tummo, which appear to describe the same upward bodily charge used in different ways."
+    }
   ],
   "keyTakeaway": "The first jhāna is an unmistakably energetic blend of physical rapture (pīti) and emotional joy (sukha)—learn to steady it, dial its volume up and down, and patiently ride out any beginner surprises.",
   "diagram": {

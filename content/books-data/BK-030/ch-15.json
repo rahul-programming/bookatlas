@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Responding to thirst or muscle cramps with calm, practical wisdom rather than panic mirrors modern pain-management psychology, which distinguishes raw physical sensation from the extra suffering added by emotional resistance.",
-    "The fourth jhana's white-garment metaphor of total calm resembles high-level athletic poise under pressure, where clear perception replaces impulsive reactivity so action flows effortlessly."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Responding to thirst or muscle cramps with calm, practical wisdom rather than panic mirrors modern pain-management psychology, which distinguishes raw physical sensation from the extra suffering added by emotional resistance."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The fourth jhana's white-garment metaphor of total calm resembles high-level athletic poise under pressure, where clear perception replaces impulsive reactivity so action flows effortlessly."
+    }
   ],
   "keyTakeaway": "The fourth jhana releases even subtle pleasure to rest in radiant, neutral equanimity—purifying mindfulness so the mind becomes steady, unbiased, and supremely ready to see life clearly through insight.",
   "diagram": {

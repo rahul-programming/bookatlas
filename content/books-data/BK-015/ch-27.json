@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Phenomenology draws the same careful line Burbea does: studying how experience appears to consciousness does not force a metaphysical claim that external reality does not exist.",
-    "In cognitive science, 'predictive processing' echoes the idea that what we directly encounter is a constructed perception shaped moment by moment rather than raw, unmediated reality."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Phenomenology draws the same careful line Burbea does: studying how experience appears to consciousness does not force a metaphysical claim that external reality does not exist."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, 'predictive processing' echoes the idea that what we directly encounter is a constructed perception shaped moment by moment rather than raw, unmediated reality."
+    }
   ],
   "keyTakeaway": "Vast, sky-like awareness is a breathtaking resource, but it is still a crafted perception — not the final destination. Recognizing it as an object in awareness, or practicing the lighter 'no difference in substance' lens without clinging to idealistic theories, keeps insight flexible and alive.",
   "diagram": {

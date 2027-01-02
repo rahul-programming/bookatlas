@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Like a runner who stops checking their watch and suddenly hits an effortless stride fueled from within, the mind in the second jhana drops active steering and glides inside self-sustaining delight.",
-    "The Buddha's image of a spring-fed lake echoes contemplative teachings across traditions that describe true peace rising silently from an inner source rather than pouring in from outer circumstances."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a runner who stops checking their watch and suddenly hits an effortless stride fueled from within, the mind in the second jhana drops active steering and glides inside self-sustaining delight."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "The Buddha's image of a spring-fed lake echoes contemplative teachings across traditions that describe true peace rising silently from an inner source rather than pouring in from outer circumstances."
+    }
   ],
   "keyTakeaway": "By gently releasing active directed and sustained thought, the mind drops into the second jhana—where spring-like delight born of concentration saturates awareness and creates a buoyant platform for insight.",
   "diagram": {

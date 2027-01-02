@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive Defusion (ACT): Realizing that thoughts are like rainbows—vivid yet insubstantial—closely mirrors learning to observe thoughts as passing mental events rather than absolute commands.",
-    "Modern Physics & Systems Biology: Seeing the body as interconnected systems and mostly empty atomic space reinforces the meditative shift from solidity to fluid process."
+    {
+      "stream": "Cognitive Defusion (ACT)",
+      "concept": "Comparative Link",
+      "relation": "Realizing that thoughts are like rainbows—vivid yet insubstantial—closely mirrors learning to observe thoughts as passing mental events rather than absolute commands."
+    },
+    {
+      "stream": "Modern Physics & Systems Biology",
+      "concept": "Comparative Link",
+      "relation": "Seeing the body as interconnected systems and mostly empty atomic space reinforces the meditative shift from solidity to fluid process."
+    }
   ],
   "keyTakeaway": "Freedom comes not from finding a better experience inside the five aggregates, but from seeing their changing, unsatisfying, and empty nature—and gently dropping the extra claim of \"I\" and \"mine.\"",
   "diagram": {

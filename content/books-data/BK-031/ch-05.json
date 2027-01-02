@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In interpersonal psychology, non-defensive 'I' statements and written reflection lower emotional threat, making it far easier for family members to hear difficult truths without shutting down."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In interpersonal psychology, non-defensive 'I' statements and written reflection lower emotional threat, making it far easier for family members to hear difficult truths without shutting down."
+    }
   ],
   "keyTakeaway": "Clear, calm education—using neutral resources, thoughtful writing, and a trusted ally—helps loved ones understand your limits, while equanimity protects your peace when some cannot.",
   "diagram": {

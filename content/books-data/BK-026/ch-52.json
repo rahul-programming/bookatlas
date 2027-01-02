@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In psychophysics and sensory studies, what feels like a steady tone or touch is continuously refreshed by rapid, changing neural signals."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In psychophysics and sensory studies, what feels like a steady tone or touch is continuously refreshed by rapid, changing neural signals."
+    }
   ],
   "keyTakeaway": "Vipassana reveals that not only sounds, breath, and body sensations change nonstop—even your attention and awareness shift every moment.",
   "diagram": {

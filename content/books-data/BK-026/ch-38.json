@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In emotion-regulation science, cognitive reappraisal, self-compassion, and labeling anger as a temporary state cool physiological arousal faster than venting."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In emotion-regulation science, cognitive reappraisal, self-compassion, and labeling anger as a temporary state cool physiological arousal faster than venting."
+    }
   ],
   "keyTakeaway": "Ill will grows when we feed irritation with stories, yet it cools fast when we isolate it as fleeting energy and meet it with perspective, gratitude, and kindness.",
   "diagram": {

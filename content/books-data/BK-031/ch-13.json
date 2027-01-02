@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes the Golden Rule found across world wisdom traditions and modern psychology's finding that prosocial kindness lowers personal distress."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes the Golden Rule found across world wisdom traditions and modern psychology's finding that prosocial kindness lowers personal distress."
+    }
   ],
   "keyTakeaway": "Kindness requires neither shared language nor fondness for everyone—it grows one small drop at a time whenever we choose a friendly thought over judgment.",
   "diagram": {

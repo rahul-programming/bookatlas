@@ -10,7 +10,13 @@
       "meaning": "A deeply calm, balanced state of equanimity especially helpful for turning toward vipassana insight."
     }
   ],
-  "crossStreamParallels": "Just as tasting a ripe fruit beats only reading about it, a brief experience of deep stillness gives you lasting confidence to keep practicing.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Just as tasting a ripe fruit beats only reading about it, a brief experience of deep stillness gives you lasting confidence to keep practicing."
+    }
+  ],
   "keyTakeaway": "Though temporary, the jhanas bring deep peace into daily life, prove freedom is possible, and power sharp insight.",
   "diagram": {
     "type": "flow",

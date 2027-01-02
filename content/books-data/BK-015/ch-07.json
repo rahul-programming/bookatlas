@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern neuroscience and trauma-informed therapy echo Burbea's cushioning idea: emotional safety and regulated calm expand a person's window of tolerance so difficult insights can integrate without overwhelm.",
-    "Like deliberate practice in sports or music, meditation skill grows best through relaxed experimentation and real-time feedback rather than rigid strain or self-judgment."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern neuroscience and trauma-informed therapy echo Burbea's cushioning idea: emotional safety and regulated calm expand a person's window of tolerance so difficult insights can integrate without overwhelm."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like deliberate practice in sports or music, meditation skill grows best through relaxed experimentation and real-time feedback rather than rigid strain or self-judgment."
+    }
   ],
   "keyTakeaway": "Samādhi is not a cold, rigid feat of concentration; it is the art of cultivating warm, energized calm—preparing fertile, forgiving soil where deep insight can take root safely and naturally.",
   "diagram": {

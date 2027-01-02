@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Chop Wood, Carry Water: Echoing the classic Zen saying about ordinary chores before and after enlightenment, this follow-up book reminds us that real awakening shows up in daily kindness and patience."
+    {
+      "stream": "Chop Wood, Carry Water",
+      "concept": "Comparative Link",
+      "relation": "Echoing the classic Zen saying about ordinary chores before and after enlightenment, this follow-up book reminds us that real awakening shows up in daily kindness and patience."
+    }
   ],
   "keyTakeaway": "Peak experiences are only the beginning; Kornfield's next book follows the real adventure—bringing awakened compassion home into chores, relationships, and everyday life across every faith.",
   "diagram": {

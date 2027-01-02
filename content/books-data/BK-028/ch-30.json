@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "From Theravada (way of the elders) to Yogācāra (Mind-Only), the glossary shows how different Buddhist lineages use distinct vocabularies to diagnose the same habit of clinging.",
-    "The A–I index links early themes like dependent origination and the five aggregates directly with later language like buddha nature and the divine abidings."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "From Theravada (way of the elders) to Yogācāra (Mind-Only), the glossary shows how different Buddhist lineages use distinct vocabularies to diagnose the same habit of clinging."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The A–I index links early themes like dependent origination and the five aggregates directly with later language like buddha nature and the divine abidings."
+    }
   ],
   "keyTakeaway": "Good study tools simplify the path rather than cluttering it—every glossary term and index entry is a doorway back to relaxed, present-moment seeing.",
   "diagram": {

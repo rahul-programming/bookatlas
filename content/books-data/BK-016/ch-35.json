@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Goldstein likens the burdensomeness of conditioned existence to the second law of thermodynamics: maintaining order in any living system requires constant energy, and entropy always has the final word.",
-    "Stoic memento mori reflections echo the Buddha's single-breath mindfulness of death—awareness of mortality sharpens presence and gratitude rather than gloom."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Goldstein likens the burdensomeness of conditioned existence to the second law of thermodynamics: maintaining order in any living system requires constant energy, and entropy always has the final word."
+    },
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Stoic memento mori reflections echo the Buddha's single-breath mindfulness of death—awareness of mortality sharpens presence and gratitude rather than gloom."
+    }
   ],
   "keyTakeaway": "The First Noble Truth isn't a pessimistic verdict that life is miserable; it is an honest, compassionate invitation to see how conditioned things can't give lasting security—freeing us from the leash of clinging.",
   "diagram": {

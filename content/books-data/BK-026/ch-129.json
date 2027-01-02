@@ -14,7 +14,13 @@
       "meaning": "Uniting calm concentration and vipassana insight so they strengthen each other."
     }
   ],
-  "crossStreamParallels": "Joining calm and insight is like balancing while juggling: too stiff or too loose drops the ball, but steady ease keeps everything moving smoothly.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Joining calm and insight is like balancing while juggling: too stiff or too loose drops the ball, but steady ease keeps everything moving smoothly."
+    }
+  ],
   "keyTakeaway": "The jhanas are not an escape from life—they are a progressive map of steady joy, clear awareness, and deep letting go.",
   "diagram": {
     "type": "flow",

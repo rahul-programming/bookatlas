@@ -10,7 +10,13 @@
       "meaning": "Down-to-earth books and practices focused on bringing calm awareness into ordinary daily life."
     }
   ],
-  "crossStreamParallels": "Bibliotherapy—the quiet use of comforting, trustworthy books—works best when you treat reading like a warm tea break rather than a homework assignment.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Bibliotherapy—the quiet use of comforting, trustworthy books—works best when you treat reading like a warm tea break rather than a homework assignment."
+    }
+  ],
   "keyTakeaway": "Keep a few steady, compassionate books on mindfulness within reach so you always have a gentle voice nearby on hard days.",
   "diagram": {
     "type": "flow",

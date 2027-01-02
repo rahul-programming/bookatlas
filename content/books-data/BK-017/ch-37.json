@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Self-compassion psychology similarly teaches that noticing shame as a passing emotional state—rather than a fixed identity—prevents harsh self-criticism from hardening into despair."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Self-compassion psychology similarly teaches that noticing shame as a passing emotional state—rather than a fixed identity—prevents harsh self-criticism from hardening into despair."
+    }
   ],
   "keyTakeaway": "Feelings of unworthiness are passing visitors, not who you are—take refuge in your deeper capacity for wisdom and let them move through without owning your heart.",
   "diagram": {

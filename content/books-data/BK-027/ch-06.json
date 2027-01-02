@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Like visiting a wise family doctor who names an illness clearly before handing you the prescription, the Buddha diagnoses dissatisfaction honestly so you can actually heal rather than keep blaming the weather or the world.",
-    "Like a bicycle that only stays upright while spinning forward, understanding the Eightfold Path intellectually is only the start—gentle daily choices keep the wheel balanced and moving."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like visiting a wise family doctor who names an illness clearly before handing you the prescription, the Buddha diagnoses dissatisfaction honestly so you can actually heal rather than keep blaming the weather or the world."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a bicycle that only stays upright while spinning forward, understanding the Eightfold Path intellectually is only the start—gentle daily choices keep the wheel balanced and moving."
+    }
   ],
   "keyTakeaway": "Lasting happiness begins with seeing clearly: our choices plant their own results, clinging to changing things causes unease, and taking kindly responsibility for our own mind sets the wheel of freedom in motion.",
   "diagram": {

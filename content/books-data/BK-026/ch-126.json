@@ -14,7 +14,13 @@
       "meaning": "Basic moral guidelines protecting against harming, stealing, sexual misconduct, lying, and intoxicants."
     }
   ],
-  "crossStreamParallels": "Think of these groups—precepts, elements, aggregates, and fetters—as clear labels on a toolbox so you always grab the right tool for the moment.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Think of these groups—precepts, elements, aggregates, and fetters—as clear labels on a toolbox so you always grab the right tool for the moment."
+    }
+  ],
   "keyTakeaway": "The F entries organize the path's essential frameworks—from moral precepts and fourfold effort to uprooting fetters in fruition.",
   "diagram": {
     "type": "flow",

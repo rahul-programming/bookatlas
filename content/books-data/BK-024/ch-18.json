@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Quantum & Systems Physics: Just as solid objects dissolve under close observation into fluid wave patterns and interconnected relationships, deep attention dissolves a rigid ego into changing processes.",
-    "Developmental Psychology: Echoes Jack Engler's observation that 'you must be somebody before you can be nobody'—healthy ego strength and secure attachment support, rather than oppose, deeper spiritual openness."
+    {
+      "stream": "Quantum & Systems Physics",
+      "concept": "Comparative Link",
+      "relation": "Just as solid objects dissolve under close observation into fluid wave patterns and interconnected relationships, deep attention dissolves a rigid ego into changing processes."
+    },
+    {
+      "stream": "Developmental Psychology",
+      "concept": "Comparative Link",
+      "relation": "Echoes Jack Engler's observation that 'you must be somebody before you can be nobody'—healthy ego strength and secure attachment support, rather than oppose, deeper spiritual openness."
+    }
   ],
   "keyTakeaway": "Awakening asks us to hold both sides of the paradox: releasing our belief in a fixed, isolated ego while lovingly reclaiming a healthy, whole self through which our unique gifts and Buddha nature can shine.",
   "diagram": {

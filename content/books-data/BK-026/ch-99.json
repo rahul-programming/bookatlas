@@ -14,7 +14,13 @@
       "meaning": "Steady, quiet focus just before full jhana where insight is already possible, though less powerful than in full jhana."
     }
   ],
-  "crossStreamParallels": "Stepping out of right jhana to look for truth is like putting down a sharp pair of reading glasses because you think you can read fine print better without them.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Stepping out of right jhana to look for truth is like putting down a sharp pair of reading glasses because you think you can read fine print better without them."
+    }
+  ],
   "keyTakeaway": "If mindfulness is alive inside jhana, you can see impermanence, suffering, and selflessness directly there—leaving jhana only lets the hindrances creep back.",
   "diagram": {
     "type": "flow",

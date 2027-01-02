@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Curiosity-driven effort in any craft feels light and self-sustaining compared to pushing yourself through sheer willpower."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Curiosity-driven effort in any craft feels light and self-sustaining compared to pushing yourself through sheer willpower."
+    }
   ],
   "keyTakeaway": "Genuine investigation wakes up a natural, untiring energy that fuels both deep meditation and everyday living.",
   "diagram": {

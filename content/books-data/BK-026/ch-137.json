@@ -14,7 +14,13 @@
       "meaning": "A tradition meant to be tested and practiced in daily choices, not merely memorized as theory."
     }
   ],
-  "crossStreamParallels": "Sharing clear teachings across cultures is like passing a warm lantern from hand to hand: the original flame loses nothing, yet more paths become lit.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Sharing clear teachings across cultures is like passing a warm lantern from hand to hand: the original flame loses nothing, yet more paths become lit."
+    }
+  ],
   "keyTakeaway": "Authentic teachings survive and flourish when generous communities keep them clear, accessible, and alive for modern readers.",
   "diagram": {
     "type": "flow",

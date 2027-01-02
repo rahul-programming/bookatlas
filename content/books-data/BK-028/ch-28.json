@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Acariya Dhammapala's Theravada Treatise on the Pāramīs and Mahayana bodhisattva vows express the exact same fusion: crossing over by wisdom while staying responsive out of compassion.",
-    "The Visuddhimagga line 'empty phenomena roll on' and the Tibetan saying about a 'dreamlike path' both prevent compassion from freezing into despair while keeping action light and joyful."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Acariya Dhammapala's Theravada Treatise on the Pāramīs and Mahayana bodhisattva vows express the exact same fusion: crossing over by wisdom while staying responsive out of compassion."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The Visuddhimagga line 'empty phenomena roll on' and the Tibetan saying about a 'dreamlike path' both prevent compassion from freezing into despair while keeping action light and joyful."
+    }
   ],
   "keyTakeaway": "Mature practice unites ultimate and conventional truth: wisdom keeps the heart steady and unburdened, while compassion keeps it warm and responsive—when emptiness is possible, everything is possible.",
   "diagram": {

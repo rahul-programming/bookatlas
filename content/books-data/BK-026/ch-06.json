@@ -18,7 +18,13 @@
       "meaning": "Four even subtler states that move beyond ordinary physical and sense experience."
     }
   ],
-  "crossStreamParallels": "Like hiking from a busy trailhead through woods to a high mountain ridge, each climber starts at a slightly different pace but views the same wide horizon.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like hiking from a busy trailhead through woods to a high mountain ridge, each climber starts at a slightly different pace but views the same wide horizon."
+    }
+  ],
   "keyTakeaway": "The jhana roadmap moves naturally from calming noisy habits toward ever-quieter landscapes of joy, subtlety, and lasting freedom.",
   "diagram": {
     "type": "timeline",

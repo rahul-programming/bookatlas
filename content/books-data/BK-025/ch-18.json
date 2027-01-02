@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Purification Across East and West: Theravada's stages after stream entry, St. John of the Cross's dark nights, and St. Theresa's seven dwellings all affirm that real transformation deepens over years of humble surrender.",
-    "Developmental Psychology and Spiral Growth: Mature growth rarely climbs a straight ladder; humans revisit familiar themes like trust, anger, and belonging again and again at progressively wider levels of perspective."
+    {
+      "stream": "Purification Across East and West",
+      "concept": "Comparative Link",
+      "relation": "Theravada's stages after stream entry, St. John of the Cross's dark nights, and St. Theresa's seven dwellings all affirm that real transformation deepens over years of humble surrender."
+    },
+    {
+      "stream": "Developmental Psychology and Spiral Growth",
+      "concept": "Comparative Link",
+      "relation": "Mature growth rarely climbs a straight ladder; humans revisit familiar themes like trust, anger, and belonging again and again at progressively wider levels of perspective."
+    }
   ],
   "keyTakeaway": "First awakenings begin rather than finish the journey; spiritual maturity unfolds less like climbing a straight ladder toward flawlessness and more like walking a humble spiral—holding ideals lightly while bringing love, humor, and steady awareness back into ordinary life.",
   "diagram": {

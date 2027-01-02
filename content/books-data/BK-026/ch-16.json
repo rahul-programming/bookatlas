@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive psychology confirms that aligning behavior with personal values reduces inner conflict and frees up mental bandwidth for focus."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Cognitive psychology confirms that aligning behavior with personal values reduces inner conflict and frees up mental bandwidth for focus."
+    }
   ],
   "keyTakeaway": "Morality is not about rigid rules or pride; it is practical care that quiets inner friction so the mind naturally settles toward peace.",
   "diagram": {

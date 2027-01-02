@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Engaged Spirituality / Service Ethics: The Dalai Lama's foreword echoes the Christian and Quaker emphasis on faith paired with action—quiet contemplation loses its heart if it never reaches the neighbor in need.",
-    "Viktor Frankl's Logotherapy: Dr. Tenzin Chodak's ability to survive twenty-one years of imprisonment without losing his humanity parallels Frankl's insight that even in brutal conditions we can choose our inner attitude and find deeper meaning."
+    {
+      "stream": "Engaged Spirituality / Service Ethics",
+      "concept": "Comparative Link",
+      "relation": "The Dalai Lama's foreword echoes the Christian and Quaker emphasis on faith paired with action—quiet contemplation loses its heart if it never reaches the neighbor in need."
+    },
+    {
+      "stream": "Viktor Frankl's Logotherapy",
+      "concept": "Comparative Link",
+      "relation": "Dr. Tenzin Chodak's ability to survive twenty-one years of imprisonment without losing his humanity parallels Frankl's insight that even in brutal conditions we can choose our inner attitude and find deeper meaning."
+    }
   ],
   "keyTakeaway": "Loving-kindness is a trainable warmth that depends on our own generous intention, not on other people's behavior—and in hard moments, widening our view, staying humble, and meeting hatred with love keep the heart free.",
   "diagram": {

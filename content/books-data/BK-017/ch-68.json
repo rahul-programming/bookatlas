@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science, 'decentering'—observing thoughts and sensations as temporary mental events rather than absolute truths—dramatically reduces anxiety and reactivity."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, 'decentering'—observing thoughts and sensations as temporary mental events rather than absolute truths—dramatically reduces anxiety and reactivity."
+    }
   ],
   "keyTakeaway": "Even a single moment of clearly seeing experience rise and fade carries extraordinary liberating power, giving you steadiness for both daily stress and the mystery of dying.",
   "diagram": {

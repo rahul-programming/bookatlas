@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Phenomenological mindfulness invites us to trade static labels ('a pain,' 'a mood') for direct awareness of shifting patterns and textures.",
-    "Like learning music, training the ear to hear micro-changes inside a ringing tone builds a sensitivity that carries naturally into the whole room."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Phenomenological mindfulness invites us to trade static labels ('a pain,' 'a mood') for direct awareness of shifting patterns and textures."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like learning music, training the ear to hear micro-changes inside a ringing tone builds a sensitivity that carries naturally into the whole room."
+    }
   ],
   "keyTakeaway": "Even refined views of the self serve best as stepping-stones while we stay curious about what lies beyond them. Training in impermanence (anicca) — first across everyday hours, then moment by moment across body, senses, feeling-tone, thoughts, and intentions — softens clinging and awakens a lighter, steadier way of seeing.",
   "diagram": {

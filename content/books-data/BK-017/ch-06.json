@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes the Stoic and scientific conviction that cause and effect govern inner life, making self-transformation lawful and learnable."
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes the Stoic and scientific conviction that cause and effect govern inner life, making self-transformation lawful and learnable."
+    }
   ],
   "keyTakeaway": "Because the mind follows natural laws, anyone—regardless of background—can learn which actions create suffering and which ones bring lasting peace.",
   "diagram": {

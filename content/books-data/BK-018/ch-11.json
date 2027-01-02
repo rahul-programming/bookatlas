@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In textual criticism across ancient traditions (including biblical and classical manuscripts), comparing parallel recensions—like matching Pali suttas against Chinese agamas—helps spot late insertions that accidentally contradict neighboring verses.",
-    "In skill acquisition and coaching, teachers often give a clear behavioral cue (a practical landmark like the foreground-background shift) even when the true internal milestone is a gradual transition."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In textual criticism across ancient traditions (including biblical and classical manuscripts), comparing parallel recensions—like matching Pali suttas against Chinese agamas—helps spot late insertions that accidentally contradict neighboring verses."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In skill acquisition and coaching, teachers often give a clear behavioral cue (a practical landmark like the foreground-background shift) even when the true internal milestone is a gradual transition."
+    }
   ],
   "keyTakeaway": "Drop the rigid 'five factors' checklist: the early suttas describe experiential qualities of the first two jhanas, keep bodily awareness alive, and let a practical shift toward calm sukha guide you naturally until thinking subsides.",
   "diagram": {

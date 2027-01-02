@@ -22,7 +22,13 @@
       "meaning": "Intentionally changing your usual conflict style—like speaking up instead of withdrawing—to break stuck communication patterns."
     }
   ],
-  "crossStreamParallels": "Nonviolent Communication, developed by Marshall Rosenberg, echoes Bernhard's exact approach: separate honest feelings from blame, listen deeply for the fears and needs beneath another person's words, and look together for shared solutions.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Nonviolent Communication, developed by Marshall Rosenberg, echoes Bernhard's exact approach: separate honest feelings from blame, listen deeply for the fears and needs beneath another person's words, and look together for shared solutions."
+    }
+  ],
   "keyTakeaway": "By sticking to one issue, speaking in honest I-messages, listening empathetically, shifting your default habit, and welcoming compromise, you can ease conflict and protect your closest relationships.",
   "diagram": {
     "type": "flow",

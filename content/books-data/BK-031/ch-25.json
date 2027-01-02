@@ -18,7 +18,13 @@
       "meaning": "The unexpected silver lining of an acute illness, which stops you from overdoing chores or late-night mental work and pushes you to truly rest."
     }
   ],
-  "crossStreamParallels": "In cognitive behavioral therapy, questioning catastrophic 'what if' thoughts resembles Bernhard's Don't-Know Mind: both interrupt the brain's habit of treating a temporary flare as a permanent fate.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive behavioral therapy, questioning catastrophic 'what if' thoughts resembles Bernhard's Don't-Know Mind: both interrupt the brain's habit of treating a temporary flare as a permanent fate."
+    }
+  ],
   "keyTakeaway": "When a temporary infection lands on top of chronic illness, drop the struggle, accept the extra rest it enforces, quiet worst-case fears with Don't-Know Mind, and leave room for a small bit of hope.",
   "diagram": {
     "type": "flow",

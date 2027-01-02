@@ -14,7 +14,13 @@
       "meaning": "Stepping away from sense pleasures and unwholesome states of mind so inner peace can settle."
     }
   ],
-  "crossStreamParallels": "Like sitting in a cozy, quiet cabin during a soft rain, you can still faintly hear the drops outside without needing to leave your warm chair.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like sitting in a cozy, quiet cabin during a soft rain, you can still faintly hear the drops outside without needing to leave your warm chair."
+    }
+  ],
   "keyTakeaway": "In the first jhana, your senses stay quietly open and stray thoughts still flicker by—simply ignore the chatter and rest in calm joy.",
   "diagram": {
     "type": "flow",

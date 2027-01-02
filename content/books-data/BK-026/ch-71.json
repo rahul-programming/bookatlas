@@ -14,7 +14,13 @@
       "meaning": "A calm, balanced state of mind that does not push away or cling to what shows up."
     }
   ],
-  "crossStreamParallels": "Like standing just inside the lobby of a quiet library, you can still hear faint street noise behind you while the stillness ahead begins to take hold.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like standing just inside the lobby of a quiet library, you can still hear faint street noise behind you while the stillness ahead begins to take hold."
+    }
+  ],
   "keyTakeaway": "Access concentration is a welcome milestone filled with early calm and occasional mental visions—just keep returning kindly to your breath.",
   "diagram": {
     "type": "flow",

@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Aligns with restorative justice and trauma-informed forgiveness—releasing inner poison without excusing harm.",
-    "Echoes gratitude and prosocial psychology showing service deepens personal meaning and joy."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Aligns with restorative justice and trauma-informed forgiveness—releasing inner poison without excusing harm."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes gratitude and prosocial psychology showing service deepens personal meaning and joy."
+    }
   ],
   "keyTakeaway": "Forgiveness, presence, and steady kindness free us to walk forward—not as flawless saints, but as open-hearted human beings.",
   "diagram": {

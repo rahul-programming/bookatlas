@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychology's study of emotional memory confirms that regrets and acts of kindness leave durable traces, coloring how we feel long after the event ends."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Psychology's study of emotional memory confirms that regrets and acts of kindness leave durable traces, coloring how we feel long after the event ends."
+    }
   ],
   "keyTakeaway": "Forget trying to calculate past-life math. Watch the immediate feel of your mind states, the responses your speech invites, and the imprints your choices leave behind.",
   "diagram": {

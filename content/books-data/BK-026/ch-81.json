@@ -14,7 +14,13 @@
       "meaning": "A positive mental pattern practiced both during formal meditation and in everyday life until it runs naturally."
     }
   ],
-  "crossStreamParallels": "Like preparing good soil and watering a garden daily, you cannot yank a sprout upward to make it taller—steady care lets it bloom on its own.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like preparing good soil and watering a garden daily, you cannot yank a sprout upward to make it taller—steady care lets it bloom on its own."
+    }
+  ],
   "keyTakeaway": "Practice wholesome thoughts gently every day until they turn into a wordless habit that quietly shields your jhana without strain.",
   "diagram": {
     "type": "flow",

@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive behavioral therapy, noticing thoughts as mental events rather than absolute facts—called cognitive defusion—mirrors Goldstein's shift from content to process."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive behavioral therapy, noticing thoughts as mental events rather than absolute facts—called cognitive defusion—mirrors Goldstein's shift from content to process."
+    }
   ],
   "keyTakeaway": "Freedom from relentless thinking does not come from stopping thoughts; it comes from recognizing them early, watching their passing nature, and choosing wisely which ones we act on.",
   "diagram": {

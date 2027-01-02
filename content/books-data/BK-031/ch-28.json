@@ -22,7 +22,13 @@
       "meaning": "Balancing realistic backup planning with refusing to spoil today by worrying endlessly about disasters that may never occur."
     }
   ],
-  "crossStreamParallels": "In acceptance and commitment therapy (ACT), 'cognitive defusion'—saying 'I notice the thought of worry' instead of 'I am worried'—mirrors Bernhard's practice of dropping 'I' and 'mine' to create calm distance.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In acceptance and commitment therapy (ACT), 'cognitive defusion'—saying 'I notice the thought of worry' instead of 'I am worried'—mirrors Bernhard's practice of dropping 'I' and 'mine' to create calm distance."
+    }
+  ],
   "keyTakeaway": "Life with chronic illness multiplies uncertainty, yet dropping self-referential blame, keeping a Don't-Know Mind, and greeting each morning with gentle curiosity lets you live steadily without predicting the future.",
   "diagram": {
     "type": "flow",

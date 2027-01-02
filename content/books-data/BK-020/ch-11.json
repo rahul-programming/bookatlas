@@ -35,8 +35,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Self-Enquiry vs. Vipassana: Self-enquiry looks behind the 'I' until it meets boundless 'true self,' while vipassana dissects mind-body states into expanding-contracting space called 'no self'—two paths using concentration, clarity, and equanimity to reach the same discovery.",
-    "Physics and Early Psychology: Shinzen borrows Einstein's E = mc^2 to explain how dissolving the 'solid' self frees huge energy for charisma, and reframes William James's 'blooming, buzzing confusion' as the soothing effervescence beneath every conscious moment."
+    {
+      "stream": "Self-Enquiry vs. Vipassana",
+      "concept": "Comparative Link",
+      "relation": "Self-enquiry looks behind the 'I' until it meets boundless 'true self,' while vipassana dissects mind-body states into expanding-contracting space called 'no self'—two paths using concentration, clarity, and equanimity to reach the same discovery."
+    },
+    {
+      "stream": "Physics and Early Psychology",
+      "concept": "Comparative Link",
+      "relation": "Shinzen borrows Einstein's E = mc^2 to explain how dissolving the 'solid' self frees huge energy for charisma, and reframes William James's 'blooming, buzzing confusion' as the soothing effervescence beneath every conscious moment."
+    }
   ],
   "keyTakeaway": "Enlightenment does not erase your personality or turn you into a blank slate; it untangles the sensory illusion of being a rigid 'thing' so you can say yes to both the arising and the vanishing of self—moving through daily life as a free, vibrant wave.",
   "diagram": {

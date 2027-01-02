@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Shared Tears Across Faiths: The Buddha's tears turning into Tara, Jewish prayers at the Wailing Wall, Rumi's fire that becomes a cool stream, and a Christian nun sharing Christ's cross all show that open-hearted grief is a universal bridge to mercy.",
-    "Fierce Wholeness of Life: Just as Ramakrishna's vision of the Divine Mother holds both birth and destruction in one body, honest spiritual maturity accepts pleasure and pain as inseparable partners."
+    {
+      "stream": "Shared Tears Across Faiths",
+      "concept": "Comparative Link",
+      "relation": "The Buddha's tears turning into Tara, Jewish prayers at the Wailing Wall, Rumi's fire that becomes a cool stream, and a Christian nun sharing Christ's cross all show that open-hearted grief is a universal bridge to mercy."
+    },
+    {
+      "stream": "Fierce Wholeness of Life",
+      "concept": "Comparative Link",
+      "relation": "Just as Ramakrishna's vision of the Divine Mother holds both birth and destruction in one body, honest spiritual maturity accepts pleasure and pain as inseparable partners."
+    }
   ],
   "keyTakeaway": "Facing suffering without turning away does not drown us in despair; it reveals the futility of grasping and transforms our private grief into fearless, world-embracing compassion.",
   "diagram": {

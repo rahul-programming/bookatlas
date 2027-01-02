@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "One Reality, Many Names: A Tibetan pilgrim bathed in sunrise, a rabbi wrapped in a prayer shawl, a Dominican nun serving the poor, and a laughing Zen student all describe the same dissolving of the wall between self and world.",
-    "Modern Systems Thinking and Ecology: Just as Kornfield reminds us that we share air with fir trees and water with clouds, ecology shows that no living organism exists apart from the wider web sustaining it."
+    {
+      "stream": "One Reality, Many Names",
+      "concept": "Comparative Link",
+      "relation": "A Tibetan pilgrim bathed in sunrise, a rabbi wrapped in a prayer shawl, a Dominican nun serving the poor, and a laughing Zen student all describe the same dissolving of the wall between self and world."
+    },
+    {
+      "stream": "Modern Systems Thinking and Ecology",
+      "concept": "Comparative Link",
+      "relation": "Just as Kornfield reminds us that we share air with fir trees and water with clouds, ecology shows that no living organism exists apart from the wider web sustaining it."
+    }
   ],
   "keyTakeaway": "Opening to oneness is less about traveling to a sacred mountaintop and more about letting go of our small sense of separation so we can recognize the sacred wholeness already living in our bodies, our meals, and every being around us.",
   "diagram": {

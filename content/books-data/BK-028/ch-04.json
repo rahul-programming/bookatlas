@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Gestalt therapist Fritz Perls famously echoed the Buddha's sense-door approach by urging people to 'lose your mind and come to your senses'—stepping out of endless thinking into direct, present-moment contact.",
-    "Modern cognitive psychology and neuroscience confirm the Buddhist distinction between raw sensation and perception (interpretation), showing that the brain actively predicts and labels blurry inputs using past memory."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Gestalt therapist Fritz Perls famously echoed the Buddha's sense-door approach by urging people to 'lose your mind and come to your senses'—stepping out of endless thinking into direct, present-moment contact."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern cognitive psychology and neuroscience confirm the Buddhist distinction between raw sensation and perception (interpretation), showing that the brain actively predicts and labels blurry inputs using past memory."
+    }
   ],
   "keyTakeaway": "The six sense bases and the five aggregates bring spiritual practice down to earth: instead of chasing theories or trusting automatic labels, we simply watch raw sights, sounds, sensations, feeling tones, perceptions, and thoughts come and go.",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Existential psychology notes that our deepest anxiety often springs from trying to find permanent security in an impermanent world—and that real peace arrives when we stop resisting uncertainty."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Existential psychology notes that our deepest anxiety often springs from trying to find permanent security in an impermanent world—and that real peace arrives when we stop resisting uncertainty."
+    }
   ],
   "keyTakeaway": "Even the 'watcher' is a flowing process. When panic softens into the insight that there is no solid ground to crash into, letting go feels like relief and ease.",
   "diagram": {

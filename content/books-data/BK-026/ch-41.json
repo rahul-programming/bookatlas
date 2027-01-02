@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Self-efficacy theory notes that reviewing concrete past successes and running small real-world experiments dissolve hesitation better than chasing total certainty."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Self-efficacy theory notes that reviewing concrete past successes and running small real-world experiments dissolve hesitation better than chasing total certainty."
+    }
   ],
   "keyTakeaway": "Questions are healthy, but endlessly dwelling on them stalls practice; test the teachings in your own life and remember the wins you have already earned.",
   "diagram": {

@@ -18,7 +18,13 @@
       "meaning": "Rosanne Cash's shift in perspective that accepts vulnerability as a normal part of being human instead of an unfair personal insult."
     }
   ],
-  "crossStreamParallels": "In grief psychology, moving from 'Why me?' to shared human reality echoes the shift from rumination toward acceptance-based coping, which lowers anger and frees emotional energy for healing.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In grief psychology, moving from 'Why me?' to shared human reality echoes the shift from rumination toward acceptance-based coping, which lowers anger and frees emotional energy for healing."
+    }
+  ],
   "keyTakeaway": "Life is not fair and no one gets a pass on hardship; gently turning 'Why me?' into 'Why not me?' lifts the burden of resentment and opens the door to calm acceptance and self-compassion.",
   "diagram": {
     "type": "flow",

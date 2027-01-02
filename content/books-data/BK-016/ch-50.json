@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In both classical philosophy and modern science, writers routinely begin or end by naming mentors and editors—reminding us that real insight grows in community, not in isolation."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In both classical philosophy and modern science, writers routinely begin or end by naming mentors and editors—reminding us that real insight grows in community, not in isolation."
+    }
   ],
   "keyTakeaway": "This book was built through a generous network of meditation teachers, Pali translators, editors, and supporters who each helped carry ancient wisdom into plain modern English.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Attentional Engagement & Flow: Seeing boredom as feedback about halfhearted attention rather than a boring environment echoes research on flow and intrinsic curiosity.",
-    "Gratitude & Self-Affirmation: Deliberately recalling moments of integrity and generosity mirrors positive psychology practices shown to build resilience without arrogance."
+    {
+      "stream": "Attentional Engagement & Flow",
+      "concept": "Comparative Link",
+      "relation": "Seeing boredom as feedback about halfhearted attention rather than a boring environment echoes research on flow and intrinsic curiosity."
+    },
+    {
+      "stream": "Gratitude & Self-Affirmation",
+      "concept": "Comparative Link",
+      "relation": "Deliberately recalling moments of integrity and generosity mirrors positive psychology practices shown to build resilience without arrogance."
+    }
   ],
   "keyTakeaway": "Rapture (piti) refreshes the path with joyful curiosity that pushes out ill will—yet wisdom reminds us to enjoy the oasis without clinging to it, and to notice how close, caring attention turns even 'weeds' like boredom into delight.",
   "diagram": {

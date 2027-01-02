@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Relational Mindfulness & Contemplative Traditions: Connects Zen bowing, Hasidic reverence for ordinary acts, and Christian mysticism (Dame Julian of Norwich) around the truth that holiness lives in immediate presence.",
-    "Attachment & Connection Psychology: Mirrors how expectations and protective fantasies block closeness, while attentive, nonjudgmental listening creates genuine belonging."
+    {
+      "stream": "Relational Mindfulness & Contemplative Traditions",
+      "concept": "Comparative Link",
+      "relation": "Connects Zen bowing, Hasidic reverence for ordinary acts, and Christian mysticism (Dame Julian of Norwich) around the truth that holiness lives in immediate presence."
+    },
+    {
+      "stream": "Attachment & Connection Psychology",
+      "concept": "Comparative Link",
+      "relation": "Mirrors how expectations and protective fantasies block closeness, while attentive, nonjudgmental listening creates genuine belonging."
+    }
   ],
   "keyTakeaway": "Enlightenment is not a distant destination—it is love, letting go, and deep listening right here in this moment, blessing whatever stands directly in front of us.",
   "diagram": {

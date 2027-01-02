@@ -14,7 +14,13 @@
       "meaning": "Deep-rooted mental habits and tendencies that keep a person tied to suffering and samsara."
     }
   ],
-  "crossStreamParallels": "Like two rivers joining before reaching the ocean, concentration and insight unite to carry practice into lasting freedom.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like two rivers joining before reaching the ocean, concentration and insight unite to carry practice into lasting freedom."
+    }
+  ],
   "keyTakeaway": "The supramundane jhanas mark where insight and deep concentration merge to burn away the fetters for good.",
   "diagram": {
     "type": "flow",

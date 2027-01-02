@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In science and medicine, useful models are treated as tools for healing or understanding rather than exact replicas of ultimate reality — just as provisional Buddhist views act like prescriptions matched to a specific habit of clinging.",
-    "Cognitive psychology recognizes that perception is actively shaped before conscious words ever appear; silencing our inner monologue does not eliminate the hidden assumptions built into how we see."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In science and medicine, useful models are treated as tools for healing or understanding rather than exact replicas of ultimate reality — just as provisional Buddhist views act like prescriptions matched to a specific habit of clinging."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Cognitive psychology recognizes that perception is actively shaped before conscious words ever appear; silencing our inner monologue does not eliminate the hidden assumptions built into how we see."
+    }
   ],
   "keyTakeaway": "Views that treat everything as awareness — or awareness as completely separate from its objects — are deeply helpful stepping-stones, not final dogma. Likewise, simply quieting thoughts into vivid bare attention cannot replace genuinely questioning the subtle solidity woven into how things appear.",
   "diagram": {
@@ -59,10 +67,25 @@
     {
       "title": "Two Helpful Ways of Viewing Awareness",
       "caption": "Opposite lenses can both bring real freedom even though neither is ultimate",
-      "headers": ["View", "Helpful Analogy", "Gift in Practice", "Subtle Limit"],
+      "headers": [
+        "View",
+        "Helpful Analogy",
+        "Gift in Practice",
+        "Subtle Limit"
+      ],
       "rows": [
-        ["Same substance as objects", "Everything appears within and as awareness", "Softens solidity and inner/outer borders", "Can subtly reify awareness or mind"],
-        ["Radically separate from objects", "The movie screen or projector light vs. the story", "Steps back from entanglement and reactivity", "Can subtly turn awareness into a fixed witness"]
+        [
+          "Same substance as objects",
+          "Everything appears within and as awareness",
+          "Softens solidity and inner/outer borders",
+          "Can subtly reify awareness or mind"
+        ],
+        [
+          "Radically separate from objects",
+          "The movie screen or projector light vs. the story",
+          "Steps back from entanglement and reactivity",
+          "Can subtly turn awareness into a fixed witness"
+        ]
       ]
     }
   ],

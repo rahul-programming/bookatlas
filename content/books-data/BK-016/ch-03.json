@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Duke Integrative Medicine and Mindfulness-Based Cognitive Therapy show how an ancient contemplative map integrates seamlessly with modern clinical healthcare.",
-    "Like classic folk stories or musical refrains, oral-tradition repetition helps key insights settle below the surface of quick conceptual reading."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Duke Integrative Medicine and Mindfulness-Based Cognitive Therapy show how an ancient contemplative map integrates seamlessly with modern clinical healthcare."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like classic folk stories or musical refrains, oral-tradition repetition helps key insights settle below the surface of quick conceptual reading."
+    }
   ],
   "keyTakeaway": "Modern mindfulness is only the doorway; exploring its classical roots in the Satipaṭṭhāna Sutta reveals a flexible, inclusive, deeply transformative path meant for anyone willing to practice.",
   "diagram": {

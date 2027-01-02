@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive behavioral therapy shares Goldstein's insight that noticing a thought as just a mental event—rather than an absolute command—loosens its grip on our behavior.",
-    "Positive psychology and flow research echo his view that steady, focused attention brings deeper calm than scattering energy across constant worry and multitasking."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Cognitive behavioral therapy shares Goldstein's insight that noticing a thought as just a mental event—rather than an absolute command—loosens its grip on our behavior."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Positive psychology and flow research echo his view that steady, focused attention brings deeper calm than scattering energy across constant worry and multitasking."
+    }
   ],
   "keyTakeaway": "Freedom comes not from having a perfectly quiet mind, but from training attention with patience, warmth, and humor—noticing thoughts and feelings clearly enough to let go of the unhelpful ones.",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In adult learning and habit building, combining written guides with peer communities and audio coaching greatly improves long-term follow-through."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In adult learning and habit building, combining written guides with peer communities and audio coaching greatly improves long-term follow-through."
+    }
   ],
   "keyTakeaway": "Books can open a doorway, and listening communities like Spirit Rock and Dharma Seed help turn quiet curiosity into a steady, shared practice.",
   "diagram": {

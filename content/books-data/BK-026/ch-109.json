@@ -10,7 +10,13 @@
       "meaning": "The third immaterial jhana, focused purely on the absence and vacancy where boundless space consciousness used to be."
     }
   ],
-  "crossStreamParallels": "Like returning to a quiet living room after guests leave and simply soaking in the open stillness instead of thinking about who left, you attend only to absence.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like returning to a quiet living room after guests leave and simply soaking in the open stillness instead of thinking about who left, you attend only to absence."
+    }
+  ],
   "keyTakeaway": "The base of nothingness moves past boundless consciousness by resting attention gently on absence—simply knowing that nothing is there.",
   "diagram": {
     "type": "flow",

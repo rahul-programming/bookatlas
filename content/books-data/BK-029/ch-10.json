@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Capa and Kala's dialogue reads like a modern marriage counselor's transcript—fear of abandonment triggering pleading, anger, and finally the quiet strength of letting go.",
-    "Nancy Falk's observation that celibate monks wrote harshly about women to quiet their own repressed longing echoes classic psychology on how denied desire turns into blame."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Capa and Kala's dialogue reads like a modern marriage counselor's transcript—fear of abandonment triggering pleading, anger, and finally the quiet strength of letting go."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Nancy Falk's observation that celibate monks wrote harshly about women to quiet their own repressed longing echoes classic psychology on how denied desire turns into blame."
+    }
   ],
   "keyTakeaway": "Even inside unequal marriages and the pain of abandonment, these women did not wait for ideal conditions to wake up—ordinary kitchens, heavy chores, and broken vows became the very doorway to their freedom.",
   "diagram": {

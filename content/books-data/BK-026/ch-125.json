@@ -10,7 +10,13 @@
       "meaning": "One-pointedness—the steady unification of mind that holds attention on its chosen anchor."
     }
   ],
-  "crossStreamParallels": "Equanimity is like the smooth hub of a turning wheel: everything moves around it, yet the center stays calm and steady.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Equanimity is like the smooth hub of a turning wheel: everything moves around it, yet the center stays calm and steady."
+    }
+  ],
   "keyTakeaway": "The E section shows how right effort, ethics, and one-pointedness mature into the steady equanimity that supports full awakening.",
   "diagram": {
     "type": "flow",

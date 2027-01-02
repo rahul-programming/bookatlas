@@ -14,7 +14,13 @@
       "meaning": "The deepest lingering habit of creating a sense of 'me' behind experience."
     }
   ],
-  "crossStreamParallels": "Reaching arahantship is like setting down a heavy pack after a thousand-mile hike—you finally breathe free with nothing left to carry.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Reaching arahantship is like setting down a heavy pack after a thousand-mile hike—you finally breathe free with nothing left to carry."
+    }
+  ],
   "keyTakeaway": "Full liberation removes the final five fetters—including conceit and ignorance—yet the entire journey begins with plain, humble attention to the breath.",
   "diagram": {
     "type": "flow",

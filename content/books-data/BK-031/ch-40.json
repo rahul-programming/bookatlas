@@ -22,7 +22,13 @@
       "meaning": "The painful fear of being seen as lazy or faking illness when forced to rest or stay in bed."
     }
   ],
-  "crossStreamParallels": "In clinical communication studies, uninvited advice and toxic positivity often trigger psychological reactance and shut down trust—while validating emotions first keeps conversations open and supportive.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In clinical communication studies, uninvited advice and toxic positivity often trigger psychological reactance and shut down trust—while validating emotions first keeps conversations open and supportive."
+    }
+  ],
   "keyTakeaway": "Well-meant remarks about looking healthy, trying quick fixes, or changing one's attitude often hurt rather than help; pausing to check if words are true, kind, and helpful—and giving well-intentioned speakers grace—protects dignity on both sides.",
   "diagram": {
     "type": "flow",

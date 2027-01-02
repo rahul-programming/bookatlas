@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In Daoism, effortless alignment with the natural unfolding of life (wu wei) points to the same freedom beyond rigid habit."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In Daoism, effortless alignment with the natural unfolding of life (wu wei) points to the same freedom beyond rigid habit."
+    }
   ],
   "keyTakeaway": "Acting on blind impulse is just sleepwalking; mindfulness frees us from mechanical habits so we can experience life's genuine, living spontaneity.",
   "diagram": {

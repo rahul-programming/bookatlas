@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Community Craft: Just as wisdom traditions pass teachings down through shared study and friendship, this book moved from spoken talks to printed pages through a caring circle of editors, poets, and peers."
+    {
+      "stream": "Community Craft",
+      "concept": "Comparative Link",
+      "relation": "Just as wisdom traditions pass teachings down through shared study and friendship, this book moved from spoken talks to printed pages through a caring circle of editors, poets, and peers."
+    }
   ],
   "keyTakeaway": "A Path with Heart began as compassionate talks for people in intense spiritual transitions and came alive through the steady love of editors, colleagues, teachers, and everyday students.",
   "diagram": {

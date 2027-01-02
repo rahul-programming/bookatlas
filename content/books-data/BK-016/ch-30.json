@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Behavioral Activation: The insight that effort often generates energy (rather than waiting to feel energized before acting) mirrors a core strategy in evidence-based mood recovery.",
-    "Optimal Arousal (Yerkes-Dodson): Tuning the lute between too slack and too tight reflects the sweet spot where focus performs best without burnout."
+    {
+      "stream": "Behavioral Activation",
+      "concept": "Comparative Link",
+      "relation": "The insight that effort often generates energy (rather than waiting to feel energized before acting) mirrors a core strategy in evidence-based mood recovery."
+    },
+    {
+      "stream": "Optimal Arousal (Yerkes-Dodson)",
+      "concept": "Comparative Link",
+      "relation": "Tuning the lute between too slack and too tight reflects the sweet spot where focus performs best without burnout."
+    }
   ],
   "keyTakeaway": "True energy (viriya) is both brave strength and gentle balance: stop 'efforting' after past states, tune your mind like a lute, and let honest reflections on life's brevity spark courageous, steady practice today.",
   "diagram": {

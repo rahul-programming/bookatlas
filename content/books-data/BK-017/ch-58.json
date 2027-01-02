@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Mirrors the Christian contemplative ideal of uniting contemplation and action in ordinary household life."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors the Christian contemplative ideal of uniting contemplation and action in ordinary household life."
+    }
   ],
   "keyTakeaway": "Wisdom and love are inseparable wings of awakening, and an ordinary, messy lay life is fertile ground for uniting them.",
   "diagram": {

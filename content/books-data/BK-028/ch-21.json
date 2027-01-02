@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Nāgārjuna's Madhyamaka philosophy in Tibetan Buddhism grows directly out of the early Pali Discourse to Kaccānagotta—showing how early and Mahayana teachings share the exact same root.",
-    "Modern neuroscience still wrestles with the 'hard problem' of how physical brain firing becomes felt color or sound, echoing Armstrong's observation that lived experience appears in consciousness rather than purely outside it."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Nāgārjuna's Madhyamaka philosophy in Tibetan Buddhism grows directly out of the early Pali Discourse to Kaccānagotta—showing how early and Mahayana teachings share the exact same root."
+    },
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Modern neuroscience still wrestles with the 'hard problem' of how physical brain firing becomes felt color or sound, echoing Armstrong's observation that lived experience appears in consciousness rather than purely outside it."
+    }
   ],
   "keyTakeaway": "Everything we meet is a fragile, luminous appearance shaped by mind and senses leaning together—neither frozen forever nor bleak nothingness, leaving us free to live with awe and gentle compassion.",
   "diagram": {

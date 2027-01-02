@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In emotion-focused therapy, secondary emotions like jealousy or anger often soften quickly once we acknowledge the softer, vulnerable feeling underneath—like feeling unworthy or unloved."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In emotion-focused therapy, secondary emotions like jealousy or anger often soften quickly once we acknowledge the softer, vulnerable feeling underneath—like feeling unworthy or unloved."
+    }
   ],
   "keyTakeaway": "Do not judge yourself for feeling jealous; make space for it, feel it in the body, and look underneath for unworthiness or missing self-kindness.",
   "diagram": {

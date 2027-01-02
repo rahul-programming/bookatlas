@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Affect Labeling in Psychology: Quietly naming emotions like \"fear,\" \"sadness,\" or \"anger\" parallels research showing that gentle verbal labeling helps disengage automatic reactivity and restores perspective.",
-    "Universal Contemplative Obstacles: Comparing Buddhism's Mara with the desert father Evagrios's wilderness \"demons\" highlights how human resistance, restlessness, and pride appear across spiritual traditions."
+    {
+      "stream": "Affect Labeling in Psychology",
+      "concept": "Comparative Link",
+      "relation": "Quietly naming emotions like \"fear,\" \"sadness,\" or \"anger\" parallels research showing that gentle verbal labeling helps disengage automatic reactivity and restores perspective."
+    },
+    {
+      "stream": "Universal Contemplative Obstacles",
+      "concept": "Comparative Link",
+      "relation": "Comparing Buddhism's Mara with the desert father Evagrios's wilderness \"demons\" highlights how human resistance, restlessness, and pride appear across spiritual traditions."
+    }
   ],
   "keyTakeaway": "Freedom in meditation is not fighting off thoughts or chasing calm; it is meeting sensations, intentions, and even Mara's disguises with gentle, steady bare attention so they become teachers rather than traps.",
   "diagram": {

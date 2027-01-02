@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychology & Habit Loops: Labeling habitual motives like 'Was-Am Will-Be' mirrors modern mindfulness-based stress reduction (MBSR) and acceptance work, where naming a thought defuses its grip.",
-    "Sports & Endurance Training: Balanced viriya works like athletic pacing—too little effort stalls progress, while white-knuckling leads to burnout and frustration."
+    {
+      "stream": "Psychology & Habit Loops",
+      "concept": "Comparative Link",
+      "relation": "Labeling habitual motives like 'Was-Am Will-Be' mirrors modern mindfulness-based stress reduction (MBSR) and acceptance work, where naming a thought defuses its grip."
+    },
+    {
+      "stream": "Sports & Endurance Training",
+      "concept": "Comparative Link",
+      "relation": "Balanced viriya works like athletic pacing—too little effort stalls progress, while white-knuckling leads to burnout and frustration."
+    }
   ],
   "keyTakeaway": "Look honestly at your motives and thoughts without harsh judgment—like rainbows, they pass quickly—and apply energy with steady courage rather than tight, result-chasing force.",
   "diagram": {

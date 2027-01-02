@@ -18,7 +18,13 @@
       "meaning": "Loving-friendliness—a warm, open-hearted wish for the safety and happiness of yourself and others."
     }
   ],
-  "crossStreamParallels": "Like a mentor handing you a small stack of well-loved books at the end of a workshop, this list invites lifelong learning—balancing simple daily practice manuals with timeless primary texts.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like a mentor handing you a small stack of well-loved books at the end of a workshop, this list invites lifelong learning—balancing simple daily practice manuals with timeless primary texts."
+    }
+  ],
   "keyTakeaway": "Choose one approachable book that meets you where you are today, and let reading stay a gentle companion to your own daily mindfulness practice.",
   "diagram": {
     "type": "flow",

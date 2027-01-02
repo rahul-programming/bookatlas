@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern mindfulness-based pain management (like MBSR) uses the same shift—moving from global dread ('my bad knee') to neutral sensory details like warmth, pressure, or pulsing."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern mindfulness-based pain management (like MBSR) uses the same shift—moving from global dread ('my bad knee') to neutral sensory details like warmth, pressure, or pulsing."
+    }
   ],
   "keyTakeaway": "When we gently alternate between the breath and precise, open awareness of physical sensation, resistance softens and pain becomes a teacher of resilience.",
   "diagram": {

@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Thermodynamics & Entropy: Goldstein directly compares the body's impermanent, breaking-down nature to the second law of thermodynamics—all ordered physical systems naturally tend toward disorder.",
-    "Phenomenology & Embodied Science: Deconstructing the label 'leg' into raw sensations of pressure, heat, and lightness mirrors how direct observation strips away mental concepts laid over sensory data."
+    {
+      "stream": "Thermodynamics & Entropy",
+      "concept": "Comparative Link",
+      "relation": "Goldstein directly compares the body's impermanent, breaking-down nature to the second law of thermodynamics—all ordered physical systems naturally tend toward disorder."
+    },
+    {
+      "stream": "Phenomenology & Embodied Science",
+      "concept": "Comparative Link",
+      "relation": "Deconstructing the label 'leg' into raw sensations of pressure, heat, and lightness mirrors how direct observation strips away mental concepts laid over sensory data."
+    }
   ],
   "keyTakeaway": "By seeing the body as a collection of ordinary parts, a play of four changing elements, and a temporary form subject to decay, we let go of clinging and pride—uniting ultimate emptiness with warm, everyday compassion.",
   "diagram": {

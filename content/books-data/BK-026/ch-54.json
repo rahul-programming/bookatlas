@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In behavioral economics, the 'hedonic treadmill' shows how even getting what we strongly want quickly turns into maintenance and new worries."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In behavioral economics, the 'hedonic treadmill' shows how even getting what we strongly want quickly turns into maintenance and new worries."
+    }
   ],
   "keyTakeaway": "Recognizing dukkha without gloom or denial is the honest starting point that motivates real spiritual practice and lasting peace.",
   "diagram": {

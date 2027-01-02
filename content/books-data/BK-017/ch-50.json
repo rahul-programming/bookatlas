@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In behavioral science, positive feedback loops show a similar chain: small, intentional acts of generosity rewire habits and elevate baseline well-being over time."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In behavioral science, positive feedback loops show a similar chain: small, intentional acts of generosity rewire habits and elevate baseline well-being over time."
+    }
   ],
   "keyTakeaway": "Karma is not fate—it is the power to choose wisely. Every intention plants a seed, and nourishing generosity, love, and clarity steadily builds a happier mind.",
   "diagram": {

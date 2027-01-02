@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In performance training and sports psychology, athletes find that over-analyzing a smooth movement breaks flow, while trusting one simple sensory cue steadies focus."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In performance training and sports psychology, athletes find that over-analyzing a smooth movement breaks flow, while trusting one simple sensory cue steadies focus."
+    }
   ],
   "keyTakeaway": "Concentration grows when you rest gently on the single touch of the breath and let mental mud settle without forcing or overthinking.",
   "diagram": {

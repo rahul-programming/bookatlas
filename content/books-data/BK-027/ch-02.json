@@ -18,7 +18,13 @@
       "meaning": "Bhante Gunaratana's classic earlier guide to meditation; Eight Mindful Steps to Happiness expands that same approachable style to the whole path."
     }
   ],
-  "crossStreamParallels": "Just as effective coaching and modern behavioral guides translate research into plain language and relatable stories, Bhante Gunaratana makes ancient contemplative psychology immediately usable for ordinary people.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Just as effective coaching and modern behavioral guides translate research into plain language and relatable stories, Bhante Gunaratana makes ancient contemplative psychology immediately usable for ordinary people."
+    }
+  ],
   "keyTakeaway": "Early readers agree on what makes this book special: it combines the depth of a seasoned teacher with plain English, lively stories, and gentle, concrete advice for everyday modern life.",
   "diagram": {
     "type": "cycle",

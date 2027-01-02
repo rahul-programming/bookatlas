@@ -29,11 +29,13 @@
   "crossStreamParallels": [
     {
       "stream": "Modern Cognitive Psychology",
-      "parallel": "Deconstructing 'self' into sensory input, affective tone (feeling), categorization (perception), impulse/habit (formations), and bare awareness closely parallels modern predictive-processing models of mind."
+      "concept": "Comparative Parallel",
+      "relation": "Deconstructing 'self' into sensory input, affective tone (feeling), categorization (perception), impulse/habit (formations), and bare awareness closely parallels modern predictive-processing models of mind."
     },
     {
       "stream": "Sāṃkhya / Vedānta",
-      "parallel": "Like kośas (sheaths) or tattvas, the five aggregates dissect personality into analyzable layers—though Buddhism takes the decisive step of finding no hidden permanent owner behind any layer."
+      "concept": "Comparative Parallel",
+      "relation": "Like kośas (sheaths) or tattvas, the five aggregates dissect personality into analyzable layers—though Buddhism takes the decisive step of finding no hidden permanent owner behind any layer."
     }
   ],
   "keyTakeaway": "What feels like one solid, permanent 'me' is really a cooperative team of five flowing streams—matter (foam), feeling (bubble), perception (mirage), formations (banana trunk), and consciousness (magic trick). Seeing the parts cleanly loosens clinging.",

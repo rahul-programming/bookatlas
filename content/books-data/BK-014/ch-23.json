@@ -29,11 +29,13 @@
   "crossStreamParallels": [
     {
       "stream": "Patañjali's Yoga Sūtras",
-      "parallel": "Nirodha-samāpatti mirrors yoga's ultimate stillness (asamprajñāta / nirvikalpa samādhi), though Theravāda specifies that only non-returners and arahants combine both serenity and insight to enter it."
+      "concept": "Comparative Parallel",
+      "relation": "Nirodha-samāpatti mirrors yoga's ultimate stillness (asamprajñāta / nirvikalpa samādhi), though Theravāda specifies that only non-returners and arahants combine both serenity and insight to enter it."
     },
     {
       "stream": "Christian Beatific Rest",
-      "parallel": "Fruition attainment's quiet joy of resting in the Deathless parallels contemplative descriptions of Sabbath rest—not earned by striving in the moment, but tasted as the peaceful fruit of transformation."
+      "concept": "Comparative Parallel",
+      "relation": "Fruition attainment's quiet joy of resting in the Deathless parallels contemplative descriptions of Sabbath rest—not earned by striving in the moment, but tasted as the peaceful fruit of transformation."
     }
   ],
   "keyTakeaway": "While concentration yields impressive powers, understanding yields irreversible freedom: cutting defilements at the root, tasting the noble fruit anytime, pausing even perception in cessation, and blessing the world as a worthy field of goodness.",

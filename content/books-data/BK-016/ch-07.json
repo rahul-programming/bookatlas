@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In both classical yoga and Buddhist meditation, ethical restraint is treated not as dry moralism but as the practical precondition for an untroubled, steady mind."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In both classical yoga and Buddhist meditation, ethical restraint is treated not as dry moralism but as the practical precondition for an untroubled, steady mind."
+    }
   ],
   "keyTakeaway": "Samādhi blooms naturally from ethical nonharming and steady, gentle enjoyment of embodied presence—giving the mind a peaceful fence against distractions and patience to deepen over time.",
   "diagram": {

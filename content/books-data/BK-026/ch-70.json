@@ -10,7 +10,13 @@
       "meaning": "The ordinary starting stage of meditation where attention swings between the breath and distracting thoughts before gradually settling."
     }
   ],
-  "crossStreamParallels": "Like stepping out of a loud street into a quiet library, you only notice how noisy the background was once calm begins to appear.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like stepping out of a loud street into a quiet library, you only notice how noisy the background was once calm begins to appear."
+    }
+  ],
   "keyTakeaway": "Early wandering is totally normal; the first milestone arrives when outer noise fades back, stillness tastes sweeter than chatter, and you let hindrances pass without grabbing them.",
   "diagram": {
     "type": "flow",

@@ -14,7 +14,13 @@
       "meaning": "The naturally bright, clear basic mind revealed when hindrances settle."
     }
   ],
-  "crossStreamParallels": "Like a compass pointing north, the B entries keep bringing your focus back to the breath, the body, and the Buddha's simple example.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a compass pointing north, the B entries keep bringing your focus back to the breath, the body, and the Buddha's simple example."
+    }
+  ],
   "keyTakeaway": "From breath counting to the Buddha's Fire Sermon, the B entries connect ordinary bodily sensations with deep calm and clear insight.",
   "diagram": {
     "type": "flow",

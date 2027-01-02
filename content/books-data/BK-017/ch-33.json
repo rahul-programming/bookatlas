@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Viktor Frankl's famous gap between stimulus and response mirrors Goldstein's third component—the space where we choose how to relate to a strong reaction."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Viktor Frankl's famous gap between stimulus and response mirrors Goldstein's third component—the space where we choose how to relate to a strong reaction."
+    }
   ],
   "keyTakeaway": "When an emotion drags you into a blame loop, stop replaying the outer event and sincerely ask, 'How am I getting hooked by this feeling?'—clarity comes first, then constructive action.",
   "diagram": {

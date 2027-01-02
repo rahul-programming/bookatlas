@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Everyday psychology confirms how emotional urgency stretches time — waiting in dread makes minutes crawl, while absorbed flow makes hours disappear.",
-    "Narrative identity theory echoes the self-time link, showing how our sense of 'who I am' relies heavily on projecting a continuous story from past into future."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Everyday psychology confirms how emotional urgency stretches time — waiting in dread makes minutes crawl, while absorbed flow makes hours disappear."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Narrative identity theory echoes the self-time link, showing how our sense of 'who I am' relies heavily on projecting a continuous story from past into future."
+    }
   ],
   "keyTakeaway": "Self, things, and time are not three separate facts of life — they are a single fragile tripod held up by clinging, so loosening any leg lightens the other two and reveals the emptiness of consciousness itself.",
   "diagram": {
@@ -50,11 +58,27 @@
     {
       "title": "Three Entry Points Into the Tripod",
       "caption": "Approaching from whichever angle feels clearest in the moment",
-      "headers": ["Start Here", "What You Practice", "What Loosens Together"],
+      "headers": [
+        "Start Here",
+        "What You Practice",
+        "What Loosens Together"
+      ],
       "rows": [
-        ["Self", "Non-self (anattā) or emptiness of self", "Things lose solidity; time grows lighter"],
-        ["Things", "Releasing clinging to objects and views", "Self-sense and time fade alongside objects"],
-        ["Time", "Setting down past/future; seeing time's emptiness", "Objects lose urgency; the sense of 'me' eases"]
+        [
+          "Self",
+          "Non-self (anattā) or emptiness of self",
+          "Things lose solidity; time grows lighter"
+        ],
+        [
+          "Things",
+          "Releasing clinging to objects and views",
+          "Self-sense and time fade alongside objects"
+        ],
+        [
+          "Time",
+          "Setting down past/future; seeing time's emptiness",
+          "Objects lose urgency; the sense of 'me' eases"
+        ]
       ]
     }
   ],

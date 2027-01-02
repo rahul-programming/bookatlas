@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoing the Dalai Lama's insight that patience builds a reserve of inner calm, modern emotion-regulation science confirms that naming a feeling ('affect labeling') measurably lowers stress reactivity."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Echoing the Dalai Lama's insight that patience builds a reserve of inner calm, modern emotion-regulation science confirms that naming a feeling ('affect labeling') measurably lowers stress reactivity."
+    }
   ],
   "keyTakeaway": "By noticing unrealistic expectations and walking through four gentle steps—recognize, label, investigate, and let be—impatience softens into self-compassion and steady equanimity.",
   "diagram": {
@@ -54,12 +58,32 @@
     {
       "title": "Four Expectation Traps Behind Impatience",
       "caption": "Everyday moments when reality refuses to follow our private script.",
-      "headers": ["Expectation Area", "Common Assumption", "Patient Shift"],
+      "headers": [
+        "Expectation Area",
+        "Common Assumption",
+        "Patient Shift"
+      ],
       "rows": [
-        ["Environment", "Traffic and waits should run smoothly", "Find one curious or pleasant thing while waiting"],
-        ["Other People", "Everyone should behave politely on my timeline", "Extend friendliness and loosen rigid 'shoulds'"],
-        ["New Skills", "I should master unfamiliar tasks quickly", "Slow down and enjoy learning step by step"],
-        ["Own Mind", "I should control every thought and mood", "Hold unruly chatter lightly with a wry smile"]
+        [
+          "Environment",
+          "Traffic and waits should run smoothly",
+          "Find one curious or pleasant thing while waiting"
+        ],
+        [
+          "Other People",
+          "Everyone should behave politely on my timeline",
+          "Extend friendliness and loosen rigid 'shoulds'"
+        ],
+        [
+          "New Skills",
+          "I should master unfamiliar tasks quickly",
+          "Slow down and enjoy learning step by step"
+        ],
+        [
+          "Own Mind",
+          "I should control every thought and mood",
+          "Hold unruly chatter lightly with a wry smile"
+        ]
       ]
     }
   ],

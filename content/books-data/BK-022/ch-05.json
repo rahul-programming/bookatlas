@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Existential philosophy and Stoic reflection on mortality share Goldstein's deathbed check-in: remembering life is brief clarifies what truly deserves our love and energy.",
-    "Modern neuroscience notes that loosening rigid self-referential thinking (often linked to the mind's default storytelling) reduces stress and fosters natural empathy."
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Existential philosophy and Stoic reflection on mortality share Goldstein's deathbed check-in: remembering life is brief clarifies what truly deserves our love and energy."
+    },
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Modern neuroscience notes that loosening rigid self-referential thinking (often linked to the mind's default storytelling) reduces stress and fosters natural empathy."
+    }
   ],
   "keyTakeaway": "By balancing daily presence with quiet retreat, remembering life's briefness, and holding thoughts lightly instead of claiming them as 'I,' wisdom and love naturally grow into one.",
   "diagram": {

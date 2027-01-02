@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Holy Not-Knowing Across Traditions: The Christian Cloud of Unknowing, Zen's 'don't know mind,' Taoist unlearning, and Ajahn Chah's 'mai neh' all agree that mature wisdom surrenders the need to explain everything and trusts direct, loving presence.",
-    "The Child of the Spirit: Whether pictured as Rumi's child stage after the camel and lion, baby Krishna playing his flute, the Christ Child in a manger, or the Dalai Lama bouncing on a mattress throne, spiritual maturity restores playful wonder."
+    {
+      "stream": "Holy Not-Knowing Across Traditions",
+      "concept": "Comparative Link",
+      "relation": "The Christian Cloud of Unknowing, Zen's 'don't know mind,' Taoist unlearning, and Ajahn Chah's 'mai neh' all agree that mature wisdom surrenders the need to explain everything and trusts direct, loving presence."
+    },
+    {
+      "stream": "The Child of the Spirit",
+      "concept": "Comparative Link",
+      "relation": "Whether pictured as Rumi's child stage after the camel and lion, baby Krishna playing his flute, the Christ Child in a manger, or the Dalai Lama bouncing on a mattress throne, spiritual maturity restores playful wonder."
+    }
   ],
   "keyTakeaway": "Enlightenment does not remove us from mystery or ordinary life—it softens our fear until we can laugh, serve with simple kindness, and bounce right back into the wonder of the present moment.",
   "diagram": {

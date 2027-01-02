@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Athletes and creatives face the same trap when trying to force yesterday's 'flow state' instead of responding freshly to today's conditions."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Athletes and creatives face the same trap when trying to force yesterday's 'flow state' instead of responding freshly to today's conditions."
+    }
   ],
   "keyTakeaway": "Good feelings do not prove progress and bad feelings do not prove failure; true progress is simply openness, wisdom, and compassion right now.",
   "diagram": {
@@ -50,11 +54,23 @@
     {
       "title": "Measuring Meditation Progress",
       "caption": "A quick reality check when you wonder how your practice is going.",
-      "headers": ["Habitual Scorecard", "Mindful Scorecard"],
+      "headers": [
+        "Habitual Scorecard",
+        "Mindful Scorecard"
+      ],
       "rows": [
-        ["Did it feel light, calm, or tingly?", "Was I open to whatever showed up?"],
-        ["Can I recreate yesterday's great sit?", "Am I willing to meet today's fresh moment?"],
-        ["Pain means I am failing as a meditator.", "Pain is one natural stage along the path."]
+        [
+          "Did it feel light, calm, or tingly?",
+          "Was I open to whatever showed up?"
+        ],
+        [
+          "Can I recreate yesterday's great sit?",
+          "Am I willing to meet today's fresh moment?"
+        ],
+        [
+          "Pain means I am failing as a meditator.",
+          "Pain is one natural stage along the path."
+        ]
       ]
     }
   ],

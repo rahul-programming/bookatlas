@@ -18,7 +18,13 @@
       "meaning": "Willingly stepping back from craving so a deeper, cleaner peace can take its place."
     }
   ],
-  "crossStreamParallels": "Like taking off a heavy backpack after a long hike, you do not need to buy a new reward to feel happy—just setting the weight down creates instant relief.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like taking off a heavy backpack after a long hike, you do not need to buy a new reward to feel happy—just setting the weight down creates instant relief."
+    }
+  ],
   "keyTakeaway": "The purest joy in meditation does not come from adding a new pleasure; it comes from the sweet relief of putting down the weight of craving.",
   "diagram": {
     "type": "flow",
@@ -50,11 +56,27 @@
   "tables": [
     {
       "title": "Household Experience vs. Renunciation Experience",
-      "headers": ["Quality", "Household Basis", "Renunciation Basis"],
+      "headers": [
+        "Quality",
+        "Household Basis",
+        "Renunciation Basis"
+      ],
       "rows": [
-        ["Joy", "Pleasant sights, sounds, tastes, and comfort", "Relief from letting go of hindrances and craving"],
-        ["Grief", "Losing a prized possession or relationship", "Seeing the unsatisfactoriness of all clinging"],
-        ["Equanimity", "Treating loved ones or circumstances fairly", "Staying steady and equal in every experience"]
+        [
+          "Joy",
+          "Pleasant sights, sounds, tastes, and comfort",
+          "Relief from letting go of hindrances and craving"
+        ],
+        [
+          "Grief",
+          "Losing a prized possession or relationship",
+          "Seeing the unsatisfactoriness of all clinging"
+        ],
+        [
+          "Equanimity",
+          "Treating loved ones or circumstances fairly",
+          "Staying steady and equal in every experience"
+        ]
       ]
     }
   ],

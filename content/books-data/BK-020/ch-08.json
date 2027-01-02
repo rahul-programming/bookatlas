@@ -39,8 +39,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Eastern Orthodox Nepsis & Theosis: Shinzen compares mindfulness-driven purification directly to nepsis (sober observation) and catharsis in Eastern Orthodox Christianity, where cleansing opens the heart to God's grace (theosis).",
-    "Modern Science & Rheology: Breaking experience into six sensory channels mirrors chemistry's periodic table, tracking change mirrors Newton's calculus (fluxions), and releasing micro-tension mirrors rheology—the physics of how stuck fluids begin to flow."
+    {
+      "stream": "Eastern Orthodox Nepsis & Theosis",
+      "concept": "Comparative Link",
+      "relation": "Shinzen compares mindfulness-driven purification directly to nepsis (sober observation) and catharsis in Eastern Orthodox Christianity, where cleansing opens the heart to God's grace (theosis)."
+    },
+    {
+      "stream": "Modern Science & Rheology",
+      "concept": "Comparative Link",
+      "relation": "Breaking experience into six sensory channels mirrors chemistry's periodic table, tracking change mirrors Newton's calculus (fluxions), and releasing micro-tension mirrors rheology—the physics of how stuck fluids begin to flow."
+    }
   ],
   "keyTakeaway": "Breaking ordinary experience into trackable sensory pieces—and meeting them with concentration, clarity, and equanimity—catalyzes insight and deep purification, turning suffering into manageable flow and freeing us to move comfortably between everyday life and deep stillness.",
   "diagram": {

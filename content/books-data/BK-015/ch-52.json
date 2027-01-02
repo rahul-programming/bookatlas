@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In apophatic contemplative traditions, every description of the divine is eventually treated as a stepping-stone to be held lightly and released into wordless silence.",
-    "Ludwig Wittgenstein’s famous ladder metaphor mirrors the approximate ultimate: helpful concepts carry you upward, and once you arrive, you let go of clinging to the ladder itself."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In apophatic contemplative traditions, every description of the divine is eventually treated as a stepping-stone to be held lightly and released into wordless silence."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Ludwig Wittgenstein’s famous ladder metaphor mirrors the approximate ultimate: helpful concepts carry you upward, and once you arrive, you let go of clinging to the ladder itself."
+    }
   ],
   "keyTakeaway": "Emptiness is never meant to become a new badge or rigid dogma. Conceptual understanding acts like a fire that burns away fixed views — and once we stop alternating between ‘solid world’ and ‘empty void,’ everyday appearances can shine as open, magical, and deeply free.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "Two Ways of Holding the Idea of ‘Emptiness’",
       "caption": "How the same teaching either stiffens the mind or sets it free",
-      "headers": ["Clinging to Emptiness", "Holding Emptiness Lightly"],
+      "headers": [
+        "Clinging to Emptiness",
+        "Holding Emptiness Lightly"
+      ],
       "rows": [
-        ["Treats emptiness as a thing or special realm", "Uses ‘empty’ as a gentle adjective describing experiences"],
-        ["Insists on one fixed meditative view forever", "Picks up and puts down views like helpful medicines"],
-        ["Uses ‘emptiness’ to win debates or reject appearances", "Lets the concept burn away rigid habits and then rest"],
-        ["Alternates stiffly between ‘real world’ and ‘blank void’", "Allows appearance and emptiness to mingle naturally"]
+        [
+          "Treats emptiness as a thing or special realm",
+          "Uses ‘empty’ as a gentle adjective describing experiences"
+        ],
+        [
+          "Insists on one fixed meditative view forever",
+          "Picks up and puts down views like helpful medicines"
+        ],
+        [
+          "Uses ‘emptiness’ to win debates or reject appearances",
+          "Lets the concept burn away rigid habits and then rest"
+        ],
+        [
+          "Alternates stiffly between ‘real world’ and ‘blank void’",
+          "Allows appearance and emptiness to mingle naturally"
+        ]
       ]
     }
   ],

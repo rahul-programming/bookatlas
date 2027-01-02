@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Somatic Experiencing and focusing-oriented psychotherapy use the same principle of tracking the felt sense of the body and tuning toward resources of comfort to settle nervous-system activation.",
-    "Traditional qi gong and breathwork traditions similarly treat imagined pathways of light and breath as practical tools for harmonizing posture, attention, and emotional ease."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Somatic Experiencing and focusing-oriented psychotherapy use the same principle of tracking the felt sense of the body and tuning toward resources of comfort to settle nervous-system activation."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Traditional qi gong and breathwork traditions similarly treat imagined pathways of light and breath as practical tools for harmonizing posture, attention, and emotional ease."
+    }
   ],
   "keyTakeaway": "Samādhi grows less through forceful willpower than through a delicate touch: softening attention, including the whole body, gently nurturing subtle pleasure, and letting blocked energies smooth out.",
   "diagram": {

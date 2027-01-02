@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In biofeedback and nervous-system research, subtle breath sensations like emptiness urgency reflect the body's autonomic stress signals that can be observed before full panic builds."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In biofeedback and nervous-system research, subtle breath sensations like emptiness urgency reflect the body's autonomic stress signals that can be observed before full panic builds."
+    }
   ],
   "keyTakeaway": "The breath is never boring; it holds twenty-one repeating signals, including a small window into how anxiety begins and fades.",
   "diagram": {

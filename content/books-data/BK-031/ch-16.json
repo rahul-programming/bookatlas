@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Mirrors trauma-informed mindfulness guidelines in modern clinical psychology, which emphasize posture flexibility, gentle curiosity, and professional support when old wounds surface."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors trauma-informed mindfulness guidelines in modern clinical psychology, which emphasize posture flexibility, gentle curiosity, and professional support when old wounds surface."
+    }
   ],
   "keyTakeaway": "Meditation is not about achieving a blank mind or sitting rigidly; it is about lying down comfortably, noticing passing mental habits kindly, and gently beginning again.",
   "diagram": {

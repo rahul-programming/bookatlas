@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Comparative Encyclopedias & Field Guides: Like a cross-referenced nature guide, the index pairs different cultural names (shunyata, nirodha, fana', the Unborn) so readers recognize the same inner landscape across traditions.",
-    "Systems Mapping in Science: Organizing ideas by theme mirrors how researchers link brain findings, clinical tools, and lived experience into a single shared vocabulary."
+    {
+      "stream": "Comparative Encyclopedias & Field Guides",
+      "concept": "Comparative Link",
+      "relation": "Like a cross-referenced nature guide, the index pairs different cultural names (shunyata, nirodha, fana', the Unborn) so readers recognize the same inner landscape across traditions."
+    },
+    {
+      "stream": "Systems Mapping in Science",
+      "concept": "Comparative Link",
+      "relation": "Organizing ideas by theme mirrors how researchers link brain findings, clinical tools, and lived experience into a single shared vocabulary."
+    }
   ],
   "keyTakeaway": "The book's index reads like a connected web: everyday attention skills lead into flow, purification, and the vanishing of sensations, while Buddhist, Taoist, Yogic, Abrahamic, and scientific voices describe the same underlying territory.",
   "diagram": {

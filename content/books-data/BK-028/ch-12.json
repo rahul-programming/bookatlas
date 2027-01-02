@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern psychology distinguishes between external behavior and underlying motivation, echoing the Buddha's insight that intention (cetanā) shapes the true ripple effect of our actions.",
-    "Viktor Frankl's emphasis on finding purpose through contribution aligns closely with the shift Armstrong describes—from chasing egoic status toward caring for the welfare of others."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern psychology distinguishes between external behavior and underlying motivation, echoing the Buddha's insight that intention (cetanā) shapes the true ripple effect of our actions."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Viktor Frankl's emphasis on finding purpose through contribution aligns closely with the shift Armstrong describes—from chasing egoic status toward caring for the welfare of others."
+    }
   ],
   "keyTakeaway": "Compassion, patience, and experience-based trust carry you through the growing pains of letting go, while wise intentions steadily reshape the habits of karma and personality.",
   "diagram": {

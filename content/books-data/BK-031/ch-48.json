@@ -14,7 +14,13 @@
       "meaning": "Honest accounts from other chronically ill people that ease loneliness and make a guide feel deeply real."
     }
   ],
-  "crossStreamParallels": "Social connection studies consistently show that feeling supported by even a small circle—doctors who listen, friends who stay, and loved ones who accept you as you are—lowers the emotional toll of long-term illness.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Social connection studies consistently show that feeling supported by even a small circle—doctors who listen, friends who stay, and loved ones who accept you as you are—lowers the emotional toll of long-term illness."
+    }
+  ],
   "keyTakeaway": "Healing and writing both happen in community; pausing to thank the people who showed up, listened, and stayed brightens even the hardest seasons.",
   "diagram": {
     "type": "flow",

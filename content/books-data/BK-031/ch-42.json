@@ -22,7 +22,13 @@
       "meaning": "When a mild-sounding name makes others underestimate an illness's severity and lowers urgency for research funding."
     }
   ],
-  "crossStreamParallels": "In cognitive framing and public policy research, the names attached to complex issues strongly steer empathy and budget priorities—technical or serious names reliably attract more funding and institutional attention than casual ones.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive framing and public policy research, the names attached to complex issues strongly steer empathy and budget priorities—technical or serious names reliably attract more funding and institutional attention than casual ones."
+    }
+  ],
   "keyTakeaway": "Misleading, mild-sounding disease names like 'arthritis,' 'chronic fatigue,' and 'restless leg' cause real harm by fueling stigma, pushing patients into no-win doctor visits, and starving serious illnesses of research funding.",
   "diagram": {
     "type": "flow",

@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Wholeness Across Traditions: Father Theophane's Trappist monastery, Gandhi's indivisible life, Vimala Thakar's village service, and Rinzai's Zen freedom all insist that God and awakening cannot be boxed inside a meditation hall or church.",
-    "Transforming Shadow Into Medicine: Just as the Buddhist poisonous tree yields healing medicine and William Blake praises understanding our passions, mature wisdom refuses to wage war on human energy and instead turns it toward compassion."
+    {
+      "stream": "Wholeness Across Traditions",
+      "concept": "Comparative Link",
+      "relation": "Father Theophane's Trappist monastery, Gandhi's indivisible life, Vimala Thakar's village service, and Rinzai's Zen freedom all insist that God and awakening cannot be boxed inside a meditation hall or church."
+    },
+    {
+      "stream": "Transforming Shadow Into Medicine",
+      "concept": "Comparative Link",
+      "relation": "Just as the Buddhist poisonous tree yields healing medicine and William Blake praises understanding our passions, mature wisdom refuses to wage war on human energy and instead turns it toward compassion."
+    }
   ],
   "keyTakeaway": "True spiritual maturity stops trying to cut out the messy parts of life; it widens the circle to include our bodies, feelings, work, flaws, and world until everything becomes fuel for love and wisdom.",
   "diagram": {

@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes relational psychology's finding that genuine self-kindness reduces shame and opens healthier connection with others.",
-    "Parallels Christian and Sufi hospitality traditions where welcoming the stranger loosens fear."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes relational psychology's finding that genuine self-kindness reduces shame and opens healthier connection with others."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Parallels Christian and Sufi hospitality traditions where welcoming the stranger loosens fear."
+    }
   ],
   "keyTakeaway": "Lovingkindness is not a forced sugary mood; it is a quiet, honest turning of the heart toward our shared wish to be free from suffering.",
   "diagram": {

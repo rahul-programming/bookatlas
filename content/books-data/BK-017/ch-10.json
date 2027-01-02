@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In medicine, a skilled doctor names the illness, traces the cause, offers hope of a cure, and writes a clear prescription—the exact structure of the Four Noble Truths.",
-    "Cognitive behavioral therapy echoes the Second and Third Truths by showing how stepping back from an automatic thought breaks its emotional spell."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In medicine, a skilled doctor names the illness, traces the cause, offers hope of a cure, and writes a clear prescription—the exact structure of the Four Noble Truths."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Cognitive behavioral therapy echoes the Second and Third Truths by showing how stepping back from an automatic thought breaks its emotional spell."
+    }
   ],
   "keyTakeaway": "Freedom begins when we stop running from suffering, trace it to clinging and the myth of a permanent self, and walk a simple path of kindness, steady attention, and wisdom.",
   "diagram": {

@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Using a brief, uncluttered checklist before advancing to complex stages resembles aviation pre-flight routines and surgical checklists, which reliably prevent overcomplication and keep core fundamentals steady."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Using a brief, uncluttered checklist before advancing to complex stages resembles aviation pre-flight routines and surgical checklists, which reliably prevent overcomplication and keep core fundamentals steady."
+    }
   ],
   "keyTakeaway": "This compact summary unites the entire jhana path—simple, relaxed attitudes, steady breath and nimitta focus, gentle progression through all four absorptions, and returning each calm state back to everyday insight.",
   "diagram": {

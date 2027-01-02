@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Peak-experience research often distinguishes intense emotional highs from calm, egoless awe in which self-consciousness simply fades away."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Peak-experience research often distinguishes intense emotional highs from calm, egoless awe in which self-consciousness simply fades away."
+    }
   ],
   "keyTakeaway": "Blissful meditation highs are pleasant visitors, not the destination. Deeper joy arrives when clinging and fear drop away until only the living moment remains.",
   "diagram": {

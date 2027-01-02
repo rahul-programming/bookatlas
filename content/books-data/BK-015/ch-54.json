@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In many contemplative traditions, deep philosophical inquiry naturally ripens into wonder, reverence, and gratitude rather than dry detachment.",
-    "Engaged ethics and service echo Burbea’s closing biographical note: realizing our deep interdependence turns insight directly into care for communities and the living planet."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In many contemplative traditions, deep philosophical inquiry naturally ripens into wonder, reverence, and gratitude rather than dry detachment."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Engaged ethics and service echo Burbea’s closing biographical note: realizing our deep interdependence turns insight directly into care for communities and the living planet."
+    }
   ],
   "keyTakeaway": "The heart of Seeing That Frees ends in wonder, not cold analysis. Because perception and heart shape one another inside thorough emptiness, we can gently drop the urge to pin reality down and instead ask what brings the most blessing, freedom, awe, and love — living that openness in gratitude and service.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "From Proving Reality to Living Freedom",
       "caption": "The closing shift in attitude invited at the end of the book",
-      "headers": ["Old Habit", "Radical Opening"],
+      "headers": [
+        "Old Habit",
+        "Radical Opening"
+      ],
       "rows": [
-        ["Asking ‘what is really, definitely there?’", "Asking ‘what blessing and freedom does this view open?’"],
-        ["Treating perception as a rigid, fixed snapshot", "Seeing perception as malleable, empty, and shared"],
-        ["Separating ordinary life from ultimate truth", "Holding appearances and emptiness as inseparable"],
-        ["Keeping insight locked inside theory", "Letting wonder flow outward into gratitude and service"]
+        [
+          "Asking ‘what is really, definitely there?’",
+          "Asking ‘what blessing and freedom does this view open?’"
+        ],
+        [
+          "Treating perception as a rigid, fixed snapshot",
+          "Seeing perception as malleable, empty, and shared"
+        ],
+        [
+          "Separating ordinary life from ultimate truth",
+          "Holding appearances and emptiness as inseparable"
+        ],
+        [
+          "Keeping insight locked inside theory",
+          "Letting wonder flow outward into gratitude and service"
+        ]
       ]
     }
   ],

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Critical Thinking and Direct Experience: The Buddha's advice to the Kalamas mirrors empirical inquiry—testing claims by real-world results rather than accepting authority or tradition on faith alone.",
-    "Internal Parts and Inner Wisdom: The guided 'trading places' meditation echoes modern psychological approaches that help people step back from stress and access calm, compassionate perspective already within them."
+    {
+      "stream": "Critical Thinking and Direct Experience",
+      "concept": "Comparative Link",
+      "relation": "The Buddha's advice to the Kalamas mirrors empirical inquiry—testing claims by real-world results rather than accepting authority or tradition on faith alone."
+    },
+    {
+      "stream": "Internal Parts and Inner Wisdom",
+      "concept": "Comparative Link",
+      "relation": "The guided 'trading places' meditation echoes modern psychological approaches that help people step back from stress and access calm, compassionate perspective already within them."
+    }
   ],
   "keyTakeaway": "Rather than imitating outer perfection or chasing one absolute doctrine among many, true spiritual maturity means testing teachings in your own life and listening to the simple, compassionate wisdom already living inside your heart.",
   "diagram": {

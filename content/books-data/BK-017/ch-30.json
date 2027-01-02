@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Playful labeling—like counting or singing a harsh self-critical thought—echoes acceptance and commitment therapy techniques that drain scary thoughts of their authority."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Playful labeling—like counting or singing a harsh self-critical thought—echoes acceptance and commitment therapy techniques that drain scary thoughts of their authority."
+    }
   ],
   "keyTakeaway": "You do not have to force the judging mind to go quiet; meeting each judgment with gentle counting, lightness, and nonreactivity turns a heavy burden into a passing breath.",
   "diagram": {
@@ -49,11 +53,27 @@
   "tables": [
     {
       "title": "Three Ways to Work With the Judging Mind",
-      "headers": ["Method", "How to Do It", "What It Teaches"],
+      "headers": [
+        "Method",
+        "How to Do It",
+        "What It Teaches"
+      ],
       "rows": [
-        ["Clear Mindfulness", "Note the judging thoughts as they arise without reacting.", "Less identification with inner commentary."],
-        ["Counting ('Judgment 500')", "Number each critical or self-hating thought playfully.", "Perspective and humor that break the trance."],
-        ["Neutral Tag ('The sky is blue')", "Add a plain, neutral phrase to the end of each judgment.", "How to let heavy thoughts pass as lightly as neutral ones."]
+        [
+          "Clear Mindfulness",
+          "Note the judging thoughts as they arise without reacting.",
+          "Less identification with inner commentary."
+        ],
+        [
+          "Counting ('Judgment 500')",
+          "Number each critical or self-hating thought playfully.",
+          "Perspective and humor that break the trance."
+        ],
+        [
+          "Neutral Tag ('The sky is blue')",
+          "Add a plain, neutral phrase to the end of each judgment.",
+          "How to let heavy thoughts pass as lightly as neutral ones."
+        ]
       ]
     }
   ],

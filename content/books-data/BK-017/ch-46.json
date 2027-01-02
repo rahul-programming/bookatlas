@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive psychology, 'cognitive defusion' teaches a similar shift: noticing 'I am having a thought' instead of fusing with the thought as an absolute fact about who you are."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive psychology, 'cognitive defusion' teaches a similar shift: noticing 'I am having a thought' instead of fusing with the thought as an absolute fact about who you are."
+    }
   ],
   "keyTakeaway": "The ego is not a solid thing to fight—it is a habit of claiming passing moments. When clear mindfulness watches them come and go, spacious freedom takes its place.",
   "diagram": {

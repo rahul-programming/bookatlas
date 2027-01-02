@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Bhagavad Gita (Karma Yoga): Acting with full commitment while releasing attachment to the fruit of the action directly mirrors Goldstein's advice on letting go of outcomes.",
-    "Christian Contemplative Tradition: Goldstein connects painful insight stages to St. John of the Cross's 'dark night of the soul,' showing that maturing depth across traditions passes through letting go of false comforts."
+    {
+      "stream": "Bhagavad Gita (Karma Yoga)",
+      "concept": "Comparative Link",
+      "relation": "Acting with full commitment while releasing attachment to the fruit of the action directly mirrors Goldstein's advice on letting go of outcomes."
+    },
+    {
+      "stream": "Christian Contemplative Tradition",
+      "concept": "Comparative Link",
+      "relation": "Goldstein connects painful insight stages to St. John of the Cross's 'dark night of the soul,' showing that maturing depth across traditions passes through letting go of false comforts."
+    }
   ],
   "keyTakeaway": "Equanimity is not cold distance—it is the warm, balanced wisdom that rests like a great tree amid life's winds, cares for everyone impartially, and discovers lasting peace right here without clinging.",
   "diagram": {

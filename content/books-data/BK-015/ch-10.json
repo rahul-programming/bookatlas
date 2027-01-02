@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In sociology, 'imagined communities' and social constructionism describe the exact same insight as Burbea's discussion of countries: nations and status hierarchies persist through collective agreement rather than built-in physical reality.",
-    "In Acceptance and Commitment Therapy (ACT), 'self-as-context' helps people loosen fusion with a single rigid identity label—mirroring Burbea's practice of noticing the 'holes' in a role and recalling the many other roles we inhabit."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In sociology, 'imagined communities' and social constructionism describe the exact same insight as Burbea's discussion of countries: nations and status hierarchies persist through collective agreement rather than built-in physical reality."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In Acceptance and Commitment Therapy (ACT), 'self-as-context' helps people loosen fusion with a single rigid identity label—mirroring Burbea's practice of noticing the 'holes' in a role and recalling the many other roles we inhabit."
+    }
   ],
   "keyTakeaway": "Before tackling subtle meditative concepts like time or awareness, you can relieve a great deal of everyday suffering by seeing through obvious fabrications—countries, cultural yardsticks of worth, rigid job roles, and exaggerated differences between situations—while staying grounded in bodily strength and emotional care.",
   "diagram": {

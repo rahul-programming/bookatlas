@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Embodied Spirituality & Psychotherapy: Like modern somatic therapy and depth psychology, Kornfield warns against 'spiritual bypassing'—using meditation or high ideals to avoid unresolved emotions, family wounds, and physical needs.",
-    "Worldly Integration: Echoing Zen's 'entering the marketplace with helping hands' and Christian incarnational theology, this opening teaches that the sacred must be lived inside ordinary daily relationships."
+    {
+      "stream": "Embodied Spirituality & Psychotherapy",
+      "concept": "Comparative Link",
+      "relation": "Like modern somatic therapy and depth psychology, Kornfield warns against 'spiritual bypassing'—using meditation or high ideals to avoid unresolved emotions, family wounds, and physical needs."
+    },
+    {
+      "stream": "Worldly Integration",
+      "concept": "Comparative Link",
+      "relation": "Echoing Zen's 'entering the marketplace with helping hands' and Christian incarnational theology, this opening teaches that the sacred must be lived inside ordinary daily relationships."
+    }
   ],
   "keyTakeaway": "Genuine spiritual growth moves downward into real life—integrating mind, heart, and body so universal wisdom comes alive in our closest relationships and everyday actions.",
   "diagram": {

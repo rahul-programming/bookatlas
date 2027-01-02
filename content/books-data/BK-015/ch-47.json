@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Systems thinking shows that feedback loops have no single first domino — every element shapes and is shaped by the whole web at once.",
-    "Learning a delicate physical skill like balancing on a board succeeds through light, responsive adjustments rather than muscling through."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Systems thinking shows that feedback loops have no single first domino — every element shapes and is shaped by the whole web at once."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Learning a delicate physical skill like balancing on a board succeeds through light, responsive adjustments rather than muscling through."
+    }
   ],
   "keyTakeaway": "At the subtlest level, intention acts like glue binding subject, object, and time together into ongoing experience. When we look gently for a solid foundation inside mind or delusion, we find only mutual dependence — a groundless openness with no centre to cling to.",
   "diagram": {

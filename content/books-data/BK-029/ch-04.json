@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Like the early sayings of Jesus preserved in oral communities before becoming written Gospels, the Therigatha began as memorable spoken lines shaped by chanting and community repetition.",
-    "Across world history, rare pockets of women's spiritual poetry—from medieval Christian mystics to India's bhakti poets—echo the Therigatha's courage in speaking directly from lived human hearts."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like the early sayings of Jesus preserved in oral communities before becoming written Gospels, the Therigatha began as memorable spoken lines shaped by chanting and community repetition."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Across world history, rare pockets of women's spiritual poetry—from medieval Christian mystics to India's bhakti poets—echo the Therigatha's courage in speaking directly from lived human hearts."
+    }
   ],
   "keyTakeaway": "Passed down in living memory for six centuries, the Therigatha preserves the oldest large body of women's spiritual poetry in the world—proving that the earliest Buddhist women were not bystanders, but fearless awakened teachers.",
   "diagram": {

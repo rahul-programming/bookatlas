@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "The Vinaya's case-by-case growth closely resembles common law, where rules evolve from real-life disputes and always carry context and exceptions.",
-    "The contrast between 311 rules for nuns and 227 for monks echoes modern workplaces and institutions where women often face tighter scrutiny for the same role."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The Vinaya's case-by-case growth closely resembles common law, where rules evolve from real-life disputes and always carry context and exceptions."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The contrast between 311 rules for nuns and 227 for monks echoes modern workplaces and institutions where women often face tighter scrutiny for the same role."
+    }
   ],
   "keyTakeaway": "The nuns' code was unmistakably unequal—311 rules and eight subordinating conditions—yet it was also a living training system, and the Therigatha proves women awakened right inside it.",
   "diagram": {

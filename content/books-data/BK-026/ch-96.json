@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Every balance skill—riding a bike, juggling, flying—improves through calm recovery after a wobble, not through getting angry at gravity."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Every balance skill—riding a bike, juggling, flying—improves through calm recovery after a wobble, not through getting angry at gravity."
+    }
   ],
   "keyTakeaway": "Don't be discouraged when jhana slips; like juggling balls or balancing on a seal's nose, you just spot the distraction and calmly pick it back up.",
   "diagram": {

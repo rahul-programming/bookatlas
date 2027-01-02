@@ -22,7 +22,13 @@
       "meaning": "A compassion practice of breathing in suffering and breathing out kindness, relief, and peace for both others and yourself."
     }
   ],
-  "crossStreamParallels": "Social connection research shows that shared humanity practices—simply recalling that millions of others face the same grief or loneliness right now—reduce stress hormones and soften isolation even when you are physically alone.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Social connection research shows that shared humanity practices—simply recalling that millions of others face the same grief or loneliness right now—reduce stress hormones and soften isolation even when you are physically alone."
+    }
+  ],
   "keyTakeaway": "When illness pulls you away from holidays or forces an early retreat, drop self-blame, speak warmly to yourself, use neutral words, try mudita for others' joy, and practice tonglen to feel connected to everyone resting apart.",
   "diagram": {
     "type": "flow",

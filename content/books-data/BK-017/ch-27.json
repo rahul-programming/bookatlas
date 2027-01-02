@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In any home renovation or deep cleaning, turning on brighter lights makes dust obvious—not because the room just got dirtier, but because you can finally see it."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In any home renovation or deep cleaning, turning on brighter lights makes dust obvious—not because the room just got dirtier, but because you can finally see it."
+    }
   ],
   "keyTakeaway": "Spotting more greed, anger, or doubt during meditation does not mean you are regressing; it means your growing clarity is finally revealing stains you used to miss.",
   "diagram": {

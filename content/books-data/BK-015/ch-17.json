@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In addiction recovery and mindfulness-based relapse prevention, 'urge surfing' trains people to feel the bodily wave of craving rise, peak, and fade without acting on it—almost word-for-word identical to Burbea's practice of spaciously tolerating craving's pressure.",
-    "In systems thinking, feedback loops explain both why small triggers escalate rapidly and why intervening at almost any node can shift the whole dynamic—mirroring the non-linearity of dependent origination."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In addiction recovery and mindfulness-based relapse prevention, 'urge surfing' trains people to feel the bodily wave of craving rise, peak, and fade without acting on it—almost word-for-word identical to Burbea's practice of spaciously tolerating craving's pressure."
+    },
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In systems thinking, feedback loops explain both why small triggers escalate rapidly and why intervening at almost any node can shift the whole dynamic—mirroring the non-linearity of dependent origination."
+    }
   ],
   "keyTakeaway": "Dependent origination is not a rigid one-way chain; it is a web of feedback loops where suffering easily feeds more suffering. That same web hands us multiple calm entry points—spotting tendencies, riding out craving's bodily pressure, resting on vedanā, or softening views—even after a storm has already started.",
   "diagram": {

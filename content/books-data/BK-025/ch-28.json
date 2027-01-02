@@ -15,8 +15,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Shared Literary Sanctuary: Placing Rumi, Dickinson, Ajahn Sumedho, Bernadette Roberts, and Mary Oliver side by side shows that no single tradition owns honesty, humor, or awe.",
-    "Anonymous Wisdom: Leaving room for an unattributed retreat poem ('Reverse Living') mirrors the folk humility of Zen and Sufi tales whose real author is simply the human heart."
+    {
+      "stream": "Shared Literary Sanctuary",
+      "concept": "Comparative Link",
+      "relation": "Placing Rumi, Dickinson, Ajahn Sumedho, Bernadette Roberts, and Mary Oliver side by side shows that no single tradition owns honesty, humor, or awe."
+    },
+    {
+      "stream": "Anonymous Wisdom",
+      "concept": "Comparative Link",
+      "relation": "Leaving room for an unattributed retreat poem ('Reverse Living') mirrors the folk humility of Zen and Sufi tales whose real author is simply the human heart."
+    }
   ],
   "keyTakeaway": "Spiritual books are best read as companions rather than assignments—keep a few honest poets, storytellers, and grounded teachers nearby to remind you to return softly to your own life.",
   "diagram": {

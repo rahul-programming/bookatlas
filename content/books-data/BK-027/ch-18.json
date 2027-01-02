@@ -14,7 +14,13 @@
       "meaning": "A classic Theravada meditation manual organizing ethics, concentration, and wisdom."
     }
   ],
-  "crossStreamParallels": "Just as athletes keep both a basic training handbook and reflective essays nearby, meditators benefit from mixing clear how-to guides with inspiring stories of everyday awareness.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Just as athletes keep both a basic training handbook and reflective essays nearby, meditators benefit from mixing clear how-to guides with inspiring stories of everyday awareness."
+    }
+  ],
   "keyTakeaway": "Pair one practical meditation manual with one reflective book on daily life or mortality so your practice stays both grounded and heartfelt.",
   "diagram": {
     "type": "flow",

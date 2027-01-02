@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Great teachers rarely stop being students; Goldstein's decades of returning to mentors in Burma and Tibet mirror how seasoned musicians or doctors stay curious long after earning mastery."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Great teachers rarely stop being students; Goldstein's decades of returning to mentors in Burma and Tibet mirror how seasoned musicians or doctors stay curious long after earning mastery."
+    }
   ],
   "keyTakeaway": "Joseph Goldstein's calm, practical style grows out of nearly fifty years of practice across Thai, Indian, Burmese, and Tibetan lineages, paired with a lifelong commitment to building welcoming retreat communities.",
   "diagram": {

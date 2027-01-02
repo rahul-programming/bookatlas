@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In the Pali Canon's description of a luminous mind clouded by visiting defilements and the Mahayana teaching of buddha nature, both traditions distinguish our open core from temporary habits.",
-    "Whether a meditator trains through Tibetan recognition of threefold nature or Theravada insight meditation, deep practice matures into the same quiet trust and nondoing."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In the Pali Canon's description of a luminous mind clouded by visiting defilements and the Mahayana teaching of buddha nature, both traditions distinguish our open core from temporary habits."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Whether a meditator trains through Tibetan recognition of threefold nature or Theravada insight meditation, deep practice matures into the same quiet trust and nondoing."
+    }
   ],
   "keyTakeaway": "Our mind is not a locked box full of permanent flaws; it is empty enough to let anything go, luminous enough to know each moment clearly, and naturally ready to respond with care.",
   "diagram": {

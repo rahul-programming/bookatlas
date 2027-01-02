@@ -22,7 +22,13 @@
       "meaning": "A compassionate alternative to forcing yourself to 'let it go,' allowing temporary feelings to pass without added resistance."
     }
   ],
-  "crossStreamParallels": "This four-step practice mirrors the RAIN mindfulness framework widely taught in psychology and contemplative medicine: Recognize, Allow, Investigate, and Nurture—helping the brain step out of reactive loops without suppressing emotion.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "This four-step practice mirrors the RAIN mindfulness framework widely taught in psychology and contemplative medicine: Recognize, Allow, Investigate, and Nurture—helping the brain step out of reactive loops without suppressing emotion."
+    }
+  ],
   "keyTakeaway": "When envy or resentment flares—even toward someone you love—walk it gently through Recognize, Label, Investigate, and Let It Be so hidden stories dissolve and compassion restores your peace.",
   "diagram": {
     "type": "flow",

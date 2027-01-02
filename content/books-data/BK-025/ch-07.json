@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In classic myth studies (such as the hero's journey), crossing a threshold is only half the story; returning home to live the insight with your community completes the arc."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In classic myth studies (such as the hero's journey), crossing a threshold is only half the story; returning home to live the insight with your community completes the arc."
+    }
   ],
   "keyTakeaway": "The book moves through four natural phases—preparation, breakthrough, honest return to the laundry, and mature awakening woven into body, family, community, and laughter.",
   "diagram": {

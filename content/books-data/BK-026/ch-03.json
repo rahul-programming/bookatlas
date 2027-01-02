@@ -14,7 +14,13 @@
       "meaning": "Everyday mental habits that cloud focus and keep concentration from settling."
     }
   ],
-  "crossStreamParallels": "This mirrors the scientific method: you do not blindly believe a hypothesis, you test it fairly and see what actually happens.",
+  "crossStreamParallels": [
+    {
+      "stream": "This mirrors the scientific method",
+      "concept": "Comparative Link",
+      "relation": "you do not blindly believe a hypothesis, you test it fairly and see what actually happens."
+    }
+  ],
   "keyTakeaway": "You do not need religious belief to practice deep concentration—just enough open curiosity to test the instructions honestly and patiently.",
   "diagram": {
     "type": "flow",

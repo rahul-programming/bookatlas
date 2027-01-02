@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Contemporary mindfulness-based therapies like ACT and MBCT similarly balance both worlds: using acceptance and non-identification to hold thoughts lightly while still working directly with life patterns when needed."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Contemporary mindfulness-based therapies like ACT and MBCT similarly balance both worlds: using acceptance and non-identification to hold thoughts lightly while still working directly with life patterns when needed."
+    }
   ],
   "keyTakeaway": "Use psychotherapy to explore your personal story and meditation to watch experience unfold without getting tangled in it—together they help you accept the whole package.",
   "diagram": {

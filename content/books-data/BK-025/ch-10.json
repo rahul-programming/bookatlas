@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Post-Traumatic Growth: Just as crisis and loss serve as 'heavenly messengers' in spiritual biographies, modern psychology recognizes that deep adversity often breaks open old assumptions and clarifies what truly matters.",
-    "The Hero's Journey: Baba Yaga's forest test and the Zen ox-herding quest mirror Joseph Campbell's universal 'call to adventure,' where growth begins by stepping past familiar comfort into the unknown."
+    {
+      "stream": "Post-Traumatic Growth",
+      "concept": "Comparative Link",
+      "relation": "Just as crisis and loss serve as 'heavenly messengers' in spiritual biographies, modern psychology recognizes that deep adversity often breaks open old assumptions and clarifies what truly matters."
+    },
+    {
+      "stream": "The Hero's Journey",
+      "concept": "Comparative Link",
+      "relation": "Baba Yaga's forest test and the Zen ox-herding quest mirror Joseph Campbell's universal 'call to adventure,' where growth begins by stepping past familiar comfort into the unknown."
+    }
   ],
   "keyTakeaway": "The spiritual journey rarely starts with certainty or perfection; it begins the moment suffering, wonder, a sacred question, or everyday beauty makes us honest enough to step into the woods.",
   "diagram": {

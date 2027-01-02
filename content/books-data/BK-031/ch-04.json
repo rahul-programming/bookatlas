@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In acceptance and commitment therapy (ACT), struggling relentlessly against pain multiplies distress, whereas opening gently to reality frees energy for living a meaningful life."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In acceptance and commitment therapy (ACT), struggling relentlessly against pain multiplies distress, whereas opening gently to reality frees energy for living a meaningful life."
+    }
   ],
   "keyTakeaway": "When you stop treating illness as a personal failure or a war you must win to be happy, caring attention, practical skills, and humor can bring you back home to your life.",
   "diagram": {

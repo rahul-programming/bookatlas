@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In acceptance-based therapies, emotional suffering drops sharply when people distinguish 'clean pain' (an unavoidable sensation) from 'dirty pain' (the extra struggle of fighting or clinging to it)."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In acceptance-based therapies, emotional suffering drops sharply when people distinguish 'clean pain' (an unavoidable sensation) from 'dirty pain' (the extra struggle of fighting or clinging to it)."
+    }
   ],
   "keyTakeaway": "You never need to erase your whole past to be free. Meet today's joys without clinging and today's pains without hatred—mindfulness breaks the loop right now.",
   "diagram": {

@@ -22,7 +22,13 @@
       "meaning": "Selflessness—seeing that no permanent, fixed 'me' sits trapped inside shifting experiences."
     }
   ],
-  "crossStreamParallels": "Like checking the weather through four clear windows—wind, clouds, temperature, and light—each foundation gives you an honest look at how reality keeps moving.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like checking the weather through four clear windows—wind, clouds, temperature, and light—each foundation gives you an honest look at how reality keeps moving."
+    }
+  ],
   "keyTakeaway": "Aim ardent, alert mindfulness at the body, feelings, thoughts, and mental objects; spotting impermanence in any one of them opens the door to liberation.",
   "diagram": {
     "type": "flow",
@@ -54,12 +60,32 @@
   "tables": [
     {
       "title": "The Four Foundations of Mindfulness",
-      "headers": ["Foundation", "What You Watch", "Helpful Attitude"],
+      "headers": [
+        "Foundation",
+        "What You Watch",
+        "Helpful Attitude"
+      ],
       "rows": [
-        ["Body", "Breath, posture, and movement", "Grounded inside the body"],
-        ["Feelings", "Raw touch, sound, and sense vibrations", "Drop extra mental stories"],
-        ["Consciousness", "Thoughts, inner talk, and moods", "See them pop like bubbles"],
-        ["Mental Objects", "Impermanence, suffering, not-self", "Move from words to direct seeing"]
+        [
+          "Body",
+          "Breath, posture, and movement",
+          "Grounded inside the body"
+        ],
+        [
+          "Feelings",
+          "Raw touch, sound, and sense vibrations",
+          "Drop extra mental stories"
+        ],
+        [
+          "Consciousness",
+          "Thoughts, inner talk, and moods",
+          "See them pop like bubbles"
+        ],
+        [
+          "Mental Objects",
+          "Impermanence, suffering, not-self",
+          "Move from words to direct seeing"
+        ]
       ]
     }
   ],

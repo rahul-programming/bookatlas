@@ -22,7 +22,13 @@
       "meaning": "From the roots meaning 'to suffer with'—meeting another's pain as a companion rather than from pity."
     }
   ],
-  "crossStreamParallels": "In social support research, concrete offers of instrumental help (like picking up groceries) and empathetic validation consistently lower stress far more than vague promises to 'be there if needed.'",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In social support research, concrete offers of instrumental help (like picking up groceries) and empathetic validation consistently lower stress far more than vague promises to 'be there if needed.'"
+    }
+  ],
   "keyTakeaway": "Kind, specific offers of help, honest reflections of how hard things must be, gentle prompts to rest, and a sincere 'I hope you're as well as possible' turn awkward silence into real comfort.",
   "diagram": {
     "type": "flow",

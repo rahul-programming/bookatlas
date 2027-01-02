@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Like a musician returning to scales or an athlete drilling fundamentals, the Satipaṭṭhāna Sutta's rhythmic repetition turns complex psychology into an unforgettable embodied manual.",
-    "Notice how the sutta progresses from the most tangible anchor (breath and posture) to the subtlest lenses (mind-states, hindrances, and noble truths)—mirroring scaffolded learning in modern education."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Like a musician returning to scales or an athlete drilling fundamentals, the Satipaṭṭhāna Sutta's rhythmic repetition turns complex psychology into an unforgettable embodied manual."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Notice how the sutta progresses from the most tangible anchor (breath and posture) to the subtlest lenses (mind-states, hindrances, and noble truths)—mirroring scaffolded learning in modern education."
+    }
   ],
   "keyTakeaway": "The Satipaṭṭhāna Sutta unites everyday body awareness, feeling-tone, mind-states, and liberating frameworks under one recurring refrain: observe arising and passing away, and abide independent, clinging to nothing.",
   "diagram": {

@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In hospice and palliative care, caregivers emphasize calm presence, gentle tone, and hearing as possibly the last sense to fade—echoing the power of quiet peace beside someone dying."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In hospice and palliative care, caregivers emphasize calm presence, gentle tone, and hearing as possibly the last sense to fade—echoing the power of quiet peace beside someone dying."
+    }
   ],
   "keyTakeaway": "Lovingkindness and mindfulness are a team: when fear or grief feels overwhelming, rest in metta until the heart softens, then return to clear, steady awareness.",
   "diagram": {

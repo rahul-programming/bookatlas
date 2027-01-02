@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Oral Storytelling & Modern Audio: Just as ancient wisdom traditions were passed voice to voice before being written down, multimedia publishers keep spoken warmth alive alongside printed books."
+    {
+      "stream": "Oral Storytelling & Modern Audio",
+      "concept": "Comparative Link",
+      "relation": "Just as ancient wisdom traditions were passed voice to voice before being written down, multimedia publishers keep spoken warmth alive alongside printed books."
+    }
   ],
   "keyTakeaway": "Founded in 1985 in Boulder, Colorado, Sounds True specializes in sharing living wisdom through books, audio, and free community learning resources.",
   "diagram": {

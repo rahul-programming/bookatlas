@@ -18,7 +18,13 @@
       "meaning": "The purified, glowing after-image born of deep concentration that becomes the true anchor for jhana."
     }
   ],
-  "crossStreamParallels": "Like shifting from reading sheet music note by note to feeling the melody flow effortlessly through your hands, meditation moves from words to pure experience.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like shifting from reading sheet music note by note to feeling the melody flow effortlessly through your hands, meditation moves from words to pure experience."
+    }
+  ],
   "keyTakeaway": "Jhanic 'thought' is not chatty planning—it is the subtle, wordless focus that deepens a raw sensation into a purified counterpart sign.",
   "diagram": {
     "type": "flow",
@@ -50,11 +56,27 @@
   "tables": [
     {
       "title": "Comparing the Two Signs",
-      "headers": ["Feature", "Learning Sign", "Counterpart Sign"],
+      "headers": [
+        "Feature",
+        "Learning Sign",
+        "Counterpart Sign"
+      ],
       "rows": [
-        ["Appearance", "Clear copy with ordinary flaws visible", "Purified, glowing, no physical shape or color"],
-        ["Stage", "Early concentration before access", "Access concentration and jhana"],
-        ["Breath version", "Raw physical touch feeling at nostrils", "Subtle after-image or spark of light"]
+        [
+          "Appearance",
+          "Clear copy with ordinary flaws visible",
+          "Purified, glowing, no physical shape or color"
+        ],
+        [
+          "Stage",
+          "Early concentration before access",
+          "Access concentration and jhana"
+        ],
+        [
+          "Breath version",
+          "Raw physical touch feeling at nostrils",
+          "Subtle after-image or spark of light"
+        ]
       ]
     }
   ],

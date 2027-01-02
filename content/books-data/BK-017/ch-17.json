@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Neuroscience studies on 'affect labeling' show the same calming effect: softly naming an emotion or sensation reduces amygdala reactivity and brings clarity."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Neuroscience studies on 'affect labeling' show the same calming effect: softly naming an emotion or sensation reduces amygdala reactivity and brings clarity."
+    }
   ],
   "keyTakeaway": "Meditation stays simple when you stop trying to master the whole hour: feel just one breath completely, return gently when distracted, and use soft mental noting like a light, flexible tool.",
   "diagram": {

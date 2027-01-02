@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Closely aligns with Mindfulness-Based Stress Reduction (MBSR), which uses the body scan and neutral sensory awareness to lower pain-related distress."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Closely aligns with Mindfulness-Based Stress Reduction (MBSR), which uses the body scan and neutral sensory awareness to lower pain-related distress."
+    }
   ],
   "keyTakeaway": "You do not have to fight your body to ease pain; gentle curiosity, neutral words, restful breathing, and shifting attention help loosen discomfort's grip.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes modern psychology's view that quieting daily busyness brings suppressed emotional material to the surface where it can finally be processed.",
-    "Pairs naturally with the reward-circuitry focus of neuroscience by noting how cultivating healthy everyday joy helps wake up the brain's capacity for pleasure."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes modern psychology's view that quieting daily busyness brings suppressed emotional material to the surface where it can finally be processed."
+    },
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Pairs naturally with the reward-circuitry focus of neuroscience by noting how cultivating healthy everyday joy helps wake up the brain's capacity for pleasure."
+    }
   ],
   "keyTakeaway": "Most obstacles to the first jhāna come down to patience—waiting for strong access concentration before shifting—and gently meeting fear, low mood, or surfacing feelings without forcing the state.",
   "diagram": {

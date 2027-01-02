@@ -14,7 +14,13 @@
       "meaning": "A balanced path of practice that avoids both harsh self-punishment and careless drifting."
     }
   ],
-  "crossStreamParallels": "Letting a restless mind settle is like setting down a glass of muddy water: stirring harder only keeps it cloudy, while patience makes it clear.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Letting a restless mind settle is like setting down a glass of muddy water: stirring harder only keeps it cloudy, while patience makes it clear."
+    }
+  ],
   "keyTakeaway": "Kind conduct, steady metta, and bare mindfulness calm the monkey mind far better than force or frustration.",
   "diagram": {
     "type": "cycle",

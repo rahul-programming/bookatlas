@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Behavioral psychology shows that urges weaken when you observe them neutrally without rehearsing the reward, a technique often called urge surfing."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Behavioral psychology shows that urges weaken when you observe them neutrally without rehearsing the reward, a technique often called urge surfing."
+    }
   ],
   "keyTakeaway": "Overcome sensual desire by noticing it come and go, encouraging wholesome aims, and redirecting attention along the Noble Eightfold Path.",
   "diagram": {

@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Ecological Interdependence: Framing nonharming through our shared dependence on bees, earthworms, and soil mirrors modern systems ecology and mutual-benefit thinking.",
-    "Applied Mindfulness & Sensory Grounding: Separating the raw vibration of sound from mental labels (like \"car\") closely aligns with grounding techniques used in stress reduction and sensory-awareness therapies."
+    {
+      "stream": "Ecological Interdependence",
+      "concept": "Comparative Link",
+      "relation": "Framing nonharming through our shared dependence on bees, earthworms, and soil mirrors modern systems ecology and mutual-benefit thinking."
+    },
+    {
+      "stream": "Applied Mindfulness & Sensory Grounding",
+      "concept": "Comparative Link",
+      "relation": "Separating the raw vibration of sound from mental labels (like \"car\") closely aligns with grounding techniques used in stress reduction and sensory-awareness therapies."
+    }
   ],
   "keyTakeaway": "The precepts are not rigid rules but tools for lightening the heart; paired with gentle breath noting and honest curiosity, they turn both ordinary days and silent sittings into a steady path of discovery.",
   "diagram": {

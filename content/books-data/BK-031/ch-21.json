@@ -22,7 +22,13 @@
       "meaning": "Choosing not to assume someone is judging you negatively just because your illness cannot be seen."
     }
   ],
-  "crossStreamParallels": "Like Antoine de Saint-Exupéry's reminder that what is essential is invisible to the eye, disability advocates emphasize that true empathy asks us to trust people's lived experience even when outward appearances look completely ordinary.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like Antoine de Saint-Exupéry's reminder that what is essential is invisible to the eye, disability advocates emphasize that true empathy asks us to trust people's lived experience even when outward appearances look completely ordinary."
+    }
+  ],
   "keyTakeaway": "Living with an invisible illness often brings guilt, embarrassment, and misunderstanding, but accepting your body's limits and letting go of demanding everyone's understanding opens the door to peace.",
   "diagram": {
     "type": "flow",

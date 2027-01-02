@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Stoic philosophy echoes the sandal-over-leather insight: peace comes less from controlling every event around you and more from training your own inner reactions.",
-    "Modern habit science reflects the gradual training and one-minute mindfulness cue: tiny hourly pauses anchored to a chime gradually rewire daily attention far better than harsh willpower."
+    {
+      "stream": "Stoic philosophy echoes the sandal-over-leather insight",
+      "concept": "Comparative Link",
+      "relation": "peace comes less from controlling every event around you and more from training your own inner reactions."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Modern habit science reflects the gradual training and one-minute mindfulness cue: tiny hourly pauses anchored to a chime gradually rewire daily attention far better than harsh willpower."
+    }
   ],
   "keyTakeaway": "Lasting happiness does not come from securing better conditions—it grows steadily when you simplify your life, notice craving early, and practice calm, direct awareness step by step.",
   "diagram": {

@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Self-compassion research shows that treating personal slip-ups the way you would comfort a close friend reduces shame and actually makes it easier to recommit to healthy habits."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Self-compassion research shows that treating personal slip-ups the way you would comfort a close friend reduces shame and actually makes it easier to recommit to healthy habits."
+    }
   ],
   "keyTakeaway": "Living well with chronic illness depends as much on what you gently stop doing as on what you do—and whenever you break a rule, immediate self-forgiveness keeps you steady.",
   "diagram": {

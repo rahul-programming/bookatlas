@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Every enduring skill—from music to athletics to mindfulness—grows faster when solitary study is paired with accessible teachers and recorded examples."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Every enduring skill—from music to athletics to mindfulness—grows faster when solitary study is paired with accessible teachers and recorded examples."
+    }
   ],
   "keyTakeaway": "Practice does not have to be solitary; use the Insight Meditation Society for retreats and Dharma Seed for talks whenever you want ongoing support.",
   "diagram": {

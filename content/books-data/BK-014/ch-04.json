@@ -29,11 +29,13 @@
   "crossStreamParallels": [
     {
       "stream": "Patañjali's Yoga Sūtras",
-      "parallel": "Parallels dhāraṇā → dhyāna → samādhi progression and the exact emphasis on balancing steady effort (abhyāsa) with gentle ease rather than forceful strain."
+      "concept": "Comparative Parallel",
+      "relation": "Parallels dhāraṇā → dhyāna → samādhi progression and the exact emphasis on balancing steady effort (abhyāsa) with gentle ease rather than forceful strain."
     },
     {
       "stream": "Taoist & Craft Traditions",
-      "parallel": "The five similes (bee, surgeon, spider's thread, sailor, oil-tube) echo Taoist 'wu-wei'—precision achieved through balanced sensitivity instead of brute force."
+      "concept": "Comparative Parallel",
+      "relation": "The five similes (bee, surgeon, spider's thread, sailor, oil-tube) echo Taoist 'wu-wei'—precision achieved through balanced sensitivity instead of brute force."
     }
   ],
   "keyTakeaway": "Deep concentration is a gentle craft built on supportive surroundings, balanced effort (neither too tight nor too lax), and patient mastery of each stage—refining the mind smoothly from scattered noise to crystal-clear equanimity.",

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive behavioral therapy (CBT), noticing how interpretations—not raw events—trigger feelings mirrors Goldstein's three competing explanations for his mysterious smoke burp.",
-    "Confirmation bias in psychology parallels distortion of view: once a core belief hardens, contrary facts bounce right off unless we deliberately cultivate wise attention."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive behavioral therapy (CBT), noticing how interpretations—not raw events—trigger feelings mirrors Goldstein's three competing explanations for his mysterious smoke burp."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Confirmation bias in psychology parallels distortion of view: once a core belief hardens, contrary facts bounce right off unless we deliberately cultivate wise attention."
+    }
   ],
   "keyTakeaway": "Liberating right view turns on the light of wisdom to see the five aggregates changing moment by moment—undoing the illusion of \"I\" and \"mine\" so passing perceptions stop steering our lives.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Peer Review in Science & Lineage in Dharma: Gathering perspectives from neuroscientists, doctors, Zen masters, and artists acts like interdisciplinary peer review—testing whether a framework truly holds up in labs, clinics, and everyday life.",
-    "Musical Mastery & Practice Roadmaps: Like a 4-week study guide for learning an instrument, pairing clear theory with short daily reps turns inspiring insight into reliable muscle memory."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Peer Review in Science & Lineage in Dharma: Gathering perspectives from neuroscientists, doctors, Zen masters, and artists acts like interdisciplinary peer review—testing whether a framework truly holds up in labs, clinics, and everyday life."
+    },
+    {
+      "stream": "Musical Mastery & Practice Roadmaps",
+      "concept": "Comparative Link",
+      "relation": "Like a 4-week study guide for learning an instrument, pairing clear theory with short daily reps turns inspiring insight into reliable muscle memory."
+    }
   ],
   "keyTakeaway": "Across scientists, clinicians, teachers, and artists, the verdict is clear: Shinzen Young makes awakening testable, warm, and deeply practical—best learned in steady, playful steps right inside ordinary life.",
   "diagram": {

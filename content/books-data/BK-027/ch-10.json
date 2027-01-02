@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern organizational psychology and values-based career coaching emphasize \"moral congruence\"—when daily work aligns with personal ethics, stress and burnout drop while focus and resilience rise.",
-    "The distinction between indirect connection and direct harmful intent mirrors everyday ethical frameworks used in medicine, law, and responsible investing to navigate complex modern supply chains."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern organizational psychology and values-based career coaching emphasize \"moral congruence\"—when daily work aligns with personal ethics, stress and burnout drop while focus and resilience rise."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The distinction between indirect connection and direct harmful intent mirrors everyday ethical frameworks used in medicine, law, and responsible investing to navigate complex modern supply chains."
+    }
   ],
   "keyTakeaway": "Any honest job can support your happiness when it avoids harming others and keeps your mind calm enough to grow—so check your work with the three-tiered inquiry, act from compassion instead of rage, and keep doing the next right thing.",
   "diagram": {

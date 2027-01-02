@@ -11,7 +11,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In music or sports, drilling fundamentals until they feel effortless is what makes the next level click without awkward strain."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In music or sports, drilling fundamentals until they feel effortless is what makes the next level click without awkward strain."
+    }
   ],
   "keyTakeaway": "Don't rush upward—when you fully master a jhana, your mind naturally grows tired of its subtle limits and glides into the next state on its own.",
   "diagram": {

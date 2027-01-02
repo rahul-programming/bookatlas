@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive Defusion (ACT): Watching thoughts like fleeting rainbows rather than solid truths closely mirrors learning to observe thoughts as mental events instead of obeying them.",
-    "Strengths-Based Psychology: Viewing personality leanings as malleable patterns with both shadow and bright sides echoes modern reframing of fixed traits into trainable tendencies."
+    {
+      "stream": "Cognitive Defusion (ACT)",
+      "concept": "Comparative Link",
+      "relation": "Watching thoughts like fleeting rainbows rather than solid truths closely mirrors learning to observe thoughts as mental events instead of obeying them."
+    },
+    {
+      "stream": "Strengths-Based Psychology",
+      "concept": "Comparative Link",
+      "relation": "Viewing personality leanings as malleable patterns with both shadow and bright sides echoes modern reframing of fixed traits into trainable tendencies."
+    }
   ],
   "keyTakeaway": "Investigation of dhammas is the sword of wisdom that cuts through ignorance—discerning wholesome from unwholesome motivations, seeing personality and thoughts as passing patterns, and revealing freedom in the midst of impermanence.",
   "diagram": {

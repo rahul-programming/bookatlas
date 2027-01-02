@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "No One Is Kept Safe from Falling: Christian mystic Julian of Norwich promises we are held in love through both falling and rising, echoing the Buddha sharing tea with Mara and Zen koans about enlightened people tumbling into wells.",
-    "Welcoming the Opposing Force: Milarepa stepping kindly into the last demon's mouth mirrors the aikido art of blending with aggression, Taoist yielding, and Emerson's playful advice to whistle for a dog that chases you."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "No One Is Kept Safe from Falling: Christian mystic Julian of Norwich promises we are held in love through both falling and rising, echoing the Buddha sharing tea with Mara and Zen koans about enlightened people tumbling into wells."
+    },
+    {
+      "stream": "Welcoming the Opposing Force",
+      "concept": "Comparative Link",
+      "relation": "Milarepa stepping kindly into the last demon's mouth mirrors the aikido art of blending with aggression, Taoist yielding, and Emerson's playful advice to whistle for a dog that chases you."
+    }
   ],
   "keyTakeaway": "Spiritual awakening never grants a permanent vacation from life's cycles; freedom ripens when we stop clinging to the summit, honor our inevitable falls, and greet returning fears like old friends invited in for tea.",
   "diagram": {

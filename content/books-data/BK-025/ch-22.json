@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Reclaiming the Sacred Body: From the Buddha accepting rice milk and Hakuin's 'this very body, the Buddha' to Ram Dass's post-stroke curriculum, Jewish dancing, and Catholic Incarnation Theology, traditions converge on honoring flesh as holy ground.",
-    "Prayer in Small Details: Mother Teresa loving one person at a time, a Western lama praying over dirty dishes, Monet's water lilies, and the Chinese sage hauling water by hand all reveal that presence turns chores into sacraments."
+    {
+      "stream": "Reclaiming the Sacred Body",
+      "concept": "Comparative Link",
+      "relation": "From the Buddha accepting rice milk and Hakuin's 'this very body, the Buddha' to Ram Dass's post-stroke curriculum, Jewish dancing, and Catholic Incarnation Theology, traditions converge on honoring flesh as holy ground."
+    },
+    {
+      "stream": "Prayer in Small Details",
+      "concept": "Comparative Link",
+      "relation": "Mother Teresa loving one person at a time, a Western lama praying over dirty dishes, Monet's water lilies, and the Chinese sage hauling water by hand all reveal that presence turns chores into sacraments."
+    }
   ],
   "keyTakeaway": "Awakening cannot float above our skin; when we stop fighting our bodies, honor our senses and limits, and pour full-hearted care into small everyday chores, we discover freedom woven right beneath our feet.",
   "diagram": {

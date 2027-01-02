@@ -10,7 +10,13 @@
       "meaning": "Four ultra-subtle states reached by moving beyond all perception of form and shifting to finer objects of awareness."
     }
   ],
-  "crossStreamParallels": "Much like advancing in mathematics from physical apples to pure numbers and abstract spaces, the mind moves from sensory forms to increasingly subtle mental objects.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Much like advancing in mathematics from physical apples to pure numbers and abstract spaces, the mind moves from sensory forms to increasingly subtle mental objects."
+    }
+  ],
   "keyTakeaway": "Unlike the material jhanas where you shed factors, the four formless jhanas advance by substituting ever subtler objects while keeping deep equanimity.",
   "diagram": {
     "type": "flow",

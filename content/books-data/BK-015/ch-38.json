@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Gestalt psychology observed long ago that our minds fill in gaps to see unified shapes — and that the perceived whole changes how each tiny part looks.",
-    "In pain research, distress spikes when a brief physical sensation is interpreted as proof of a larger, permanent condition rather than a passing signal."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Gestalt psychology observed long ago that our minds fill in gaps to see unified shapes — and that the perceived whole changes how each tiny part looks."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In pain research, distress spikes when a brief physical sensation is interpreted as proof of a larger, permanent condition rather than a passing signal."
+    }
   ],
   "keyTakeaway": "Emptiness deepens when you approach it from more than one angle — blending direct observation of fabrication with clear analytical inquiry. Watching how wholes and parts mutually inflate and empty each other dissolves the heavy solidity of everyday difficulties right where they hurt most.",
   "diagram": {

@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In conflict resolution and active listening, noticing bodily tension when triggered is often the exact cue needed to stay open to another person's perspective."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In conflict resolution and active listening, noticing bodily tension when triggered is often the exact cue needed to stay open to another person's perspective."
+    }
   ],
   "keyTakeaway": "Watch for the subtle tightening of being right—that feeling is your cue to pause, unhook from attachment, and meet other views with openness.",
   "diagram": {

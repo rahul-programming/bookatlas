@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Cognitive science identifies intrusive rumination, avoidance, anxiety, low arousal, and uncertainty as the same core bottlenecks that disrupt sustained attention."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Cognitive science identifies intrusive rumination, avoidance, anxiety, low arousal, and uncertainty as the same core bottlenecks that disrupt sustained attention."
+    }
   ],
   "keyTakeaway": "Concentration stalls because five familiar mental habits—desire, ill will, restlessness, dullness, and doubt—capture attention until we learn to recognize them.",
   "diagram": {

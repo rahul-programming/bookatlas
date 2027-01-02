@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Apophatic (via negativa) contemplative traditions across cultures deliberately use negative language to avoid turning ultimate mystery into a mental idol.",
-    "Modern philosophy of language echoes Sāriputta's caution: grammar built around subjects, objects, and time naturally bends whatever lies outside those categories."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Apophatic (via negativa) contemplative traditions across cultures deliberately use negative language to avoid turning ultimate mystery into a mental idol."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Modern philosophy of language echoes Sāriputta's caution: grammar built around subjects, objects, and time naturally bends whatever lies outside those categories."
+    }
   ],
   "keyTakeaway": "Teachings on cessation and the Unfabricated use both negative and affirmative language as practical nudges past subject, object, and time. Rather than clinging to one phrasing as literal truth, hold them lightly and examine your own hidden biases with calm honesty.",
   "diagram": {

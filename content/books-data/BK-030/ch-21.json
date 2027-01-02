@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Mirrors cognitive science's insight that narrative self-reference quiets down during deep absorption and open presence.",
-    "Echoes contemplative traditions across cultures where silence, humility, and letting go open fearless compassion."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors cognitive science's insight that narrative self-reference quiets down during deep absorption and open presence."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes contemplative traditions across cultures where silence, humility, and letting go open fearless compassion."
+    }
   ],
   "keyTakeaway": "Concentration reaches its highest purpose when radiant stillness turns gently toward emptiness—releasing clinging and leaving the heart fearless and awake.",
   "diagram": {

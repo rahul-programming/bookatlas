@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Combining clinical psychology with monastic training echoes the modern dialogue between mental health care and mindfulness-based stress reduction."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Combining clinical psychology with monastic training echoes the modern dialogue between mental health care and mindfulness-based stress reduction."
+    }
   ],
   "keyTakeaway": "Jack Kornfield writes from lived experience across cultures and roles—monk, psychologist, parent, and community builder—which keeps his spiritual guidance down to earth.",
   "diagram": {

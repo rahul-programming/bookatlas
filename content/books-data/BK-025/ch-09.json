@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychology and Integration: Peak experiences parallel therapeutic breakthroughs—sudden insight matters, yet lasting change comes from slowly practicing new habits in daily relationships.",
-    "Humble Leadership: Admitting 'I don't know' and welcoming honest feedback mirrors healthy organizational culture, preventing isolation and blind spots at the top."
+    {
+      "stream": "Psychology and Integration",
+      "concept": "Comparative Link",
+      "relation": "Peak experiences parallel therapeutic breakthroughs—sudden insight matters, yet lasting change comes from slowly practicing new habits in daily relationships."
+    },
+    {
+      "stream": "Humble Leadership",
+      "concept": "Comparative Link",
+      "relation": "Admitting 'I don't know' and welcoming honest feedback mirrors healthy organizational culture, preventing isolation and blind spots at the top."
+    }
   ],
   "keyTakeaway": "Spiritual awakenings are real and transformative, yet they never grant permanent escape from being human; mature wisdom integrates both ecstasy and the ordinary laundry of daily life.",
   "diagram": {

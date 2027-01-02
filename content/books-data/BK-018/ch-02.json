@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Matches modern behavioral design: cleaning up friction in your daily environment (ethics, simplicity, sense restraint) makes deep focus far easier than relying on raw willpower.",
-    "Mirrors evolutionary psychology's account of attentional drift as a survival mechanism rather than a personal flaw."
+    {
+      "stream": "Matches modern behavioral design",
+      "concept": "Comparative Link",
+      "relation": "cleaning up friction in your daily environment (ethics, simplicity, sense restraint) makes deep focus far easier than relying on raw willpower."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors evolutionary psychology's account of attentional drift as a survival mechanism rather than a personal flaw."
+    }
   ],
   "keyTakeaway": "Deep concentration starts long before you close your eyes: live cleanly, simplify your distractions, sit comfortably upright, and practice relaxed diligence without chasing results.",
   "diagram": {

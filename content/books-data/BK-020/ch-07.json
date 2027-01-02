@@ -35,8 +35,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Focus on Rest mirrors the ancient feedback loop behind Buddhist jhanas and other contemplative absorptions: noticing tiny pockets of stillness creates pleasure, which draws steadier focus, which creates deeper stillness.",
-    "The 'divide and conquer' sorting of inner experience into See In, Hear In, and Feel In works just like modern scientific analysis and everyday office organization—breaking a chaotic whole into clear parts so hidden patterns become visible."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Focus on Rest mirrors the ancient feedback loop behind Buddhist jhanas and other contemplative absorptions: noticing tiny pockets of stillness creates pleasure, which draws steadier focus, which creates deeper stillness."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The 'divide and conquer' sorting of inner experience into See In, Hear In, and Feel In works just like modern scientific analysis and everyday office organization—breaking a chaotic whole into clear parts so hidden patterns become visible."
+    }
   ],
   "keyTakeaway": "Calming concentration (samatha) and clarifying insight (vipassana) are not rivals but equal partners: calm makes experience light and porous for clarity to see through, while clarity untangles the blockages that keep calm from arising naturally.",
   "diagram": {

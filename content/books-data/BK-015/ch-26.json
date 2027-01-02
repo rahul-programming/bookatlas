@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Visual perception research shows that shifting from narrow focal gaze to soft peripheral vision measurably relaxes nervous-system vigilance and broadens felt openness.",
-    "Contemplative traditions across cultures — from Taoism to Christian apophatic prayer — use sky, ocean, and silence metaphors to point toward unentangled awareness."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Visual perception research shows that shifting from narrow focal gaze to soft peripheral vision measurably relaxes nervous-system vigilance and broadens felt openness."
+    },
+    {
+      "stream": "Contemplative traditions across cultures",
+      "concept": "Comparative Link",
+      "relation": "from Taoism to Christian apophatic prayer — use sky, ocean, and silence metaphors to point toward unentangled awareness."
+    }
   ],
   "keyTakeaway": "Different insight lenses fabricate different emotional landscapes; anattā avoids some of the subtle reification built into anicca. As craving softens, awareness often opens like a vast sky holding all experience effortlessly — feeding a helpful loop with equanimity and letting go.",
   "diagram": {

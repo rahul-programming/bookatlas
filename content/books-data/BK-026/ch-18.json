@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In attention science, limiting impulsive stimulus-chasing protects emotional balance and strengthens voluntary focus."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In attention science, limiting impulsive stimulus-chasing protects emotional balance and strengthens voluntary focus."
+    }
   ],
   "keyTakeaway": "Sense restraint is not shutting down your senses; it is simply declining to feed craving when pleasant or unpleasant moments appear.",
   "diagram": {

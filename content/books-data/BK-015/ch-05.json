@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Parallels William James's pragmatism and therapy approaches like ACT: truth is tested in part by whether a shift in perspective genuinely reduces suffering right in front of you.",
-    "Resonates with phenomenology and cognitive science insights showing perception is never a passive camera shot—it is always actively shaped by framing and expectation."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Parallels William James's pragmatism and therapy approaches like ACT: truth is tested in part by whether a shift in perspective genuinely reduces suffering right in front of you."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Resonates with phenomenology and cognitive science insights showing perception is never a passive camera shot—it is always actively shaped by framing and expectation."
+    }
   ],
   "keyTakeaway": "We are never without a way of looking—even \"just being\" carries hidden views. Treat insight not only as an occasional \"aha!\" you wait for, but as a freeing lens you can gently try on, sustain, and test by whether it eases dukkha right now.",
   "diagram": {

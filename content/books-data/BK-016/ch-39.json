@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Positive psychology's research on prosocial spending echoes the Buddha's teaching on generosity: giving quickly and freely boosts well-being right in the moment.",
-    "In long-term family therapy, patience, non-defensive listening, and modeling calm change often heal strained parent-child ties far better than lecturing—just as Sāriputta showed."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Positive psychology's research on prosocial spending echoes the Buddha's teaching on generosity: giving quickly and freely boosts well-being right in the moment."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In long-term family therapy, patience, non-defensive listening, and modeling calm change often heal strained parent-child ties far better than lecturing—just as Sāriputta showed."
+    }
   ],
   "keyTakeaway": "Mundane right view is not dogma; it is a practical compass based on karma, generosity, responsibility, honoring parents, and learning from the wise—bringing real ease to ordinary life.",
   "diagram": {

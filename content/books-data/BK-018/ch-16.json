@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes the scientific principle that precision instruments often get replaced or over-engineered over time, losing sight of the simpler tool that originally worked well.",
-    "Mirrors skill learning in music and sports: skipping ahead out of order is normal, and revisiting a missed step from a place of greater stability is often easier than building it from scratch."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes the scientific principle that precision instruments often get replaced or over-engineered over time, losing sight of the simpler tool that originally worked well."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors skill learning in music and sports: skipping ahead out of order is normal, and revisiting a missed step from a place of greater stability is often easier than building it from scratch."
+    }
   ],
   "keyTakeaway": "The jhānas were never meant to be unreachable monastic trophies; whether they arise out of order, bring odd quirks like saliva buildup, or vary in depth, their real power lies in sharpening the mind for insight.",
   "diagram": {

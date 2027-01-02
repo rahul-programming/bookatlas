@@ -18,7 +18,13 @@
       "meaning": "The oldest recorded discourses of the Buddha, quoted in plain English throughout the book."
     }
   ],
-  "crossStreamParallels": "Modern attention training makes the same distinction between open awareness and focused concentration, finding that both skills reinforce each other.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Modern attention training makes the same distinction between open awareness and focused concentration, finding that both skills reinforce each other."
+    }
+  ],
   "keyTakeaway": "Concentration and mindfulness are not separate tracks for experts and beginners; they are one unified path meant for everyday people.",
   "diagram": {
     "type": "cycle",

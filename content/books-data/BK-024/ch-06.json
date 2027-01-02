@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Taoism & Inner Harmony: Kornfield echoes the Tao te Ching's call to see 'with eyes unclouded by longing,' linking personal stillness to harmony with the natural law (Tao or dharma).",
-    "Trauma-Informed Psychology: Lloyd Burton's retreat experience mirrors modern healing insights that suppressed grief keeps returning as distress until it is met safely and compassionately in the present."
+    {
+      "stream": "Taoism & Inner Harmony",
+      "concept": "Comparative Link",
+      "relation": "Kornfield echoes the Tao te Ching's call to see 'with eyes unclouded by longing,' linking personal stillness to harmony with the natural law (Tao or dharma)."
+    },
+    {
+      "stream": "Trauma-Informed Psychology",
+      "concept": "Comparative Link",
+      "relation": "Lloyd Burton's retreat experience mirrors modern healing insights that suppressed grief keeps returning as distress until it is met safely and compassionately in the present."
+    }
   ],
   "keyTakeaway": "Outer peace grows from inner peace: when we stop numbing ourselves with speed, denial, and self-judgment—and dare to sit warmly with what is already here—our fighting softens into courage, presence, and genuine compassion.",
   "diagram": {

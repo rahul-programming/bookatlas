@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Somatic Psychology and Trauma Studies: Kornfield's description of 'muscular armor' mirrors body-centered therapies (from Wilhelm Reich to modern somatic experiencing), which find that unresolved emotional pain stays held as tension patterns until met safely in the body.",
-    "Post-Traumatic Growth: The story of the young amputee drawing golden light through his cracked vase reflects modern psychology's insight that honoring grief—rather than bypassing it—can deepen empathy, meaning, and resilience."
+    {
+      "stream": "Somatic Psychology and Trauma Studies",
+      "concept": "Comparative Link",
+      "relation": "Kornfield's description of 'muscular armor' mirrors body-centered therapies (from Wilhelm Reich to modern somatic experiencing), which find that unresolved emotional pain stays held as tension patterns until met safely in the body."
+    },
+    {
+      "stream": "Post-Traumatic Growth",
+      "concept": "Comparative Link",
+      "relation": "The story of the young amputee drawing golden light through his cracked vase reflects modern psychology's insight that honoring grief—rather than bypassing it—can deepen empathy, meaning, and resilience."
+    }
   ],
   "keyTakeaway": "Spiritual practice is not a way to escape our wounds; true healing happens when we bring kind, unhurried awareness to every layer of our body, heart, mind, and shared human sorrow.",
   "diagram": {

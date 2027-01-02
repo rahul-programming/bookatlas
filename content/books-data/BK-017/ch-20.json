@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In psychology, 'affect labeling'—simply putting a clear name to a difficult emotion like embarrassment—measurably calms the brain's threat response."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In psychology, 'affect labeling'—simply putting a clear name to a difficult emotion like embarrassment—measurably calms the brain's threat response."
+    }
   ],
   "keyTakeaway": "Ignorance keeps us locked in unconscious suffering, while clearly seeing and naming dukkha softens the pain and plants the seed of wise choice.",
   "diagram": {

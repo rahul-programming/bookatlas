@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In philosophy of language and cognitive science, convenient labels help humans coordinate socially without requiring the label to be a standalone physical thing."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In philosophy of language and cognitive science, convenient labels help humans coordinate socially without requiring the label to be a standalone physical thing."
+    }
   ],
   "keyTakeaway": "Words like 'I' are handy tools for daily life, yet inspecting the parts closely reveals a shifting process—like a clock or lotus scent—not a fixed owner.",
   "diagram": {

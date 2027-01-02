@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Shaila's opening quote from Sri Nisargadatta Maharaj compares watching the mind to watching a thief—staying alert not to demand anything from it, but simply so it cannot rob your peace.",
-    "Distinguishing the 'first dart' of sensation from the 'second dart' of resistance mirrors modern acceptance-based psychology and somatic mindfulness, which reduce distress by stepping out of mental storytelling into direct bodily awareness."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Shaila's opening quote from Sri Nisargadatta Maharaj compares watching the mind to watching a thief—staying alert not to demand anything from it, but simply so it cannot rob your peace."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Distinguishing the 'first dart' of sensation from the 'second dart' of resistance mirrors modern acceptance-based psychology and somatic mindfulness, which reduce distress by stepping out of mental storytelling into direct bodily awareness."
+    }
   ],
   "keyTakeaway": "Mindfulness does not flatten your emotional life or shut out the senses—it stands guard at the door, separates raw sensation from painful stories, welcomes wholesome joy without clinging, and lets difficult feelings pass like temporary guests.",
   "diagram": {

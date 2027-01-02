@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In psychology, psychologists distinguish 'flow absorption' in a gripping task from 'metacognitive awareness'—the ability to observe your own thinking process while it happens."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In psychology, psychologists distinguish 'flow absorption' in a gripping task from 'metacognitive awareness'—the ability to observe your own thinking process while it happens."
+    }
   ],
   "keyTakeaway": "Being glued to a game or story uses concentration and perception, not insight; adding mindfulness lets you step out of the plot and see thoughts and sensations simply arising and passing.",
   "diagram": {

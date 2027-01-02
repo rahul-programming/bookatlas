@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Shaila Catherine's advice against obsessing over strict jhana definitions mirrors debates in sports science and flow research, where arguing over label boundaries often distracts from cultivating the actual skill.",
-    "Balancing deep inward calm with agile return to the world echoes the scientific rhythm of alternating focused problem-solving with open, diffuse reflection to prevent mental rigidity."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Shaila Catherine's advice against obsessing over strict jhana definitions mirrors debates in sports science and flow research, where arguing over label boundaries often distracts from cultivating the actual skill."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Balancing deep inward calm with agile return to the world echoes the scientific rhythm of alternating focused problem-solving with open, diffuse reflection to prevent mental rigidity."
+    }
   ],
   "keyTakeaway": "Rather than debating strict labels for how deep jhana must be, cultivate each state patiently as a path of letting go—building accordion-like flexibility so calm stays alert, responsive, and firmly grounded in insight.",
   "diagram": {

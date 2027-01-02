@@ -14,7 +14,13 @@
       "meaning": "The self-reinforcing loop where calm deepens insight and insight further weakens stressful habits."
     }
   ],
-  "crossStreamParallels": "Habit psychology shows that once you step outside an automatic reaction even briefly, you regain choice and weaken the loop over time.",
+  "crossStreamParallels": [
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Habit psychology shows that once you step outside an automatic reaction even briefly, you regain choice and weaken the loop over time."
+    }
+  ],
   "keyTakeaway": "Stressful emotions are learned habits, not your true identity; pausing them lets your natural calm grow into an upward spiral.",
   "diagram": {
     "type": "cycle",

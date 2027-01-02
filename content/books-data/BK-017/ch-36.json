@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In flow research, curiosity and energy surge not when tasks become loud or chaotic, but when our attention matches the subtle details right in front of us."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In flow research, curiosity and energy surge not when tasks become loud or chaotic, but when our attention matches the subtle details right in front of us."
+    }
   ],
   "keyTakeaway": "When boredom shows up, don't reach for a new distraction—thank it for the nudge and bring gentler, closer attention to what is already here.",
   "diagram": {

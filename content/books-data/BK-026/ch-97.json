@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "High-speed phenomena cannot be captured by slow verbal commentary; clear perception happens directly, faster than inner speech."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "High-speed phenomena cannot be captured by slow verbal commentary; clear perception happens directly, faster than inner speech."
+    }
   ],
   "keyTakeaway": "In the fourth jhana, pure mindfulness shepherds equanimity into wordless clarity fast enough to see rapid change directly, without an 'I' doing it.",
   "diagram": {

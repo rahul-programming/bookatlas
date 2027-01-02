@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Systems Thinking and Ecology: Mirrors the view that every action ripples through one connected web of life—harming or healing any single strand affects the entire system.",
-    "Nonviolent Social Change: Connects directly with Gandhi's satyagraha and Martin Luther King, Jr.'s insistence on confronting injustice firmly while refusing to make other human beings the enemy."
+    {
+      "stream": "Systems Thinking and Ecology",
+      "concept": "Comparative Link",
+      "relation": "Mirrors the view that every action ripples through one connected web of life—harming or healing any single strand affects the entire system."
+    },
+    {
+      "stream": "Nonviolent Social Change",
+      "concept": "Comparative Link",
+      "relation": "Connects directly with Gandhi's satyagraha and Martin Luther King, Jr.'s insistence on confronting injustice firmly while refusing to make other human beings the enemy."
+    }
   ],
   "keyTakeaway": "The world itself is our temple: widening our circle of compassion through mindful daily relationships, nonharming conduct, and deep listening turns ordinary life into a living message of peace.",
   "diagram": {

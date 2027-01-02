@@ -14,7 +14,13 @@
       "meaning": "Bernhard's earlier book How to Be Sick, written for both chronically ill people and their caregivers."
     }
   ],
-  "crossStreamParallels": "Much like memoirists who turn personal loss into practical guides, Bernhard translates a disrupted academic career into plain, compassionate teaching that meets readers right on the couch.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Much like memoirists who turn personal loss into practical guides, Bernhard translates a disrupted academic career into plain, compassionate teaching that meets readers right on the couch."
+    }
+  ],
   "keyTakeaway": "Toni Bernhard writes not from theory alone, but from more than a decade of lived chronic illness—offering calm companion books and short reflections you can dip into anytime.",
   "diagram": {
     "type": "timeline",

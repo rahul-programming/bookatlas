@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In learning music or a craft, deliberate technique feels clunky at first, yet once absorbed it becomes effortless and frees up deeper emotional expression — just like analytical reflection in meditation.",
-    "Modern philosophy of mind distinguishes between explicit inner speech and implicit background assumptions, echoing the difference between surface thinking and deeper conceiving."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In learning music or a craft, deliberate technique feels clunky at first, yet once absorbed it becomes effortless and frees up deeper emotional expression — just like analytical reflection in meditation."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Modern philosophy of mind distinguishes between explicit inner speech and implicit background assumptions, echoing the difference between surface thinking and deeper conceiving."
+    }
   ],
   "keyTakeaway": "Avoiding concepts too early only quiets surface chatter while leaving deep assumptions of solidity untouched. Used lightly and decisively, clear reasoning acts like two branches rubbed together — sparking a certainty that eventually frees the mind from clinging even to concepts themselves.",
   "diagram": {
@@ -59,12 +67,32 @@
     {
       "title": "Common Attitudes Toward Thought in Meditation",
       "caption": "Recognizing when a helpful instinct becomes a quiet obstacle",
-      "headers": ["Attitude", "What Is Lovely About It", "Where It Can Stall Practice"],
+      "headers": [
+        "Attitude",
+        "What Is Lovely About It",
+        "Where It Can Stall Practice"
+      ],
       "rows": [
-        ["Valuing 'not knowing'", "Humility and awe before life's mystery", "Can resist seeing what we actually need to know to free suffering"],
-        ["Valuing simplicity", "Protects against dry over-intellectualizing", "Can avoid precision where subtle distinctions unlock freedom"],
-        ["Protecting the heart", "Keeps practice warm, felt, and alive", "Can assume reasoning closes the heart when digested insight actually opens it"],
-        ["Silencing thoughts", "Builds calm, quiet, unified samādhi", "Leaves unspoken assumptions of solidity running underneath"]
+        [
+          "Valuing 'not knowing'",
+          "Humility and awe before life's mystery",
+          "Can resist seeing what we actually need to know to free suffering"
+        ],
+        [
+          "Valuing simplicity",
+          "Protects against dry over-intellectualizing",
+          "Can avoid precision where subtle distinctions unlock freedom"
+        ],
+        [
+          "Protecting the heart",
+          "Keeps practice warm, felt, and alive",
+          "Can assume reasoning closes the heart when digested insight actually opens it"
+        ],
+        [
+          "Silencing thoughts",
+          "Builds calm, quiet, unified samādhi",
+          "Leaves unspoken assumptions of solidity running underneath"
+        ]
       ]
     }
   ],

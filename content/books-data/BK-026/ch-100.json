@@ -14,7 +14,13 @@
       "meaning": "Spotting each sight, sound, smell, taste, touch, or thought and pulling back to balance before clinging starts."
     }
   ],
-  "crossStreamParallels": "Like a calm traffic officer directing cars smoothly without chasing after any single vehicle, equanimity lets sensory moments pass through without entanglement.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a calm traffic officer directing cars smoothly without chasing after any single vehicle, equanimity lets sensory moments pass through without entanglement."
+    }
+  ],
   "keyTakeaway": "Everyday equanimity spots each sense impression as it arrives, drops the urge to like or dislike it, and sees its passing nature right away.",
   "diagram": {
     "type": "cycle",
@@ -41,14 +47,42 @@
   "tables": [
     {
       "title": "Meeting the Six Sense Doors With Balance",
-      "headers": ["Sense Door", "Usual Habit", "Equanimous Response"],
+      "headers": [
+        "Sense Door",
+        "Usual Habit",
+        "Equanimous Response"
+      ],
       "rows": [
-        ["Eye / Forms", "Grasping at pleasant sights", "See it as just a passing visual event"],
-        ["Ear / Sounds", "Resisting unpleasant noise", "Drop the dislike; it is simply sound"],
-        ["Nose / Odors", "Judging good or bad smells", "Register as just a changing odor"],
-        ["Tongue / Flavors", "Craving tasty flavors", "Know it simply as a fading taste"],
-        ["Body / Touch", "Chasing comfort, fleeing pain", "Hold touch with quiet non-preference"],
-        ["Mind / Thoughts", "Getting lost in stories", "Watch thoughts as brief mental events"]
+        [
+          "Eye / Forms",
+          "Grasping at pleasant sights",
+          "See it as just a passing visual event"
+        ],
+        [
+          "Ear / Sounds",
+          "Resisting unpleasant noise",
+          "Drop the dislike; it is simply sound"
+        ],
+        [
+          "Nose / Odors",
+          "Judging good or bad smells",
+          "Register as just a changing odor"
+        ],
+        [
+          "Tongue / Flavors",
+          "Craving tasty flavors",
+          "Know it simply as a fading taste"
+        ],
+        [
+          "Body / Touch",
+          "Chasing comfort, fleeing pain",
+          "Hold touch with quiet non-preference"
+        ],
+        [
+          "Mind / Thoughts",
+          "Getting lost in stories",
+          "Watch thoughts as brief mental events"
+        ]
       ]
     }
   ],

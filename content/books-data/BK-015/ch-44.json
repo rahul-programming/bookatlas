@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In physics and philosophy of time, the 'present' similarly resists being pinned down as a crisp, standalone slice of duration with sharp edges.",
-    "In systems thinking, feedback loops show phenomena sustaining each other mutually rather than resting on a single first cause."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In physics and philosophy of time, the 'present' similarly resists being pinned down as a crisp, standalone slice of duration with sharp edges."
+    },
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In systems thinking, feedback loops show phenomena sustaining each other mutually rather than resting on a single first cause."
+    }
   ],
   "keyTakeaway": "Consciousness, perception, and clinging lean on each other like sheaves of reeds with no solid floor beneath them — and the very present moment we take as rock-solid dissolves gently under the same honest inquiry.",
   "diagram": {
@@ -54,10 +62,22 @@
     {
       "title": "Two Analytical Meditations on the Present Moment",
       "caption": "Simple logic used as a practical lens to lighten the sense of solid time",
-      "headers": ["Inquiry", "Core Question", "What Softens"],
+      "headers": [
+        "Inquiry",
+        "Core Question",
+        "What Softens"
+      ],
       "rows": [
-        ["Neither One Nor Many", "Does this moment have a beginning, middle, and end — or not?", "The picture of 'now' as a solid, standalone slice"],
-        ["Diamond Slivers", "Does this moment arise from itself, another, both, or no cause?", "The sense of time snapping solidly into being"]
+        [
+          "Neither One Nor Many",
+          "Does this moment have a beginning, middle, and end — or not?",
+          "The picture of 'now' as a solid, standalone slice"
+        ],
+        [
+          "Diamond Slivers",
+          "Does this moment arise from itself, another, both, or no cause?",
+          "The sense of time snapping solidly into being"
+        ]
       ]
     }
   ],

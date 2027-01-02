@@ -10,7 +10,13 @@
       "meaning": "The third stage of awakening, where both subtle hatred and sensual craving vanish permanently."
     }
   ],
-  "crossStreamParallels": "Like sunshine finally clearing morning fog, matured loving-friendliness leaves no shadow where subtle resentment can hide.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like sunshine finally clearing morning fog, matured loving-friendliness leaves no shadow where subtle resentment can hide."
+    }
+  ],
   "keyTakeaway": "By the never-returner stage, the four warm heart qualities ripen fully and erase even the smallest remnants of anger and sensual craving.",
   "diagram": {
     "type": "flow",

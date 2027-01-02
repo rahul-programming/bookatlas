@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Patacara's grief counseling—reminding her that sorrow is shared across countless lives rather than uniquely hers—echoes modern grief support groups that heal isolation by placing personal tragedy inside a wider human story.",
-    "The thirty nuns modeling their practice on Patacara's own lamp-and-bathwater awakening mirrors apprenticeship traditions in craft, therapy, and contemplative Christianity, where imitating a wise elder's daily gestures gradually opens personal insight."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Patacara's grief counseling—reminding her that sorrow is shared across countless lives rather than uniquely hers—echoes modern grief support groups that heal isolation by placing personal tragedy inside a wider human story."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "The thirty nuns modeling their practice on Patacara's own lamp-and-bathwater awakening mirrors apprenticeship traditions in craft, therapy, and contemplative Christianity, where imitating a wise elder's daily gestures gradually opens personal insight."
+    }
   ],
   "keyTakeaway": "Patacara turned the worst imaginable loss into fierce compassion and clear teaching—showing that real awakening is neither private property nor distant theory, but a living light passed from one honest heart to another.",
   "diagram": {

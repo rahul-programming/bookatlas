@@ -19,8 +19,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes process philosophy (such as Alfred North Whitehead), which sees reality as unfolding events rather than static substances.",
-    "Mirrors modern neuroscience's finding that identity is a continuous stream of changing mental processes rather than one fixed inner homunculus."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes process philosophy (such as Alfred North Whitehead), which sees reality as unfolding events rather than static substances."
+    },
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors modern neuroscience's finding that identity is a continuous stream of changing mental processes rather than one fixed inner homunculus."
+    }
   ],
   "keyTakeaway": "Karma and no-self fit together seamlessly: there is no permanent owner behind experience, yet every intentional action still conditions the next moment of happiness or suffering.",
   "diagram": {

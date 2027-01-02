@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science, 'decentering' describes the same relief of stepping back from the content of a thought to watch it simply as a passing mental event."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science, 'decentering' describes the same relief of stepping back from the content of a thought to watch it simply as a passing mental event."
+    }
   ],
   "keyTakeaway": "When attention shifts from personal stories (content) to the universal rhythm of change (process), we feel both at home in ourselves and connected to everyone.",
   "diagram": {

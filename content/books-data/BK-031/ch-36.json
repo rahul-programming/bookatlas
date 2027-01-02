@@ -18,7 +18,13 @@
       "meaning": "Giving full attention to one activity at a time instead of juggling several tasks that drain energy and trigger symptoms."
     }
   ],
-  "crossStreamParallels": "Neuroscience confirms that slow diaphragmatic breathing and gentle lip touch engage the vagus nerve—activating the body's built-in brake pedal to lower heart rate, ease muscle guarding, and interrupt stress-induced symptom flares.",
+  "crossStreamParallels": [
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Neuroscience confirms that slow diaphragmatic breathing and gentle lip touch engage the vagus nerve—activating the body's built-in brake pedal to lower heart rate, ease muscle guarding, and interrupt stress-induced symptom flares."
+    }
+  ],
   "keyTakeaway": "Ease back on the throttle by doubling task time, doing one thing at a time, moving 25 percent slower, and using simple parasympathetic cues like belly breathing and gentle lip touch.",
   "diagram": {
     "type": "cycle",

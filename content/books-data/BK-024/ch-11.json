@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Affect Labeling in Neuroscience: Brain-imaging studies show that quietly naming an emotion ('anger,' 'fear') reduces activity in the brain's alarm center (the amygdala) and strengthens calm self-regulation.",
-    "Mindfulness-Based Relapse Prevention: Observing the rise, peak, and passing of cravings ('urge surfing') mirrors Kornfield's impulse meditation, proving urges fade within moments when not acted on."
+    {
+      "stream": "Affect Labeling in Neuroscience",
+      "concept": "Comparative Link",
+      "relation": "Brain-imaging studies show that quietly naming an emotion ('anger,' 'fear') reduces activity in the brain's alarm center (the amygdala) and strengthens calm self-regulation."
+    },
+    {
+      "stream": "Mindfulness-Based Relapse Prevention",
+      "concept": "Comparative Link",
+      "relation": "Observing the rise, peak, and passing of cravings ('urge surfing') mirrors Kornfield's impulse meditation, proving urges fade within moments when not acted on."
+    }
   ],
   "keyTakeaway": "When we softly name our inner obstacles—wanting, anger, fear, sleepiness, restlessness, and doubt—they shift from overwhelming bosses into brief, passing weather that deepens our freedom and compassion.",
   "diagram": {

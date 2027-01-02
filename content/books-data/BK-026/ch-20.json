@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In mindfulness-based therapy, noticing raw sensations before automatic storytelling interrupts emotional reactivity."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In mindfulness-based therapy, noticing raw sensations before automatic storytelling interrupts emotional reactivity."
+    }
   ],
   "keyTakeaway": "Objects are not inherently attractive or awful; when you drop the tinted lenses of craving and ego, you see each moment as brief, neutral, and passing.",
   "diagram": {

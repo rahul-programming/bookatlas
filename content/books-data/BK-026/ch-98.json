@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Like the meeting of the Solimoes and Negro rivers forming the Amazon, calm focus and sharp curiosity multiply each other's strength when joined."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like the meeting of the Solimoes and Negro rivers forming the Amazon, calm focus and sharp curiosity multiply each other's strength when joined."
+    }
   ],
   "keyTakeaway": "Don't throw away the fourth jhana to chase something else—it is where tranquility and insight merge into one mighty river for deep liberating wisdom.",
   "diagram": {

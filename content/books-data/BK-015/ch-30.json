@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In philosophy and everyday logic, the 'Ship of Theseus' puzzle asks whether an object remains the same entity when all its parts are gradually swapped — pointing to the same slipperiness of identity explored here.",
-    "Modern neuroscience finds no single headquarters or 'mini-person' sitting inside the brain running the show, echoing the discovery that no separate self hides inside the aggregates."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In philosophy and everyday logic, the 'Ship of Theseus' puzzle asks whether an object remains the same entity when all its parts are gradually swapped — pointing to the same slipperiness of identity explored here."
+    },
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Modern neuroscience finds no single headquarters or 'mini-person' sitting inside the brain running the show, echoing the discovery that no separate self hides inside the aggregates."
+    }
   ],
   "keyTakeaway": "Because an inherently existing self would have to relate to the aggregates in one of seven exhaustive ways — and fails every single check — realizing it cannot be found exposes our everyday sense of a solid 'me' as a convincing illusion rather than a real entity.",
   "diagram": {
@@ -59,15 +67,55 @@
     {
       "title": "The Seven Checks at a Glance",
       "caption": "Comparing the classic chariot example with the search for the self",
-      "headers": ["#", "Claim Tested", "Everyday Image", "Reduces To"],
+      "headers": [
+        "#",
+        "Claim Tested",
+        "Everyday Image",
+        "Reduces To"
+      ],
       "rows": [
-        ["1", "Same as the aggregates", "Chariot equals each/all parts", "Core option: Same"],
-        ["2", "Other than the aggregates", "Chariot exists apart from parts", "Core option: Separate"],
-        ["3", "Self is inside aggregates", "Person living inside a house", "Separate (#2)"],
-        ["4", "Aggregates are inside self", "Muesli inside a bowl", "Separate (#2)"],
-        ["5", "Self possesses aggregates", "Owning a watch / having a head", "Separate (#2) or Same (#1)"],
-        ["6", "Just the collection/pile", "Car parts dumped on the floor", "Same (#1)"],
-        ["7", "Shape or time-continuum", "Timeline of fleeting moments", "Same (#1)"]
+        [
+          "1",
+          "Same as the aggregates",
+          "Chariot equals each/all parts",
+          "Core option: Same"
+        ],
+        [
+          "2",
+          "Other than the aggregates",
+          "Chariot exists apart from parts",
+          "Core option: Separate"
+        ],
+        [
+          "3",
+          "Self is inside aggregates",
+          "Person living inside a house",
+          "Separate (#2)"
+        ],
+        [
+          "4",
+          "Aggregates are inside self",
+          "Muesli inside a bowl",
+          "Separate (#2)"
+        ],
+        [
+          "5",
+          "Self possesses aggregates",
+          "Owning a watch / having a head",
+          "Separate (#2) or Same (#1)"
+        ],
+        [
+          "6",
+          "Just the collection/pile",
+          "Car parts dumped on the floor",
+          "Same (#1)"
+        ],
+        [
+          "7",
+          "Shape or time-continuum",
+          "Timeline of fleeting moments",
+          "Same (#1)"
+        ]
       ]
     }
   ],

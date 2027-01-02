@@ -18,7 +18,13 @@
       "meaning": "The subtle sense of impact when a sense organ meets an object, which fades completely in boundless space."
     }
   ],
-  "crossStreamParallels": "Like gazing at a bright poster taped across a giant window and then gently forgetting the poster so only the open sky remains, you let the kasina fade until pure space fills awareness.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like gazing at a bright poster taped across a giant window and then gently forgetting the poster so only the open sky remains, you let the kasina fade until pure space fills awareness."
+    }
+  ],
   "keyTakeaway": "You enter boundless space by expanding any kasina (except limited space), dropping attention to the image itself, and resting exclusively on the limitless space it revealed.",
   "diagram": {
     "type": "flow",

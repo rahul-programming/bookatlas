@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Captures the same shift found in Western contemplative history: moving from curiosity and peak experience to steady daily discipline."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Captures the same shift found in Western contemplative history: moving from curiosity and peak experience to steady daily discipline."
+    }
   ],
   "keyTakeaway": "Seeing the truth is only the first step; lasting transformation comes from patiently practicing what we already know.",
   "diagram": {

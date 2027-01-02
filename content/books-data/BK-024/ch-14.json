@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Psychology and Trauma Integration: Leaving an intense dark night or deep therapy unfinished pushes fear underground, showing why safe guidance and gentle completion matter in both meditation and healing.",
-    "Comparative Mysticism: The Elders' map of dissolution and high equanimity mirrors St. John of the Cross's Dark Night of the Soul, Advaita Vedanta's nondual awareness, and the Sufi journey of surrender."
+    {
+      "stream": "Psychology and Trauma Integration",
+      "concept": "Comparative Link",
+      "relation": "Leaving an intense dark night or deep therapy unfinished pushes fear underground, showing why safe guidance and gentle completion matter in both meditation and healing."
+    },
+    {
+      "stream": "Comparative Mysticism",
+      "concept": "Comparative Link",
+      "relation": "The Elders' map of dissolution and high equanimity mirrors St. John of the Cross's Dark Night of the Soul, Advaita Vedanta's nondual awareness, and the Sufi journey of surrender."
+    }
   ],
   "keyTakeaway": "Expanding the mind into bliss and dissolving the ego through the dark night are both temporary teachers; true freedom arrives when we stop clinging even to high spiritual states and return to everyday life with a steady, compassionate heart.",
   "diagram": {

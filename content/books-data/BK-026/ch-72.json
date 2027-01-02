@@ -18,7 +18,13 @@
       "meaning": "The constant rising and fading of every breath, sound, feeling, and moment of awareness."
     }
   ],
-  "crossStreamParallels": "Like a motion-activated porch light that simply notices each passerby without chasing anyone down the street, mindfulness stays still at one clear spot.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a motion-activated porch light that simply notices each passerby without chasing anyone down the street, mindfulness stays still at one clear spot."
+    }
+  ],
   "keyTakeaway": "Stay patiently at the single touch-point of the breath, watch distractions rise and fade, and let joy deepen on its own without rushing.",
   "diagram": {
     "type": "flow",

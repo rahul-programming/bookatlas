@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Embodied Mindfulness & Interoception: Checking how greed or aversion feels physically (tightness, heat, contraction) mirrors somatic awareness practices that use body cues to catch stress early.",
-    "Radical Acceptance: Noticing the mind as a sixth sense—treating thoughts as impersonally as sounds—parallels defusion and acceptance-based therapies."
+    {
+      "stream": "Embodied Mindfulness & Interoception",
+      "concept": "Comparative Link",
+      "relation": "Checking how greed or aversion feels physically (tightness, heat, contraction) mirrors somatic awareness practices that use body cues to catch stress early."
+    },
+    {
+      "stream": "Radical Acceptance",
+      "concept": "Comparative Link",
+      "relation": "Noticing the mind as a sixth sense—treating thoughts as impersonally as sounds—parallels defusion and acceptance-based therapies."
+    }
   ],
   "keyTakeaway": "Your whole world unfolds at six sense doors—including the mind itself; by seeing consciousness as conditioned and feeling how clinging burns like a hot coal, you can unhook before desire or aversion takes over.",
   "diagram": {

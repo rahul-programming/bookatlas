@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In contemplative inquiry across traditions, structured analytical steps are treated like musical scales — learned carefully at first, then played fluidly and creatively once the ear knows them.",
-    "Modern behavioral therapies echo Seng T'san's insight: noticing when you resist one feeling while chasing its opposite often reveals the exact hidden rule fueling emotional tension."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In contemplative inquiry across traditions, structured analytical steps are treated like musical scales — learned carefully at first, then played fluidly and creatively once the ear knows them."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern behavioral therapies echo Seng T'san's insight: noticing when you resist one feeling while chasing its opposite often reveals the exact hidden rule fueling emotional tension."
+    }
   ],
   "keyTakeaway": "Analytical meditation works best when steady conviction meets warm flexibility: search thoroughly for a solid self, rest in the meaningful openness when it cannot be found, and begin noticing how every trace of suffering quietly rests on picking sides in a duality.",
   "diagram": {
@@ -64,12 +72,27 @@
     {
       "title": "Two Ways to Deepen Fluidity in Practice",
       "caption": "Balancing structure with creative responsiveness in the sevenfold analysis",
-      "headers": ["Fixed Early Habit", "Fluid, Lived Approach"],
+      "headers": [
+        "Fixed Early Habit",
+        "Fluid, Lived Approach"
+      ],
       "rows": [
-        ["Rushing through the seven branches by rote", "Pacing slowly until each insight genuinely lands"],
-        ["Trying to manufacture a blank 'vacuity'", "Searching honestly for a real self and noting its absence"],
-        ["Staying stuck in analysis the whole sit", "Moving freely between samādhi, reasoning, vacuity, and empty appearances"],
-        ["Ignoring faint annoyance or restlessness", "Using dukkha as a clue to spot and drop a hidden preference"]
+        [
+          "Rushing through the seven branches by rote",
+          "Pacing slowly until each insight genuinely lands"
+        ],
+        [
+          "Trying to manufacture a blank 'vacuity'",
+          "Searching honestly for a real self and noting its absence"
+        ],
+        [
+          "Staying stuck in analysis the whole sit",
+          "Moving freely between samādhi, reasoning, vacuity, and empty appearances"
+        ],
+        [
+          "Ignoring faint annoyance or restlessness",
+          "Using dukkha as a clue to spot and drop a hidden preference"
+        ]
       ]
     }
   ],

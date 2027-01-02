@@ -14,7 +14,13 @@
       "meaning": "Our usual layer of thinking built from words, labels, memories, and sensory impressions."
     }
   ],
-  "crossStreamParallels": "Athletes and musicians describe \"flow\" as focused yet effortless; right jhana takes that harmony inward without losing wakeful awareness.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Athletes and musicians describe \"flow\" as focused yet effortless; right jhana takes that harmony inward without losing wakeful awareness."
+    }
+  ],
   "keyTakeaway": "Right jhana is not zoning out or turning numb; it is a bright, balanced teamwork of calm focus, effort, mindfulness, and understanding.",
   "diagram": {
     "type": "flow",

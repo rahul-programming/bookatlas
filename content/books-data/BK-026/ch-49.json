@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In systems thinking, what looks like a single solid object is actually an ongoing process of changing parts and relationships."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In systems thinking, what looks like a single solid object is actually an ongoing process of changing parts and relationships."
+    }
   ],
   "keyTakeaway": "The goal of meditation—on and off the cushion—is to see impermanence, unsatisfactoriness, and selflessness directly, not just as ideas.",
   "diagram": {

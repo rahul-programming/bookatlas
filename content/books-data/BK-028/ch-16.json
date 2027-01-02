@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Lao Tzu's Taoist teaching of nondoing (wu wei)—acting without forcing or self-centered striving—closely mirrors the fourth type of karma that leads beyond karma.",
-    "Engaged Buddhists like Thich Nhat Hanh and Joanna Macy show that inner stillness and compassionate action in the world belong together, just as the Buddha stopped wars while abiding in emptiness."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Lao Tzu's Taoist teaching of nondoing (wu wei)—acting without forcing or self-centered striving—closely mirrors the fourth type of karma that leads beyond karma."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Engaged Buddhists like Thich Nhat Hanh and Joanna Macy show that inner stillness and compassionate action in the world belong together, just as the Buddha stopped wars while abiding in emptiness."
+    }
   ],
   "keyTakeaway": "Good deeds bring worldly happiness, yet true liberation comes when the eightfold path matures into selfless nondoing—resting cleanly in what is present without creating new self-centered tangles.",
   "diagram": {

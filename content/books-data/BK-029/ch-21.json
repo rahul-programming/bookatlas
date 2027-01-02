@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Like the early nuns who gathered in supportive circles to encourage one another's awakening, Murcott's modern translation grew out of friendships, housemates, teachers, and patient collaborators."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like the early nuns who gathered in supportive circles to encourage one another's awakening, Murcott's modern translation grew out of friendships, housemates, teachers, and patient collaborators."
+    }
   ],
   "keyTakeaway": "First Buddhist Women grew out of a ten-year personal search for a faith that honors women's full awakening, brought to life through Pali study, poetic collaboration, and a generous community.",
   "diagram": {

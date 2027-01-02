@@ -10,7 +10,13 @@
       "meaning": "A formless jhana where awareness rests solely on the absence of any object—pure no-thing-ness."
     }
   ],
-  "crossStreamParallels": "Just as silence lets music stand out, noticing emptiness directly shows awareness does not always need a busy object to remain clear.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Just as silence lets music stand out, noticing emptiness directly shows awareness does not always need a busy object to remain clear."
+    }
+  ],
   "keyTakeaway": "The base of nothingness rests awareness quietly on emptiness itself—the simple absence of any object.",
   "diagram": {
     "type": "flow",

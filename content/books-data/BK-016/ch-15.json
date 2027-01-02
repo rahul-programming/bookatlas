@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Christian Mysticism: Goldstein likens unworldly unpleasant feelings during demanding insight practice to St. John of the Cross's 'dark night of the soul'—pain that deepens rather than blocks spiritual maturity.",
-    "Hedonic vs. Eudaimonic Well-Being: The split between short-lived worldly sense pleasures and lasting unworldly joy parallels modern psychology's distinction between fleeting pleasure and deeper flourishing."
+    {
+      "stream": "Christian Mysticism",
+      "concept": "Comparative Link",
+      "relation": "Goldstein likens unworldly unpleasant feelings during demanding insight practice to St. John of the Cross's 'dark night of the soul'—pain that deepens rather than blocks spiritual maturity."
+    },
+    {
+      "stream": "Hedonic vs. Eudaimonic Well-Being",
+      "concept": "Comparative Link",
+      "relation": "The split between short-lived worldly sense pleasures and lasting unworldly joy parallels modern psychology's distinction between fleeting pleasure and deeper flourishing."
+    }
   ],
   "keyTakeaway": "Not all pleasure binds us—while sense-based worldly pleasures come with hidden craving and loss, unworldly joys born of generosity, kindness, simplicity, stillness, and clear seeing nourish a lasting happiness with no hangover.",
   "diagram": {

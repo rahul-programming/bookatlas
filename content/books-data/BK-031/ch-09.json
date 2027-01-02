@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoing Stoic thinker Seneca's reminder that true wealth is having fewer demands, both mindfulness and modern positive psychology find that contentment grows when we appreciate what is present rather than chasing endless upgrades."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Echoing Stoic thinker Seneca's reminder that true wealth is having fewer demands, both mindfulness and modern positive psychology find that contentment grows when we appreciate what is present rather than chasing endless upgrades."
+    }
   ],
   "keyTakeaway": "Notice intense cravings—even understandable wishes for perfect health—as passing 'Want Monster' chatter rather than requirements for being happy today.",
   "diagram": {
@@ -54,11 +58,23 @@
     {
       "title": "Chasing Wants vs. Meeting Today",
       "caption": "The quiet difference between conditional happiness and grounded contentment.",
-      "headers": ["Want Monster Happiness", "Contentment With What Is"],
+      "headers": [
+        "Want Monster Happiness",
+        "Contentment With What Is"
+      ],
       "rows": [
-        ["Waits for life to match our ideal plan", "Opens gently to the day we actually have"],
-        ["Brief relief quickly replaced by a new want", "Steadier peace that survives mixed weather"],
-        ["Feels urgent, tight, and dissatisfied", "Feels roomy, honest, and quietly engaged"]
+        [
+          "Waits for life to match our ideal plan",
+          "Opens gently to the day we actually have"
+        ],
+        [
+          "Brief relief quickly replaced by a new want",
+          "Steadier peace that survives mixed weather"
+        ],
+        [
+          "Feels urgent, tight, and dissatisfied",
+          "Feels roomy, honest, and quietly engaged"
+        ]
       ]
     }
   ],

@@ -22,7 +22,13 @@
       "meaning": "Briefly stating the plan in your own words at the end of an appointment to confirm medications, tests, and follow-up steps."
     }
   ],
-  "crossStreamParallels": "In patient safety research, simple checklists and repeat-back habits—the same techniques pilots and surgical teams use—sharply cut down missed information during high-stress, short visits.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In patient safety research, simple checklists and repeat-back habits—the same techniques pilots and surgical teams use—sharply cut down missed information during high-stress, short visits."
+    }
+  ],
   "keyTakeaway": "Walk into doctor visits as an equal partner by grounding yourself, bringing an ally and a short prioritized list, sharing updates across specialists, repeating back the plan, and answering tough visits with calm equanimity.",
   "diagram": {
     "type": "flow",

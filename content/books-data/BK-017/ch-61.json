@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Closely mirrors Marshall Rosenberg's Nonviolent Communication (NVC), which emphasizes honest expression paired with empathetic listening."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Closely mirrors Marshall Rosenberg's Nonviolent Communication (NVC), which emphasizes honest expression paired with empathetic listening."
+    }
   ],
   "keyTakeaway": "Skillful communication balances truthful, useful speech with open listening—allowing us to set clear, firm boundaries grounded in goodwill rather than blame.",
   "diagram": {

@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Contemporary neuroscience and narrative psychology similarly view the 'I' not as a fixed control center inside the brain, but as an active story woven moment by moment around bodily sensations and memories.",
-    "Ajahn Chah's snake metaphor parallels research on hedonic adaptation and loss aversion: clinging to good outcomes quietly sets up distress when circumstances inevitably change."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Contemporary neuroscience and narrative psychology similarly view the 'I' not as a fixed control center inside the brain, but as an active story woven moment by moment around bodily sensations and memories."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Ajahn Chah's snake metaphor parallels research on hedonic adaptation and loss aversion: clinging to good outcomes quietly sets up distress when circumstances inevitably change."
+    }
   ],
   "keyTakeaway": "The sense of a solid self is not something we possess; it is an activity we perform through clinging, I-making, and mine-making—and witnessing how life's aggregates come apart reveals how loosely they were ever joined.",
   "diagram": {

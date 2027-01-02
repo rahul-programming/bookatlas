@@ -10,7 +10,13 @@
       "meaning": "A deeply quiet state free of all verbal and conceptual thoughts—even subtle awareness of the breath—with joy still leading."
     }
   ],
-  "crossStreamParallels": "In peak flow states, athletes and musicians stop narrating their actions and simply move with quiet, absorbed focus.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "In peak flow states, athletes and musicians stop narrating their actions and simply move with quiet, absorbed focus."
+    }
+  ],
   "keyTakeaway": "The second jhana drops every last subtle thought—even the thought of the breath—leaving pure joy, happiness, mindfulness, and concentration.",
   "diagram": {
     "type": "flow",

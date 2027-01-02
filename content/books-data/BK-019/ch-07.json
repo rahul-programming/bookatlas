@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Ajahn Chah's 'go left / go right' guidance echoes Aristotle's Golden Mean, where virtue is a living balance adjusted to each person's tendency rather than a rigid formula.",
-    "The image of being 'a buddha rather than a Buddhist' parallels mystical strands in Christian and Sufi traditions that value lived love and humility over religious labels."
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Ajahn Chah's 'go left / go right' guidance echoes Aristotle's Golden Mean, where virtue is a living balance adjusted to each person's tendency rather than a rigid formula."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "The image of being 'a buddha rather than a Buddhist' parallels mystical strands in Christian and Sufi traditions that value lived love and humility over religious labels."
+    }
   ],
   "keyTakeaway": "True spiritual maturity is not clinging to peak retreat experiences or religious labels, but bringing boundless compassion, courage, and simple balanced awareness right back into ordinary life.",
   "diagram": {

@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Punnika's witty question about frogs and crocodiles in the river uses the same sharp Socratic logic seen in dialogues around the ancient world—exposing hollow ritual with an everyday comparison no listener can forget.",
-    "Sundari's multi-voice poem functions like a chamber play or Noh drama: grief enters in the opening scene, ripples through every member of one household, and transforms an entire family into seekers."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Punnika's witty question about frogs and crocodiles in the river uses the same sharp Socratic logic seen in dialogues around the ancient world—exposing hollow ritual with an everyday comparison no listener can forget."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Sundari's multi-voice poem functions like a chamber play or Noh drama: grief enters in the opening scene, ripples through every member of one household, and transforms an entire family into seekers."
+    }
   ],
   "keyTakeaway": "From Vajira's chariot metaphor to Sundari's eight-voice drama, these dialogue poems prove early Buddhist awakening was not solitary silence—it was sharp, fearless conversation spoken straight into the world.",
   "diagram": {

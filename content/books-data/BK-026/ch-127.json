@@ -14,7 +14,13 @@
       "meaning": "One of the four physical elements observed during vipassana to see the body clearly."
     }
   ],
-  "crossStreamParallels": "Hindrances are like fog on a morning window: once you notice it clearly, you stop mistaking it for the sky outside.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Hindrances are like fog on a morning window: once you notice it clearly, you stop mistaking it for the sky outside."
+    }
+  ],
   "keyTakeaway": "Honest awareness turns hatred and hindrances from traps into passing habits you can gently let go.",
   "diagram": {
     "type": "flow",

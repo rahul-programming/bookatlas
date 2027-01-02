@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Ordinary Care as Sacred Service: Both the Buddha washing an ignored sick monk and Jesus teaching that caring for 'the least of these' is caring for him echo the Catholic teacher who realized nursing her stroke-stricken mother was Mother Teresa's work right at home.",
-    "Fierce Love Beyond Walls: From the Mothers of the Plaza de Mayo confronting dictatorship every Thursday to the grieving mother who transformed and adopted her son's killer, family love can stretch into world-changing mercy."
+    {
+      "stream": "Ordinary Care as Sacred Service",
+      "concept": "Comparative Link",
+      "relation": "Both the Buddha washing an ignored sick monk and Jesus teaching that caring for 'the least of these' is caring for him echo the Catholic teacher who realized nursing her stroke-stricken mother was Mother Teresa's work right at home."
+    },
+    {
+      "stream": "Fierce Love Beyond Walls",
+      "concept": "Comparative Link",
+      "relation": "From the Mothers of the Plaza de Mayo confronting dictatorship every Thursday to the grieving mother who transformed and adopted her son's killer, family love can stretch into world-changing mercy."
+    }
   ],
   "keyTakeaway": "Spiritual maturity is tested not on a silent cushion but at the kitchen table: through tolerance, respect, and forgiveness, our families become the truest monastery where the heart learns to love unconditionally.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Existential and Humanistic Psychology: Echoes the shift from chasing an idealized self toward full self-acceptance, authenticity, and living comfortably with human ambiguity.",
-    "Taoist Philosophy: Directly mirrors the Tao te Ching's emphasis on simplicity, patience, compassion, flexibility like water or bamboo, and acting without forcing."
+    {
+      "stream": "Existential and Humanistic Psychology",
+      "concept": "Comparative Link",
+      "relation": "Echoes the shift from chasing an idealized self toward full self-acceptance, authenticity, and living comfortably with human ambiguity."
+    },
+    {
+      "stream": "Taoist Philosophy",
+      "concept": "Comparative Link",
+      "relation": "Directly mirrors the Tao te Ching's emphasis on simplicity, patience, compassion, flexibility like water or bamboo, and acting without forcing."
+    }
   ],
   "keyTakeaway": "Spiritual maturity is not reaching a flawless, blissful summit—it is coming home to ordinary life with nonidealism, kindness, constancy, flexibility, and a heart wide enough to embrace opposites.",
   "diagram": {

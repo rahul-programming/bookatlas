@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In behavioral ethics and emotional intelligence, pausing to inspect mixed motives before reacting ('Where is this action leading?') mirrors the first training of clear comprehension.",
-    "Digital minimalism and habit research treat restraint as freedom from compulsive loops, closely echoing Goldstein's view of renunciation as 'nonaddiction.'"
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In behavioral ethics and emotional intelligence, pausing to inspect mixed motives before reacting ('Where is this action leading?') mirrors the first training of clear comprehension."
+    },
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Digital minimalism and habit research treat restraint as freedom from compulsive loops, closely echoing Goldstein's view of renunciation as 'nonaddiction.'"
+    }
   ],
   "keyTakeaway": "Clear comprehension turns ordinary tasks into wisdom practice—check your motive, fit the time and place, stay in the field of awareness, and remember there is doing without a solid doer.",
   "diagram": {

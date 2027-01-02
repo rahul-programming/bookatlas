@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive behavioral therapy (CBT), negative core beliefs act as confirmation-bias filters that selectively collect supporting evidence—directly echoing Burbea's description of how self-definitions tint attention and pull focus toward flaws.",
-    "In depth psychology and Internal Family Systems (IFS), approaching an apparently 'bad' habit like procrastination with curiosity often uncovers a protective or wholesome drive underneath, mirroring the examples of hidden care and longing for intimacy."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive behavioral therapy (CBT), negative core beliefs act as confirmation-bias filters that selectively collect supporting evidence—directly echoing Burbea's description of how self-definitions tint attention and pull focus toward flaws."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In depth psychology and Internal Family Systems (IFS), approaching an apparently 'bad' habit like procrastination with curiosity often uncovers a protective or wholesome drive underneath, mirroring the examples of hidden care and longing for intimacy."
+    }
   ],
   "keyTakeaway": "Even gentle noticing loosens our grip on fixed self-labels, letting hidden wholesome qualities breathe and showing that emptiness celebrates rather than flattens personality. Dependent origination then gives us a grounded, everyday map for tracing how views, expectations, and reactions build suffering right in the moment.",
   "diagram": {

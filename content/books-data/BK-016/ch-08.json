@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In both scientific observation and contemplative insight, zooming in closer reveals that what looks solid and permanent at arm's length is actually constant motion and flux."
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "In both scientific observation and contemplative insight, zooming in closer reveals that what looks solid and permanent at arm's length is actually constant motion and flux."
+    }
   ],
   "keyTakeaway": "By observing experience internally and externally—and staying close to its constant arising and passing away—we break the spell of permanence and step into ungrasping freedom right inside ordinary life.",
   "diagram": {

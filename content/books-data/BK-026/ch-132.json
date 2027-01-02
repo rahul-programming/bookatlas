@@ -14,7 +14,13 @@
       "meaning": "Greed, hatred, and delusion—the three mental roots that keep suffering going."
     }
   ],
-  "crossStreamParallels": "Watching perception change is like realizing a puddle only reflects the sky for a moment—it never owns the clouds passing across it.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Watching perception change is like realizing a puddle only reflects the sky for a moment—it never owns the clouds passing across it."
+    }
+  ],
   "keyTakeaway": "Direct awareness helps you see how perception colors pain, making room for piti and freedom from the three poisons.",
   "diagram": {
     "type": "flow",

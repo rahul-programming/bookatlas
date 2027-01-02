@@ -35,8 +35,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Shinzen links Buddhist 'activated impermanence' (U Ba Khin), East Asian Taoist/medical qi (especially acupuncture's deqi), Hindu kundalini/shakti, and the Abrahamic Holy Spirit (Hebrew ruach, 'wind')—different vocabularies pointing to the same moving, purifying, comforting sensory energy.",
-    "He also compares modern physics and Zen: matter as frozen energy (Einstein), the Planck frequency of quantum vibration, and the dual mirror webs of physical causality and mental association echoing William Blake's 'World in a grain of sand.'"
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Shinzen links Buddhist 'activated impermanence' (U Ba Khin), East Asian Taoist/medical qi (especially acupuncture's deqi), Hindu kundalini/shakti, and the Abrahamic Holy Spirit (Hebrew ruach, 'wind')—different vocabularies pointing to the same moving, purifying, comforting sensory energy."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "He also compares modern physics and Zen: matter as frozen energy (Einstein), the Planck frequency of quantum vibration, and the dual mirror webs of physical causality and mental association echoing William Blake's 'World in a grain of sand.'"
+    }
   ],
   "keyTakeaway": "Impermanence is far more than a gloomy fact about loss: met with concentration, clarity, and equanimity, ordinary solid experience dissolves into a nourishing, purifying Flow that guides, unifies, and reconnects us with our everyday world.",
   "diagram": {

@@ -31,8 +31,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Gestalt Psychology & Curiosity: Fritz Perls's insight that \"boredom is lack of attention\" aligns with modern attention research—bringing closer curiosity turns flat, restless tasks into engaging feedback.",
-    "Social Contagion & Community Health: Just as the Buddha named good friendship the chief external factor for awakening, modern longitudinal studies show that our close social circle strongly shapes our stress levels, habits, and resilience."
+    {
+      "stream": "Gestalt Psychology & Curiosity",
+      "concept": "Comparative Link",
+      "relation": "Fritz Perls's insight that \"boredom is lack of attention\" aligns with modern attention research—bringing closer curiosity turns flat, restless tasks into engaging feedback."
+    },
+    {
+      "stream": "Social Contagion & Community Health",
+      "concept": "Comparative Link",
+      "relation": "Just as the Buddha named good friendship the chief external factor for awakening, modern longitudinal studies show that our close social circle strongly shapes our stress levels, habits, and resilience."
+    }
   ],
   "keyTakeaway": "Delight grows from honest attention, small acts of kindness, and nonharming—and naturally matures into a calm, sincere steadiness supported by wise friends.",
   "diagram": {

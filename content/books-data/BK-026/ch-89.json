@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Hydroelectric dams show the same principle as focus: scattered rain cannot run a machine, but gathered and channeled water powers a city."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Hydroelectric dams show the same principle as focus: scattered rain cannot run a machine, but gathered and channeled water powers a city."
+    }
   ],
   "keyTakeaway": "Every small moment of mindfulness matters—concentration gathers those scattered drops like a dam, turning them into steady light that sees clearly and lets go.",
   "diagram": {

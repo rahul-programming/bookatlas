@@ -14,7 +14,13 @@
       "meaning": "The way an arahant uses jhana after awakening—not to fight defilements, simply to rest peacefully here and now."
     }
   ],
-  "crossStreamParallels": "Walking from the mundane to the supramundane path is like crossing a bridge from studying a map of your hometown to finally stepping onto its streets and seeing it for yourself.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Walking from the mundane to the supramundane path is like crossing a bridge from studying a map of your hometown to finally stepping onto its streets and seeing it for yourself."
+    }
+  ],
   "keyTakeaway": "The same Eightfold Path deepens from mundane effort into the supramundane path the moment direct wisdom turns impermanence from an idea into lived reality.",
   "diagram": {
     "type": "flow",
@@ -46,12 +52,32 @@
   "tables": [
     {
       "title": "The Four Phases of Practice",
-      "headers": ["Phase", "Relationship to Hindrances & Fetters", "Use of Jhana"],
+      "headers": [
+        "Phase",
+        "Relationship to Hindrances & Fetters",
+        "Use of Jhana"
+      ],
       "rows": [
-        ["Uninstructed worldling", "Blocked by both", "None"],
-        ["Instructed worldling", "Hindrances calmed temporarily", "Mundane jhanas"],
-        ["Noble Disciple", "Fetters being uprooted", "Supramundane jhanas"],
-        ["Arahant", "All fetters permanently gone", "Pleasant abiding"]
+        [
+          "Uninstructed worldling",
+          "Blocked by both",
+          "None"
+        ],
+        [
+          "Instructed worldling",
+          "Hindrances calmed temporarily",
+          "Mundane jhanas"
+        ],
+        [
+          "Noble Disciple",
+          "Fetters being uprooted",
+          "Supramundane jhanas"
+        ],
+        [
+          "Arahant",
+          "All fetters permanently gone",
+          "Pleasant abiding"
+        ]
       ]
     }
   ],

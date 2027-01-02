@@ -18,7 +18,13 @@
       "meaning": "The peaceful graduation phase that follows the path once a realization ripens."
     }
   ],
-  "crossStreamParallels": "Path and fruition are like planting a seed and harvesting the crop: even when growth feels quick, the planting always comes before the harvest.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Path and fruition are like planting a seed and harvesting the crop: even when growth feels quick, the planting always comes before the harvest."
+    }
+  ],
   "keyTakeaway": "Every stage of awakening unfolds in order—first path, then fruition—with calm, honest reflection confirming what has dropped away and what work remains.",
   "diagram": {
     "type": "flow",

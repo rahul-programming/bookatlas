@@ -14,7 +14,13 @@
       "meaning": "One of the four physical elements observed in vipassana to ground awareness in the body."
     }
   ],
-  "crossStreamParallels": "Walking meditation is like turning an ordinary hallway into a quiet garden path—the ground stays the same, only your attention changes.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Walking meditation is like turning an ordinary hallway into a quiet garden path—the ground stays the same, only your attention changes."
+    }
+  ],
   "keyTakeaway": "Wisdom does not wait for a perfect room; it grows step by step as calm awareness replaces restless worry.",
   "diagram": {
     "type": "flow",

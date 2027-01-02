@@ -15,7 +15,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes the timeless monastic practice of sharing credit generously and closing every effort with goodwill for others."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes the timeless monastic practice of sharing credit generously and closing every effort with goodwill for others."
+    }
   ],
   "keyTakeaway": "Spiritual wisdom is nourished by community—grateful recognition of the many hands and hearts that help us awaken.",
   "diagram": {

@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In somatic therapy and sensory awareness training, breaking down overwhelming feelings into raw physical qualities like weight, movement, and temperature reduces emotional reactivity."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In somatic therapy and sensory awareness training, breaking down overwhelming feelings into raw physical qualities like weight, movement, and temperature reduces emotional reactivity."
+    }
   ],
   "keyTakeaway": "Watching earth, water, air, and fire in your breath turns vague ideas into direct, calm contact with changing physical reality.",
   "diagram": {

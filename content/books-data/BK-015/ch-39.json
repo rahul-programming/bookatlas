@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In biology and ecology, the human body is a continuous exchange of air, water, food, and microbes — making fixed physical borders largely a useful convention.",
-    "Zeno's ancient paradoxes of motion explore the same unsettling puzzle: trying to capture the exact instant when stillness flips into movement."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "In biology and ecology, the human body is a continuous exchange of air, water, food, and microbes — making fixed physical borders largely a useful convention."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Zeno's ancient paradoxes of motion explore the same unsettling puzzle: trying to capture the exact instant when stillness flips into movement."
+    }
   ],
   "keyTakeaway": "Whether you look at a physical object, your own body, or a single step in walking meditation, sharp borders dissolve under gentle inquiry. Nothing is truly one, truly many, or neatly cut off from the universe — and discovering that unfindability opens quiet awe in the middle of ordinary movement.",
   "diagram": {
@@ -59,12 +67,32 @@
     {
       "title": "Testing the Boundaries of Ordinary Things",
       "caption": "Simple questions that expose how the mind draws lines around changing phenomena",
-      "headers": ["Everyday Object or Act", "Boundary Question", "What It Reveals"],
+      "headers": [
+        "Everyday Object or Act",
+        "Boundary Question",
+        "What It Reveals"
+      ],
       "rows": [
-        ["The body", "When does water you drink become 'you'?", "Physical borders are fluid exchanges, not walls"],
-        ["A car", "If parts swap places or stop working, where is 'car-ness'?", "Labels are imputed by mind, not hidden inside metal"],
-        ["Matter", "Can a partless particle build anything with size?", "No truly single building block can be found"],
-        ["Walking", "When does stillness turn into the first moment of motion?", "Beginnings and endings dissolve under close looking"]
+        [
+          "The body",
+          "When does water you drink become 'you'?",
+          "Physical borders are fluid exchanges, not walls"
+        ],
+        [
+          "A car",
+          "If parts swap places or stop working, where is 'car-ness'?",
+          "Labels are imputed by mind, not hidden inside metal"
+        ],
+        [
+          "Matter",
+          "Can a partless particle build anything with size?",
+          "No truly single building block can be found"
+        ],
+        [
+          "Walking",
+          "When does stillness turn into the first moment of motion?",
+          "Beginnings and endings dissolve under close looking"
+        ]
       ]
     }
   ],

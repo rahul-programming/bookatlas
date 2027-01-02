@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "In long-term skill and personal growth, progress rarely unfolds on an identical schedule for everyone; showing up and staying consistent matters more than predicting the finish line."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "In long-term skill and personal growth, progress rarely unfolds on an identical schedule for everyone; showing up and staying consistent matters more than predicting the finish line."
+    }
   ],
   "keyTakeaway": "Concentration serves liberation by opening into emptiness, signlessness, and undirectedness—and awakening is genuinely attainable when we simply start and keep going.",
   "diagram": {

@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Nonviolent Communication (NVC) and conflict-resolution science echo Right Speech by separating honesty from hostility so tough truths can foster connection instead of defensiveness.",
-    "Cognitive psychology observes that speaking judgments aloud rehearses and reinforces them—matching Goldstein's Thailand experiment where dropping third-person talk quieted inner judgment."
+    {
+      "stream": "Science & Systems",
+      "concept": "Parallel Perspective",
+      "relation": "Nonviolent Communication (NVC) and conflict-resolution science echo Right Speech by separating honesty from hostility so tough truths can foster connection instead of defensiveness."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Cognitive psychology observes that speaking judgments aloud rehearses and reinforces them—matching Goldstein's Thailand experiment where dropping third-person talk quieted inner judgment."
+    }
   ],
   "keyTakeaway": "Speech is a clean mirror of our minds: practicing truth, harmony, gentleness, usefulness, and steady listening turns everyday conversations into direct meditation practice.",
   "diagram": {

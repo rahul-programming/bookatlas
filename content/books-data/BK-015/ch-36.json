@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Memory reconsolidation research in neuroscience echoes Burbea's insight: recalling a memory does not simply play back a fixed video file; each recall actively reshapes the memory in the present context.",
-    "Narrative therapy similarly helps people loosen rigid, petrified life stories by exploring how present perspective changes the meaning of past events."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Memory reconsolidation research in neuroscience echoes Burbea's insight: recalling a memory does not simply play back a fixed video file; each recall actively reshapes the memory in the present context."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Narrative therapy similarly helps people loosen rigid, petrified life stories by exploring how present perspective changes the meaning of past events."
+    }
   ],
   "keyTakeaway": "Painful eruptions in meditation are not simply fixed relics rising from an inner warehouse — they are built jointly by past imprints and present clinging, views, and heart-state. Widening the heart like the River Ganges and holding views lightly unlocks deeper emotional healing than endlessly excavating the past.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "Two Ways of Viewing Difficult Emotions from the Past",
       "caption": "Comparing the fixed excavation story with the flexible lens of dependent arising",
-      "headers": ["Excavation / Catharsis View", "Dependent Arising & Emptiness View"],
+      "headers": [
+        "Excavation / Catharsis View",
+        "Dependent Arising & Emptiness View"
+      ],
       "rows": [
-        ["Pain sits fully formed inside like stored baggage", "Past imprints require present clinging and view to take shape"],
-        ["Goal is to empty the storehouse by feeling everything through", "Widening the heart (like the River Ganges) changes how strongly imprints register"],
-        ["Can quietly perpetuate pain when subtle views keep rebuilding it", "Encourages honest curiosity about how much is fabricated right now"],
-        ["Treats one story of the past as objective fact", "Recognizes memories and conclusions shift with the present state of mind"]
+        [
+          "Pain sits fully formed inside like stored baggage",
+          "Past imprints require present clinging and view to take shape"
+        ],
+        [
+          "Goal is to empty the storehouse by feeling everything through",
+          "Widening the heart (like the River Ganges) changes how strongly imprints register"
+        ],
+        [
+          "Can quietly perpetuate pain when subtle views keep rebuilding it",
+          "Encourages honest curiosity about how much is fabricated right now"
+        ],
+        [
+          "Treats one story of the past as objective fact",
+          "Recognizes memories and conclusions shift with the present state of mind"
+        ]
       ]
     }
   ],

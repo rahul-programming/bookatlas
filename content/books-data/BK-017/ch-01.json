@@ -19,7 +19,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes the practical, heart-centered spirit of Jon Kabat-Zinn's mindfulness work and Daniel Goleman's focus on emotional clarity."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes the practical, heart-centered spirit of Jon Kabat-Zinn's mindfulness work and Daniel Goleman's focus on emotional clarity."
+    }
   ],
   "keyTakeaway": "This book turns decades of retreat wisdom into gentle, everyday guidance for freeing the mind through awareness.",
   "diagram": {

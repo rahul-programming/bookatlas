@@ -14,7 +14,13 @@
       "meaning": "Direct inner seeing—opened by effort, mindfulness, and concentration—that perceives impermanence and truth firsthand."
     }
   ],
-  "crossStreamParallels": "Like a high-powered telescope after a technician polishes away every speck of dust, a purified fourth-jhana mind reveals vast truth that ordinary vision misses.",
+  "crossStreamParallels": [
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Like a high-powered telescope after a technician polishes away every speck of dust, a purified fourth-jhana mind reveals vast truth that ordinary vision misses."
+    }
+  ],
   "keyTakeaway": "Light and vision shine brightly inside the fourth jhana, giving you a mountaintop view of truth that gradually fades once you step back down.",
   "diagram": {
     "type": "flow",

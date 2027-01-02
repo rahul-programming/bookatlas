@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Recovery Psychology (Twelve Step Wisdom): Directly mirrors the Twelve Step distinction between loving support and enabling—recognizing that hiding someone's problem out of fear harms both people.",
-    "Relational Neuroscience & Boundaries: Echoes the truth that steady self-regulation and clear limits create emotional safety, allowing sustainable care without burnout or hidden resentment."
+    {
+      "stream": "Recovery Psychology (Twelve Step Wisdom)",
+      "concept": "Comparative Link",
+      "relation": "Directly mirrors the Twelve Step distinction between loving support and enabling—recognizing that hiding someone's problem out of fear harms both people."
+    },
+    {
+      "stream": "Relational Neuroscience & Boundaries",
+      "concept": "Comparative Link",
+      "relation": "Echoes the truth that steady self-regulation and clear limits create emotional safety, allowing sustainable care without burnout or hidden resentment."
+    }
   ],
   "keyTakeaway": "Genuine generosity and compassion grow out of a healthy respect for yourself—bending like bamboo to offer openhearted care, clear boundaries, and honest love that includes every being, including you.",
   "diagram": {

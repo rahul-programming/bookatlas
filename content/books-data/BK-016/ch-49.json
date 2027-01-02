@@ -23,7 +23,11 @@
     }
   ],
   "crossStreamParallels": [
-    "Just like learning the vocabulary of a new craft or sport, having concise words for subtle inner states (like muditā or uddacca) makes them noticeably easier to spot and work with."
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Just like learning the vocabulary of a new craft or sport, having concise words for subtle inner states (like muditā or uddacca) makes them noticeably easier to spot and work with."
+    }
   ],
   "keyTakeaway": "Appendix B translates the book's Pali and Sanskrit vocabulary into plain, usable pointers for everyday states of mind, heart, and awakening.",
   "diagram": {

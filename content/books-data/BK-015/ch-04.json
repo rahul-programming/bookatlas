@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Echoes apophatic traditions (like Meister Eckhart or Nagarjuna's Middle Way), which warn that even our subtlest concept of a 'ground' or 'Ultimate Reality' eventually has to be let go of.",
-    "Mirrors psychological work on loosening fixed self-beliefs: noticing that a long-held negative identity is constructed rather than permanent brings relief and greater capacity for love."
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Echoes apophatic traditions (like Meister Eckhart or Nagarjuna's Middle Way), which warn that even our subtlest concept of a 'ground' or 'Ultimate Reality' eventually has to be let go of."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Mirrors psychological work on loosening fixed self-beliefs: noticing that a long-held negative identity is constructed rather than permanent brings relief and greater capacity for love."
+    }
   ],
   "keyTakeaway": "Everything—including awareness and fabrication itself—is empty, yet you do not have to take that on faith or fear bleakness. Start small by noticing how your own dukkha is built, stay curious and kind, and let the lived relief of each step grow your trust.",
   "diagram": {

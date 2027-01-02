@@ -26,7 +26,13 @@
       "meaning": "The peaceful end of craving, anger, and confusion—a lasting happiness no longer dependent on changing conditions."
     }
   ],
-  "crossStreamParallels": "Like a concept map used in effective learning, seeing all key terms clustered by theme helps your brain recall how ethics, daily attention, and emotional balance reinforce one another.",
+  "crossStreamParallels": [
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Like a concept map used in effective learning, seeing all key terms clustered by theme helps your brain recall how ethics, daily attention, and emotional balance reinforce one another."
+    }
+  ],
   "keyTakeaway": "Every idea in this book belongs to one living web: understanding change softens clinging, kind ethics calm the heart, and steady mindfulness opens the door to peace.",
   "diagram": {
     "type": "cycle",

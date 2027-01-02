@@ -18,7 +18,13 @@
       "meaning": "Speaking up to dispel misconceptions without clinging to the outcome when others still cannot or will not understand."
     }
   ],
-  "crossStreamParallels": "Sociologists call this invisible illness stigma: when symptoms lack visible markers like a cast or wheelchair, observers fall back on faulty cues—confusing polished appearance, laughter, or an occasional good day with full recovery.",
+  "crossStreamParallels": [
+    {
+      "stream": "Sociologists call this invisible illness stigma",
+      "concept": "Comparative Link",
+      "relation": "when symptoms lack visible markers like a cast or wheelchair, observers fall back on faulty cues—confusing polished appearance, laughter, or an occasional good day with full recovery."
+    }
+  ],
   "keyTakeaway": "Misconceptions about chronic illness are widespread, so protect your health from the backlash of anger: kindly educate when you can, forgive your own unpredictability, and rest in equanimity when others simply do not get it.",
   "diagram": {
     "type": "flow",

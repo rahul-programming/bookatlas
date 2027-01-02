@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Stoic and contemplative traditions alike pair contemplation of mortality with present-moment clarity, using vast time to shrink everyday anxieties down to size.",
-    "Somatic therapies use the exact same two-way bridge between mind and body that Burbea highlights: noticing subtle physical tension reveals hidden resistance, and softening the body softens the mind."
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Stoic and contemplative traditions alike pair contemplation of mortality with present-moment clarity, using vast time to shrink everyday anxieties down to size."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Somatic therapies use the exact same two-way bridge between mind and body that Burbea highlights: noticing subtle physical tension reveals hidden resistance, and softening the body softens the mind."
+    }
   ],
   "keyTakeaway": "Seeing fleeting experiences as unsatisfactory is not cynicism — it is a warm lens that levels the playing field, calms the push and pull of craving, and turns 'letting go' into a peaceful 'letting be.' By also learning to feel subtle contraction in the body or awareness, you can relax craving directly in real time.",
   "diagram": {
@@ -59,12 +67,27 @@
     {
       "title": "Healthy Letting Be vs. Subtle Aversion",
       "caption": "Simple clues for telling whether the dukkha lens is working skillfully",
-      "headers": ["Skillful Letting Be", "Subtle Aversion in Disguise"],
+      "headers": [
+        "Skillful Letting Be",
+        "Subtle Aversion in Disguise"
+      ],
       "rows": [
-        ["Opens up ease, peace, or quiet joy", "Feels flat, cold, disconnected, or dull"],
-        ["Includes pleasant, painful, and neutral equally", "Tries mainly to escape unpleasant experiences"],
-        ["Softens struggle and tension in the body", "Feels tight, grim, or pushing away"],
-        ["Feels like a flexible lens you can set down", "Feels like a bleak belief about life"]
+        [
+          "Opens up ease, peace, or quiet joy",
+          "Feels flat, cold, disconnected, or dull"
+        ],
+        [
+          "Includes pleasant, painful, and neutral equally",
+          "Tries mainly to escape unpleasant experiences"
+        ],
+        [
+          "Softens struggle and tension in the body",
+          "Feels tight, grim, or pushing away"
+        ],
+        [
+          "Feels like a flexible lens you can set down",
+          "Feels like a bleak belief about life"
+        ]
       ]
     }
   ],

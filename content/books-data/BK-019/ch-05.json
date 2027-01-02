@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Christian contemplative tradition: Thomas Merton's insight that true love and prayer are learned when the heart feels like stone echoes Kornfield's teaching that difficulties are the very heart of practice.",
-    "Zen inquiry: The concept of Great Doubt mirrors Zen's use of open-hearted questioning to keep practice alive and free from mere imitation."
+    {
+      "stream": "Christian contemplative tradition",
+      "concept": "Comparative Link",
+      "relation": "Thomas Merton's insight that true love and prayer are learned when the heart feels like stone echoes Kornfield's teaching that difficulties are the very heart of practice."
+    },
+    {
+      "stream": "Zen inquiry",
+      "concept": "Comparative Link",
+      "relation": "The concept of Great Doubt mirrors Zen's use of open-hearted questioning to keep practice alive and free from mere imitation."
+    }
   ],
   "keyTakeaway": "Every hindrance carries hidden nourishment: when we stop fighting anger, boredom, sleepiness, restlessness, and doubt, acceptance turns them from obstacles into the very compost of wisdom and freedom.",
   "diagram": {

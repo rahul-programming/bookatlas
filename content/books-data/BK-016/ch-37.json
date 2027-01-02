@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In ACT (Acceptance and Commitment Therapy), stepping back from the flow of self-referential thoughts echoes Goldstein's reminder that we are often simply \"dreaming ourselves into existence.\"",
-    "Just as modern astronomy shows how tiny our daily dramas are against cosmic time, reflecting on empires like Genghis Khan's widens our perspective and softens reactive stress."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In ACT (Acceptance and Commitment Therapy), stepping back from the flow of self-referential thoughts echoes Goldstein's reminder that we are often simply \"dreaming ourselves into existence.\""
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Just as modern astronomy shows how tiny our daily dramas are against cosmic time, reflecting on empires like Genghis Khan's widens our perspective and softens reactive stress."
+    }
   ],
   "keyTakeaway": "The third noble truth is not only a distant goal; it is a living practice of letting go of craving in short moments, many times, and refusing to turn even pure awareness into a home for \"self.\"",
   "diagram": {

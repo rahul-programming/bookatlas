@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Nervous System Regulation and Grounding: Pausing intense practices, feeling the feet, moving the body, and eating hearty foods echo modern somatic approaches for calming hyperarousal and restoring boundaries.",
-    "Transpersonal Psychology: Distinguishing spiritual experiences from lasting psychological integration mirrors research showing that peak experiences help most when woven into daily humility, empathy, and stable habits."
+    {
+      "stream": "Nervous System Regulation and Grounding",
+      "concept": "Comparative Link",
+      "relation": "Pausing intense practices, feeling the feet, moving the body, and eating hearty foods echo modern somatic approaches for calming hyperarousal and restoring boundaries."
+    },
+    {
+      "stream": "Transpersonal Psychology",
+      "concept": "Comparative Link",
+      "relation": "Distinguishing spiritual experiences from lasting psychological integration mirrors research showing that peak experiences help most when woven into daily humility, empathy, and stable habits."
+    }
   ],
   "keyTakeaway": "Dramatic meditation experiences—lights, rapture, shaking, visions, and chakra openings—are simply side effects of old structures loosening; real awakening shows up in humility, balance, and wise grounding, not in chasing fireworks.",
   "diagram": {

@@ -18,7 +18,13 @@
       "meaning": "The quiet doorway stage right before the mind slips into the first jhana."
     }
   ],
-  "crossStreamParallels": "Like a well-built training plan in sports or music, this roadmap starts with warm-ups and foundations before asking you to perform advanced skills.",
+  "crossStreamParallels": [
+    {
+      "stream": "Skill & Performance Science",
+      "concept": "Parallel Perspective",
+      "relation": "Like a well-built training plan in sports or music, this roadmap starts with warm-ups and foundations before asking you to perform advanced skills."
+    }
+  ],
   "keyTakeaway": "This book is not a pile of scholarly rules; it is a warm, step-by-step map that guides you from basic mindfulness to deep stillness and lasting insight.",
   "diagram": {
     "type": "flow",
@@ -45,11 +51,27 @@
   "tables": [
     {
       "title": "How the Fourteen Chapters Unfold",
-      "headers": ["Stage", "Chapters", "Main Focus"],
+      "headers": [
+        "Stage",
+        "Chapters",
+        "Main Focus"
+      ],
       "rows": [
-        ["Getting Ready", "1–4", "Faith, jhana basics, ethics, and metta"],
-        ["Everyday Practice", "5–8", "Breath work, hindrances, and insight"],
-        ["Deep Absorption", "9–14", "Access concentration through supramundane path"]
+        [
+          "Getting Ready",
+          "1–4",
+          "Faith, jhana basics, ethics, and metta"
+        ],
+        [
+          "Everyday Practice",
+          "5–8",
+          "Breath work, hindrances, and insight"
+        ],
+        [
+          "Deep Absorption",
+          "9–14",
+          "Access concentration through supramundane path"
+        ]
       ]
     }
   ],

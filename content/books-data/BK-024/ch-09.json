@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Habit Formation and Skill Acquisition: Just as deliberate practice builds muscle memory in music or sports, returning attention gently to the breath trains neural pathways of focus and emotional regulation over time.",
-    "Mindful Movement: Walking meditation echoes everyday somatic grounding practices that use physical sensation in the feet to calm an overactive, anxious mind."
+    {
+      "stream": "Habit Formation and Skill Acquisition",
+      "concept": "Comparative Link",
+      "relation": "Just as deliberate practice builds muscle memory in music or sports, returning attention gently to the breath trains neural pathways of focus and emotional regulation over time."
+    },
+    {
+      "stream": "Mindful Movement",
+      "concept": "Comparative Link",
+      "relation": "Walking meditation echoes everyday somatic grounding practices that use physical sensation in the feet to calm an overactive, anxious mind."
+    }
   ],
   "keyTakeaway": "Concentration grows not through force or self-judgment, but through patient, friendly repetition—gently bringing a wandering mind home to the breath or the very next step a thousand times.",
   "diagram": {

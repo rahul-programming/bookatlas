@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Modern cognitive science echoes the 'controller' illusion — noticing that the mind naturally crafts a story of a central CEO directing thoughts and impulses, even when behavior emerges from interacting systems.",
-    "Therapeutic work with inner critics recognizes that harsh self-blame actually inflates self-focus and rigidity rather than signaling an absent sense of self."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Modern cognitive science echoes the 'controller' illusion — noticing that the mind naturally crafts a story of a central CEO directing thoughts and impulses, even when behavior emerges from interacting systems."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "Therapeutic work with inner critics recognizes that harsh self-blame actually inflates self-focus and rigidity rather than signaling an absent sense of self."
+    }
   ],
   "keyTakeaway": "A sense of self is present to some degree in every moment of experience — even in quiet meditation and even in harsh self-criticism. Learning to spot both the shifting intensity of that self-sense and our intuitive pictures of how it relates to the five aggregates keeps subtle assumptions from staying hidden.",
   "diagram": {
@@ -59,12 +67,32 @@
     {
       "title": "Four Habitual Relationships to Each Aggregate",
       "caption": "The Buddha's leash-and-post checklist (SN 22:99) applied to everyday experience",
-      "headers": ["Pattern", "Everyday Feel", "Example"],
+      "headers": [
+        "Pattern",
+        "Everyday Feel",
+        "Example"
+      ],
       "rows": [
-        ["Aggregate is self", "Total identification", "\"I *am* this anxious thought or tired body.\""],
-        ["Self possesses aggregate", "Ownership and control", "\"I *own* these emotions and should fix them.\""],
-        ["Aggregate is in self", "Self as vast container", "\"All sensations float inside *me* as awareness.\""],
-        ["Self is in aggregate", "Self tucked inside", "\"The real *me* lives somewhere behind my eyes.\""]
+        [
+          "Aggregate is self",
+          "Total identification",
+          "\"I *am* this anxious thought or tired body.\""
+        ],
+        [
+          "Self possesses aggregate",
+          "Ownership and control",
+          "\"I *own* these emotions and should fix them.\""
+        ],
+        [
+          "Aggregate is in self",
+          "Self as vast container",
+          "\"All sensations float inside *me* as awareness.\""
+        ],
+        [
+          "Self is in aggregate",
+          "Self tucked inside",
+          "\"The real *me* lives somewhere behind my eyes.\""
+        ]
       ]
     }
   ],

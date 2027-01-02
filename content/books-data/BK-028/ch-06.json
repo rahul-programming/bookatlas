@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Ajahn Chah's 'already broken glass' closely parallels Stoic premeditatio malorum—remembering the fragility of what we love so we cherish it calmly without shock when it changes.",
-    "Seeing thoughts as passing seeds rather than commands mirrors modern cognitive defusion in ACT, where stepping back from a thought immediately weakens its emotional grip."
+    {
+      "stream": "Western Philosophy",
+      "concept": "Parallel Perspective",
+      "relation": "Ajahn Chah's 'already broken glass' closely parallels Stoic premeditatio malorum—remembering the fragility of what we love so we cherish it calmly without shock when it changes."
+    },
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Seeing thoughts as passing seeds rather than commands mirrors modern cognitive defusion in ACT, where stepping back from a thought immediately weakens its emotional grip."
+    }
   ],
   "keyTakeaway": "Self-views solidify through ownership, identification, and runaway thinking—yet with steady, friendly observation and choiceless attention, we can drop the inner grip and realize thoughts are passing visitors, not enemies or owners.",
   "diagram": {

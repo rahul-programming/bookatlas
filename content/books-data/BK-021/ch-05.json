@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Athletic & Musical Training: Just as physical conditioning builds muscle and relaxes unnecessary tension, bhavana strengthens attention so effortless flow replaces clumsy forcing.",
-    "Applied Psychology: Distinguishing between noticing a thought and being caught inside it mirrors cognitive defusion in modern mindfulness-based therapies."
+    {
+      "stream": "Athletic & Musical Training",
+      "concept": "Comparative Link",
+      "relation": "Just as physical conditioning builds muscle and relaxes unnecessary tension, bhavana strengthens attention so effortless flow replaces clumsy forcing."
+    },
+    {
+      "stream": "Applied Psychology",
+      "concept": "Comparative Link",
+      "relation": "Distinguishing between noticing a thought and being caught inside it mirrors cognitive defusion in modern mindfulness-based therapies."
+    }
   ],
   "keyTakeaway": "Calm cools out the hidden striving that blocks concentration, and steady samadhi—whether through fixed-object absorption or momentary mindfulness—gives us the clear, unified mind needed to see reality as it is.",
   "diagram": {

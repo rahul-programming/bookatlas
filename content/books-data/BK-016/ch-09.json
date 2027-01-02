@@ -27,8 +27,16 @@
     }
   ],
   "crossStreamParallels": [
-    "In cognitive science and predictive processing, the brain constantly layers labels and expectations on top of raw sensory input; Goldstein's distinction between conceptual perception and bare knowing echoes learning to notice raw data before the inner story takes over.",
-    "St. Francis de Sales's gentle instruction to keep returning a wandering heart mirrors the Theravada practice of building mindfulness momentum without self-criticism or grim effort."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "In cognitive science and predictive processing, the brain constantly layers labels and expectations on top of raw sensory input; Goldstein's distinction between conceptual perception and bare knowing echoes learning to notice raw data before the inner story takes over."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "St. Francis de Sales's gentle instruction to keep returning a wandering heart mirrors the Theravada practice of building mindfulness momentum without self-criticism or grim effort."
+    }
   ],
   "keyTakeaway": "Freedom begins when we stop adding extra stories and a fixed 'I' on top of plain experience—building gentle, continuous bare knowing so that in the seen there is only the seen.",
   "diagram": {

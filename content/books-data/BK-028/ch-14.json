@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Donald Hebb's neuroplasticity principle—\"neurons that fire together wire together\"—offers a modern scientific window onto how repeated volitional thoughts carve familiar grooves of personality.",
-    "The Buddha's \"incontrovertible teaching\" to nonbelievers parallels Pascal's wager in structure, though framed around immediate ethical peace and self-respect rather than fear of divine punishment."
+    {
+      "stream": "Neuroscience & Health",
+      "concept": "Parallel Perspective",
+      "relation": "Donald Hebb's neuroplasticity principle—\"neurons that fire together wire together\"—offers a modern scientific window onto how repeated volitional thoughts carve familiar grooves of personality."
+    },
+    {
+      "stream": "Cross-Stream Insight",
+      "concept": "Parallel Perspective",
+      "relation": "The Buddha's \"incontrovertible teaching\" to nonbelievers parallels Pascal's wager in structure, though framed around immediate ethical peace and self-respect rather than fear of divine punishment."
+    }
   ],
   "keyTakeaway": "Karma shapes our relationships and mental habits in ways we can see directly today, and even rebirth is best held gently as continuity without a fixed self—motivating wise kindness now and longing for lasting freedom.",
   "diagram": {

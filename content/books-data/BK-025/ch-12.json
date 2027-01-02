@@ -23,8 +23,16 @@
     }
   ],
   "crossStreamParallels": [
-    "Carl Sagan's near-death perspective and shamanic vision quests point to the same psychological shift described by Buddhist 'learning to die before death': facing mortality strips away trivia and sharpens gratitude.",
-    "Nachiketa's mirror inquiry ('Who am I?') echoes across traditions—Ramana Maharshi's Advaita self-inquiry, Korean Zen's 'What is this?', Christian apophatic prayer in The Cloud of Unknowing, and Hasidic teachings on becoming nothing."
+    {
+      "stream": "Modern Psychology",
+      "concept": "Parallel Perspective",
+      "relation": "Carl Sagan's near-death perspective and shamanic vision quests point to the same psychological shift described by Buddhist 'learning to die before death': facing mortality strips away trivia and sharpens gratitude."
+    },
+    {
+      "stream": "Contemplative Traditions",
+      "concept": "Parallel Perspective",
+      "relation": "Nachiketa's mirror inquiry ('Who am I?') echoes across traditions—Ramana Maharshi's Advaita self-inquiry, Korean Zen's 'What is this?', Christian apophatic prayer in The Cloud of Unknowing, and Hasidic teachings on becoming nothing."
+    }
   ],
   "keyTakeaway": "Spiritual initiation happens whenever we stop running from difficulty, forgive the past to free our heart, bring wholehearted presence to ordinary life, and ask honestly who we really are beyond fear and death.",
   "diagram": {
